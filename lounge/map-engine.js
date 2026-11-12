@@ -639,7 +639,8 @@
     if (!micOk) toast('Không dùng được micro — bạn vẫn nghe được mọi người và nhắn tin được.', true);
     localAn = localStream ? analyser(localStream) : null;
     startCapture();
-    self = { id: me, name, col: prof.col, hat: prof.hat, x: SPAWN.x + Math.round(Math.random() * 60 - 30), y: SPAWN.y, tx: SPAWN.x, ty: SPAWN.y, ph: Math.random() * 6, face: 1, mic: !!localStream, away: false, speaking: 0, moving: false, seat: -1, zs: null };
+    const sp = SPAWN;
+    self = { id: me, name, col: prof.col, hat: prof.hat, x: sp.x + Math.round(Math.random() * 60 - 30), y: sp.y, tx: sp.x, ty: sp.y, ph: Math.random() * 6, face: 1, mic: !!localStream, away: false, speaking: 0, moving: false, seat: -1, zs: null };
     trackZone(self);
     inside = true; leaving = false; enteredAt = Date.now(); exitArmed = false; document.body.classList.add('inside');
     clients.forEach(c => { if (c.connected) c.subscribe(T_AUD, { qos: 0 }); });
