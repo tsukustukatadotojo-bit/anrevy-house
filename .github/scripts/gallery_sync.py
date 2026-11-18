@@ -1,6 +1,6 @@
 """Lưu tranh khách gửi vào kho của trang web, giữ nguyên bản gốc chất lượng cao nhất.
 
-Trang An Vy's Gallery gửi mỗi tác phẩm lên máy chủ chuyển tin MQTT công cộng dưới dạng tin nhắn giữ lại (retained):
+Trang An Vy's Gallery gửi mỗi tác phẩm lên máy chủ chuyển tin MQTT công cộng dưới dạng tin giữ lại (retained):
   m/<id>        thông tin (năm, tác giả, loại, ghi chú, cỡ mảnh, mã kiểm tra…)
   c/<id>/<k>    ảnh xem nhanh (≤1600 px) để mọi người đang mở trang thấy ngay
   o/<id>/<k>    BẢN GỐC (đã xoá siêu dữ liệu trong trình duyệt, không nén lại)
