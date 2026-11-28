@@ -83,7 +83,7 @@
   }
  ],
  "films": {
-  "total": 354,
+  "total": 356,
   "items": [
    {
     "t": "13 Ngày Trước Khi Tôi Chết",
@@ -93,6 +93,15 @@
     "k": "99c39eab",
     "r": 4.0,
     "l": 1,
+    "pc": 1
+   },
+   {
+    "t": "Grand Theft Auto VI: An Extended Look",
+    "y": "2026",
+    "s": "grand-theft-auto-vi-an-extended-look",
+    "f": "1609890",
+    "k": "4f28e81e",
+    "seen": "2026-11-28T21:27:05Z",
     "pc": 1
    },
    {
@@ -678,14 +687,6 @@
     "f": "944733",
     "k": "ea5e61f8",
     "pc": 1
-   },
-   {
-    "t": "The Batman",
-    "y": "2022",
-    "s": "the-batman",
-    "f": "348914",
-    "k": "9b6af649",
-    "pc": 1
    }
   ]
  },
@@ -761,11 +762,54 @@
   "eo": "",
   "top-gun-maverick": "",
   "be-reborn": "",
-  "the-batman": ""
+  "the-batman": "",
+  "grand-theft-auto-vi-an-extended-look": "2026-11-28T21:27:05Z"
  },
  "watchlist": {
-  "total": 512,
+  "total": 516,
   "items": [
+   {
+    "t": "Samsara",
+    "y": "2011",
+    "s": "samsara-2011",
+    "f": "75424",
+    "k": "39a9f236",
+    "p": "https://m.media-amazon.com/images/M/MV5BNjQwYTEzYjctMzExNC00MjY0LWExODktNWFhY2U0NjNjZjA3XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
+   {
+    "t": "Planet Earth",
+    "y": "2006",
+    "s": "planet-earth-2006",
+    "f": "138205",
+    "k": "96f8f17b",
+    "p": "https://m.media-amazon.com/images/M/MV5BY2NjNDUzOTgtMDFmNC00ZGQ4LWE5MDctMzczNGVlOGU1N2MyXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
+   {
+    "t": "Fantasia",
+    "y": "1940",
+    "s": "fantasia",
+    "f": "51396",
+    "k": "c1bc9ecf",
+    "pc": 1
+   },
+   {
+    "t": "Edvard Munch",
+    "y": "1974",
+    "s": "edvard-munch",
+    "f": "15398",
+    "k": "cadf9a00",
+    "pc": 1
+   },
+   {
+    "t": "Everytime",
+    "y": "2026",
+    "s": "everytime",
+    "f": "1518947",
+    "k": "fdbb4cb8",
+    "pc": 1
+   },
    {
     "t": "Blood In, Blood Out",
     "y": "1993",
@@ -1457,14 +1501,6 @@
     "s": "the-green-inferno",
     "f": "125947",
     "k": "223a83c2",
-    "pc": 1
-   },
-   {
-    "t": "Good Time",
-    "y": "2017",
-    "s": "good-time",
-    "f": "362362",
-    "k": "66d81cd8",
     "pc": 1
    },
    {
@@ -4984,5 +5020,5 @@
    }
   ]
  },
- "updated": "2026-11-28T16:23:10Z"
+ "updated": "2026-11-28T21:27:21Z"
 }
