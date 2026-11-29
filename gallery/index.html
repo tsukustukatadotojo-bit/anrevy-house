@@ -572,7 +572,7 @@ a.pill-btn{text-decoration:none}
 var YT_ID = "57H8hbnqvMM";
 var YT_URL = "https://youtu.be/57H8hbnqvMM?si=-uCXWZrmbFVN9sxy";
 /* Video: máy chủ Google Apps Script (Studio AI) lưu video vào Google Drive. Dán địa chỉ Web App vào GV_API. */
-var GV_API = "";
+var GV_API = "https://script.google.com/macros/s/AKfycbxthprHJ5GGZxO5MdgKozQk1nS6xdDXppXzmY3CwKncmBKsbGTcKbR5E4Q5MsiLhPimyw/exec";
 var GV_KEY = "";
 function gvApi(){ if(GV_API) return GV_API; try{ var u=JSON.parse(localStorage.getItem("ai-url")||"null"); return (typeof u==="string" && /^https:\/\/script\.google(usercontent)?\.com\//.test(u)) ? u : ""; }catch(e){ return ""; } }
 var IN_ARTIFACT = (typeof window.claude === "object" && window.claude !== null && typeof window.claude.use === "function") || /claude/i.test(location.hostname);
