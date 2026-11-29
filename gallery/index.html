@@ -440,7 +440,6 @@ a.pill-btn{text-decoration:none}
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-in">
     <p class="hero-k">© An Vy’s Gallery · Bộ sưu tập riêng</p>
-    <p class="hero-h">Nơi những giấc mơ được treo lên tường</p>
     <div class="hero-row">
       <span class="w">Tranh · Ảnh<br>&amp; Video</span>
       <svg class="mk" style="width:clamp(38px,4vw,54px);height:clamp(38px,4vw,54px)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19"/><path d="M2.5 2.5 8 8M21.5 2.5 16 8M2.5 21.5 8 16M21.5 21.5 16 16"/><rect x="8" y="8" width="8" height="8"/></svg>
@@ -704,7 +703,6 @@ function tileFor(w){
   t.dataset.key=w.key;
   t.style.setProperty("--ph", w.ph || "#DCDCD6");
   var im=t.firstChild; if(w.url && im.getAttribute("src")!==w.url) im.src=w.url;
-  if(w.src==="guest" && !t.querySelector(".guest-dot")){ var dot=el("span","guest-dot"); dot.title="Khách gửi"; t.appendChild(dot); }
   t.querySelector(".tile-no").textContent = w.catalog || "";
   var cap=t.querySelector(".tile-cap"); cap.textContent=w.title;
   cap.appendChild(el("small",null,[cleanArtist(w.artist).replace(/\s*\([^)]*\)/g,""),w.year?String(w.year):"",w.src==="video"?"":(w.medium||"")].filter(Boolean).join(" · ")));
@@ -818,7 +816,7 @@ var hero={ list:[], i:-1, timer:0, sig:"" };
 function heroUpdate(){
   var all=allWorks().filter(hasArtist), pics=all.filter(function(w){ return w.src!=="video" && w.url; });
   var nV=all.filter(function(w){ return w.src==="video"; }).length, nG=all.filter(function(w){ return w.src==="guest"; }).length;
-  $("heroStats").textContent = state.usingSamples ? "" : [String(all.length-nV).padStart(2,"0")+" tác phẩm", nG?nG+" khách gửi":"", nV?nV+" video":""].filter(Boolean).join(" · ");
+  $("heroStats").textContent = state.usingSamples ? "" : [String(all.length-nV).padStart(2,"0")+" tác phẩm", nV?nV+" video":""].filter(Boolean).join(" · ");
   $("heroN").textContent = state.usingSamples ? "" : "№ "+String(all.length).padStart(3,"0");
   var sig=pics.map(function(w){ return w.key; }).join("|");
   if(sig===hero.sig) return; hero.sig=sig;
@@ -977,7 +975,7 @@ function renderBack(){
   sheet.appendChild(el("p","note"+(w.note?"":" empty-note"), w.note || "Chưa có ghi chú cho tác phẩm này."));
   if(w.src==="video") sheet.appendChild(el("p","sheet-foot", w.vtype==="yt" ? "Video trên YouTube." : "Video gửi qua mục Update"+(w.at?" ngày "+new Date(w.at).toLocaleDateString("vi-VN"):"")+", lưu bản gốc"+(w.vsize?" ("+fmtBytes(w.vsize)+")":"")+"."));
   if(w.src==="guest"){
-    sheet.appendChild(el("p","sheet-foot","Tác phẩm do khách gửi qua mục Update"+(w.at?" ngày "+new Date(w.at).toLocaleDateString("vi-VN"):"")+"."+(w.full?" Bản gốc "+(FMT_LABEL[w.ffmt]||"")+" "+w.fw+"×"+w.fh+" px"+(w.fsize?", "+fmtBytes(w.fsize):"")+".":"")));
+    sheet.appendChild(el("p","sheet-foot","Treo qua mục Update"+(w.at?" ngày "+new Date(w.at).toLocaleDateString("vi-VN"):"")+"."+(w.full?" Bản gốc "+(FMT_LABEL[w.ffmt]||"")+" "+w.fw+"×"+w.fh+" px"+(w.fsize?", "+fmtBytes(w.fsize):"")+".":"")));
   }
   vBack.appendChild(sheet);
 }
@@ -1061,7 +1059,7 @@ function guestWork(d, url){
   var y=Number(d.year); y=(y>0&&y<3000)?Math.floor(y):null;
   var w=Number(d.w)||0, h=Number(d.h)||0;
   return { key:"g:"+d.id, id:d.id, src:"guest", title:str(d.title,120)||"Không tên", artist:str(d.artist,80), year:y,
-    medium:KINDS.indexOf(d.medium)>=0?d.medium:(d.medium==="Điêu khắc"?"Ảnh chụp":"Tranh vẽ"), size:"", catalog:"Khách gửi", note:str(d.note,4000),
+    medium:KINDS.indexOf(d.medium)>=0?d.medium:(d.medium==="Điêu khắc"?"Ảnh chụp":"Tranh vẽ"), size:"", catalog:"", note:str(d.note,4000),
     aspect:(w&&h)?w/h:1, ph:/^#[0-9a-fA-F]{6}$/.test(d.ph||"")?d.ph:"#DCDCD6", order:Number(d.at)||0, at:Number(d.at)||0, url:url,
     full:str(d.full,120), fw:w, fh:h, fsize:Number(d.fsize)||0, ffmt:str(d.ffmt,8) };
 }
