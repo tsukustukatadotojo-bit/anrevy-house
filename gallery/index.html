@@ -87,7 +87,8 @@ a{color:inherit}
 .search input{flex:1;min-width:0;height:100%;border:0;background:transparent;font-size:13px;color:var(--fg);outline:none}
 .search input::placeholder{color:var(--fg-3)}
 .top-count{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-2);white-space:nowrap}
-.upd{font-family:var(--font-mono)!important;font-size:11.5px!important;letter-spacing:.08em!important;text-transform:uppercase;color:var(--accent)!important}
+.upd{flex:none;border:0;background:none;padding:6px 0;font-family:var(--font-ui);font-size:12.5px;font-weight:500;letter-spacing:.02em;color:var(--fg-2);cursor:pointer}
+.upd:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 
 /* ---------- Ảnh lớn đầu trang ---------- */
 .hero{position:relative;height:100vh;height:100svh;min-height:560px;background:#000;overflow:hidden;color:#fff;isolation:isolate}
@@ -173,7 +174,7 @@ body.light .search:focus-within{border-color:var(--ink);background:#fff}
 body.light .search input{color:var(--ink)}
 body.light .topnav a,body.light .topnav button{color:var(--ink)}
 body.light .top-count{color:var(--ink-3)}
-body.light .upd{color:#9A6A12!important}
+body.light .upd{color:var(--ink-2)}
 body.light .rail{background:rgba(241,240,235,.92);border-bottom-color:var(--hair)}
 body.light .rail-item{color:var(--ink-3)}
 body.light .rail-item:hover,body.light .rail-item[aria-current="true"]{color:var(--ink)}
@@ -211,14 +212,13 @@ mark{background:var(--accent);color:#000;padding:0 1px}
 
 /* ---------- Chân trang ---------- */
 .site-foot{position:relative;margin:0;padding:clamp(48px,8vh,88px) var(--pad) calc(28px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);background:var(--bg);color:var(--fg);overflow:hidden}
-.site-foot .fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative;z-index:1}
+.site-foot .fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative;z-index:1}
 .site-foot .fcol{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .site-foot .fcol b{font-family:var(--font-mono);font-weight:400;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-3);margin-bottom:4px}
 .site-foot .fcol a,.site-foot .fcol button{border:0;background:none;padding:0;font-size:15px;font-weight:500;color:var(--fg);text-decoration:none;cursor:pointer;text-align:left}
 .site-foot .fcol a:hover,.site-foot .fcol button:hover{color:var(--accent)}
 .site-foot .wm{display:block;margin:clamp(40px,8vh,90px) 0 0;font-family:var(--font-display);font-weight:700;font-size:clamp(46px,12.6vw,232px);line-height:.82;letter-spacing:-.05em;text-transform:uppercase;white-space:nowrap;color:#1B1B1B;user-select:none}
 .site-foot .fnote{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;margin-top:18px;font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-3)}
-.upd-line{display:none}
 
 /* ---------- Nhạc nền ---------- */
 .music{position:fixed;z-index:60;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:258px;background:rgba(10,10,10,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);color:var(--fg);overflow:hidden}
@@ -363,8 +363,7 @@ a.pill-btn{text-decoration:none}
 /* ---------- Màn hình hẹp ---------- */
 @media (max-width:1000px){
   .topbar{grid-template-columns:auto 1fr auto}
-  .topnav{justify-self:end}
-  .topnav a{display:none}
+  .topnav{display:none}
   .top-count{display:none}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tile.feat{aspect-ratio:16/9}
@@ -424,7 +423,6 @@ a.pill-btn{text-decoration:none}
     <a href="#phong-tranh" data-go="all">Phòng tranh</a>
     <a href="#phong-tranh" data-go="video">Video</a>
     <a href="#kham-pha" data-go="links">Khám phá</a>
-    <button class="upd" id="updBtn" type="button" aria-haspopup="dialog">+ Update</button>
   </nav>
   <div class="top-r">
     <label class="search" for="q">
@@ -433,6 +431,7 @@ a.pill-btn{text-decoration:none}
       <input id="q" type="search" autocomplete="off" placeholder="Tìm tác phẩm…">
     </label>
     <span class="top-count" id="topCount"></span>
+    <button class="upd" id="updBtn" type="button" aria-haspopup="dialog" title="Treo thêm tranh, ảnh hoặc video">Update</button>
   </div>
 </header>
 
@@ -484,7 +483,6 @@ a.pill-btn{text-decoration:none}
   <div class="fcols">
     <div class="fcol"><b>Phòng tranh</b><button type="button" data-go="all">Tất cả tác phẩm</button><button type="button" data-go="painting">Tranh vẽ</button><button type="button" data-go="photo">Ảnh chụp</button><button type="button" data-go="video">Video</button></div>
     <div class="fcol"><b>Khám phá</b><button type="button" data-go="links" id="footLinks">Liên kết nghệ thuật</button></div>
-    <div class="fcol"><b>Treo thêm</b><button type="button" id="footUpd">+ Update tranh, ảnh, video</button></div>
     <div class="fcol"><b>Anrevy House</b><a href="../home.html">← Về ANREVY HOUSE</a></div>
   </div>
   <span class="wm" aria-hidden="true">An Vy’s Gallery</span>
@@ -548,12 +546,12 @@ a.pill-btn{text-decoration:none}
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
-    <p class="up-lead">Chọn tranh, ảnh hoặc video (tối đa 20 tệp; ảnh đến 20 MB, video đến 2 GB), hoặc dán link YouTube / Vimeo / Google Drive. Video giữ nguyên bản gốc, xem ở chất lượng HD. Ảnh được kiểm định và giữ nguyên bản gốc, không nén lại; chỉ thông tin vị trí và máy chụp đi kèm tệp được xoá để bảo vệ riêng tư. Mỗi tác phẩm cần có năm, tác giả, loại và ghi chú ở mặt sau. Tác phẩm đã treo thì không tự gỡ được, hãy kiểm tra kỹ trước khi treo nhé.</p>
+    <p class="up-lead">Chọn tranh, ảnh hoặc video (tối đa 20 tệp; ảnh đến 20 MB, video đến 2 GB), hoặc dán link YouTube. Video giữ nguyên bản gốc, xem ở chất lượng HD. Ảnh được kiểm định và giữ nguyên bản gốc, không nén lại; chỉ thông tin vị trí và máy chụp đi kèm tệp được xoá để bảo vệ riêng tư. Mỗi tác phẩm cần có năm, tác giả, loại và ghi chú ở mặt sau. Tác phẩm đã treo thì không tự gỡ được, hãy kiểm tra kỹ trước khi treo nhé.</p>
     <label class="up-drop" id="upDrop">
       <input type="file" id="upFile" accept="image/*,video/*" multiple aria-describedby="upDropTxt">
       <span id="upDropTxt"><span class="big">Chọn tranh, ảnh hoặc video</span><span class="more">+ Thêm tranh/ảnh/video</span><small>Chọn nhiều tệp cùng lúc hoặc kéo thả vào đây · JPG, PNG, WebP, HEIC · MP4, MOV, WebM</small></span>
     </label>
-    <div class="up-link"><label class="sr-only" for="upUrl">Link video</label><input id="upUrl" type="url" inputmode="url" placeholder="Hoặc dán link video YouTube, Vimeo, Google Drive…" autocomplete="off"><button class="pill-btn" type="button" id="upUrlAdd">Thêm link</button></div>
+    <div class="up-link"><label class="sr-only" for="upUrl">Link video</label><input id="upUrl" type="url" inputmode="url" placeholder="Hoặc dán link video YouTube…" autocomplete="off"><button class="pill-btn" type="button" id="upUrlAdd">Thêm link</button></div>
     <div class="up-list" id="upList" aria-live="polite"></div>
     <div class="up-dock">
     <p class="up-err" id="upErr" role="alert"></p>
@@ -591,348 +589,15 @@ function fold(s){ return String(s||"").toLowerCase().normalize("NFD").replace(/[
 function wordCount(s){ var t=String(s||"").trim(); return t ? t.split(/\s+/).length : 0; }
 function str(v,max){ return typeof v==="string" ? v.slice(0,max||2000) : ""; }
 
-/* ================= Vẽ tranh mẫu bằng canvas ================= */
-function mulberry32(a){ return function(){ a|=0; a=a+0x6D2B79F5|0; var t=Math.imul(a^a>>>15,1|a); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
-function R(r,a,b){ return a+r()*(b-a); }
-function gauss(r){ return (r()+r()+r()-1.5)*1.15; }
-function seedOf(r){ return ((r()*4294967295)>>>0)|1; }
-function hex(c){ c=c.replace("#",""); return [parseInt(c.slice(0,2),16),parseInt(c.slice(2,4),16),parseInt(c.slice(4,6),16)]; }
-function mix(a,b,t){ var x=hex(a),y=hex(b); return "rgb("+Math.round(x[0]+(y[0]-x[0])*t)+","+Math.round(x[1]+(y[1]-x[1])*t)+","+Math.round(x[2]+(y[2]-x[2])*t)+")"; }
-function dab(c,x,y,len,ang,wid,col,al){ c.globalAlpha=al; c.strokeStyle=col; c.lineWidth=wid; c.lineCap="round"; c.beginPath(); c.moveTo(x,y); var ex=x+Math.cos(ang)*len, ey=y+Math.sin(ang)*len; c.quadraticCurveTo((x+ex)/2+Math.sin(ang)*wid*0.7,(y+ey)/2-Math.cos(ang)*wid*0.7,ex,ey); c.stroke(); }
-function blob(c,x,y,rad,col,al){ c.globalAlpha=al; c.fillStyle=col; c.beginPath(); c.arc(x,y,Math.max(0.5,rad),0,Math.PI*2); c.fill(); }
-function pathPts(c,pts){ c.moveTo(pts[0][0],pts[0][1]); for(var i=1;i<pts.length;i++) c.lineTo(pts[i][0],pts[i][1]); }
-function grain(c,w,h,amt,seed){ var img=c.getImageData(0,0,w,h), d=img.data, s=seed>>>0||1; for(var i=0;i<d.length;i+=4){ s^=s<<13; s^=s>>>17; s^=s<<5; var n=((s>>>0)/4294967296-0.5)*amt; d[i]+=n; d[i+1]+=n; d[i+2]+=n; } c.putImageData(img,0,0); }
-function weave(c,w,h,step,al){ c.save(); c.fillStyle="#000"; c.globalAlpha=al; for(var y=0;y<h;y+=step) c.fillRect(0,y,w,1); c.globalAlpha=al*0.7; for(var x=0;x<w;x+=step) c.fillRect(x,0,1,h); c.restore(); }
-function crescent(c,x,y,L,d,col,al){ c.globalAlpha=al; c.fillStyle=col; c.beginPath(); c.moveTo(x-L,y-d*0.1); c.quadraticCurveTo(x,y+d*1.1,x+L,y-d*0.5); c.quadraticCurveTo(x,y+d*0.35,x-L,y-d*0.1); c.closePath(); c.fill(); }
-
-var PAINT = {
-  tea: function(c,w,h,r){
-    var g=c.createLinearGradient(0,0,0,h*0.62); g.addColorStop(0,"#D4C39E"); g.addColorStop(0.6,"#EADBB9"); g.addColorStop(1,"#F3E8CF");
-    c.globalAlpha=1; c.fillStyle=g; c.fillRect(0,0,w,h);
-    var sx=w*0.72, sy=h*0.21, sr=w*0.045;
-    var rg=c.createRadialGradient(sx,sy,0,sx,sy,sr*6); rg.addColorStop(0,"rgba(255,248,226,0.95)"); rg.addColorStop(0.25,"rgba(255,240,206,0.5)"); rg.addColorStop(1,"rgba(255,240,206,0)");
-    c.fillStyle=rg; c.fillRect(0,0,w,h);
-    c.fillStyle="#FFF8E6"; c.beginPath(); c.arc(sx,sy,sr,0,Math.PI*2); c.fill();
-    for(var i=0;i<500;i++) dab(c,r()*w,r()*h*0.5,R(r,w*0.02,w*0.08),R(r,-0.05,0.05),R(r,2,6),r()<0.5?"#F6EBD3":"#CDB993",0.06);
-    var L=7;
-    for(var k=0;k<L;k++){
-      var t=k/(L-1), base=h*(0.36+t*0.52), amp=h*(0.025+t*0.05);
-      var f1=(1.1+r()*1.4)*Math.PI*2/w, f2=f1*(2.1+r()), p1=r()*6.28, p2=r()*6.28, pts=[];
-      for(var n=0;n<=96;n++){ var x=w*n/96; pts.push([x, base+Math.sin(x*f1+p1)*amp+Math.sin(x*f2+p2)*amp*0.35]); }
-      var col=mix("#B3C0A4","#203F28",Math.pow(t,0.9));
-      c.globalAlpha=1; c.fillStyle=col; c.beginPath(); pathPts(c,pts); c.lineTo(w,h); c.lineTo(0,h); c.closePath(); c.fill();
-      if(t<0.7){ var hg=c.createLinearGradient(0,base-amp,0,base+amp*2); hg.addColorStop(0,"rgba(243,232,207,0.32)"); hg.addColorStop(1,"rgba(243,232,207,0)"); c.fillStyle=hg; c.fillRect(0,base-amp*1.4,w,amp*3.4); }
-      if(t>0.25){
-        for(var j=1;j<=10;j++){
-          var off=j*h*0.014*(0.6+t); c.globalAlpha=0.42; c.strokeStyle=mix(col,"#8DAE67",0.45); c.lineWidth=1+t*2.6; c.beginPath();
-          for(var q=0;q<pts.length;q++){ var yy=pts[q][1]+off+Math.sin(pts[q][0]*0.05+j)*1.2; if(q) c.lineTo(pts[q][0],yy); else c.moveTo(pts[q][0],yy); }
-          c.stroke();
-        }
-      }
-      for(var m=0;m<260;m++){ var dx=r()*w, idx=Math.min(96,Math.round(dx/w*96)); dab(c,dx,pts[idx][1]+r()*h*0.12,R(r,w*0.006,w*0.03),R(r,-0.2,0.2),R(r,1.5,4)*(0.6+t),r()<0.5?mix(col,"#E8D9A8",0.35):mix(col,"#0E2214",0.3),0.18); }
-    }
-    c.globalAlpha=1; weave(c,w,h,3,0.035); grain(c,w,h,16,seedOf(r));
-  },
-  flood: function(c,w,h,r){
-    var H=h*0.47, i;
-    var g=c.createLinearGradient(0,0,0,H); g.addColorStop(0,"#BFCBCB"); g.addColorStop(1,"#EAE1CC");
-    c.globalAlpha=1; c.fillStyle=g; c.fillRect(0,0,w,H+2);
-    for(i=0;i<500;i++) dab(c,r()*w,r()*H*0.9,R(r,w*0.03,w*0.12),R(r,-0.03,0.03),R(r,3,9),r()<0.5?"#F1E9D6":"#AFBDBE",0.07);
-    var tl=[], v=0;
-    for(var x=0;x<=w+1;x+=w/120){ v=v*0.6+(r()-0.3)*h*0.03; tl.push([x,H-Math.max(h*0.006,Math.abs(v))-h*0.008]); }
-    c.globalAlpha=1; c.fillStyle="#4C5848"; c.beginPath(); c.moveTo(0,H+h*0.004); for(i=0;i<tl.length;i++) c.lineTo(tl[i][0],tl[i][1]); c.lineTo(w,H+h*0.004); c.closePath(); c.fill();
-    g=c.createLinearGradient(0,H,0,h); g.addColorStop(0,"#C9CCBE"); g.addColorStop(0.5,"#97A39C"); g.addColorStop(1,"#62756F");
-    c.fillStyle=g; c.fillRect(0,H,w,h-H);
-    for(i=0;i<1000;i++){ var yy=H+Math.pow(r(),1.6)*h*0.09; dab(c,r()*w,yy,R(r,w*0.01,w*0.05),0,R(r,1.5,4),"#4C5848",0.22*(1-(yy-H)/(h*0.09))); }
-    for(i=0;i<1800;i++){ var y2=H+r()*(h-H); dab(c,r()*w,y2,R(r,w*0.015,w*0.08)*(0.5+(y2-H)/(h-H)),R(r,-0.01,0.01),R(r,1.2,3.5),r()<0.6?"#E6DFCC":"#BFCBCB",0.13); }
-    var bx=w*0.62, by=h*0.71, BL=w*0.075, d=h*0.022;
-    for(i=0;i<40;i++) dab(c,bx+R(r,-BL,BL),by+R(r,d*0.6,d*2.8),R(r,w*0.01,w*0.03),0,R(r,1.5,3),"#2E2C27",0.28);
-    crescent(c,bx,by,BL,d,"#2E2C27",1);
-    var px=bx+BL*0.35, py=by-d*0.1;
-    c.globalAlpha=1; c.strokeStyle="#2E2C27"; c.lineWidth=w*0.006; c.lineCap="round"; c.beginPath(); c.moveTo(px,py); c.lineTo(px-w*0.002,py-h*0.045); c.stroke();
-    c.fillStyle="#D8CBA6"; c.beginPath(); c.moveTo(px-w*0.016,py-h*0.045); c.lineTo(px+w*0.016,py-h*0.045); c.lineTo(px,py-h*0.062); c.closePath(); c.fill();
-    c.lineWidth=w*0.0025; c.beginPath(); c.moveTo(px+w*0.004,py-h*0.032); c.lineTo(px+w*0.05,py+h*0.055); c.stroke();
-    c.globalAlpha=1; weave(c,w,h,3,0.03); grain(c,w,h,14,seedOf(r));
-  },
-  street: function(c,w,h,r){
-    var i;
-    c.globalAlpha=1; c.fillStyle="#F3EFE5"; c.fillRect(0,0,w,h);
-    for(i=0;i<140;i++) blob(c,r()*w,r()*h*0.32,R(r,w*0.06,w*0.2),"#A7B4C0",0.03);
-    var base=h*0.63, pal=["#C9A46B","#7FA3A0","#C98B7B","#E0CB98","#9AA6B5","#B7B08A"], houses=[], x=-w*0.03;
-    while(x<w){ var hw=w*R(r,0.1,0.19); houses.push({x:x,hw:hw,top:h*R(r,0.15,0.34),col:pal[Math.floor(r()*pal.length)],lit:r()<0.45}); x+=hw+w*0.006; }
-    houses.forEach(function(o){
-      c.globalAlpha=0.78; c.fillStyle=o.col; c.fillRect(o.x,o.top,o.hw,base-o.top);
-      c.globalAlpha=0.22; c.fillRect(o.x+R(r,-2,2),o.top+R(r,-3,3),o.hw+R(r,-3,3),base-o.top);
-      c.globalAlpha=0.6; c.fillStyle=mix(o.col,"#3A3A3A",0.45); c.fillRect(o.x-w*0.004,o.top-h*0.01,o.hw+w*0.008,h*0.016);
-      for(var wy=o.top+h*0.045; wy<base-h*0.1; wy+=h*0.065){ for(var k=0;k<2;k++){ c.globalAlpha=0.65; c.fillStyle=mix(o.col,"#2A2A2A",0.55); c.fillRect(o.x+o.hw*(0.2+k*0.4),wy,o.hw*0.2,h*0.03); } }
-      c.globalAlpha=0.6; c.fillStyle=mix(o.col,"#2A2A2A",0.6); c.fillRect(o.x+o.hw*0.08,base-h*0.07,o.hw*0.84,h*0.07);
-      if(o.lit){ c.globalAlpha=0.75; c.fillStyle="#EDBE6E"; c.fillRect(o.x+o.hw*0.18,base-h*0.055,o.hw*0.5,h*0.045); }
-    });
-    var sg=c.createLinearGradient(0,base,0,h); sg.addColorStop(0,"rgba(120,128,134,0.55)"); sg.addColorStop(1,"rgba(214,210,200,0.35)");
-    c.globalAlpha=1; c.fillStyle=sg; c.fillRect(0,base,w,h-base);
-    houses.forEach(function(o){
-      for(var i2=0;i2<55;i2++) dab(c,o.x+r()*o.hw,base+h*0.005,R(r,h*0.04,h*0.26),Math.PI/2+R(r,-0.03,0.03),R(r,2,5),o.col,0.16);
-      if(o.lit) for(var j=0;j<25;j++) dab(c,o.x+o.hw*R(r,0.2,0.65),base+h*0.01,R(r,h*0.05,h*0.2),Math.PI/2,R(r,1.5,4),"#EDBE6E",0.25);
-    });
-    c.globalAlpha=0.7; c.strokeStyle="#33373B"; c.lineWidth=Math.max(1,w*0.0016);
-    for(var k=0;k<3;k++){ var y0=h*(0.12+k*0.035); c.beginPath(); c.moveTo(-5,y0); c.quadraticCurveTo(w*0.5,y0+h*R(r,0.03,0.07),w+5,y0+h*R(r,-0.02,0.02)); c.stroke(); }
-    var ux=w*0.32, uy=h*0.74, ur=w*0.045;
-    for(i=0;i<14;i++) dab(c,ux+R(r,-ur*0.8,ur*0.8),uy+h*0.065,R(r,h*0.03,h*0.08),Math.PI/2,R(r,1.5,3),"#5A2A2A",0.2);
-    c.globalAlpha=1; c.fillStyle="#2B2B2B"; c.fillRect(ux-w*0.01,uy+h*0.005,w*0.02,h*0.055);
-    c.globalAlpha=0.92; c.fillStyle="#7A2E2E"; c.beginPath(); c.arc(ux,uy,ur,Math.PI,0); c.closePath(); c.fill();
-    c.globalAlpha=1; grain(c,w,h,14,seedOf(r));
-  },
-  field: function(c,w,h,r){
-    c.globalAlpha=1; c.fillStyle="#5A211C"; c.fillRect(0,0,w,h);
-    for(var i=0;i<2600;i++) dab(c,r()*w,r()*h,R(r,w*0.05,w*0.22),R(r,-0.08,0.08),R(r,6,20),r()<0.5?"#6F2A22":"#4A1A17",0.07);
-    function soft(x0,y0,x1,y1,col,col2){
-      for(var j=0;j<16;j++){ var ins=j*w*0.0028; c.globalAlpha=0.085; c.fillStyle=col; c.fillRect(x0+ins+R(r,-2,2),y0+ins+R(r,-2,2),(x1-x0)-ins*2,(y1-y0)-ins*2); }
-      for(var k=0;k<900;k++) dab(c,R(r,x0+w*0.03,x1-w*0.03),R(r,y0+h*0.02,y1-h*0.02),R(r,w*0.04,w*0.15),R(r,-0.06,0.06),R(r,5,16),r()<0.5?col:col2,0.07);
-    }
-    soft(w*0.08,h*0.065,w*0.92,h*0.535,"#C4552C","#D9733F");
-    soft(w*0.08,h*0.595,w*0.92,h*0.935,"#2E1A1F","#43242A");
-    c.globalAlpha=1; weave(c,w,h,3,0.04); grain(c,w,h,10,seedOf(r));
-  },
-  lotus: function(c,w,h,r){
-    var i;
-    c.globalAlpha=1; c.fillStyle="#EEE6D3"; c.fillRect(0,0,w,h);
-    c.lineWidth=0.7; c.strokeStyle="#BBAA86";
-    for(i=0;i<900;i++){ var x=r()*w, y=r()*h, a=r()*6.28, l=R(r,6,34); c.globalAlpha=0.22; c.beginPath(); c.moveTo(x,y); c.quadraticCurveTo(x+Math.cos(a+0.6)*l*0.5,y+Math.sin(a+0.6)*l*0.5,x+Math.cos(a)*l,y+Math.sin(a)*l); c.stroke(); }
-    [[0.36,0.66,0.27],[0.7,0.5,0.2],[0.52,0.84,0.18]].forEach(function(L){
-      var cx=L[0]*w, cy=L[1]*h, s=L[2]*w, j;
-      for(j=0;j<220;j++){ var a=r()*6.28, dd=Math.sqrt(r())*s; blob(c,cx+Math.cos(a)*dd,cy+Math.sin(a)*dd*0.55,R(r,s*0.06,s*0.22),"#2A2A28",0.03); }
-      c.strokeStyle="#1E1E1C";
-      for(j=0;j<5;j++){ c.globalAlpha=0.25; c.lineWidth=R(r,1.5,4); var a0=r()*6.28; c.beginPath(); c.ellipse(cx,cy,s*R(r,0.85,1.05),s*0.55*R(r,0.85,1.05),0,a0,a0+R(r,0.6,1.6)); c.stroke(); }
-      c.lineWidth=1.2;
-      for(j=0;j<9;j++){ var b=j/9*6.28+r()*0.3; c.globalAlpha=0.18; c.beginPath(); c.moveTo(cx,cy); c.lineTo(cx+Math.cos(b)*s*0.85,cy+Math.sin(b)*s*0.47); c.stroke(); }
-    });
-    [[0.30,0.25,0.40],[0.46,0.16,0.62],[0.58,0.35,0.30],[0.66,0.12,0.74],[0.40,0.42,0.18]].forEach(function(S,idx){
-      var sx=S[0]*w, ex=S[2]*w, ey=S[1]*h, cxp=sx+(ex-sx)*0.2+R(r,-w*0.05,w*0.05);
-      c.globalAlpha=0.8; c.strokeStyle="#1C1C1A"; c.lineWidth=w*R(r,0.006,0.01); c.lineCap="round";
-      c.beginPath(); c.moveTo(sx,h*1.01); c.quadraticCurveTo(cxp,h*0.55,ex,ey); c.stroke();
-      for(var t=0;t<14;t++){ var u=r(), bx=(1-u)*(1-u)*sx+2*(1-u)*u*cxp+u*u*ex, by=(1-u)*(1-u)*h+2*(1-u)*u*h*0.55+u*u*ey; blob(c,bx+R(r,-3,3),by,w*0.0025,"#1C1C1A",0.6); }
-      if(idx===1||idx===3){
-        c.save(); c.translate(ex,ey); c.rotate((idx===1?1:-1)*R(r,0.4,1.1));
-        c.globalAlpha=0.85; c.fillStyle="#262624"; c.beginPath(); c.moveTo(-w*0.05,-h*0.016); c.lineTo(w*0.05,-h*0.016); c.lineTo(w*0.022,h*0.012); c.lineTo(-w*0.022,h*0.012); c.closePath(); c.fill();
-        for(var p=0;p<6;p++) blob(c,-w*0.035+p*w*0.014,-h*0.016,w*0.005,"#EEE6D3",0.55);
-        c.restore();
-      }
-    });
-    var ss=w*0.075, sx0=w*0.08, sy0=h*0.885;
-    c.globalAlpha=0.88; c.fillStyle="#A8362A"; c.fillRect(sx0,sy0,ss,ss);
-    c.globalAlpha=0.95; c.strokeStyle="#EEE6D3"; c.lineWidth=ss*0.07; c.lineCap="square"; c.beginPath();
-    c.moveTo(sx0+ss*0.25,sy0+ss*0.22); c.lineTo(sx0+ss*0.25,sy0+ss*0.78); c.moveTo(sx0+ss*0.25,sy0+ss*0.5); c.lineTo(sx0+ss*0.45,sy0+ss*0.5);
-    c.moveTo(sx0+ss*0.62,sy0+ss*0.2); c.lineTo(sx0+ss*0.62,sy0+ss*0.8); c.moveTo(sx0+ss*0.62,sy0+ss*0.35); c.lineTo(sx0+ss*0.8,sy0+ss*0.35); c.moveTo(sx0+ss*0.62,sy0+ss*0.65); c.lineTo(sx0+ss*0.8,sy0+ss*0.65);
-    c.stroke();
-    c.globalAlpha=1; grain(c,w,h,12,seedOf(r));
-  },
-  sea: function(c,w,h,r){
-    var H=h*0.56, i;
-    var g=c.createLinearGradient(0,0,0,H); g.addColorStop(0,"#7E93B4"); g.addColorStop(0.55,"#D5A8A2"); g.addColorStop(1,"#F2D4AE");
-    c.globalAlpha=1; c.fillStyle=g; c.fillRect(0,0,w,H+1);
-    for(i=0;i<700;i++) dab(c,r()*w,Math.pow(r(),0.8)*H*0.9,R(r,w*0.03,w*0.14),R(r,-0.02,0.02),R(r,2,7),r()<0.6?"#F4DCCB":"#9DA9C2",0.1);
-    var sx=w*0.4;
-    var rg=c.createRadialGradient(sx,H,0,sx,H,w*0.2); rg.addColorStop(0,"rgba(255,236,205,0.6)"); rg.addColorStop(1,"rgba(255,236,205,0)");
-    c.globalAlpha=1; c.fillStyle=rg; c.fillRect(0,0,w,H);
-    c.fillStyle="#FFEACB"; c.beginPath(); c.arc(sx,H,w*0.028,Math.PI,0); c.fill();
-    g=c.createLinearGradient(0,H,0,h); g.addColorStop(0,"#7891A6"); g.addColorStop(1,"#2E4A60");
-    c.fillStyle=g; c.fillRect(0,H,w,h-H);
-    for(i=0;i<2600;i++){ var y=H+Math.pow(r(),1.2)*(h*0.86-H), dep=(y-H)/(h-H); dab(c,r()*w,y,R(r,w*0.006,w*0.035)*(0.4+dep*1.6),R(r,-0.02,0.02),R(r,1,3)*(0.5+dep*1.5),r()<0.5?"#A9BCCB":"#22394C",0.14); }
-    for(i=0;i<1300;i++){ var y3=H+Math.pow(r(),1.3)*(h*0.84-H), d3=(y3-H)/(h-H); dab(c,sx+gauss(r)*w*(0.012+d3*0.09),y3,R(r,w*0.004,w*0.02)*(0.5+d3*2),0,R(r,1,2.6)*(0.6+d3),"#F8DDB6",0.32); }
-    var fy=h*0.86;
-    function shore(x){ return fy+Math.sin(x/w*9+1)*h*0.012+Math.sin(x/w*23)*h*0.004; }
-    c.globalAlpha=1; c.fillStyle="#CDB48D"; c.beginPath(); c.moveTo(0,h); for(var x=0;x<=w+1;x+=w/100) c.lineTo(x,shore(x)); c.lineTo(w,h); c.closePath(); c.fill();
-    c.globalAlpha=0.9; c.strokeStyle="#EFE9DE"; c.lineWidth=h*0.012; c.beginPath(); for(var x2=0;x2<=w+1;x2+=w/100){ if(x2) c.lineTo(x2,shore(x2)); else c.moveTo(x2,shore(x2)); } c.stroke();
-    for(i=0;i<600;i++) dab(c,r()*w,R(r,fy+h*0.015,h),R(r,w*0.01,w*0.05),0,R(r,1,3),r()<0.5?"#B89A70":"#DCC6A2",0.18);
-    c.globalAlpha=1; weave(c,w,h,3,0.03); grain(c,w,h,14,seedOf(r));
-  },
-  geo: function(c,w,h,r){
-    c.globalAlpha=1; c.fillStyle="#ECE4D4"; c.fillRect(0,0,w,h);
-    for(var i=0;i<900;i++) dab(c,r()*w,r()*h,R(r,w*0.03,w*0.1),r()*3.14,R(r,4,10),r()<0.5?"#F3EDE1":"#E1D8C5",0.08);
-    function disc(x,y,rad,col,a0,a1){
-      c.globalAlpha=1; c.fillStyle=col; c.beginPath(); if(a1-a0<6){ c.moveTo(x,y); } c.arc(x,y,rad,a0,a1); c.closePath(); c.fill();
-      for(var k=0;k<160;k++){ var a=R(r,a0,a1), dd=Math.sqrt(r())*rad*0.9; dab(c,x+Math.cos(a)*dd,y+Math.sin(a)*dd,R(r,rad*0.05,rad*0.2),r()*3.14,R(r,3,8),"#FFFFFF",0.035); }
-    }
-    disc(w*0.4,h*0.43,w*0.25,"#1F3354",0,Math.PI*2);
-    disc(w*0.63,h*0.6,w*0.14,"#D9A13B",0,Math.PI*2);
-    disc(w*0.24,h*0.8,w*0.11,"#C2412D",Math.PI,Math.PI*2);
-    function wob(x0,y0,x1,y1,lw){ c.globalAlpha=0.9; c.strokeStyle="#161616"; c.lineCap="round"; c.lineWidth=lw; c.beginPath(); c.moveTo(x0,y0); for(var n=1;n<=24;n++){ var t=n/24; c.lineTo(x0+(x1-x0)*t+R(r,-0.9,0.9),y0+(y1-y0)*t+R(r,-0.9,0.9)); } c.stroke(); }
-    wob(w*0.07,h*0.9,w*0.93,h*0.12,w*0.0045); wob(w*0.14,h*0.08,w*0.86,h*0.95,w*0.0022); wob(w*0.06,h*0.62,w*0.95,h*0.62,w*0.0016);
-    c.globalAlpha=1; c.fillStyle="#161616";
-    for(var a=0;a<5;a++) for(var b=0;b<5;b++){ c.beginPath(); c.arc(w*(0.7+a*0.04),h*(0.1+b*0.04),w*0.005,0,Math.PI*2); c.fill(); }
-    c.strokeStyle="#161616"; c.lineWidth=w*0.003; c.strokeRect(w*0.6,h*0.82,w*0.26,h*0.09);
-    c.fillRect(w*0.12,h*0.2,w*0.05,w*0.05);
-    c.globalAlpha=1; weave(c,w,h,3,0.035); grain(c,w,h,10,seedOf(r));
-  },
-  lacquer: function(c,w,h,r){
-    c.globalAlpha=1; c.fillStyle="#141010"; c.fillRect(0,0,w,h);
-    var N=10, cur=[], k, i;
-    for(k=0;k<=N;k++){ var base=h*(-0.02+k*0.108), pts=[]; for(i=0;i<=96;i++){ var x=w*i/96; pts.push([x, base+Math.sin(x/w*Math.PI*1.25+k*0.55)*h*0.07+Math.sin(x/w*Math.PI*3.2+k*1.3)*h*0.015]); } cur.push(pts); }
-    var kinds=["black","gold","red","egg","gold","brown","red","gold","egg","red"], u=w/1500;
-    for(k=0;k<N;k++){
-      var A=cur[k], B=cur[k+1], minY=Infinity, maxY=-Infinity;
-      A.forEach(function(p){ if(p[1]<minY) minY=p[1]; }); B.forEach(function(p){ if(p[1]>maxY) maxY=p[1]; });
-      c.save(); c.beginPath(); pathPts(c,A); for(i=B.length-1;i>=0;i--) c.lineTo(B[i][0],B[i][1]); c.closePath(); c.clip();
-      var kind=kinds[k];
-      if(kind==="gold"){
-        c.globalAlpha=1; c.fillStyle="#B48D3E"; c.fillRect(0,minY,w,maxY-minY);
-        for(i=0;i<60;i++){ var gs=w*R(r,0.03,0.06); c.globalAlpha=0.08; c.fillStyle=r()<0.5?"#E8CE84":"#7E5F25"; c.fillRect(r()*w,R(r,minY,maxY),gs,gs); }
-        for(i=0;i<2600;i++){ c.globalAlpha=0.55; c.fillStyle=r()<0.5?"#E3C46F":"#86652A"; var fs=R(r,1,4)*u+0.5; c.fillRect(r()*w,R(r,minY,maxY),fs,fs); }
-      } else if(kind==="red"){
-        c.globalAlpha=1; c.fillStyle="#8A2316"; c.fillRect(0,minY,w,maxY-minY);
-        for(i=0;i<500;i++) dab(c,r()*w,R(r,minY,maxY),R(r,w*0.03,w*0.12),R(r,-0.05,0.05),R(r,3,9),r()<0.5?"#B0391F":"#5E160D",0.08);
-      } else if(kind==="egg"){
-        c.globalAlpha=1; c.fillStyle="#231B17"; c.fillRect(0,minY,w,maxY-minY);
-        c.fillStyle="#EAE2CC";
-        for(i=0;i<1700;i++){ var ex=r()*w, ey=R(r,minY,maxY), es=R(r,w*0.003,w*0.009), nv=3+Math.floor(r()*3); c.globalAlpha=0.92; c.beginPath(); for(var v=0;v<nv;v++){ var an=v/nv*6.28+R(r,-0.4,0.4), rr=es*R(r,0.6,1); if(v) c.lineTo(ex+Math.cos(an)*rr,ey+Math.sin(an)*rr); else c.moveTo(ex+Math.cos(an)*rr,ey+Math.sin(an)*rr); } c.closePath(); c.fill(); }
-      } else if(kind==="brown"){
-        c.globalAlpha=1; c.fillStyle="#4D301E"; c.fillRect(0,minY,w,maxY-minY);
-        for(i=0;i<400;i++) dab(c,r()*w,R(r,minY,maxY),R(r,w*0.03,w*0.1),R(r,-0.05,0.05),R(r,3,8),r()<0.5?"#6A4429":"#38210F",0.09);
-      } else {
-        for(i=0;i<300;i++) dab(c,r()*w,R(r,minY,maxY),R(r,w*0.03,w*0.1),R(r,-0.05,0.05),R(r,3,8),"#2A2120",0.1);
-      }
-      c.restore();
-      if(k>0){ c.globalAlpha=0.85; c.strokeStyle="#D3AF5C"; c.lineWidth=Math.max(1.2,w*0.0016); c.beginPath(); pathPts(c,A); c.stroke(); }
-    }
-    var sh=c.createLinearGradient(0,0,w,h); sh.addColorStop(0,"rgba(255,255,255,0)"); sh.addColorStop(0.45,"rgba(255,250,235,0.08)"); sh.addColorStop(0.55,"rgba(255,250,235,0.02)"); sh.addColorStop(1,"rgba(255,255,255,0)");
-    c.globalAlpha=1; c.fillStyle=sh; c.fillRect(0,0,w,h);
-    grain(c,w,h,6,seedOf(r));
-  },
-  silk: function(c,w,h,r){
-    var i, y, x;
-    c.globalAlpha=1; c.fillStyle="#D5CEBB"; c.fillRect(0,0,w,h);
-    var g=c.createLinearGradient(0,0,0,h*0.5); g.addColorStop(0,"rgba(150,163,163,0.55)"); g.addColorStop(1,"rgba(150,163,163,0)"); c.fillStyle=g; c.fillRect(0,0,w,h*0.5);
-    var mx=w*0.66, my=h*0.19, mr=w*0.075;
-    var rg=c.createRadialGradient(mx,my,mr*0.8,mx,my,mr*4.5); rg.addColorStop(0,"rgba(244,239,222,0.6)"); rg.addColorStop(1,"rgba(244,239,222,0)"); c.fillStyle=rg; c.fillRect(0,0,w,h);
-    c.globalAlpha=0.95; c.fillStyle="#F2ECDA"; c.beginPath(); c.arc(mx,my,mr,0,Math.PI*2); c.fill();
-    function ridge(base,amp,col,al){ c.globalAlpha=al; c.fillStyle=col; c.beginPath(); c.moveTo(0,h); var v=0; for(var xx=0;xx<=w+1;xx+=w/80){ v=v*0.7+(r()-0.5)*amp; c.lineTo(xx,base+Math.sin(xx/w*4+base)*amp*1.5+v); } c.lineTo(w,h); c.closePath(); c.fill(); }
-    ridge(h*0.4,h*0.05,"#9AA39E",0.5); ridge(h*0.47,h*0.035,"#7E8984",0.55);
-    g=c.createLinearGradient(0,h*0.46,0,h*0.58); g.addColorStop(0,"rgba(240,236,224,0)"); g.addColorStop(0.5,"rgba(240,236,224,0.7)"); g.addColorStop(1,"rgba(240,236,224,0)");
-    c.globalAlpha=1; c.fillStyle=g; c.fillRect(0,h*0.46,w,h*0.12);
-    c.fillStyle="rgba(168,177,174,0.45)"; c.fillRect(0,h*0.56,w,h*0.44);
-    for(i=0;i<60;i++) dab(c,mx+gauss(r)*w*0.03,R(r,h*0.58,h*0.82),R(r,w*0.01,w*0.05),0,R(r,1.5,3.5),"#F3EEDC",0.45);
-    c.globalAlpha=0.72; c.fillStyle="#56605B"; c.beginPath(); c.moveTo(0,h*0.78); c.quadraticCurveTo(w*0.25,h*0.8,w*0.45,h*0.92); c.lineTo(w*0.5,h); c.lineTo(0,h); c.closePath(); c.fill();
-    for(var b=0;b<5;b++){
-      var bx=w*(0.04+b*0.06+r()*0.03), tx=bx+w*R(r,0.02,0.07), ty=h*R(r,0.3,0.45);
-      c.globalAlpha=0.55; c.strokeStyle="#3F4743"; c.lineWidth=w*0.006; c.lineCap="round"; c.beginPath(); c.moveTo(bx,h*0.86); c.quadraticCurveTo(bx+w*0.02,h*0.6,tx,ty); c.stroke();
-      for(var l=0;l<9;l++){ var t=R(r,0.35,1), lx=bx+(tx-bx)*t, ly=h*0.86+(ty-h*0.86)*t, ang=r()<0.5?R(r,0.25,1.1):Math.PI-R(r,0.25,1.1); dab(c,lx,ly,w*R(r,0.04,0.07),ang,w*0.008,"#3F4743",0.5); }
-    }
-    var qx=w*0.4, qy=h*0.7;
-    crescent(c,qx,qy,w*0.06,h*0.012,"#3A403D",0.82);
-    var lgx=qx-w*0.03, lgy=qy-h*0.014;
-    var lg=c.createRadialGradient(lgx,lgy,0,lgx,lgy,w*0.045); lg.addColorStop(0,"rgba(233,184,106,0.55)"); lg.addColorStop(1,"rgba(233,184,106,0)");
-    c.globalAlpha=1; c.fillStyle=lg; c.fillRect(lgx-w*0.05,lgy-w*0.05,w*0.1,w*0.1);
-    blob(c,lgx,lgy,w*0.007,"#E3A955",1);
-    for(i=0;i<10;i++) dab(c,lgx+R(r,-w*0.01,w*0.01),qy+h*R(r,0.01,0.06),R(r,w*0.006,w*0.02),0,R(r,1,2.5),"#E3A955",0.3);
-    c.globalAlpha=1;
-    for(y=0;y<h;y+=2){ c.fillStyle=r()<0.5?"rgba(255,255,255,0.05)":"rgba(0,0,0,0.035)"; c.fillRect(0,y,w,1); }
-    c.fillStyle="rgba(0,0,0,0.02)"; for(x=0;x<w;x+=3) c.fillRect(x,0,1,h);
-    grain(c,w,h,6,seedOf(r));
-  },
-  roof: function(c,w,h,r){
-    c.globalAlpha=1; c.fillStyle="#6E3222"; c.fillRect(0,0,w,h);
-    var rows=[], y=h+h*0.03, rh=h*0.085;
-    while(y>-rh){ rows.push({y:y,rh:rh}); y-=rh*0.78; rh*=0.95; }
-    rows.reverse();
-    rows.forEach(function(row,ri){
-      var tw=row.rh*1.15, off=(ri%2)*tw*0.5;
-      for(var x=-tw+off; x<w+tw; x+=tw){
-        var tone=R(r,-0.12,0.12), g=c.createLinearGradient(0,row.y-row.rh,0,row.y);
-        g.addColorStop(0,"#4A2016"); g.addColorStop(0.35,mix("#A85237","#C9744F",0.5+tone)); g.addColorStop(0.9,mix("#C46A47","#DB8A63",0.5+tone)); g.addColorStop(1,"#8E4129");
-        c.globalAlpha=1; c.fillStyle=g; c.beginPath(); c.moveTo(x,row.y-row.rh); c.lineTo(x,row.y-row.rh*0.25); c.quadraticCurveTo(x+tw/2,row.y+row.rh*0.2,x+tw,row.y-row.rh*0.25); c.lineTo(x+tw,row.y-row.rh); c.closePath(); c.fill();
-        c.globalAlpha=0.45; c.strokeStyle="#E7A47C"; c.lineWidth=Math.max(1,row.rh*0.03); c.beginPath(); c.moveTo(x+tw*0.08,row.y-row.rh*0.2); c.quadraticCurveTo(x+tw/2,row.y+row.rh*0.15,x+tw*0.92,row.y-row.rh*0.2); c.stroke();
-        c.globalAlpha=0.5; c.strokeStyle="#3A1810"; c.lineWidth=Math.max(1,row.rh*0.02); c.beginPath(); c.moveTo(x,row.y-row.rh); c.lineTo(x,row.y-row.rh*0.25); c.stroke();
-        if(r()<0.35){ for(var m=0;m<10;m++) blob(c,x+R(r,0,tw),row.y-row.rh*R(r,0.1,0.5),R(r,1,row.rh*0.06),r()<0.5?"#6E7A3A":"#8C8A4A",0.5); }
-      }
-    });
-    var g2=c.createLinearGradient(0,0,w,h); g2.addColorStop(0,"rgba(255,226,180,0.22)"); g2.addColorStop(0.6,"rgba(0,0,0,0)"); g2.addColorStop(1,"rgba(0,0,0,0.3)");
-    c.globalAlpha=1; c.fillStyle=g2; c.fillRect(0,0,w,h);
-    var vg=c.createRadialGradient(w/2,h/2,Math.min(w,h)*0.35,w/2,h/2,Math.max(w,h)*0.75); vg.addColorStop(0,"rgba(0,0,0,0)"); vg.addColorStop(1,"rgba(0,0,0,0.35)");
-    c.fillStyle=vg; c.fillRect(0,0,w,h);
-    grain(c,w,h,20,seedOf(r));
-  },
-  charcoal: function(c,w,h,r){
-    var i;
-    c.globalAlpha=1; c.fillStyle="#EDE9DF"; c.fillRect(0,0,w,h);
-    for(i=0;i<40;i++) blob(c,R(r,w*0.15,w*0.85),R(r,h*0.1,h*0.6),R(r,w*0.05,w*0.15),"#7A7670",0.035);
-    var tx=w*0.5;
-    for(i=0;i<260;i++){ var t=r(), y0=h*(0.95-t*0.52), spread=w*0.03*(1.25-t*0.6); dab(c,tx+gauss(r)*spread*0.6,y0,R(r,h*0.03,h*0.09),-Math.PI/2+R(r,-0.08,0.08),R(r,1,2.6),"#2A2824",R(r,0.12,0.32)); }
-    [0.66,0.56,0.47,0.39,0.33].forEach(function(ty,ti){
-      var y=h*ty;
-      [-1,1].forEach(function(dir){
-        var len=w*R(r,0.2,0.36)*(1-ti*0.13), ex=tx+dir*len, ey=y-h*R(r,0.01,0.05), s, k, q;
-        for(s=0;s<6;s++){ c.globalAlpha=R(r,0.18,0.4); c.strokeStyle="#26241F"; c.lineWidth=R(r,1,3)*(1-ti*0.12); c.lineCap="round"; c.beginPath(); c.moveTo(tx+R(r,-3,3),y+R(r,-3,3)); c.quadraticCurveTo(tx+dir*len*0.5,y+h*R(r,-0.02,0.015),ex+R(r,-4,4),ey+R(r,-4,4)); c.stroke(); }
-        for(k=0;k<34;k++){ var u=R(r,0.15,1.05), cx=tx+dir*len*u, cy=y+(ey-y)*u-h*R(r,0.005,0.07), n=6+Math.floor(r()*6); for(q=0;q<n;q++) dab(c,cx+q*w*0.004+R(r,-2,2),cy+R(r,-2,2),R(r,w*0.01,w*0.026),-1.05+R(r,-0.12,0.12),R(r,0.8,1.6),"#2C2A25",R(r,0.18,0.38)); }
-      });
-    });
-    for(i=0;i<120;i++) dab(c,R(r,w*0.1,w*0.9),h*R(r,0.93,0.98),R(r,w*0.02,w*0.08),R(r,-0.04,0.04),R(r,0.8,2),"#3A3732",0.25);
-    c.globalAlpha=1; grain(c,w,h,18,seedOf(r));
-  },
-  wind: function(c,w,h,r){
-    var i;
-    c.globalAlpha=1; c.fillStyle="#F4F0E5"; c.fillRect(0,0,w,h);
-    for(i=0;i<150;i++) blob(c,R(r,-w*0.1,w*0.8),R(r,-h*0.1,h*0.4),R(r,w*0.05,w*0.18),"#9CB6CB",0.03);
-    for(i=0;i<60;i++) blob(c,r()*w,R(r,h*0.44,h*0.52),R(r,w*0.02,w*0.06),"#8FA08A",0.05);
-    for(i=0;i<200;i++) blob(c,r()*w,R(r,h*0.5,h*1.05),R(r,w*0.04,w*0.14),r()<0.55?"#CFC57D":"#8DA35A",0.035);
-    var tx=w*0.79, ty=h*0.47;
-    c.globalAlpha=0.7; c.strokeStyle="#4E5A3E"; c.lineWidth=w*0.003; c.beginPath(); c.moveTo(tx,ty); c.lineTo(tx+w*0.004,ty-h*0.06); c.stroke();
-    for(i=0;i<30;i++) blob(c,tx+w*0.012+gauss(r)*w*0.014,ty-h*0.075+gauss(r)*h*0.022,R(r,w*0.004,w*0.012),"#55704A",0.25);
-    var cols=["#6E8A3F","#A3A05A","#C8B36A","#55703A"];
-    c.lineCap="round";
-    for(i=0;i<1800;i++){ var y=R(r,h*0.52,h*1.02), dep=(y-h*0.5)/(h*0.5), len=h*(0.015+dep*0.09)*R(r,0.6,1.3), x=r()*w; c.globalAlpha=0.35; c.strokeStyle=cols[Math.floor(r()*4)]; c.lineWidth=R(r,0.6,1.8)*(0.6+dep); c.beginPath(); c.moveTo(x,y); c.quadraticCurveTo(x+len*0.08,y-len*0.6,x+len*R(r,0.35,0.6),y-len); c.stroke(); }
-    var kx=w*0.3, ky=h*0.18, ks=w*0.03;
-    c.globalAlpha=0.35; c.strokeStyle="#444444"; c.lineWidth=1; c.beginPath(); c.moveTo(kx,ky+ks*0.2); c.quadraticCurveTo(w*0.45,h*0.45,w*0.55,h*0.75); c.stroke();
-    c.globalAlpha=0.6; c.strokeStyle="#7A3A2E"; c.lineWidth=1.2; c.beginPath(); c.moveTo(kx,ky+ks*1.3); c.bezierCurveTo(kx-ks,ky+ks*3,kx+ks*1.5,ky+ks*4,kx+ks*0.2,ky+ks*6); c.stroke();
-    for(var b=1;b<=3;b++) blob(c,kx+Math.sin(b*1.7)*ks*0.6,ky+ks*(1.3+b*1.4),ks*0.12,"#B8402E",0.8);
-    c.globalAlpha=0.92; c.fillStyle="#B8402E"; c.beginPath(); c.moveTo(kx,ky-ks); c.lineTo(kx+ks*0.7,ky); c.lineTo(kx,ky+ks*1.3); c.lineTo(kx-ks*0.7,ky); c.closePath(); c.fill();
-    c.globalAlpha=1; grain(c,w,h,12,seedOf(r));
-  }
-};
-
-/* ================= Tranh mẫu ================= */
-var SAMPLE_DATA = [
-  {p:"tea", seed:11, title:"Nắng sớm trên đồi chè", year:2025, medium:"Sơn dầu trên toan", size:"60 × 90 cm", a:1.5, ph:"#9DAE8A",
-   note:"Bức này bắt đầu từ một bản phác chì vẽ vội lúc năm giờ rưỡi sáng, khi sương còn nằm thành từng dải giữa các luống chè. Mặt trời lên rất nhanh. Chỉ khoảng hai mươi phút là ánh sáng đã đổi hẳn từ hồng nhạt sang vàng, nên tôi chỉ kịp ghi lại các mảng sáng tối chính và vài vệt màu thử ở mép giấy.\n\nVề đến nhà, tôi dựng toan 60 × 90 cm và lót nền bằng một lớp đất vàng loãng pha nhiều dầu thông để mặt toan bớt trắng. Các lớp đồi xa được làm trước, bằng màu lục pha xám và một chút trắng để chúng lùi ra sau. Càng về gần, tôi càng thêm lục đậm và nâu, nét cọ cũng dày hơn để các hàng chè nổi lên.\n\nKhó nhất là mặt trời. Tôi vẽ lại ba lần. Lần đầu quá vàng nên trông như buổi trưa. Lần thứ hai quá nhỏ nên mất điểm nhìn. Lần cuối tôi để quầng sáng loang rộng ra và gần như không có viền, giống cách mắt mình nhìn thấy khi bị chói.\n\nChất liệu: sơn dầu loại học viện, cọ dẹt số 8 và số 12, dao vẽ cho các mảng sáng trên đồi gần. Phủ một lớp véc-ni mờ sau sáu tháng, khi sơn đã khô hẳn.\n\nTình trạng: tốt. Có một vết xước nhỏ ở góc dưới bên phải do va vào khung cửa khi chuyển nhà, đã dặm lại bằng màu cùng tông.\n\nNơi treo hiện tại: phòng khách, bức tường đối diện cửa sổ. Tránh nắng chiều chiếu thẳng vào tranh.\n\nGhi thêm cho lần sau: nếu vẽ tiếp đề tài này, nên đến sớm hơn mười lăm phút để kịp bắt lúc sương còn dày. Mang theo một tấm toan nhỏ 30 × 40 để vẽ nháp màu tại chỗ thay vì chỉ dùng chì."},
-  {p:"flood", seed:23, title:"Mùa nước nổi", year:2025, medium:"Acrylic trên toan", size:"80 × 80 cm", a:1, ph:"#A3AFA8",
-   note:"Vẽ theo trí nhớ về những tháng nước lên: cả cánh đồng biến thành một tấm gương lớn, hàng cây xa chỉ còn là một đường kẻ thẫm màu. Tôi đặt đường chân trời gần giữa tranh để bầu trời và mặt nước cân nhau, như hai nửa của cùng một màu.\n\nChiếc xuồng được thêm vào sau cùng, khi tranh đã khô. Ban đầu không có người, nhưng nhìn lâu thấy mặt nước quá vắng, nên tôi đặt thêm một người đội nón lá đang chống sào.\n\nChất liệu: acrylic, phủ lớp bảo vệ mờ. Toan vuông 80 × 80 cm căng sẵn."},
-  {p:"street", seed:37, title:"Phố cũ sau mưa", year:2024, medium:"Màu nước trên giấy", size:"38 × 28 cm", a:28/38, ph:"#C8BBA4",
-   note:"Ký hoạ tại chỗ dưới mái hiên một quán nước, mất khoảng bốn mươi phút. Không khí ẩm làm màu nước khô rất chậm, nên các mảng phản chiếu dưới mặt đường loang ra tự nhiên hơn hẳn những lần vẽ trong phòng.\n\nGiấy cotton 300 gsm, vân thô. Không dùng màu trắng: chỗ sáng nhất là giấy để trống.\n\nBảo quản: giấy đã hơi gợn sóng ở mép trên. Nên lồng kính có passe-partout để mặt giấy không chạm vào kính."},
-  {p:"field", seed:41, title:"Trường màu số 7", year:2024, medium:"Sơn dầu trên toan", size:"120 × 90 cm", a:0.75, ph:"#7A3326",
-   note:"Bức thứ bảy trong loạt tranh trường màu bắt đầu từ năm 2022. Cả loạt theo một quy tắc: hai mảng chữ nhật viền mềm trên một nền đậm hơn. Điều thay đổi giữa các bức là nhiệt độ màu và khoảng cách giữa hai mảng.\n\nVới bức này, tôi muốn khoảng hở ở giữa đủ hẹp để mắt người xem bị kéo vào đó. Mảng cam gỉ sắt được phủ khoảng mười hai lớp sơn rất loãng, mỗi lớp cách nhau hai ngày.\n\nTreo: khổ lớn nên cần treo ở tầm mắt, tâm tranh cách sàn khoảng 145 cm. Khoảng cách đứng xem đẹp nhất là chừng hai mét."},
-  {p:"lotus", seed:53, title:"Sen tàn", year:2024, medium:"Mực tàu trên giấy dó", size:"90 × 45 cm", a:0.5, ph:"#D9D0BC",
-   note:"Cuối tháng Tám, đầm sen sau nhà đã qua mùa. Lá sen khô quăn lại, gương sen cúi xuống, thân gãy gập thành những góc rất đẹp. Tôi vẽ bức này trong một buổi chiều, trực tiếp bằng mực, không phác chì trước.\n\nGiấy dó loại dày hai lớp. Giấy dó ăn mực rất nhanh nên mỗi nét chỉ có một lần. Chậm tay một chút là mực loang thành vệt to; nhanh tay quá thì nét bị khô và rỗ. Các mảng lá được vẽ bằng bút lông to thấm nước trước, rồi chấm mực đặc vào giữa để mực tự lan ra.\n\nThân sen là phần tôi thích nhất. Tôi dùng bút lông nhỏ, kéo một hơi từ dưới lên, thỉnh thoảng nhấn bút để tạo những đốt gai.\n\nCon dấu đỏ ở góc dưới là ấn triện tự khắc trên đá, đóng bằng mực son sau khi mực tàu đã khô hẳn.\n\nBảo quản: tranh giấy dó rất nhạy với độ ẩm. Đã bồi lên một lớp giấy lót và làm trục cuốn. Mỗi năm mở ra một lần vào mùa hanh khô cho giấy được thoáng.\n\nGhi thêm: bản thứ hai cùng đề tài, khổ nhỏ hơn, đã tặng một người bạn năm 2025."},
-  {p:"sea", seed:67, title:"Biển lúc năm giờ", year:2023, medium:"Sơn dầu trên toan", size:"50 × 100 cm", a:2, ph:"#8C93A0",
-   note:"Lần thứ ba tôi vẽ biển buổi sớm, và là lần đầu để mặt trời mới nhô một nửa khỏi mặt nước. Ánh sáng lúc đó gần như không có bóng đổ; mọi thứ được tạo ra từ những khác biệt rất nhỏ giữa hồng, cam và xanh xám.\n\nKhổ toan dài 50 × 100 cm để đường chân trời chạy ngang trọn tầm mắt. Vệt sáng trên mặt nước được làm bằng những nét cọ ngắn, đặt chồng lên nhau khi lớp dưới còn ướt."},
-  {p:"geo", seed:71, title:"Hình học tháng Ba", year:2023, medium:"Acrylic trên toan", size:"70 × 70 cm", a:1, ph:"#B7A98C",
-   note:"Bài tập bố cục: chỉ dùng hình tròn, đường thẳng và bốn màu (xanh đen, vàng đất, đỏ, đen) trên nền ngà. Tôi tự đặt luật không dùng thước cho các đường chéo, nên các đường hơi rung, và chính điều đó làm tranh bớt khô.\n\nVẽ vào tháng Ba, sau một đợt ốm dài. Có lẽ vì thế mà bố cục rất tĩnh."},
-  {p:"lacquer", seed:83, title:"Ruộng bậc thang", year:2023, medium:"Sơn mài trên vóc", size:"60 × 80 cm", a:4/3, ph:"#5B3A22",
-   note:"Bức sơn mài đầu tiên tôi hoàn thành trọn vẹn, sau gần năm tháng làm việc ở xưởng.\n\nQuy trình, ghi lại để nhớ:\n\n1. Làm vóc. Tấm gỗ được bó vải màn bằng sơn ta trộn mùn cưa, sau đó hom nhiều lớp. Mỗi lớp phải ủ trong buồng ẩm cho khô rồi mới mài phẳng.\n\n2. Lót sơn then. Ba lớp sơn đen, mài nước sau mỗi lớp.\n\n3. Vẽ và gắn chất liệu. Các thửa ruộng vàng được dát vàng quỳ. Phần trắng là vỏ trứng vịt cẩn từng mảnh nhỏ. Các mảng đỏ dùng sơn cánh gián pha son.\n\n4. Phủ và mài. Phủ nhiều lớp sơn cánh gián lên toàn bộ mặt tranh, rồi mài dần bằng giấy ráp và nước cho đến khi hình hiện lên. Đây là bước khó lường nhất: mài nông thì hình còn chìm, mài sâu thêm một chút là thủng lớp vàng.\n\n5. Đánh bóng. Bằng tay với bột than mịn và tóc rối, cuối cùng là bằng lòng bàn tay.\n\nNhững đường viền vàng mảnh giữa các thửa ruộng là chỗ tôi cố ý mài thủng lớp phủ để lộ vàng bên dưới.\n\nBảo quản: tránh ánh nắng trực tiếp, không lau bằng hoá chất. Chỉ dùng khăn mềm và khô."},
-  {p:"silk", seed:97, title:"Đêm trăng trên sông", year:2022, medium:"Lụa", size:"60 × 40 cm", a:2/3, ph:"#B7BBB2",
-   note:"Tranh lụa vẽ theo lối nhuộm: mỗi lớp màu rất loãng, để khô, rửa nhẹ dưới vòi nước rồi mới lên lớp tiếp theo. Bức này qua khoảng hai mươi lần nhuộm.\n\nTrăng là phần lụa được giữ gần như nguyên, chỉ phủ một lớp phấn rất mỏng. Ngọn đèn trên chiếc thuyền nhỏ là chấm màu ấm duy nhất trong tranh."},
-  {p:"roof", seed:101, title:"Mái ngói", year:2022, medium:"Ảnh chụp, in trên giấy mỹ thuật", size:"45 × 30 cm", a:2/3, ph:"#8E4129",
-   note:"Chụp từ tầng ba một ngôi nhà cũ, nhìn xuống mái ngói của căn bên cạnh, khoảng bốn giờ chiều, lúc nắng xiên làm nổi rõ từng gờ ngói.\n\nThông số: ống kính 50 mm, khẩu độ f/8, tốc độ 1/250 giây, ISO 200. Chỉnh màu nhẹ, tăng tương phản vùng tối để rêu hiện rõ hơn.\n\nIn trên giấy cotton mặt nhám, khổ 45 × 30 cm, ấn bản 1/10. Bản số 2 và số 3 đã tặng gia đình.\n\nCăn nhà đó đã thay mái tôn năm 2024, nên đây có lẽ là tấm ảnh cuối cùng còn lại của mái ngói này."},
-  {p:"charcoal", seed:113, title:"Cây bàng đầu ngõ", year:2021, medium:"Chì, than trên giấy", size:"30 × 42 cm", a:1.4, ph:"#C9C5BC",
-   note:"Cây bàng đầu ngõ có từ trước khi tôi sinh ra. Các tầng cành của nó xoè ngang như những chiếc khay xếp chồng, nên chỉ phác vài nét là đã nhận ra.\n\nVẽ bằng than liễu và than nén trên giấy croquis. Tán lá được đánh bóng bằng những nét chéo ngắn; thân cây được miết bằng ngón tay rồi tẩy để lấy lại các vệt sáng.\n\nThan rất dễ nhoè. Đã xịt keo cố định hai lớp mỏng. Khi lồng khung phải có lớp đệm để mặt tranh không chạm kính.\n\nMùa đông năm đó cây rụng hết lá đỏ. Tôi định vẽ thêm một bức cùng góc nhìn vào mùa ấy, đến giờ vẫn chưa vẽ."},
-  {p:"wind", seed:127, title:"Cánh đồng gió", year:2020, medium:"Màu nước trên giấy", size:"30 × 40 cm", a:4/3, ph:"#BDBE8E",
-   note:"Bức màu nước đầu tiên tôi giữ lại thay vì bỏ đi. Vẽ ngoài đồng, gió mạnh đến mức phải dùng kẹp giữ giấy vào bảng. Những nét cỏ nghiêng về một phía là nét thật của buổi chiều hôm đó.\n\nCon diều đỏ được thêm vào ở nhà, vẽ theo trí nhớ."}
-];
-
 /* ================= Trạng thái ================= */
 var state = {
-  works: [], samples: [], loaded: false, usingSamples: false,
+  works: [], loaded: false, usingSamples: false,
   guests: new Map(), gone: new Set(), videos: [],
   view: (location.hash === "#kham-pha") ? "links" : "gallery",
   filter: "all", q: "",
   viewList: [],
   v: { list:[], i:-1, flipped:false }
 };
-
-SAMPLE_DATA.forEach(function(s,i){
-  state.samples.push({
-    key:"s:"+(i+1), id:"s"+(i+1), src:"sample", title:s.title, artist:"Tranh mẫu", year:s.year, medium:s.medium, size:s.size,
-    catalog:"MẪU-"+String(i+1).padStart(2,"0"), note:s.note, aspect:s.a, ph:s.ph, order:i, url:"", _p:s.p, _seed:s.seed
-  });
-});
 
 function yearText(y){ return y ? String(y) : "0000"; }
 // tên tác giả: bỏ khoảng trắng thừa, dấu câu cuối; khoá nhóm bỏ cả năm sinh-mất trong ngoặc, vd "Rob Gonsalves (1959-2017)." = "Rob Gonsalves"
@@ -941,7 +606,7 @@ function artistKey(a){ return fold(cleanArtist(a).replace(/\s*\([^)]*\)/g," ")).
 function hasArtist(w){ var a=artistKey(w.artist); return !!a && !/^chua ro/.test(a); }
 function kind(w){ if(w.src==="video") return "video"; var m=(w.medium||"").toLowerCase(); if(/^ảnh/.test(m)) return "photo"; if(/điêu khắc|tượng|gốm|phù điêu/.test(m)) return "sculpture"; return "painting"; }
 function guestList(){ var a=[]; state.guests.forEach(function(w){ if(!state.gone.has(w.id)) a.push(w); }); return a; }
-function allWorks(){ return state.usingSamples ? state.samples : state.works.concat(guestList(), state.videos); }
+function allWorks(){ return state.works.concat(guestList(), state.videos); }
 function matchFilter(w,f){ return f==="all" || kind(w)===f; }
 function visibleWorks(){
   var q=fold(state.q.trim());
@@ -953,15 +618,7 @@ function visibleWorks(){
 }
 
 /* ================= Điều hướng trái ================= */
-var ICONS = {
-  all:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7"/><rect x="13.5" y="3.5" width="7" height="7"/><rect x="3.5" y="13.5" width="7" height="7"/><rect x="13.5" y="13.5" width="7" height="7"/></svg>',
-  painting:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14"/><path d="m3 15 5-5 4 4 3-3 6 6"/><path d="M9 22l3-4 3 4"/></svg>',
-  photo:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="3.6"/></svg>',
-  sculpture:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="6.5" r="3"/><path d="M8.5 16c0-3 1.5-6 3.5-6s3.5 3 3.5 6"/><path d="M6 16h12v4H6z"/></svg>',
-  home:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6 4 12l6 6"/><path d="M4 12h11a5 5 0 0 1 5 5v1"/></svg>',
-  video:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="14"/><path d="m17 10 4-2.5v9L17 14"/></svg>',
-  links:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.6 3.6 5.4 3.6 8.5s-1 5.9-3.6 8.5c-2.6-2.6-3.6-5.4-3.6-8.5s1-5.9 3.6-8.5z"/></svg>'
-};
+var ICONS = { all:"", painting:"", photo:"", sculpture:"", video:"", home:"", links:"" };   // thanh lọc mới chỉ dùng chữ
 var FILTERS = [["all","Tất cả"],["painting","Tranh vẽ"],["photo","Ảnh chụp"],["sculpture","Điêu khắc"],["video","Video"]];
 var LINK_TOTAL = LINK_GROUPS.reduce(function(n,g){ return n+g.items.length; },0);
 
@@ -1053,7 +710,7 @@ function tileFor(w){
   cap.appendChild(el("small",null,[cleanArtist(w.artist).replace(/\s*\([^)]*\)/g,""),w.year?String(w.year):"",w.src==="video"?"":(w.medium||"")].filter(Boolean).join(" · ")));
   if(w.src==="video" && !t.querySelector(".vplay")){
     var pl=el("span","vplay"); pl.setAttribute("aria-hidden","true"); pl.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>'; t.appendChild(pl);
-    t.appendChild(el("span","vbadge", (w.vtype==="yt"?"YouTube":w.vtype==="vimeo"?"Vimeo":"Video")+(w.dur?" · "+fmtDur(w.dur):"")));
+    t.appendChild(el("span","vbadge", (w.vtype==="yt"?"YouTube":"Video")+(w.dur?" · "+fmtDur(w.dur):"")));
   }
   t.setAttribute("aria-label", w.title+", "+w.artist+", "+yearText(w.year)+(w.src==="video"?". Phát video":". Mở xem toàn màn hình"));
   return t;
@@ -1071,8 +728,7 @@ function renderGallery(){
     groupsModel.push({items:items,rowsEl:rows});
   });
   var notice=$("notice");
-  notice.hidden = !(state.usingSamples && !state.q);
-  if(state.usingSamples) notice.textContent="Những tác phẩm đầu tiên của An Vy sắp được treo. Trong lúc chờ, các bức có nhãn “Tranh mẫu” dưới đây được vẽ tự động để minh hoạ cách trưng bày.";
+  notice.hidden = true;
   var empty=$("empty"); empty.textContent="";
   if(state.loaded && !list.length){
     empty.hidden=false;
@@ -1187,10 +843,10 @@ function heroNext(){
 }
 $("heroCap").addEventListener("click",function(){ var k=this.dataset.key; if(!k) return; if(!state.viewList.some(function(w){ return w.key===k; })){ state.filter="all"; state.q=""; $("q").value=""; render(); } openViewer(k); });
 
-/* ================= Video (Google Drive / YouTube / Vimeo) ================= */
+/* ================= Video (tệp tải lên · YouTube) ================= */
 function fmtDur(s){ s=Math.round(Number(s)||0); var h=Math.floor(s/3600), m=Math.floor(s%3600/60), x=s%60; return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0"); }
 function videoWork(d){
-  if(!d || !d.id || !d.vid || !/^(drive|yt|vimeo)$/.test(d.type)) return null;
+  if(!d || !d.id || !d.vid || !/^(drive|yt)$/.test(d.type) || (d.type==="drive" && !d.own)) return null;
   var vid=String(d.vid).replace(/[^\w-]/g,""), w=Number(d.w)||1920, h=Number(d.h)||1080, y=Number(d.year); y=(y>0&&y<3000)?Math.floor(y):null;
   var poster = d.type==="drive" ? "https://drive.google.com/thumbnail?id="+encodeURIComponent(d.poster||vid)+"&sz=w1600" : (/^https:\/\//.test(d.poster||"") ? d.poster : "");
   return { key:"v:"+d.id, id:d.id, src:"video", vtype:d.type, vid:vid, title:str(d.title,120)||"Không tên", artist:str(d.artist,80), year:y,
@@ -1209,7 +865,6 @@ function loadVideos(){
 }
 function videoEmbed(w){
   if(w.vtype==="yt") return "https://www.youtube-nocookie.com/embed/"+w.vid+"?rel=0&playsinline=1&modestbranding=1&autoplay=1";
-  if(w.vtype==="vimeo") return "https://player.vimeo.com/video/"+w.vid+"?autoplay=1&title=0&byline=0&portrait=0&dnt=1";
   return "https://drive.google.com/file/d/"+w.vid+"/preview";
 }
 function sizeVideo(){
@@ -1227,34 +882,13 @@ function mapWork(d,i){
 }
 function loadWorks(){
   var done=function(list){
-    state.works=list; state.usingSamples=!list.length && !state.guests.size; state.loaded=true;
-    if(state.usingSamples) paintSamples();
+    state.works=list; state.loaded=true;
     render();
   };
   if(typeof fetch!=="function"){ done([]); return; }
   fetch("works.json",{cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; })
     .then(function(data){ var arr=(data && Array.isArray(data.works)) ? data.works : []; done(arr.map(mapWork).filter(Boolean)); })
     .catch(function(){ done([]); });
-}
-
-/* Tranh mẫu chỉ vẽ khi phòng tranh chưa có tác phẩm thật */
-function paintSamples(){
-  var i=0;
-  function next(){
-    if(i>=state.samples.length) return;
-    var s=state.samples[i++];
-    try{
-      var LONG=1500, w, h;
-      if(s.aspect>=1){ w=LONG; h=Math.round(LONG/s.aspect); } else { h=LONG; w=Math.round(LONG*s.aspect); }
-      var cv=document.createElement("canvas"); cv.width=w; cv.height=h;
-      PAINT[s._p](cv.getContext("2d"),w,h,mulberry32(s._seed));
-      cv.toBlob(function(b){
-        if(b){ s.url=URL.createObjectURL(b); if(tiles.get(s.key)) tileFor(s); if(currentWork()===s) $("vImg").src=s.url; }
-        setTimeout(next,0);
-      },"image/jpeg",0.9);
-    }catch(e){ setTimeout(next,0); }
-  }
-  setTimeout(next,0);
 }
 
 /* ================= Trình xem toàn màn hình ================= */
@@ -1287,7 +921,7 @@ function showWork(){
     requestAnimationFrame(sizeVideo);
     var vo2=$("vOrig"); vo2.hidden=false;
     if(w.vtype==="drive"){ vo2.href="https://drive.google.com/uc?export=download&id="+w.vid; vo2.title="Tải bản gốc chất lượng cao nhất"; $("vOrigDim").textContent=w.vsize?" · "+fmtBytes(w.vsize):""; }
-    else { vo2.href = w.vtype==="yt" ? "https://www.youtube.com/watch?v="+w.vid : "https://vimeo.com/"+w.vid; vo2.title="Mở trên "+(w.vtype==="yt"?"YouTube":"Vimeo")+" để chọn chất lượng cao nhất"; $("vOrigDim").textContent=w.vtype==="yt"?" · YouTube":" · Vimeo"; }
+    else { vo2.href="https://www.youtube.com/watch?v="+w.vid; vo2.title="Mở trên YouTube để chọn chất lượng cao nhất"; $("vOrigDim").textContent=" · YouTube"; }
     vImg.alt=w.title;
     $("vTitle").textContent=w.title; $("vCat").textContent="Video"+(w.dur?" · "+fmtDur(w.dur):"");
     $("vlTitle").textContent=w.title; $("vlYear").textContent=", "+yearText(w.year);
@@ -1341,8 +975,7 @@ function renderBack(){
   var wc=wordCount(w.note); if(wc) nh.appendChild(document.createTextNode(" · "+wc.toLocaleString("vi-VN")+" chữ"));
   sheet.appendChild(nh);
   sheet.appendChild(el("p","note"+(w.note?"":" empty-note"), w.note || "Chưa có ghi chú cho tác phẩm này."));
-  if(w.src==="sample") sheet.appendChild(el("p","sheet-foot","Tranh mẫu được vẽ tự động để minh hoạ. Ghi chú cũng là ghi chú mẫu."));
-  if(w.src==="video") sheet.appendChild(el("p","sheet-foot", w.vtype==="drive" ? (w.own ? "Video gửi qua mục Update"+(w.at?" ngày "+new Date(w.at).toLocaleDateString("vi-VN"):"")+", lưu bản gốc trên Google Drive"+(w.vsize?" ("+fmtBytes(w.vsize)+")":"")+"." : "Video trên Google Drive.") : "Video trên "+(w.vtype==="yt"?"YouTube":"Vimeo")+"."));
+  if(w.src==="video") sheet.appendChild(el("p","sheet-foot", w.vtype==="yt" ? "Video trên YouTube." : "Video gửi qua mục Update"+(w.at?" ngày "+new Date(w.at).toLocaleDateString("vi-VN"):"")+", lưu bản gốc"+(w.vsize?" ("+fmtBytes(w.vsize)+")":"")+"."));
   if(w.src==="guest"){
     sheet.appendChild(el("p","sheet-foot","Tác phẩm do khách gửi qua mục Update"+(w.at?" ngày "+new Date(w.at).toLocaleDateString("vi-VN"):"")+"."+(w.full?" Bản gốc "+(FMT_LABEL[w.ffmt]||"")+" "+w.fw+"×"+w.fh+" px"+(w.fsize?", "+fmtBytes(w.fsize):"")+".":"")));
   }
@@ -1736,7 +1369,7 @@ function inspect(it){
 function qualityLine(it){
   if(it.status==="checking") return { cls:"", html: it.video ? "Đang đọc video…" : "Đang kiểm định…" };
   if(it.status==="bad") return { cls:"bad", html:"<b>✕ Không treo được.</b> "+esc(it.msg) };
-  if(it.link) return { cls:"ok", html:"<b>✓ Link "+esc(it.lname)+"</b> · giữ nguyên chất lượng gốc trên "+esc(it.lname)+(it.ltype==="drive"?" (tệp phải đang chia sẻ “Bất kỳ ai có đường liên kết”)":"") };
+  if(it.link) return { cls:"ok", html:"<b>✓ Link "+esc(it.lname)+"</b> · giữ nguyên chất lượng gốc trên "+esc(it.lname)+"" };
   if(it.video) return { cls:it.noPrev?"warn":"ok", html:(it.noPrev?"<b>⚠ Trình duyệt không xem trước được video này</b> (vẫn treo được, Google Drive sẽ tự xử lý)":"<b>✓ Video</b>")+" · "+esc([it.fw&&it.fh?it.fw+"×"+it.fh:"", it.dur?fmtDur(it.dur):"", fmtBytes(it.obytes)].filter(Boolean).join(" · "))+" · giữ nguyên bản gốc, phát HD" };
   var fl=FMT_LABEL[it.fmt]||"Ảnh", ol=FMT_LABEL[it.ofmt]||"";
   var dims=it.fw+"×"+it.fh+" px ("+fmtMP(it.fw,it.fh)+") · "+fmtBytes(it.obytes);
@@ -1779,7 +1412,6 @@ function closeUpload(){
   if(upLast && document.contains(upLast)) upLast.focus();
 }
 $("updBtn").addEventListener("click",openUpload);
-$("footUpd").addEventListener("click",openUpload);
 up.addEventListener("click",function(e){ if(e.target.closest("[data-close]")) closeUpload(); });
 function invalidEl(f,on){ if(f) f.setAttribute("aria-invalid",on?"true":"false"); }
 function cardFor(it){
@@ -1841,7 +1473,7 @@ var VID_EXT=/\.(mp4|m4v|mov|webm|mkv|avi|3gp|mpe?g|ogv)$/i, GV_MAX=2*1024*1024*1
 function isVideoFile(f){ return /^video\//.test(f.type||"") || VID_EXT.test(f.name||""); }
 function videoInspect(it){
   var f=it.file; it.obytes=f.size; it.fmt="video";
-  if(f.size>GV_MAX){ it.status="bad"; it.msg="Video "+fmtBytes(f.size)+" vượt giới hạn 2 GB. Hãy tải video lên YouTube hoặc Google Drive rồi dán link."; return Promise.resolve(); }
+  if(f.size>GV_MAX){ it.status="bad"; it.msg="Video "+fmtBytes(f.size)+" vượt giới hạn 2 GB. Hãy tải video lên YouTube (chế độ không công khai) rồi dán link."; return Promise.resolve(); }
   return new Promise(function(res){
     var v=document.createElement("video"), url=URL.createObjectURL(f), done=false;
     v.muted=true; v.playsInline=true; v.preload="metadata";
@@ -1859,16 +1491,13 @@ function videoInspect(it){
   });
 }
 function linkInfo(u){
-  var m;
-  if((m=/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/.exec(u))) return { type:"yt", name:"YouTube", thumb:"https://i.ytimg.com/vi/"+m[1]+"/hqdefault.jpg" };
-  if((m=/vimeo\.com\/(?:video\/|channels\/[\w-]+\/)?(\d{5,})/.exec(u))) return { type:"vimeo", name:"Vimeo", thumb:"" };
-  if((m=/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:.*&)?id=)([\w-]{20,})/.exec(u))) return { type:"drive", name:"Google Drive", thumb:"https://drive.google.com/thumbnail?id="+m[1]+"&sz=w400" };
-  return null;
+  var m=/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/.exec(u);
+  return m ? { type:"yt", name:"YouTube", thumb:"https://i.ytimg.com/vi/"+m[1]+"/hqdefault.jpg" } : null;
 }
 function addLink(){
   var inp=$("upUrl"), u=inp.value.trim(); if(!u) { inp.focus(); return; }
   var li=linkInfo(u);
-  if(!li){ upErr.textContent="Chỉ nhận link YouTube, Vimeo hoặc Google Drive."; inp.focus(); return; }
+  if(!li){ upErr.textContent="Chỉ nhận link YouTube."; inp.focus(); return; }
   if(upItems.some(function(x){ return x.link===u && !x.done; })){ upErr.textContent="Link này đã có trong danh sách."; return; }
   if(upItems.filter(function(x){ return !x.done; }).length>=MAX_FILES){ upErr.textContent="Mỗi lần treo tối đa "+MAX_FILES+" mục."; return; }
   upErr.textContent=""; inp.value="";
