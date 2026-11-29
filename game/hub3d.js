@@ -286,8 +286,9 @@ function updateCallout(){
   scr.copy(p.grp.position).project(camera);
   const W = innerWidth, H = innerHeight, x = (scr.x * .5 + .5) * W, y = (-scr.y * .5 + .5) * H;
   const narrow = W < 700;
-  const right = narrow ? true : x < W * .62;
-  const bx = narrow ? W * .5 - 120 : (right ? Math.min(W - 300, x + 150) : Math.max(24, x - 150 - 230));
+  // nhãn nằm ở cột bên phải quả cầu; hành tinh đang ở phía phải thì nhãn sang cột bên trái — không đè lên quả cầu
+  const right = narrow ? true : x < W * .58;
+  const bx = narrow ? W * .5 - 120 : (right ? Math.min(W - 290, Math.max(W * .66, x + 90)) : Math.max(24, Math.min(W * .2, x - 330)));
   const by = narrow ? H - 210 : Math.max(120, Math.min(H - 190, y - 70));
   hud.call.style.transform = `translate(${bx}px,${by}px)`;
   const ax = narrow ? bx + 120 : (right ? bx - 8 : bx + 238), ay = narrow ? by - 10 : by + 40;
