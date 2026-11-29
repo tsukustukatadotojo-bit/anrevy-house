@@ -16,7 +16,7 @@
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&amp;family=Silkscreen:wght@400;700&amp;family=VT323&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Saira+Extra+Condensed:wght@200;300&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&amp;family=Silkscreen:wght@400;700&amp;family=VT323&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="media/ship-poster.jpg">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
 <script type="module" src="hub3d.js"></script>
@@ -82,13 +82,13 @@
 
   /* ===== SẢNH 3D: đại sảnh tối, mưa, quả cầu hạt, 7 hành tinh ===== */
   .hub{position:fixed;inset:0;z-index:2;opacity:0;transition:opacity 1.4s ease;background:#070a10;overflow:hidden;
-    --h3:#c9cdd3;--h3dim:#6c727c;--h3lime:#d7f53c;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--h3)}
+    --h3:#c9cdd3;--h3dim:#8a909a;text-shadow:0 1px 6px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--h3)}
   .hub.on{opacity:1}
-  #hub3d{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
-  .h3-grain{position:absolute;inset:-50%;pointer-events:none;opacity:.09;mix-blend-mode:overlay;animation:grain 1.2s steps(6) infinite;
+  .h3-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block;user-select:none;-webkit-user-drag:none}
+  #hub3d{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:manipulation}
+  .h3-grain{position:absolute;inset:-50%;pointer-events:none;opacity:.06;mix-blend-mode:overlay;animation:grain 1.2s steps(6) infinite;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
   @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
-  .h3-vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(3,5,9,.7))}
   .h3-k{color:var(--h3dim);margin-bottom:14px;white-space:nowrap}
   .h3-nav,.h3-idx{position:absolute;top:calc(32px + env(safe-area-inset-top,0px));z-index:3}
   .h3-nav{left:max(32px,env(safe-area-inset-left,0px))}
@@ -98,45 +98,26 @@
   .hub li button,.hub li a,.hub li span{display:inline-block;border:0;background:none;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--h3dim);text-decoration:none;cursor:pointer;white-space:nowrap}
   .hub li .on,.hub li span{color:#fff;font-weight:700}
   .hub li button:hover,.hub li a:hover,.hub li button:focus-visible{color:#fff;outline:none}
-  #h3Index button.on::before{content:"";display:inline-block;width:6px;height:3px;margin:0 8px 2px 0;background:var(--h3lime);vertical-align:middle}
-  .h3-bars{position:absolute;left:max(32px,env(safe-area-inset-left,0px));top:50%;transform:translateY(-62%);z-index:3;display:flex;flex-direction:column;gap:6px}
-  .h3-bars i{display:block;width:2px;height:32px;background:rgba(255,255,255,.18);transition:background .4s}
-  .h3-bars i.on{background:#fff}
-  .h3-top{position:absolute;top:calc(36px + env(safe-area-inset-top,0px));left:67%;z-index:3;color:var(--h3dim);white-space:nowrap}
+  #h3Index button::before{content:"";display:inline-block;width:6px;height:6px;margin:0 9px 1px 0;border-radius:50%;background:var(--c,#fff);box-shadow:0 0 8px var(--c,#fff);vertical-align:middle;opacity:.75}
+  #h3Index button.on{color:#fff;font-weight:700}
+  #h3Index button.on::before{opacity:1;box-shadow:0 0 12px 2px var(--c,#fff)}
+  .hub li{line-height:20px}
   .h3-cta{position:absolute;top:calc(25px + env(safe-area-inset-top,0px));right:max(32px,env(safe-area-inset-right,0px));z-index:3;padding:10px 13px;border:1px dashed rgba(255,255,255,.45);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .25s,color .25s}
   .h3-cta:hover,.h3-cta:focus-visible{background:#fff;color:#000;outline:none}
-  .h3-svg{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}
-  .h3-svg polyline{fill:none;stroke:rgba(230,236,245,.75);stroke-width:1.2}
-  .h3-call{position:absolute;left:0;top:0;z-index:3;width:260px;will-change:transform}
-  .h3-tags{display:flex;gap:4px;margin-bottom:6px}
-  .h3-tags span{padding:3px 6px;border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:500;white-space:nowrap}
-  .h3-call h2{margin:0;font:200 clamp(40px,4.6vw,58px)/.95 'Saira Extra Condensed',sans-serif;letter-spacing:.01em;text-transform:uppercase;color:#fff;text-shadow:0 0 22px rgba(0,0,0,.6);white-space:nowrap}
-  .h3-call h2::after{content:"";display:block;width:26px;height:2px;margin-top:6px;background:var(--c,#fff);box-shadow:0 0 10px var(--c,#fff)}
-  .h3-call a{display:inline-block;margin-top:8px;color:#fff;font-weight:700;text-decoration:none}
-  .h3-call a:hover,.h3-call a:focus-visible{color:var(--h3lime);outline:none}
-  .h3-call.in h2{animation:h3in .6s cubic-bezier(.2,.8,.2,1)}
-  .h3-call.in .h3-tags{animation:h3in .5s .05s cubic-bezier(.2,.8,.2,1) backwards}
-  @keyframes h3in{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
-  .h3-xy,.h3-time{position:absolute;bottom:calc(26px + env(safe-area-inset-bottom,0px));z-index:3;white-space:nowrap}
-  .h3-xy{left:67%}
-  .h3-time{right:max(32px,env(safe-area-inset-right,0px));color:var(--h3dim)}
-  .h3-time span{color:var(--h3)}
   body.hub-on .hud{display:none}
-  body.hub-on .tv{left:max(14px,env(safe-area-inset-left,0px));right:auto}
-  body.hub-on.portrait .tv{top:auto;bottom:calc(52px + env(safe-area-inset-bottom,0px))}
+  /* sàn để trống: khung nhạc lên góc phải trên, dưới nút ANREVY HOUSE */
+  body.hub-on .tv{top:calc(78px + env(safe-area-inset-top,0px));bottom:auto}
+  body.hub-on.portrait .tv{top:calc(78px + env(safe-area-inset-top,0px))}
   body.no3d #hub3d{display:none}
   body.no3d .hub{background:radial-gradient(ellipse at 50% 40%,#1b2433,#070a10 70%)}
-  body.no3d .h3-svg{display:none}
-  body.no3d .h3-call{transform:translate(calc(50vw - 130px),40vh)!important}
   @media (max-width:700px){
-    .h3-idx{left:auto;right:max(18px,env(safe-area-inset-right,0px));text-align:right}
-    #h3Index button.on::before{margin:0 0 2px 8px;float:right;margin-top:7px}
+    .h3-nav,.h3-idx{top:calc(22px + env(safe-area-inset-top,0px))}
+    .h3-idx{left:max(18px,env(safe-area-inset-left,0px));top:calc(56px + env(safe-area-inset-top,0px))}
+    .h3-nav .h3-k,.h3-idx .h3-k,.h3-nav li:first-child{display:none}
+    .h3-nav ul{display:flex;gap:14px}
     .h3-nav{left:max(18px,env(safe-area-inset-left,0px))}
-    .h3-top,.h3-cta,.h3-bars{display:none}
-    .h3-xy{left:max(18px,env(safe-area-inset-left,0px))}
-    .h3-time{right:max(18px,env(safe-area-inset-right,0px))}
-    .h3-call{width:240px}
-    body.hub-on .tv{bottom:calc(52px + env(safe-area-inset-bottom,0px))}
+    .h3-cta{display:none}
+    body.hub-on .tv,body.hub-on.portrait .tv{top:calc(14px + env(safe-area-inset-top,0px));bottom:auto}
   }
   .fade{position:fixed;inset:0;z-index:40;pointer-events:none;opacity:0;transition:opacity .7s ease;background:#000}
   .fade.on{opacity:1}
@@ -183,25 +164,15 @@
 
   <!-- SẢNH 3D: bấm vào một hành tinh để vào phòng -->
   <main class="hub" id="hub" hidden aria-label="Sảnh The Wired. Chọn một hành tinh hoặc một mục trong danh sách để vào phòng">
+    <img class="h3-bg" src="media/hall.jpg" alt="" aria-hidden="true" decoding="async">
     <canvas id="hub3d" aria-hidden="true"></canvas>
-    <div class="h3-vig" aria-hidden="true"></div>
     <div class="h3-grain" aria-hidden="true"></div>
     <nav class="h3-nav" aria-label="Điều hướng">
       <p class="h3-k">[ NAV ]</p>
       <ul><li><span>PHÒNG GAME,</span></li><li><button type="button" id="h3Replay">MỞ ĐẦU</button></li><li><a href="../home.html">ANREVY HOUSE</a></li></ul>
     </nav>
     <nav class="h3-idx" aria-label="Các phòng"><p class="h3-k">[ INDEX ]</p><ul id="h3Index"></ul></nav>
-    <div class="h3-bars" id="h3Bars" aria-hidden="true"></div>
-    <p class="h3-top" aria-hidden="true">THE WIRED · INTERACTIVE ROOMS</p>
     <a class="h3-cta" href="../home.html">ANREVY HOUSE →</a>
-    <svg class="h3-svg" aria-hidden="true"><polyline id="h3Line" points=""></polyline></svg>
-    <div class="h3-call" id="h3Call" aria-live="polite">
-      <div class="h3-tags"><span id="h3Tag">PHÒNG GAME</span><span>2026</span></div>
-      <h2 id="h3Title"></h2>
-      <a href="#" id="h3Go">→ VÀO PHÒNG</a>
-    </div>
-    <p class="h3-xy" id="h3XY" aria-hidden="true">X 0.500 · Y 0.500</p>
-    <p class="h3-time" aria-hidden="true"><span id="h3Clock"></span> THE WIRED</p>
   </main>
   <div class="fade" id="fade"></div>
 
