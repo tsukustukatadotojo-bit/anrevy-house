@@ -1,0 +1,94 @@
+{
+ "id": "2026-11-29-4",
+ "date": "2026-11-29",
+ "title": "Mười câu Chủ nhật: tự kiểm tra tuần gia đình, họ hàng và xưng hô",
+ "topic": "tư duy: tự kiểm tra tuần gia đình, họ hàng & xưng hô",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 10,
+ "track": "D",
+ "role": "quiz",
+ "stage": 1,
+ "week": 1,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 1/4: Gia đình, họ hàng & xưng hô",
+ "summary": "Mười câu tự kiểm tra: bảy câu từ tuần gia đình, họ hàng và xưng hô (vai vế, Bắc – Nam, cấp dưỡng, thừa kế, câu hỏi riêng, mức sinh, hàng rào Chesterton) và ba câu từ tuần học cách học (hộp Leitner, hỏi thay vì tưởng tượng, tư duy gắn với kiến thức).",
+ "body": "Mười câu dưới đây đi qua bảy bài của tuần gia đình, họ hàng và xưng hô, và ba bài của tuần học cách học trước đó. Với mỗi câu, cố trả lời trong đầu hoặc nói thành tiếng trước khi mở đáp án; câu nào quên thì bấm vào bài gốc đọc lại đúng đoạn ấy. Ba câu cuối đã cách gần hai tuần, đúng lúc đường cong quên dốc xuống, nên nhớ lại được bây giờ là giữ được lâu.\n",
+ "sources": [
+  {
+   "title": "Tạp chí Luật sư Việt Nam: Quyền của người thừa kế không phụ thuộc vào nội dung của di chúc",
+   "url": "https://lsvn.vn/quyen-cua-nguoi-thua-ke-khong-phu-thuoc-vao-noi-dung-cua-di-chuc-a39655.html"
+  },
+  {
+   "title": "VietnamPlus (1/7/2026): Một số điểm mới của Luật Dân số có hiệu lực từ ngày 1/7/2026",
+   "url": "https://www.vietnamplus.vn/mot-so-diem-moi-cua-luat-dan-so-co-hieu-luc-tu-ngay-172026-post1121471.amp"
+  },
+  {
+   "title": "Tạp chí Tòa án nhân dân: Di sản dùng vào việc thờ cúng theo quy định của Bộ luật Dân sự năm 2015",
+   "url": "https://tapchitoaan.vn/di-san-dung-vao-viec-tho-cung-theo-quy-dinh-cua-bo-luat-dan-su-nam-2015-mot-so-ton-tai-vuong-mac-va-de-xuat-kien-nghi-hoan-thien12785.html"
+  }
+ ],
+ "unsure": [],
+ "connect": [
+  {
+   "id": "2026-11-29-1",
+   "why": "Bài tổng kết tuần kể lại cả bảy bài của phần này thành một câu chuyện, nên đọc trước hoặc sau khi tự kiểm tra."
+  },
+  {
+   "id": "2026-11-25-4",
+   "why": "Bài ôn giữa tuần đã hỏi về hệ thống, kho – dòng và dòng họ; bài này hỏi những bài còn lại của tuần."
+  }
+ ],
+ "check": [
+  {
+   "q": "Con của bác ruột kém Vy năm tuổi. Vy gọi người ấy là gì, và giải thích bằng quy tắc nào?",
+   "a": "Gọi anh hoặc chị. Cùng đời thì so nhánh: bác là anh của bố nên nhánh nhà bác đứng trên, tuổi thật không quyết định.",
+   "from": "2026-11-23-2"
+  },
+  {
+   "q": "Một người miền Nam kể 'chú Ba dượng tôi'. Dịch sang cách hiểu miền Bắc: dượng là ai, và vì sao miền Nam có chữ riêng này?",
+   "a": "Dượng là chồng của cô hoặc dì; miền Bắc thường gọi là chú hoặc bác theo vai của vợ. Miền Nam đánh dấu người không cùng dòng máu bằng chữ riêng (dượng, mợ, thím).",
+   "from": "2026-11-25-2"
+  },
+  {
+   "q": "Bà nội ốm, sống cùng con trai cả. Người con gái đã lấy chồng ở xa có nghĩa vụ cấp dưỡng không, và hai điều kiện nào quyết định chuyện cấp dưỡng?",
+   "a": "Con gái cũng có nghĩa vụ phụng dưỡng cha mẹ như con trai. Cấp dưỡng đặt ra khi hai bên không sống chung và người nhận thật sự cần (không có khả năng lao động và tài sản, hoặc túng thiếu), trên nền quan hệ huyết thống.",
+   "from": "2026-11-25-1"
+  },
+  {
+   "q": "Một người lập di chúc để lại hết tài sản cho bạn thân, không nhắc tới người vợ. Người vợ có được gì không?",
+   "a": "Có. Theo Điều 644 Bộ luật Dân sự, vợ (cùng con chưa thành niên, cha, mẹ, chồng, con thành niên không có khả năng lao động) vẫn được hưởng hai phần ba một suất thừa kế theo pháp luật dù di chúc không cho.",
+   "from": "2026-11-26-1"
+  },
+  {
+   "q": "Giữa đám cưới, một bà bác hỏi 'Lương nhà nước được bao nhiêu mà chưa mua nhà?'. Áp dụng hai nguyên tắc của bài để đáp.",
+   "a": "Ví dụ: nói kế hoạch thay con số và chuyền bóng: 'Dạ đủ tiêu bác ạ, cháu đang để dành dần. Mà anh Tuấn mua nhà ở đâu hả bác, cháu cũng đang muốn hỏi kinh nghiệm.' Ngắn, nhẹ, có thật, không cãi.",
+   "from": "2026-11-26-3"
+  },
+  {
+   "q": "Vì sao tổng tỷ suất sinh 1,91 của một năm chưa chắc nói lên số con cả đời của thế hệ phụ nữ hiện nay, và Luật Dân số 2025 đổi hướng chính sách thế nào?",
+   "a": "TFR là ảnh chụp tỷ lệ sinh theo tuổi của một năm; nếu nhiều người lùi việc sinh chứ không bỏ, TFR tụt dù số con cả đời có thể cao hơn. Luật Dân số 2025 chuyển sang trao quyền tự quyết số con và khuyến khích sinh, như nghỉ thai sản 7 tháng khi sinh con thứ hai.",
+   "from": "2026-11-27-1"
+  },
+  {
+   "q": "Một người em họ đề nghị bỏ hẳn việc cả nhà về nhà bác cả ăn giỗ vì 'mất công'. Dùng hàng rào Chesterton, Vy nên làm gì trước khi đồng ý hay phản đối?",
+   "a": "Tìm hiểu trước việc ấy để làm gì (giữ họ hàng gặp nhau, giữ nơi thờ cúng, chia việc), rồi chọn: giữ nguyên, giữ chức năng mà đổi hình thức (giỗ gọn, mỗi nhà mang một món), hoặc bỏ nhưng bù được nhu cầu thật nó đang đáp ứng.",
+   "from": "2026-11-27-4"
+  },
+  {
+   "q": "Trong hộp thẻ Leitner, một thẻ trả lời sai sẽ đi đâu, và vì sao cách này giúp ôn hiệu quả?",
+   "a": "Thẻ quay về hộp 1 để được ôn thường xuyên trở lại. Thời gian được dồn vào thứ hay quên, còn thứ đã thuộc thì ít gặp.",
+   "from": "2026-11-18-2"
+  },
+  {
+   "q": "Nghiên cứu năm 2018 của Eyal, Steffel và Epley khuyên gì thay cho 'đặt mình vào vị trí người khác', và áp vào việc gọi một người họ hàng lạ ra sao?",
+   "a": "Tưởng tượng góc nhìn người kia không làm đoán đúng hơn, chỉ hỏi trực tiếp mới giúp. Với họ hàng lạ, thay vì đoán vai, hỏi lễ phép 'Dạ, con nên gọi là gì cho đúng ạ?'.",
+   "from": "2026-11-19-3"
+  },
+  {
+   "q": "Thí nghiệm khu vườn và ban nhạc mà Willingham dẫn cho thấy gì, và vì sao điều đó giải thích việc phải học kiến thức gia đình, luật, phong tục chứ không chỉ học 'cách nghĩ'?",
+   "a": "Chỉ khoảng 19% người nhận ra hai bài có cùng cách giải khi câu chuyện bề mặt khác đi. Tư duy gắn chặt với kiến thức chuyên môn, nên muốn nghĩ sắc về chuyện gia đình thì phải có kiến thức về chính lĩnh vực ấy.",
+   "from": "2026-11-21-1"
+  }
+ ],
+ "try": ""
+}
