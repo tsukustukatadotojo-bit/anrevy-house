@@ -89,9 +89,9 @@ function buildSphere(tex){
   g.setAttribute('aShed', new THREE.BufferAttribute(shed, 1));
   const m = new THREE.ShaderMaterial({
     transparent: true, depthWrite: true,
-    uniforms: { uTime: { value: 0 }, uSize: { value: 3.4 }, uScale: { value: 1 }, uR: { value: SPHERE.r }, uSpin: { value: 0 } },
+    uniforms: { uTime: { value: 0 }, uSize: { value: 3.4 }, uScale: { value: 1 }, uR: { value: SPHERE.r }, uSpin: { value: 0 }, uGrow: { value: 1 } },
     vertexShader: NOISE + `
-      uniform float uTime, uSize, uScale, uR, uSpin;
+      uniform float uTime, uSize, uScale, uR, uSpin, uGrow;
       attribute vec3 aSeed; attribute float aShed;
       varying vec3 vCol; varying float vA;
       mat3 rotY(float a){ float c=cos(a), s=sin(a); return mat3(c,0.0,-s, 0.0,1.0,0.0, s,0.0,c); }
@@ -99,11 +99,13 @@ function buildSphere(tex){
       void main(){
         vec3 dir = normalize(position);
         float n = snoise(dir * 2.2 + vec3(uTime * 0.35, uTime * 0.22, -uTime * 0.18));
+        float sw2 = snoise(dir * 1.3 - vec3(uTime * 0.25)) * 0.55;
+        dir = normalize(dir + cross(vec3(0.0, 1.0, 0.0), dir) * sw2 * 0.35);
         vec3 ax = normalize(vec3(0.45, 1.0, 0.2));
         float lat = asin(clamp(dot(dir, ax), -1.0, 1.0));
         float band = sin(lat * 8.0 + n * 2.8 + uTime * 1.6);
         float gap = smoothstep(0.42, 0.8, band);
-        float breathe = 1.0 + sin(uTime * 2.1) * 0.025 + n * 0.05;
+        float breathe = 1.0 + sin(uTime * 2.1) * 0.025 + n * 0.07;
         vec3 p = dir * (length(position) * breathe + (aSeed.x - 0.5) * 0.02 - gap * 0.32);
         float alpha = mix(1.0, 0.0, gap);
         if (aShed > 0.5){
@@ -112,6 +114,10 @@ function buildSphere(tex){
           p = dir * (1.0 + life * (0.35 + aSeed.z * 0.8)) + vec3(cos(sw), -1.3 * life, sin(sw)) * life * 0.35;
           alpha = (1.0 - life) * 0.85 * smoothstep(0.0, 0.06, life);
         }
+        // xuất hiện: các hạt từ xa bay tụ lại thành quả cầu
+        float g = smoothstep(aSeed.y * 0.45, aSeed.y * 0.45 + 0.55, uGrow);
+        p = mix(p * (2.6 + aSeed.z * 3.0) + vec3(0.0, 1.4 * (aSeed.x - 0.5), 0.0), p, g);
+        alpha *= g;
         mat3 R = rotY(uSpin) * rotX(sin(uTime * 0.6) * 0.35);
         vec3 wp = R * p;
         vec3 wN = R * dir;
@@ -155,16 +161,16 @@ function buildRain(){
   g.setAttribute('aEnd', new THREE.BufferAttribute(end, 1));
   const m = new THREE.ShaderMaterial({
     transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
-    uniforms: { uTime: { value: 0 }, uSpeed: { value: reduce ? 220 : 760 } },
+    uniforms: { uTime: { value: 0 }, uSpeed: { value: reduce ? 220 : 760 }, uOn: { value: 1 } },
     vertexShader: `
-      uniform float uTime, uSpeed; attribute vec3 aFall; attribute float aEnd; varying float vA;
+      uniform float uTime, uSpeed, uOn; attribute vec3 aFall; attribute float aEnd; varying float vA;
       void main(){
         float L = aFall.x - position.y, len = 22.0 * aFall.y;
         float d = mod(uTime * uSpeed * aFall.y + aFall.z * L, L + len);
         float y0 = position.y + d - len;
         float y = clamp(y0 + aEnd * len, position.y, aFall.x);
         float fadeTop = smoothstep(0.0, 40.0, y - position.y), fadeBot = 1.0 - smoothstep(aFall.x - 30.0, aFall.x, y);
-        vA = (0.12 + aFall.z * 0.24) * fadeTop * fadeBot * (1.0 - aEnd * 0.7);
+        vA = (0.12 + aFall.z * 0.24) * uOn * fadeTop * fadeBot * (1.0 - aEnd * 0.7);
         gl_Position = projectionMatrix * modelViewMatrix * vec4(position.x + (y - position.y) * 0.012, -y, position.z, 1.0);
       }`,
     fragmentShader: 'varying float vA; void main(){ gl_FragColor = vec4(0.80, 0.87, 0.97, vA); }'
@@ -182,7 +188,7 @@ function buildPlanets(tex){
     const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, opacity: .6, blending: THREE.AdditiveBlending, depthWrite: false }));
     const hit = new THREE.Mesh(new THREE.SphereGeometry(1, 10, 8), new THREE.MeshBasicMaterial({ visible: false })); hit.userData.i = i;
     scene.add(body, halo, hit); hits.push(hit);
-    planets.push({ room, body, halo, hit, mat, size: 13 + (i * 5) % 9,
+    planets.push({ room, body, halo, hit, mat, size: 17 + (i * 5) % 9,
       orbit: { r: 225 + (i % 3) * 62 + (i / n) * 50, sq: .2 + ((i * 3) % 4) * .05, tilt: (((i * 7) % 5) - 2) * .07, speed: (.32 + ((i * 5) % 4) * .09) * (i % 2 ? -1 : 1), phase: (i / n) * Math.PI * 2 },
       k: 1 });
   });
@@ -249,14 +255,16 @@ function frame(){
   if (!running) return;
   raf = requestAnimationFrame(frame);
   const t = clock.getElapsedTime(), now = performance.now();
-  const u = sphere.material.uniforms; u.uTime.value = t; u.uSpin.value = t * (reduce ? .15 : .9);
-  rain.material.uniforms.uTime.value = t;
-  glow.material.opacity = .28 + Math.sin(t * 2.1) * .06;
+  const ap = appear ? Math.min(1, (now - appear) / 2600) : 1;          // sau màn thác nước: cầu tụ lại, mưa rơi, hành tinh nở ra
+  const u = sphere.material.uniforms; u.uTime.value = t; u.uGrow.value = ap; u.uSpin.value = t * (reduce ? .15 : .9);
+  rain.material.uniforms.uTime.value = t; rain.material.uniforms.uOn.value = Math.min(1, Math.max(0, (ap - .25) / .5));
+  glow.material.opacity = (.28 + Math.sin(t * 2.1) * .06) * ap;
   planets.forEach((p, i) => {
     planetAt(p, t, tmp);
     const near = 1 + tmp.z / (SPHERE.r * 9);                                  // gần thì to hơn một chút
     let want = (i === hoverI ? 1.6 : 1) * near;
     if (opening && opening.i === i) want = 1 + Math.min(1, (now - opening.t0) / 900) * 6;
+    want *= Math.min(1, Math.max(0, (ap - .45 - i * .05) / .25));
     p.k += (want - p.k) * .14;
     const r = p.size * p.k * Math.max(.75, view.orbit);
     const pos = W2(tmp.x, tmp.y, tmp.z);
@@ -269,13 +277,15 @@ function frame(){
   renderer.render(scene, camera);
 }
 
-function start(){
+let appear = 0;
+function start(intro){
   if (!ROOMS.length) return;
   try {
     if (!built){ build(); buildHud(); addEventListener('resize', fit); addEventListener('pointermove', onMove, { passive: true }); $('#hub3d').addEventListener('click', onClick); }
   } catch (err){
     document.body.classList.add('no3d'); console.warn('WebGL không chạy được:', err); if (!$('#h3Index').children.length) buildHud(); return;
   }
+  appear = intro && !reduce ? performance.now() : 0; if (appear) planets.forEach(p => { p.k = 0; });
   fit(); opening = null; $('#fade').classList.remove('on'); setHover(-1);
   if (!running){ running = true; clock.start(); frame(); }
 }
