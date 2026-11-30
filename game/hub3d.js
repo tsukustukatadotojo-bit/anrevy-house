@@ -255,7 +255,7 @@ function frame(){
   if (!running) return;
   raf = requestAnimationFrame(frame);
   const t = clock.getElapsedTime(), now = performance.now();
-  const ap = appear ? Math.min(1, (now - appear) / 2600) : 1;          // sau màn thác nước: cầu tụ lại, mưa rơi, hành tinh nở ra
+  const ap = appear ? Math.max(0, Math.min(1, (now - appear) / 2600)) : 1;          // sau màn thác nước: cầu tụ lại, mưa rơi, hành tinh nở ra
   const u = sphere.material.uniforms; u.uTime.value = t; u.uGrow.value = ap; u.uSpin.value = t * (reduce ? .15 : .9);
   rain.material.uniforms.uTime.value = t; rain.material.uniforms.uOn.value = Math.min(1, Math.max(0, (ap - .25) / .5));
   glow.material.opacity = (.28 + Math.sin(t * 2.1) * .06) * ap;
@@ -274,10 +274,10 @@ function frame(){
     p.mat.emissiveIntensity = i === hoverI ? 1.1 : .45 + Math.sin(t * 2 + i * 1.3) * .1;
     p.hit.position.copy(pos); p.hit.scale.setScalar(Math.max(r * 1.8, 22));
   });
-  renderer.render(scene, camera);
+  if (ap > 0 || !drawn){ renderer.render(scene, camera); drawn = true; }   // ẩn chờ thác nước: vẽ 1 lần (biên dịch shader) rồi nghỉ
 }
 
-let appear = 0;
+let appear = 0, drawn = false;
 function start(intro){
   if (!ROOMS.length) return;
   try {
@@ -285,12 +285,14 @@ function start(intro){
   } catch (err){
     document.body.classList.add('no3d'); console.warn('WebGL không chạy được:', err); if (!$('#h3Index').children.length) buildHud(); return;
   }
-  appear = intro && !reduce ? performance.now() : 0; if (appear) planets.forEach(p => { p.k = 0; });
+  appear = intro && !reduce ? Infinity : 0; drawn = false;   // intro: ẩn hết, chờ reveal()
+  if (appear) planets.forEach(p => { p.k = 0; });
   fit(); opening = null; $('#fade').classList.remove('on'); setHover(-1);
   if (!running){ running = true; clock.start(); frame(); }
 }
 function stop(){ running = false; cancelAnimationFrame(raf); }
 addEventListener('pageshow', e => { if (e.persisted && built){ opening = null; $('#fade').classList.remove('on'); planets.forEach(p => { p.k = 1; }); } });
 document.addEventListener('visibilitychange', () => { if (!built) return; if (document.hidden) stop(); else if (!$('#hub').hidden && !running){ running = true; frame(); } });
-window.__hub3d = { start, stop, openRoom };
+function reveal(){ if (appear) appear = performance.now(); }
+window.__hub3d = { start, stop, openRoom, reveal };
 window.dispatchEvent(new Event('hub3d-ready'));
