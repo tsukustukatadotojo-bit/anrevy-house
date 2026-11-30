@@ -1,0 +1,94 @@
+{
+ "id": "2026-11-30-4",
+ "date": "2026-11-30",
+ "title": "Paper Scraps and Piano Tuners: Fermi Estimation for Bricks, Budgets and Building Quotes",
+ "topic": "tư duy: ước lượng Fermi",
+ "kind": "small",
+ "lang": "en",
+ "minutes": 10,
+ "track": "D",
+ "role": "new",
+ "stage": 1,
+ "week": 2,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 2/4: Xây nhà, sửa nhà",
+ "summary": "Fermi estimation breaks an impossible-looking number into a chain of rough, guessable pieces whose errors partly cancel; worked through a brick count for a two-storey house and Vietnam's yearly new housing, with a routine to practise it.",
+ "body": "On the morning of 16 July 1945, in the New Mexico desert, the physicist Enrico Fermi was watching the first atomic test from a safe distance. When the blast wave reached him, he dropped small pieces of paper from about six feet (under two metres) and watched how far the wind pushed them. In his own written notes he says the paper moved about two and a half metres, and that this corresponded to \"the blast that would be produced by ten thousand tons of T.N.T.\" The figure later measured with proper instruments was about 21 kilotons; a 2021 re-analysis puts it nearer 25. Fermi was off by a factor of two or so, using nothing but scraps of paper and his head.\n\nThat is the spirit of **Fermi estimation**: getting an answer that is roughly right, usually within a factor of ten, when you have almost no data. It is one of the most useful thinking tools for daily life and work, and this week's theme, building and repairing houses (*xây nhà, sửa nhà*), is full of chances to use it.\n\n## The core idea: break the unknown into knowable pieces\n\nA Fermi problem looks impossible at first. The classic example, traditionally credited to Fermi's teaching, asks: *how many piano tuners are there in Chicago?* Nobody carries that number around. But everyone can make rough guesses about smaller things:\n\n1. Chicago has about 3 million people.\n2. That is about 750,000 households.\n3. Maybe one household in five has a piano: 150,000 pianos.\n4. A piano is tuned about once a year.\n5. A tuner can tune about four pianos a day, working about 250 days a year: roughly 1,000 pianos a year.\n6. So Chicago needs about 150,000 ÷ 1,000 = **150 piano tuners**.\n\nNASA's education page that walks through this example says the answer may be off by a factor of two or three, but is \"certainly\" within a factor of ten. That is the whole goal. You are not looking for *the* number. You are looking for the right **order of magnitude**: is it ten, a hundred, or ten thousand?\n\nThe trick is **decomposition**. A question you cannot answer becomes a chain of questions you can roughly answer, multiplied together. Philip Tetlock, who studied the best amateur forecasters for years, lists this as his second commandment in *Superforecasting*: break seemingly intractable problems into tractable sub-problems. He calls it \"Fermi-izing\", and writes that his top forecasters see it as part of the job.\n\n## Why rough guesses multiply into a good answer\n\nIt seems strange that stacking six shaky guesses can give a decent result. Should the errors not pile up?\n\nThey partly cancel. Some of your guesses will be too high and some too low, and when you multiply them, the overshoots and undershoots offset each other. Mathematically, multiplying numbers is the same as adding their logarithms, so the error in your final answer behaves like a random walk: it grows, but much more slowly than the worst case. If you make nine guesses each off by up to a factor of two, the worst case is off by 2⁹ = 512. In practice, because the errors are independent and point in different directions, the typical result lands much closer.\n\nTwo conditions make this work:\n\n- **Each piece must be something you actually have a feel for.** \"Households in Chicago\" is guessable; \"pianos per capita\" is guessable; \"piano tuners\" directly is not.\n- **The pieces should be independent.** If all your guesses lean the same way (say you are optimistic about everything), they will not cancel.\n\n## Worked example 1: how many bricks for a small house?\n\nSuppose Vy's cousin is building a two-storey house (*nhà hai tầng*) on a 6 × 12 m plot, and the builder's quote lists \"35,000 bricks\". Is that reasonable, or padded?\n\nBreak it down:\n\n- **Wall area.** The outer walls run around the plot: 6 + 12 + 6 + 12 = 36 m. Each storey is about 3.5 m high, so two storeys give 7 m. Outer wall area ≈ 36 × 7 ≈ 250 m². Doors and windows take maybe a fifth of that, leaving about 200 m².\n- **Bricks per square metre.** Vietnam's construction material norms give about 540 standard fired clay bricks (*gạch đặc*, roughly 22 × 10.5 × 6.5 cm) per cubic metre of wall. A thick outer wall (*tường 220*, 22 cm) is 0.22 m³ per square metre, so about 120 bricks per m². A thin inner wall (*tường 110*) takes about 60.\n- **Outer walls**: 200 m² × 120 ≈ 24,000 bricks.\n- **Inner partitions.** Say four rooms plus a bathroom and stairwell, roughly 100 m² of thin wall: 100 × 60 = 6,000 bricks.\n- **Total** ≈ 30,000 bricks, before waste.\n\nThe quote of 35,000 is within about 15% of that, which is easily explained by breakage, a parapet on the roof, a staircase wall, or a boundary wall. If the quote had said 80,000, the estimate would tell Vy to ask a polite question: \"Anh ơi, em tính sơ sơ thấy khoảng ba vạn viên, anh tính thêm những phần nào ạ?\" Fermi estimation does not replace the builder's detailed count. It gives you a reasonable expectation, so you can see when a number needs explaining.\n\n## Worked example 2: how much housing does Vietnam build a year?\n\nA bigger question: how many square metres of housing floor space does Vietnam add each year? There is no single headline figure for this that is easy to find. But we can estimate it two ways and see whether they agree.\n\n**Top-down, from census data.** The General Statistics Office reports that in 2019 Vietnam had about 96 million people and about 23 m² of housing per person. In the 2024 mid-term survey: about 101 million people and 26.6 m² per person. So the total housing stock grew from roughly 96 million × 23 ≈ 2.2 billion m² to roughly 101 million × 26.6 ≈ 2.7 billion m². That is an increase of about 0.45 billion m² over five years, or **about 90 million m² a year**, and that is only the *net* gain. Old houses that were torn down and rebuilt add more on top.\n\n**Bottom-up, from one city.** Ho Chi Minh City's construction department reported just over 5 million m² of new housing floor space in the first half of 2025, more than half of it in self-built individual houses (*nhà ở riêng lẻ*). That is about 10 million m² a year. If, as a rough assumption, the city accounted for something like a tenth of the national population at the time, scaling up gives on the order of **100 million m² a year**.\n\nTwo very different routes, both landing near 100 million m². That agreement is what makes a Fermi estimate trustworthy: not precision, but **two independent paths that arrive in the same neighbourhood**. If one route had said 10 million and the other a billion, that would signal a broken assumption somewhere, and that, too, is useful information.\n\n## Where Fermi estimation helps at work and at home\n\nFor someone working in a public office, the tool shows up constantly:\n\n- **Checking a figure in a report.** A document says a ward of 30,000 people needs 5,000 new parking spaces. Households, cars per household, share without a garage: a minute of decomposition tells you whether 5,000 is plausible or a typo for 500.\n- **Planning an event.** How many bottles of water for a meeting of 120 people over half a day? How many chairs, how many cars to carry them?\n- **Reading a quote.** As with the bricks: you do not need to be a builder to notice when a number is two or three times what it should be.\n- **Judging news.** When a headline gives a dramatic number, a quick estimate tells you whether it is the right order of magnitude.\n\n## How to practise\n\n1. **Start with anchors.** Memorise a handful of reference numbers: Vietnam's population (about 101 million in 2024), number of households (about 28 million), floor space per person (about 27 m²), working days a year (about 250), your own monthly spending. Good anchors make every estimate easier.\n2. **Write the chain down.** Multiply out loud, on paper. Each step should be a number you can defend in one sentence.\n3. **Round aggressively.** Use 1, 2, 3, 5 and powers of ten. Precision in the inputs is false comfort.\n4. **Estimate twice, two ways.** Top-down and bottom-up. If they agree within a factor of three, you are probably fine.\n5. **Check, then learn.** When you later find the real number, compare. Which piece was most wrong? That is where your intuition needs calibrating.\n\nOne game to play this week: whenever you pass a construction site, guess one number about it before you walk on. How many bags of cement are stacked there? How many workers on site today? How many weeks until the roof is poured (*đổ mái*)? Guess, then ask. Within a month, your guesses will get noticeably better, and the habit will carry over to meetings, reports and budgets, where the paper scraps are numbers and the blast wave is the next decision.",
+ "sources": [
+  {
+   "title": "Atomic Archive: Enrico Fermi, My Observations During the Explosion at Trinity on July 16, 1945",
+   "url": "https://www.atomicarchive.com/resources/documents/trinity/fermi.html"
+  },
+  {
+   "title": "J. I. Katz, Fermi at Trinity (arXiv 2103.05784)",
+   "url": "https://ar5iv.labs.arxiv.org/html/2103.05784"
+  },
+  {
+   "title": "Wikipedia: Fermi problem",
+   "url": "https://en.wikipedia.org/wiki/Fermi_problem"
+  },
+  {
+   "title": "NASA Glenn Research Center: Fermi's Piano Tuner Problem",
+   "url": "https://www.grc.nasa.gov/www/K-12/Numbers/Math/Mathematical_Thinking/fermis_piano_tuner.htm"
+  },
+  {
+   "title": "Plus Magazine: The art of guessing",
+   "url": "https://plus.maths.org/content/art-guessing"
+  },
+  {
+   "title": "LessWrong: Ten Commandments for Aspiring Superforecasters (Tetlock & Gardner appendix)",
+   "url": "https://www.lesswrong.com/posts/dvYeSKDRd68GcrWoe/ten-commandments-for-aspiring-superforecasters"
+  },
+  {
+   "title": "General Statistics Office: Press release on the 2024 mid-term population and housing survey",
+   "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/01/thong-cao-bao-chi-ket-qua-dieu-tra-dan-so-va-nha-o-giua-ky-nam-2024/"
+  },
+  {
+   "title": "General Statistics Office: Press release on the 2019 Population and Housing Census",
+   "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/12/thong-cao-bao-chi-ket-qua-tong-dieu-tra-dan-so-va-nha-o-nam-2019/"
+  },
+  {
+   "title": "Ministry of Construction: Định mức sử dụng vật liệu xây dựng (PDF)",
+   "url": "https://kinhtexaydung.gov.vn/wp-content/uploads/2023/03/202109171_638144894998428920.pdf"
+  },
+  {
+   "title": "Báo Thanh tra: Hơn 5 triệu m² sàn nhà ở được xây dựng mới trong 6 tháng đầu năm 2025",
+   "url": "https://thanhtra.com.vn/an-sinh-AFA9C5670/hon-5-trieu-m2-san-nha-o-duoc-xay-dung-moi-trong-6-thang-dau-nam-2025-5ae8672e5.html"
+  }
+ ],
+ "unsure": [
+  "That Fermi himself posed the piano-tuner problem is widely repeated but has no primary source; the article says 'traditionally credited'.",
+  "The 25 kt Trinity revision is cited via Katz, who cites Selby et al. (2021); the original paper was not opened.",
+  "Bricks per m² are derived from a per-m³ norm (about 542 bricks/m³) that may have been revised by newer Ministry of Construction circulars; real counts vary with brick size, mortar and waste.",
+  "Ho Chi Minh City's share of the national population used in the bottom-up estimate is a rough assumption for illustration, not a checked figure; the 2019 floor area per person is given as 23.0 or 23.2 m² in different releases.",
+  "The 35,000-brick quote is a hypothetical example, not real data."
+ ],
+ "connect": [
+  {
+   "id": "2026-11-30-1",
+   "why": "The cost-per-square-metre and housing-stock numbers in the foundation article are exactly the kind of figures a Fermi check can sanity-test."
+  },
+  {
+   "id": "2026-11-23-4",
+   "why": "Housing stock and yearly construction are a stock and a flow, the same grammar of systems used in last week's family-as-a-system piece."
+  },
+  {
+   "id": "2026-11-30-3",
+   "why": "A quick brick estimate gives Vy a calm, factual way to ask a builder about a quote without accusing anyone."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why can multiplying several rough guesses give a decent answer instead of a wildly wrong one?",
+   "a": "Independent errors point in different directions and partly cancel; since multiplying adds logarithms, the total error grows like a random walk, far less than the worst case."
+  },
+  {
+   "q": "How did the article estimate Vietnam's yearly new housing two ways, and why does their agreement matter?",
+   "a": "Top-down from census stock (about 2.2 to 2.7 billion m² over 2019–2024, roughly 90 million m² a year net) and bottom-up by scaling Ho Chi Minh City's roughly 10 million m² a year. Two independent paths landing near 100 million m² makes the estimate trustworthy."
+  },
+  {
+   "q": "A builder quotes 80,000 bricks for a two-storey 6 × 12 m house. Using the article's chain, what would you do?",
+   "a": "Estimate about 200 m² of thick outer wall at about 120 bricks/m² plus about 100 m² of thin wall at about 60, roughly 30,000 bricks; the quote is over twice that, so politely ask which extra parts the builder counted."
+  }
+ ],
+ "try": "This week, each time you pass a building site, guess one number before walking on (cement bags stacked, workers on site, weeks until the roof is poured), write it down, and when you can, ask or check the real figure to see which piece of your chain was most off."
+}
