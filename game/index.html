@@ -30,10 +30,10 @@
 
   /* ===== ĐOẠN MỞ ĐẦU ===== */
   .stage{position:fixed;inset:0;z-index:1;overflow:hidden;background:#000;cursor:pointer}
-  .layer{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
-  .layer.on{opacity:1}
-  .ship{background:#05030c url(media/ship-poster.jpg) center/cover no-repeat;transform-origin:50% 45%}
-  .ship video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .layer{position:absolute;inset:0;opacity:0}
+  .layer.on{opacity:1;transition:opacity 1.2s ease}   /* chỉ hiện dần; tắt là tắt ngay, không lộ lại hình cũ */
+  .ship{background:#000;transform-origin:50% 45%}
+  .ship video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .ship.drift{animation:drift 26s ease-in-out infinite alternate}
   @keyframes drift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.1) translate(-1.2%,.8%)}}
   /* mí mắt: lớp đen khoét một lỗ bầu dục mép mềm, mở dần ra */
@@ -41,10 +41,10 @@
     background:radial-gradient(ellipse var(--rx,0%) var(--ry,0%) at 50% 50%, transparent 0, transparent calc(var(--ry,0%) * .55), rgba(0,0,0,.75) calc(var(--ry,0%) * .86), #000 var(--ry,0%), #000 100%)}
   .city,.desk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
   body:not(.portrait) .city{object-fit:contain}
-  /* điện thoại dọc: lia nhanh qua toàn bộ khoang tàu (phải → trái 2 giây, dừng, rồi quay lại) */
+  /* điện thoại dọc: video ngang cao bằng màn hình, bắt đầu ở mép phải, mở mắt xong lia sang trái trong 3 giây rồi đứng yên ở mép trái */
   body.portrait .ship.drift{animation:none}
-  body.portrait .ship.drift video{animation:shipPan 8s ease-in-out infinite}
-  @keyframes shipPan{0%{object-position:100% 50%}25%{object-position:0% 50%}50%{object-position:0% 50%}75%{object-position:100% 50%}100%{object-position:100% 50%}}
+  body.portrait .ship video{inset:0 auto auto 0;width:auto;height:100%;aspect-ratio:16/9;max-width:none;transform:translate3d(calc(100vw - 100%),0,0);will-change:transform}
+  body.portrait .ship.pan video{transform:translate3d(0,0,0);transition:transform 3s ease-in-out}
   .ship.hold,.ship.hold video{animation-play-state:paused}
   .vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(0,0,0,.55))}
   .sound{position:absolute;left:50%;bottom:calc(30px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:5;display:none;cursor:pointer;
@@ -170,7 +170,6 @@
 
   <nav class="hud" aria-label="Điều hướng">
     <a href="../home.html">← ANREVY HOUSE</a>
-    <button id="replay" hidden>↺ XEM LẠI MỞ ĐẦU</button>
   </nav>
 
   <!-- MÀN HÌNH NHẠC: phát ngay trong trang, ẩn được -->
@@ -186,7 +185,7 @@
 <script>
 (() => {
   /* ======= CÀI ĐẶT ======= */
-  const MUSIC = 'lTQ6U40d5QA';    // nhạc nền (mã video YouTube, https://youtu.be/lTQ6U40d5QA) — thay mã này để đổi nhạc
+  const MUSIC = 'dHibjutXVgE';    // nhạc nền (mã video YouTube, https://youtu.be/dHibjutXVgE) — thay mã này để đổi nhạc
   const LINES_SHIP = [   // trang 1 (khoang tàu)
     'All content on this website is the property of An Vy. Please do not copy or use any images without permission.',
     'Welcome to the Game Room, packed with hundreds of intriguing links curated by Vy.'
@@ -278,7 +277,10 @@
   shipV.muted = true;   // video khoang tàu luôn tắt tiếng
   const shipPlay = () => { shipV.muted = true; const p = shipV.play(); if (p && p.catch) p.catch(() => {}); };
   let eye = { rx: 0, ry: 0, blur: 14 };
-  function setEye(e){ lids.style.setProperty('--rx', e.rx + '%'); lids.style.setProperty('--ry', e.ry + '%'); ship.style.filter = `blur(${e.blur.toFixed(1)}px) brightness(${(.6 + .4 * clamp(e.ry / 90, 0, 1)).toFixed(2)})`; }
+  function setEye(e){
+    lids.style.setProperty('--rx', e.rx + '%'); lids.style.setProperty('--ry', e.ry + '%');
+    ship.style.filter = PHONE || e.blur <= 0 ? 'none' : `blur(${e.blur.toFixed(1)}px) brightness(${(.6 + .4 * clamp(e.ry / 90, 0, 1)).toFixed(2)})`;
+  }
   function tweenEye(to, ms){
     const from = Object.assign({}, eye), t0 = performance.now(); ms = reduce ? 1 : ms;
     return new Promise(res => { const step = now => { const k = clamp((now - t0) / ms, 0, 1), s = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; for (const p in to) eye[p] = from[p] + (to[p] - from[p]) * s; setEye(eye); if (k < 1) requestAnimationFrame(step); else res(); }; requestAnimationFrame(step); });
@@ -293,6 +295,7 @@
     await tweenEye({ rx: 82, ry: 6, blur: 5 }, 220);             // chớp lần nữa
     await tweenEye({ rx: 120, ry: 70, blur: 2.5 }, 900);
     await tweenEye({ rx: 115, ry: 55, blur: 2 }, 300);
+    ship.classList.add('pan');                                    // điện thoại: nhìn từ phải sang trái
     await tweenEye({ rx: 220, ry: 220, blur: 0 }, 1500);
     ship.classList.add('drift');
   }
@@ -337,15 +340,15 @@
   soundBtn.addEventListener('click', e => { e.stopPropagation(); if (!curV) return; curV.muted = false; soundBtn.classList.remove('on'); curV.play().catch(() => {}); });
 
   /* ================= TRÌNH TỰ MỞ ĐẦU ================= */
-  const stage = $('#stage'), hubEl = $('#hub'), replay = $('#replay');
+  const stage = $('#stage'), hubEl = $('#hub');
   let running = false;
   const tapHint = (on, txt) => { if (txt) tapEl.textContent = txt; tapEl.classList.toggle('on', on); };
   async function intro(){
     if (running) return;
-    running = true; hubOn = false;
+    running = true;
     if (window.__hub3d) window.__hub3d.stop(); document.body.classList.remove('hub-on', 'hub-intro');
-    stage.hidden = false; hubEl.hidden = true; hubEl.classList.remove('on'); replay.hidden = true;
-    ship.classList.add('on'); cityL.classList.remove('on'); deskL.classList.remove('on'); ship.classList.remove('drift', 'hold'); shipPlay();
+    stage.hidden = false; hubEl.hidden = true; hubEl.classList.remove('on');
+    ship.classList.add('on'); cityL.classList.remove('on'); deskL.classList.remove('on'); ship.classList.remove('drift', 'hold', 'pan'); shipV.currentTime = 0; shipPlay();
     lids.style.opacity = '1';
     setMin(true);   // ẩn khung video nhạc khi mở mắt (nhạc vẫn phát, bấm ▢ để hiện lại)
     // trang 1: mở mắt → 2 lời thoại (chạm để hiện từng câu) → chạm nữa → nhắm mắt (màn hình đen)
@@ -359,17 +362,15 @@
     hush(); ship.classList.add('hold');   // dừng lia tại chỗ khi nhắm mắt
     await closeEyes();
     await sleep(700);
-    ship.classList.remove('on'); setTimeout(() => shipV.pause(), 1300);
+    ship.classList.remove('on'); shipV.pause();                   // tắt ngay sau màn đen, không lộ lại ảnh
     eye = { rx: 220, ry: 220, blur: 0 }; setEye(eye); lids.style.opacity = '0';
     if (PHONE){ await playCity(); endVideo(cityL, city); }       // trang 2: chỉ điện thoại
     else { await playDesk(); endVideo(deskL, desk); }           // trang 3: chỉ máy tính
     await sleep(400);
     showHub(true);
   }
-  replay.addEventListener('click', () => { history.replaceState(null, '', location.pathname); intro(); });
 
   /* ================= SẢNH 3D (vẽ trong hub3d.js) ================= */
-  let hubOn = false;
   function startHub3d(fx){ if (window.__hub3d) window.__hub3d.start(fx); else addEventListener('hub3d-ready', () => window.__hub3d.start(fx), { once: true }); }
   function openDoor(i){ if (window.__hub3d) window.__hub3d.openRoom(i); }
   // trang 4: ảnh nền hiện từng mảnh từ trên xuống → thác nước xả vào màn hình → nước rút (1 giây) → quả cầu + mưa
@@ -379,10 +380,12 @@
     tiles.className = 'h3-tiles'; tiles.style.gridTemplate = `repeat(${rows},1fr) / repeat(${cols},1fr)`;
     for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++){ const t = document.createElement('i'); t.style.animationDelay = (r * 150 + Math.random() * 220) + 'ms'; tiles.appendChild(t); }
     hubEl.appendChild(tiles);
+    startHub3d(true);                                  // dựng quả cầu trước (ẩn) để lúc thác nước chạy không bị khựng
+    if (window.__hubSplash) window.__hubSplash.prep(); 
     const img = hubEl.querySelector('.h3-bg'), go = () => {
       setTimeout(() => {
         tiles.remove();
-        const done = () => { document.body.classList.remove('hub-intro'); startHub3d(true); };
+        const done = () => { document.body.classList.remove('hub-intro'); if (window.__hub3d) window.__hub3d.reveal(); else addEventListener('hub3d-ready', () => window.__hub3d.reveal(), { once: true }); };
         if (window.__hubSplash) window.__hubSplash(img, hubEl, done); else done();
       }, rows * 150 + 520);
     };
@@ -391,14 +394,13 @@
   }
   function showHub(fx){
     running = false;
-    stage.hidden = true; tapHint(false); hush(); replay.hidden = false; duck(false);
+    stage.hidden = true; tapHint(false); hush(); duck(false);
     shipV.pause();
     hubEl.hidden = false; document.body.classList.add('hub-on');
-    hubOn = true;
     if (fx && !reduce){ hubEl.classList.add('on'); hubEntrance(); }
     else { requestAnimationFrame(() => hubEl.classList.add('on')); startHub3d(false); }
   }
-  $('#h3Replay').addEventListener('click', () => replay.click());
+  $('#h3Replay').addEventListener('click', () => { history.replaceState(null, '', location.pathname); intro(); });
 
   window.__wired = { intro, showHub, openDoor, get running(){ return running; } };
   let seen = false; try { seen = sessionStorage.getItem('hub-fx') === '1'; } catch (e) {}

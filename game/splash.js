@@ -104,7 +104,7 @@ void main(){
     const X = glInit();
     if (!X){ onDrained && onDrained(); return Promise.resolve(); }
     const { gl, cv, U } = X, RW = innerWidth, RH = innerHeight;
-    const pr = Math.min(Math.max(devicePixelRatio || 1, 1), 2) * .62;
+    const pr = Math.min(Math.min(Math.max(devicePixelRatio || 1, 1), 2) * .55, 1200 / Math.max(RW, RH));   // giới hạn độ phân giải để chạy đều
     cv.width = Math.round(RW * pr); cv.height = Math.round(RH * pr); host.appendChild(cv); cv.style.display = 'block';
     gl.viewport(0, 0, cv.width, cv.height);
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, X.tBg); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
@@ -168,4 +168,5 @@ void main(){
       requestAnimationFrame(frame);
     });
   };
+  window.__hubSplash.prep = glInit;   // biên dịch shader sẵn trước khi nước đổ
 })();
