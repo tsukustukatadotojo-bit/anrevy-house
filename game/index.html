@@ -20,6 +20,7 @@
 <link rel="preload" as="image" href="media/ship-poster.jpg">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
 <script type="module" src="hub3d.js"></script>
+<script src="splash.js" defer></script>
 <style>
   :root{--pink:#ff2a6d;--cyan:#05d9e8;--gold:#ffd23f;--ink:#f4f6ff;--dim:#b9c0e8}
   *{margin:0;padding:0;box-sizing:border-box}
@@ -37,25 +38,14 @@
   @keyframes drift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.1) translate(-1.2%,.8%)}}
   /* mí mắt: lớp đen khoét một lỗ bầu dục mép mềm, mở dần ra */
   .lids{position:absolute;inset:0;pointer-events:none;
-    background:radial-gradient(ellipse var(--rx,0%) var(--ry,0%) at 50% 50%, transparent 0, transparent calc(var(--ry,0%) * .55), rgba(40,6,18,.75) calc(var(--ry,0%) * .86), #000 var(--ry,0%), #000 100%)}
-  .city-bg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);filter:blur(26px) brightness(.55) saturate(1.3)}
-  .city{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:transparent}
-  body.portrait .city,.city.wide{object-fit:cover}
-  #cityL.wide .city-bg{display:none}
-  /* điện thoại dọc: ảnh 1 (ngang) từ từ lia qua toàn bộ khoang tàu thay vì chỉ thấy phần giữa */
-  /* điện thoại dọc: video ngang từ từ lia qua toàn bộ khoang tàu (trái → phải) thay vì chỉ thấy phần giữa */
+    background:radial-gradient(ellipse var(--rx,0%) var(--ry,0%) at 50% 50%, transparent 0, transparent calc(var(--ry,0%) * .55), rgba(0,0,0,.75) calc(var(--ry,0%) * .86), #000 var(--ry,0%), #000 100%)}
+  .city,.desk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+  body:not(.portrait) .city{object-fit:contain}
+  /* điện thoại dọc: lia nhanh qua toàn bộ khoang tàu (phải → trái 2 giây, dừng, rồi quay lại) */
   body.portrait .ship.drift{animation:none}
-  body.portrait .ship.drift video{animation:shipPan 36s ease-in-out infinite}
-  @keyframes shipPan{0%{object-position:50% 50%}25%{object-position:0% 50%}75%{object-position:100% 50%}100%{object-position:50% 50%}}
+  body.portrait .ship.drift video{animation:shipPan 8s ease-in-out infinite}
+  @keyframes shipPan{0%{object-position:100% 50%}25%{object-position:0% 50%}50%{object-position:0% 50%}75%{object-position:100% 50%}100%{object-position:100% 50%}}
   .ship.hold,.ship.hold video{animation-play-state:paused}
-  .mall{background:#120818 url(media/mall.jpg) center 46%/cover no-repeat}
-  .mall.on{animation:kb 18s ease-out forwards}
-  @keyframes kb{from{transform:scale(1.12)}to{transform:scale(1.0)}}
-  body.portrait .mall.on{animation:pan 16s ease-in-out infinite alternate}
-  @keyframes pan{from{background-position:0% 46%}to{background-position:100% 46%}}
-  .flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#fff,#ffb3e6 40%,#ff2a6d 75%,#2a0614);opacity:0;pointer-events:none}
-  .flash.go{animation:flash 1.6s ease forwards}
-  @keyframes flash{0%{opacity:0}45%{opacity:1}100%{opacity:1}}
   .vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(0,0,0,.55))}
   .sound{position:absolute;left:50%;bottom:calc(30px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:5;display:none;cursor:pointer;
     font:700 13px 'Silkscreen',monospace;letter-spacing:.1em;padding:9px 16px;border-radius:999px;background:rgba(10,4,20,.8);border:1.5px solid var(--cyan);color:var(--ink);box-shadow:0 0 16px rgba(5,217,232,.5)}
@@ -76,9 +66,6 @@
     text-shadow:0 0 10px #000;opacity:0;transition:opacity .8s;pointer-events:none;white-space:nowrap}
   .tap.on{opacity:1;animation:breathe 2.4s ease-in-out infinite}
   @keyframes breathe{50%{opacity:.45}}
-  .skip{position:fixed;z-index:30;right:max(14px,env(safe-area-inset-right,0px));top:calc(16px + env(safe-area-inset-top,0px));cursor:pointer;
-    font:700 11px 'Silkscreen',monospace;letter-spacing:.12em;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.35);color:rgba(255,255,255,.75)}
-  .skip:hover,.skip:focus-visible{background:#fff;color:#000;outline:none}
 
   /* ===== SẢNH 3D: đại sảnh tối, mưa, quả cầu hạt, 7 hành tinh ===== */
   .hub{position:fixed;inset:0;z-index:2;opacity:0;transition:opacity 1.4s ease;background:#070a10;overflow:hidden;
@@ -86,6 +73,13 @@
   .hub.on{opacity:1}
   .h3-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block;user-select:none;-webkit-user-drag:none}
   #hub3d{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:manipulation}
+  /* vào sảnh: ảnh hiện từng mảnh từ trên xuống → thác nước → quả cầu */
+  .h3-tiles{position:absolute;inset:0;z-index:4;display:grid;pointer-events:none}
+  .h3-tiles i{background:#000;animation:tileOff .32s ease forwards}
+  @keyframes tileOff{to{opacity:0;transform:scale(.92)}}
+  .h3-water{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+  .h3-nav,.h3-idx,.h3-cta{transition:opacity 1s ease}
+  body.hub-intro .h3-nav,body.hub-intro .h3-idx,body.hub-intro .h3-cta,body.hub-intro .tv{opacity:0;pointer-events:none}
   .h3-grain{position:absolute;inset:-50%;pointer-events:none;opacity:.06;mix-blend-mode:overlay;animation:grain 1.2s steps(6) infinite;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
   @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
@@ -151,16 +145,14 @@
   <!-- ĐOẠN MỞ ĐẦU -->
   <div class="stage" id="stage" aria-label="Đoạn mở đầu. Bấm vào màn hình để tiếp tục.">
     <div class="layer ship on" id="ship"><video id="shipV" src="media/ship.mp4" poster="media/ship-poster.jpg" muted loop autoplay playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video></div>
-    <div class="layer" id="cityL"><canvas class="city-bg" id="cityBg" aria-hidden="true"></canvas><video class="city" id="city" playsinline preload="auto"></video></div>
-    <div class="layer mall" id="mall"></div>
+    <div class="layer" id="cityL"><video class="city" id="city" playsinline preload="none"></video></div>
+    <div class="layer" id="deskL"><video class="desk" id="desk" playsinline loop preload="none"></video></div>
     <div class="vignette"></div>
     <div class="lids" id="lids"></div>
-    <div class="flash" id="flash"></div>
     <button class="sound" id="soundBtn">🔊 BẬT TIẾNG VIDEO</button>
   </div>
   <div class="dlg" id="dlg" role="status" aria-live="polite"><span class="dlg-who">◌ ＴＨＥ　ＷＩＲＥＤ</span><span id="dlgText"></span><span class="dlg-more" aria-hidden="true">▼</span></div>
   <div class="tap" id="tap">chạm vào màn hình ▼</div>
-  <button class="skip" id="skip" aria-label="Bỏ qua đoạn mở đầu">BỎ QUA ›</button>
 
   <!-- SẢNH 3D: bấm vào một hành tinh để vào phòng -->
   <main class="hub" id="hub" hidden aria-label="Sảnh The Wired. Chọn một hành tinh hoặc một mục trong danh sách để vào phòng">
@@ -195,13 +187,15 @@
 (() => {
   /* ======= CÀI ĐẶT ======= */
   const MUSIC = 'lTQ6U40d5QA';    // nhạc nền (mã video YouTube, https://youtu.be/lTQ6U40d5QA) — thay mã này để đổi nhạc
-  const LINES_SHIP = [
-    'Bạn đang trên tàu tới thành phố Cyberpunk.',
-    'Khu giải trí này tách biệt khỏi Anrevy House nhưng vẫn nằm trong The Wired',
-    'Vy đã rất tâm huyết tạo ra chúng.',
-    'Chợp mắt chút đi, còn lâu mới đến'
+  const LINES_SHIP = [   // trang 1 (khoang tàu)
+    'All content on this website is the property of An Vy. Please do not copy or use any images without permission.',
+    'Welcome to the Game Room, packed with hundreds of intriguing links curated by Vy.'
   ];
-  const LINE_ARRIVE = 'Đến nơi rồi, tự do trải nghiệm nhé';
+  const LINES_DESK = [   // trang 3 (chỉ trên máy tính)
+    'Mất 2 tháng để thiết kế và xây dựng trang web này, video chỉ xuất hiện khi bạn truy cập bằng máy tính',
+    'Game room tốn nhiều chất xám và sửa đi sửa lại hàng chục lần',
+    'Đây là nơi chứa tất cả các link trang web thú vị trên toàn thế giới do tự tay tôi khám phá và chắt lọc'
+  ];
   // 7 cánh cửa, mỗi cửa một màu và một biển tên neon phía trên → 6 phòng game + phòng chiếu phim (cửa xám ở giữa tường cuối)
   const DOORS = [
     { href: 'cyber/',  col: '#ff2a6d', name: 'NEON RAIN' },
@@ -218,6 +212,8 @@
   const $ = s => document.querySelector(s);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const touch = matchMedia('(hover: none)').matches;
+  // điện thoại: xem video trang 2; máy tính: xem video trang 3
+  const PHONE = innerWidth < 700 || (touch && Math.min(screen.width, screen.height) < 768);
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const sleep = ms => new Promise(r => setTimeout(r, reduce ? Math.min(ms, 200) : ms));
   const portraitCheck = () => document.body.classList.toggle('portrait', innerWidth / innerHeight < 1);
@@ -269,7 +265,7 @@
   let tapWaiter = null;
   const waitTap = () => new Promise(res => { tapWaiter = res; });
   document.addEventListener('pointerdown', e => {
-    if (e.button > 0 || (e.target.closest && e.target.closest('.hud, .tv, .skip, .sound, .hub'))) return;
+    if (e.button > 0 || (e.target.closest && e.target.closest('.hud, .tv, .sound, .hub'))) return;
     if (typingDone){ typingDone(); return; }
     if (tapWaiter){ const r = tapWaiter; tapWaiter = null; r(); }
   });
@@ -308,92 +304,105 @@
     await tweenEye({ rx: 60, ry: 0, blur: 14 }, 600);
   }
 
-  /* ================= VIDEO THÀNH PHỐ ================= */
-  const cityL = $('#cityL'), city = $('#city'), cityBg = $('#cityBg'), bgx = cityBg.getContext('2d'), soundBtn = $('#soundBtn');
-  // video 2: màn hình ngang (laptop) dùng bản ngang 16:9 dựng lại từ video gốc (khung hình đi theo cảnh), điện thoại dọc dùng bản gốc
-  const WIDE = innerWidth / innerHeight >= 1;
-  city.classList.toggle('wide', WIDE); cityL.classList.toggle('wide', WIDE);
-  city.poster = WIDE ? 'media/city-wide-poster.jpg' : 'media/city-poster.jpg';
-  city.src = WIDE ? 'media/city-wide.mp4' : 'media/city.mp4';
-  cityBg.width = 72; cityBg.height = 128;
-  let bgLoop = 0;
-  function drawBg(){ if (!city.paused && !city.ended){ try { bgx.drawImage(city, 0, 0, 72, 128); } catch (e) {} } bgLoop = requestAnimationFrame(drawBg); }
+  /* ================= VIDEO: trang 2 (điện thoại) / trang 3 (máy tính) ================= */
+  const cityL = $('#cityL'), city = $('#city'), deskL = $('#deskL'), desk = $('#desk'), soundBtn = $('#soundBtn');
+  if (PHONE){ city.poster = 'media/city-poster.jpg'; city.src = 'media/city.mp4'; city.preload = 'auto'; }
+  else { desk.poster = 'media/desk-poster.jpg'; desk.src = 'media/desk.mp4'; desk.preload = 'auto'; }
+  let curV = null;
+  function startVideo(layer, v){
+    curV = v; document.body.classList.add('in-video'); duck(true);
+    layer.classList.add('on'); v.currentTime = 0; v.muted = false;
+    v.play().catch(() => { v.muted = true; soundBtn.classList.add('on'); v.play().catch(() => {}); });
+  }
+  function endVideo(layer, v){ v.pause(); layer.classList.remove('on'); soundBtn.classList.remove('on'); document.body.classList.remove('in-video'); curV = null; duck(false); }
+  // trang 2: chạy hết video rồi sang sảnh
   function playCity(){
     return new Promise(res => {
-      document.body.classList.add('in-video'); duck(true);
-      cityL.classList.add('on'); city.currentTime = 0; city.muted = false;
-      const done = () => { cancelAnimationFrame(bgLoop); city.removeEventListener('ended', done); soundBtn.classList.remove('on'); document.body.classList.remove('in-video'); res(); };
-      city.addEventListener('ended', done);
-      city.addEventListener('error', done, { once: true });
-      if (!WIDE) drawBg();
-      city.play().catch(() => { city.muted = true; soundBtn.classList.add('on'); city.play().catch(done); });
-      skipVideo = done;
+      const done = () => { city.removeEventListener('ended', done); city.removeEventListener('error', done); res(); };
+      city.addEventListener('ended', done); city.addEventListener('error', done);
+      startVideo(cityL, city);
     });
   }
-  let skipVideo = null;
-  soundBtn.addEventListener('click', e => { e.stopPropagation(); city.muted = false; soundBtn.classList.remove('on'); city.play().catch(() => {}); });
+  // trang 3: video lặp, 3 lời thoại, chạm sau câu cuối để sang sảnh
+  async function playDesk(){
+    startVideo(deskL, desk);
+    await sleep(1400);
+    for (let i = 0; i < LINES_DESK.length; i++){
+      await say(LINES_DESK[i]);
+      if (i === 0) tapHint(true);
+      await waitTap(); tapHint(false);
+    }
+    hush();
+  }
+  soundBtn.addEventListener('click', e => { e.stopPropagation(); if (!curV) return; curV.muted = false; soundBtn.classList.remove('on'); curV.play().catch(() => {}); });
 
   /* ================= TRÌNH TỰ MỞ ĐẦU ================= */
-  const mall = $('#mall'), flash = $('#flash'), stage = $('#stage'), hubEl = $('#hub'), skipBtn = $('#skip'), replay = $('#replay');
-  let skipping = false, running = false;
+  const stage = $('#stage'), hubEl = $('#hub'), replay = $('#replay');
+  let running = false;
   const tapHint = (on, txt) => { if (txt) tapEl.textContent = txt; tapEl.classList.toggle('on', on); };
   async function intro(){
-    running = true; skipping = false; hubOn = false;
-    if (window.__hub3d) window.__hub3d.stop(); document.body.classList.remove('hub-on');
-    stage.hidden = false; hubEl.hidden = true; hubEl.classList.remove('on'); replay.hidden = true; skipBtn.hidden = false;
-    ship.classList.add('on'); cityL.classList.remove('on'); mall.classList.remove('on'); flash.classList.remove('go'); ship.classList.remove('drift', 'hold'); shipPlay();
-    setMin(true);   // ẩn khung video nhạc ngay khi bắt đầu mở mắt (nhạc vẫn phát, bấm ▢ để hiện lại)
-    await openEyes(); if (skipping) return;
+    if (running) return;
+    running = true; hubOn = false;
+    if (window.__hub3d) window.__hub3d.stop(); document.body.classList.remove('hub-on', 'hub-intro');
+    stage.hidden = false; hubEl.hidden = true; hubEl.classList.remove('on'); replay.hidden = true;
+    ship.classList.add('on'); cityL.classList.remove('on'); deskL.classList.remove('on'); ship.classList.remove('drift', 'hold'); shipPlay();
+    lids.style.opacity = '1';
+    setMin(true);   // ẩn khung video nhạc khi mở mắt (nhạc vẫn phát, bấm ▢ để hiện lại)
+    // trang 1: mở mắt → 2 lời thoại (chạm để hiện từng câu) → chạm nữa → nhắm mắt (màn hình đen)
+    await openEyes();
     tapHint(true, touch ? 'chạm vào màn hình ▼' : 'bấm vào bất kỳ đâu ▼');
     for (let i = 0; i < LINES_SHIP.length; i++){
-      await waitTap(); if (skipping) return;
-      tapHint(false);
-      await say(LINES_SHIP[i]); if (skipping) return;
+      await waitTap(); tapHint(false);
+      await say(LINES_SHIP[i]);
     }
-    // hết 4 câu: nhắm mắt ngủ → màn hình tối → video
-    await sleep(1600); if (skipping) return;
-    hush(); ship.classList.add('hold');   // dừng lia tại chỗ, không giật về giữa khi nhắm mắt
-    await closeEyes(); if (skipping) return;
-    await sleep(900); if (skipping) return;
+    await waitTap();
+    hush(); ship.classList.add('hold');   // dừng lia tại chỗ khi nhắm mắt
+    await closeEyes();
+    await sleep(700);
     ship.classList.remove('on'); setTimeout(() => shipV.pause(), 1300);
     eye = { rx: 220, ry: 220, blur: 0 }; setEye(eye); lids.style.opacity = '0';
-    await playCity(); if (skipping) return;
-    cityL.classList.remove('on'); duck(false);
-    await sleep(500);
-    mall.classList.add('on');
-    await sleep(1800); if (skipping) return;
-    tapHint(true);
-    await waitTap(); if (skipping) return;
-    tapHint(false);
-    await say(LINE_ARRIVE); if (skipping) return;
-    await sleep(1500); if (skipping) return;
-    hush(); flash.classList.add('go');
-    await sleep(1300); if (skipping) return;
-    showHub();
+    if (PHONE){ await playCity(); endVideo(cityL, city); }       // trang 2: chỉ điện thoại
+    else { await playDesk(); endVideo(deskL, desk); }           // trang 3: chỉ máy tính
+    await sleep(400);
+    showHub(true);
   }
-  function stopIntro(){
-    skipping = true; hush(); tapHint(false); tapWaiter = null;
-    if (skipVideo){ city.pause(); skipVideo(); skipVideo = null; }
-    duck(false); lids.style.opacity = '0';
-  }
-  skipBtn.addEventListener('click', e => { e.stopPropagation(); stopIntro(); showHub(); });
-  replay.addEventListener('click', () => { lids.style.opacity = '1'; history.replaceState(null, '', location.pathname); intro(); });
+  replay.addEventListener('click', () => { history.replaceState(null, '', location.pathname); intro(); });
 
   /* ================= SẢNH 3D (vẽ trong hub3d.js) ================= */
   let hubOn = false;
-  function startHub3d(){ if (window.__hub3d) window.__hub3d.start(); else addEventListener('hub3d-ready', () => window.__hub3d.start(), { once: true }); }
+  function startHub3d(fx){ if (window.__hub3d) window.__hub3d.start(fx); else addEventListener('hub3d-ready', () => window.__hub3d.start(fx), { once: true }); }
   function openDoor(i){ if (window.__hub3d) window.__hub3d.openRoom(i); }
-  function showHub(){
+  // trang 4: ảnh nền hiện từng mảnh từ trên xuống → thác nước xả vào màn hình → nước rút (1 giây) → quả cầu + mưa
+  function hubEntrance(){
+    document.body.classList.add('hub-intro');
+    const rows = 7, cols = Math.max(4, Math.round(rows * innerWidth / innerHeight * 1.1)), tiles = document.createElement('div');
+    tiles.className = 'h3-tiles'; tiles.style.gridTemplate = `repeat(${rows},1fr) / repeat(${cols},1fr)`;
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++){ const t = document.createElement('i'); t.style.animationDelay = (r * 150 + Math.random() * 220) + 'ms'; tiles.appendChild(t); }
+    hubEl.appendChild(tiles);
+    const img = hubEl.querySelector('.h3-bg'), go = () => {
+      setTimeout(() => {
+        tiles.remove();
+        const done = () => { document.body.classList.remove('hub-intro'); startHub3d(true); };
+        if (window.__hubSplash) window.__hubSplash(img, hubEl, done); else done();
+      }, rows * 150 + 520);
+    };
+    if (img.complete) go(); else { img.addEventListener('load', go, { once: true }); img.addEventListener('error', go, { once: true }); }
+    try { sessionStorage.setItem('hub-fx', '1'); } catch (e) {}
+  }
+  function showHub(fx){
     running = false;
-    stage.hidden = true; tapHint(false); hush(); skipBtn.hidden = true; replay.hidden = false; duck(false);
+    stage.hidden = true; tapHint(false); hush(); replay.hidden = false; duck(false);
     shipV.pause();
-    hubEl.hidden = false; document.body.classList.add('hub-on'); requestAnimationFrame(() => hubEl.classList.add('on'));
-    hubOn = true; startHub3d();
+    hubEl.hidden = false; document.body.classList.add('hub-on');
+    hubOn = true;
+    if (fx && !reduce){ hubEl.classList.add('on'); hubEntrance(); }
+    else { requestAnimationFrame(() => hubEl.classList.add('on')); startHub3d(false); }
   }
   $('#h3Replay').addEventListener('click', () => replay.click());
 
-  window.__wired = { intro, showHub, stopIntro, openDoor, get running(){ return running; } };
-  if (/[?&]hub\b/.test(location.search)){ lids.style.opacity = '0'; showHub(); }
+  window.__wired = { intro, showHub, openDoor, get running(){ return running; } };
+  let seen = false; try { seen = sessionStorage.getItem('hub-fx') === '1'; } catch (e) {}
+  if (/[?&]hub\b/.test(location.search)){ lids.style.opacity = '0'; showHub(!seen); }
   else intro();
 })();
 </script>

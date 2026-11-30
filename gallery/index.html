@@ -573,6 +573,7 @@ var YT_URL = "https://youtu.be/57H8hbnqvMM?si=-uCXWZrmbFVN9sxy";
 /* Video: máy chủ Google Apps Script (Studio AI) lưu video vào Google Drive. Dán địa chỉ Web App vào GV_API. */
 var GV_API = "https://script.google.com/macros/s/AKfycbyktggTLBwgmVCMtt7mqBd9-K087KaV7_XGQzS_LoURhqqUkqsA2n6V8Eewr9pFsDmz/exec";
 var GV_KEY = "";
+var GV_HIDE_IDS = ["mx22u7e5-qgdk2q","mx22w2bu-pqni5d"];   // video đã gỡ khỏi Gallery (bản trùng)
 function gvApi(){ if(GV_API) return GV_API; try{ var u=JSON.parse(localStorage.getItem("ai-url")||"null"); return (typeof u==="string" && /^https:\/\/script\.google(usercontent)?\.com\//.test(u)) ? u : ""; }catch(e){ return ""; } }
 var IN_ARTIFACT = (typeof window.claude === "object" && window.claude !== null && typeof window.claude.use === "function") || /claude/i.test(location.hostname);
 
@@ -844,6 +845,7 @@ $("heroCap").addEventListener("click",function(){ var k=this.dataset.key; if(!k)
 /* ================= Video (tệp tải lên · YouTube) ================= */
 function fmtDur(s){ s=Math.round(Number(s)||0); var h=Math.floor(s/3600), m=Math.floor(s%3600/60), x=s%60; return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0"); }
 function videoWork(d){
+  if(!d || GV_HIDE_IDS.indexOf(d.id)>=0) return null;
   if(!d || !d.id || !d.vid || !/^(drive|yt)$/.test(d.type) || (d.type==="drive" && !d.own)) return null;
   var vid=String(d.vid).replace(/[^\w-]/g,""), w=Number(d.w)||1920, h=Number(d.h)||1080, y=Number(d.year); y=(y>0&&y<3000)?Math.floor(y):null;
   var poster = d.type==="drive" ? "https://drive.google.com/thumbnail?id="+encodeURIComponent(d.poster||vid)+"&sz=w1600" : (/^https:\/\//.test(d.poster||"") ? d.poster : "");
