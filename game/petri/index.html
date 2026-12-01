@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Petri Dish · Phòng game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@600&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../lh.css">
+<style>
+  body.lh{--ink:#e8f0ee;--dim:rgba(200,220,215,.58);--acc:#7fe0b8;--pbg:rgba(14,20,22,.9);--pbd:rgba(127,224,184,.35);--font:'Inter',sans-serif;--head:'Inter',sans-serif;--rad:8px;background:#0b0f11}
+  .lh-title{text-align:left;font:600 clamp(20px,2.4vw,32px)/1 'Cormorant Garamond',serif;letter-spacing:.06em;color:#e7d3a0}
+  .lh-card{border-color:rgba(127,224,184,.5)}
+  .lh-list li button::before{content:"■ ";font-size:9px;color:var(--acc)}
+  .lh-list li:nth-child(3n) button::before{color:#f2a6a0}.lh-list li:nth-child(4n) button::before{color:#8a9296}
+  .lh-go{color:#0b1a14}
+  .scope{position:relative;height:110px;margin-bottom:10px;border-radius:6px;overflow:hidden;background:radial-gradient(circle,#1e2a2e,#0b0f11)}
+  .scope canvas{width:100%;height:100%;display:block}
+  .chart{display:block;width:100%;height:46px;margin:2px 0 8px}
+  .lbl{display:flex;justify-content:space-between;font:600 10.5px/1 var(--head);color:var(--dim);letter-spacing:.06em}
+  .lbl b{color:var(--acc)}
+  .bar{position:fixed;z-index:12;bottom:18px;display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:8px;background:var(--pbg);border:1px solid var(--pbd)}
+  .bar button{width:30px;height:28px;border-radius:6px;border:1px solid var(--pbd);background:#162024;color:var(--ink);cursor:pointer}
+  .bar input{width:min(380px,30vw);accent-color:#7fe0b8}
+  .bar span{font:600 11px/1 var(--head);color:var(--dim);letter-spacing:.08em}
+  @media (max-width:760px){ .bar{display:none} }
+</style>
+</head>
+<body class="right">
+<div class="stage"><canvas class="bg" id="cv"></canvas></div>
+<div class="lh-tip" id="tip"></div>
+<div class="bar" id="bar"><button id="pp" aria-label="Tạm dừng / chạy">❚❚</button><input id="tl" type="range" min="0" max="100" value="62" aria-label="Tốc độ phân chia"><span>FOCUS ◎</span></div>
+<script src="../lh.js"></script>
+<script>
+(() => {
+  const cv = document.getElementById('cv'), g = cv.getContext('2d'), tip = document.getElementById('tip');
+  let W, H, DPR, cx, cy, R, cells = [], api, hov = -1, sel = -1, match = null, run = true, speed = .62, T = 0, last = 0;
+  const HUE = [[200, 190, 255], [255, 205, 190], [190, 245, 225], [255, 230, 190], [215, 200, 245]];
+  function resize(){
+    DPR = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * DPR; cv.height = H * DPR; g.setTransform(DPR, 0, 0, DPR, 0, 0);
+    const A = LH.area(20); R = Math.min(A.w, A.h) / 2 - 6; cx = A.x + A.w / 2; cy = A.y + A.h / 2 - (A.mob ? 0 : 18);
+    const n = cells.length; cells.forEach((c, k) => { const r = R * .82 * Math.sqrt((k + .5) / n), a = k * 2.39996; c.hx = cx + Math.cos(a) * r; c.hy = cy + Math.sin(a) * r; c.size = Math.max(13, Math.min(30, R * .9 / Math.sqrt(n) * .55)); });
+    const bar = document.getElementById('bar'); bar.style.left = cx - 230 + 'px';
+  }
+  function blob(c, t){
+    const pts = 14, out = [];
+    for (let k = 0; k < pts; k++){ const a = k / pts * 6.283, w = 1 + .13 * Math.sin(a * 3 + t * 1.3 + c.ph) + .08 * Math.sin(a * 5 - t * .9 + c.ph * 2); out.push([c.x + Math.cos(a) * c.r * w, c.y + Math.sin(a) * c.r * w * .92]); }
+    g.beginPath(); for (let k = 0; k <= pts; k++){ const p = out[k % pts], q = out[(k + 1) % pts], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2; k ? g.quadraticCurveTo(p[0], p[1], mx, my) : g.moveTo(mx, my); } g.closePath();
+  }
+  function draw(ts){
+    const dt = Math.min(.05, (ts - last) / 1000 || 0); last = ts; if (run) T += dt * (.3 + speed * 1.4);
+    const t = T;
+    g.clearRect(0, 0, W, H);
+    const bg = g.createRadialGradient(cx, cy, R * .2, cx, cy, Math.max(W, H)); bg.addColorStop(0, '#162024'); bg.addColorStop(1, '#070a0b'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    // đĩa thủy tinh: bóng đổ, môi trường thạch nhiều màu, viền khúc xạ
+    g.fillStyle = 'rgba(0,0,0,.5)'; g.beginPath(); g.arc(cx + 8, cy + 14, R * 1.03, 0, 7); g.fill();
+    const agar = g.createLinearGradient(cx - R, cy - R, cx + R, cy + R); agar.addColorStop(0, '#cbbfe8'); agar.addColorStop(.45, '#e9d8e4'); agar.addColorStop(.75, '#bfe8d6'); agar.addColorStop(1, '#f2d3c0');
+    g.save(); g.beginPath(); g.arc(cx, cy, R, 0, 7); g.clip(); g.globalAlpha = .35; g.fillStyle = agar; g.fillRect(cx - R, cy - R, R * 2, R * 2); g.globalAlpha = 1;
+    const spot = g.createRadialGradient(cx - R * .35, cy - R * .4, 0, cx - R * .35, cy - R * .4, R * .9); spot.addColorStop(0, 'rgba(255,255,255,.25)'); spot.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = spot; g.fillRect(cx - R, cy - R, R * 2, R * 2);
+    // vị trí tế bào trôi nhẹ quanh chỗ của nó
+    cells.forEach((c, k) => { c.x = c.hx + Math.sin(t * .4 + c.ph) * c.size * .5; c.y = c.hy + Math.cos(t * .33 + c.ph * 1.3) * c.size * .5; c.r = c.size * (1 + .06 * Math.sin(t * 1.7 + c.ph)) * (c.i === hov || c.i === sel ? 1.25 : 1); });
+    // màng nối giữa các tế bào gần nhau
+    g.lineWidth = 1.2;
+    cells.forEach((a, i) => cells.forEach((b, j) => { if (j <= i) return; const d = Math.hypot(a.x - b.x, a.y - b.y); if (d > R * .42) return; const on = !match || (match.has(a.i) && match.has(b.i));
+      g.strokeStyle = `rgba(255,255,255,${on ? .5 * (1 - d / (R * .42)) : .05})`; g.beginPath(); g.moveTo(a.x, a.y); g.quadraticCurveTo((a.x + b.x) / 2 + Math.sin(t + i) * 8, (a.y + b.y) / 2 + Math.cos(t + j) * 8, b.x, b.y); g.stroke(); }));
+    cells.forEach(c => {
+      const [r1, g1, b1] = HUE[c.i % HUE.length], dim = match && !match.has(c.i), on = c.i === hov || c.i === sel;
+      g.globalAlpha = dim ? .15 : 1;
+      blob(c, t); const f = g.createRadialGradient(c.x - c.r * .3, c.y - c.r * .3, c.r * .1, c.x, c.y, c.r * 1.1); f.addColorStop(0, `rgba(255,255,255,.75)`); f.addColorStop(.6, `rgba(${r1},${g1},${b1},.45)`); f.addColorStop(1, `rgba(${r1},${g1},${b1},.2)`);
+      g.fillStyle = f; g.fill(); g.strokeStyle = on ? '#ffffff' : `rgba(255,255,255,.75)`; g.lineWidth = on ? 2.4 : 1.2; g.stroke();
+      // nhân tế bào
+      g.fillStyle = `rgba(${r1 - 70},${g1 - 70},${b1 - 50},.55)`; g.beginPath(); g.ellipse(c.x + c.r * .12, c.y + c.r * .05, c.r * .3, c.r * .24, c.ph, 0, 7); g.fill();
+      g.fillStyle = 'rgba(255,255,255,.8)'; g.beginPath(); g.arc(c.x - c.r * .35, c.y - c.r * .35, c.r * .1, 0, 7); g.fill();
+      if (on){ g.strokeStyle = 'rgba(127,224,184,.9)'; g.setLineDash([4, 4]); g.beginPath(); g.arc(c.x, c.y, c.r * 1.6, t, t + 6.283); g.stroke(); g.setLineDash([]); }
+      g.globalAlpha = 1;
+    });
+    g.restore();
+    // viền đĩa
+    const rim = g.createLinearGradient(cx - R, cy - R, cx + R, cy + R); rim.addColorStop(0, 'rgba(255,255,255,.85)'); rim.addColorStop(.3, 'rgba(180,220,255,.35)'); rim.addColorStop(.6, 'rgba(255,200,230,.5)'); rim.addColorStop(1, 'rgba(255,255,255,.7)');
+    g.strokeStyle = rim; g.lineWidth = Math.max(5, R * .035); g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke();
+    g.strokeStyle = 'rgba(255,255,255,.3)'; g.lineWidth = 1.5; g.beginPath(); g.arc(cx, cy, R * .965, 0, 7); g.stroke();
+    requestAnimationFrame(draw);
+  }
+  const pick = (x, y) => { let best = -1, bd = 1e9; cells.forEach(c => { const d = Math.hypot(c.x - x, c.y - y); if (d < Math.max(c.r * 1.2, 14) && d < bd && (!match || match.has(c.i))){ bd = d; best = c.i; } }); return best; };
+  cv.addEventListener('pointermove', e => { const i = pick(e.clientX, e.clientY); if (i !== hov){ hov = i; api && api.hover(i); } cv.style.cursor = i >= 0 ? 'pointer' : '';
+    if (i >= 0 && !LH.touch){ tip.textContent = api.links[i].name; tip.style.left = e.clientX + 'px'; tip.style.top = e.clientY + 'px'; tip.classList.add('on'); } else tip.classList.remove('on'); });
+  cv.addEventListener('pointerleave', () => { hov = -1; tip.classList.remove('on'); api && api.hover(-1); });
+  cv.addEventListener('click', e => { const i = pick(e.clientX, e.clientY); if (i >= 0){ if (i === sel && e.detail > 1) api.open(i); else api.select(i); } });
+  document.getElementById('pp').onclick = e => { run = !run; e.target.textContent = run ? '❚❚' : '▶'; };
+  document.getElementById('tl').oninput = e => { speed = e.target.value / 100; };
+  // biểu đồ trang trí cho mỗi mẫu (cố định theo link)
+  const series = (i, n, kind) => { let s = i * 97 + kind * 13 + 5; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; let v = .3; return Array.from({ length: n }, (_, k) => kind === 2 ? Math.min(1, k / n * 1.6 * (.8 + r() * .2)) : kind === 1 ? .2 + (k % 6 === 0 ? .7 : r() * .3) : (v = Math.max(.05, Math.min(1, v + (r() - .42) * .18)))); };
+  const svgLine = (a, col) => `<svg class="chart" viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 30 ${a.map((v, k) => `L${k / (a.length - 1) * 100} ${30 - v * 28}`).join(' ')} L100 30z" fill="${col}22"/><path d="M${a.map((v, k) => `${k / (a.length - 1) * 100} ${30 - v * 28}`).join(' L')}" fill="none" stroke="${col}" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>`;
+  LH.start({ id: 'petri', title: 'LINKHUB: THE PETRI DISH', cardTitle: 'SPECIMEN INSPECTOR', listTitle: 'AMOEBA NODE INVENTORY',
+    cardArt: L => `<div class="lbl"><span>Specimen Active: <b>Node-${String(L.i + 1).padStart(2, '0')}</b></span><span>Division: <b>${60 + (L.i * 7) % 39}%</b></span></div>
+      <div class="lbl" style="margin-top:10px"><span>DIVISION RATE</span></div>${svgLine(series(L.i, 40, 0), '#7fe0b8')}
+      <div class="lbl"><span>PULSE</span></div>${svgLine(series(L.i, 40, 1), '#9ad8ff')}
+      <div class="lbl"><span>GROWTH PHASE</span></div>${svgLine(series(L.i, 40, 2), '#e7d3a0')}`,
+    mount(links, a){ api = a; cells = links.map((L, k) => ({ i: L.i, ph: k * 1.37 })); resize(); addEventListener('resize', resize); requestAnimationFrame(draw); },
+    select(i){ sel = i; }, filter(m){ match = m; } });
+})();
+</script>
+</body>
+</html>

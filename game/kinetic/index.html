@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kinetic Orbit · Phòng game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../lh.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+<style>
+  body.lh{--ink:#1d2326;--dim:rgba(29,35,38,.55);--acc:#19c98f;--pbg:rgba(236,239,240,.78);--pbd:rgba(120,135,140,.45);--font:'Inter',sans-serif;--head:'Inter',sans-serif;--rad:10px;background:#c9cfd2}
+  .lh-title{text-align:left;color:#2a3236;font-weight:600;letter-spacing:.02em;font-size:clamp(20px,2.4vw,32px);text-shadow:none}
+  .lh-title em{font-style:normal;color:#c9a227}
+  .lh-go{color:#fff}
+  .lh-card,.lh-list,.hud{box-shadow:0 10px 30px rgba(40,50,55,.18),inset 0 1px 0 rgba(255,255,255,.7)}
+  .lh-list li button::before{content:"● ";color:var(--acc);font-size:9px}
+  #gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+  .hud{position:fixed;z-index:12;padding:12px 14px;border-radius:10px;background:var(--pbg);border:1px solid var(--pbd);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:600 11px/1 var(--head);letter-spacing:.1em;color:#3b4448}
+  .orbit{left:max(18px,env(safe-area-inset-left,0px));bottom:20px;display:flex;gap:18px;align-items:center}
+  .dial{width:84px;height:84px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fafbfb,#b9c1c4 70%);box-shadow:0 4px 12px rgba(0,0,0,.25),inset 0 0 0 6px #dfe4e6;position:relative;cursor:grab;touch-action:none}
+  .dial i{position:absolute;left:50%;top:6px;width:3px;height:18px;margin-left:-1.5px;border-radius:2px;background:var(--acc);box-shadow:0 0 8px var(--acc)}
+  .speed{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .speed input{writing-mode:vertical-lr;direction:rtl;height:84px;accent-color:#19c98f}
+  .readout{left:max(18px,env(safe-area-inset-left,0px));top:84px;font:400 11px/1.6 'JetBrains Mono',monospace;letter-spacing:0;min-width:180px}
+  .readout b{display:block;font:600 11px/1 var(--head);letter-spacing:.12em;margin-bottom:6px;color:var(--acc)}
+  @media (max-width:760px){ .orbit,.readout{display:none} }
+</style>
+</head>
+<body class="right">
+<div class="stage"><canvas id="gl"></canvas></div>
+<div class="lh-tip" id="tip"></div>
+<div class="hud orbit"><div><div style="margin-bottom:8px">ORBIT ROTATION</div><div class="dial" id="dial" aria-label="Xoay quỹ đạo"><i></i></div></div><div class="speed"><span>SPEED</span><input id="spd" type="range" min="0" max="100" value="35" aria-label="Tốc độ"></div></div>
+<div class="hud readout" id="ro"><b>HOVER STATE</b>—</div>
+<script src="../lh.js"></script>
+<script type="module">
+import * as THREE from 'three';
+const cv = document.getElementById('gl'), tip = document.getElementById('tip'), ro = document.getElementById('ro');
+const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(38, 1, .1, 100);
+camera.position.set(0, 1.2, 13); camera.lookAt(0, 0, 0);
+// môi trường phản chiếu: hộp studio xám với vài tấm đèn
+const envScene = new THREE.Scene(); envScene.background = new THREE.Color('#9aa3a7');
+const lightBox = (c, x, y, z, sx, sy) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(sx, sy), new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); envScene.add(m); };
+lightBox('#ffffff', 0, 8, 0, 10, 10); lightBox('#e9eef0', -8, 2, 3, 6, 8); lightBox('#d0d6d9', 8, 1, -2, 5, 8); lightBox('#3c4448', 0, -8, 0, 20, 20);
+const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(envScene, .04).texture;
+scene.background = null; renderer.setClearColor('#c4cacd');
+scene.add(new THREE.AmbientLight('#ffffff', .4)); const key = new THREE.DirectionalLight('#ffffff', 1.4); key.position.set(4, 8, 6); scene.add(key);
+// bóng mờ dưới sàn
+const shCv = document.createElement('canvas'); shCv.width = shCv.height = 128; const sg = shCv.getContext('2d'), gr = sg.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, 'rgba(40,50,55,.35)'); gr.addColorStop(1, 'rgba(40,50,55,0)'); sg.fillStyle = gr; sg.fillRect(0, 0, 128, 128);
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(16, 7), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(shCv), transparent: true, depthWrite: false })); floor.rotation.x = -Math.PI / 2; floor.position.y = -3.4; scene.add(floor);
+// vòng quỹ đạo
+const ringM = new THREE.LineBasicMaterial({ color: '#7f8a8f', transparent: true, opacity: .45 });
+const ringG = new THREE.BufferGeometry().setFromPoints(Array.from({ length: 129 }, (_, k) => new THREE.Vector3(Math.cos(k / 64 * Math.PI) * 5.2, 0, Math.sin(k / 64 * Math.PI) * 5.2)));
+const orbitLine = new THREE.Line(ringG, ringM); orbitLine.rotation.x = .18; scene.add(orbitLine);
+const group = new THREE.Group(); scene.add(group);
+const metal = () => new THREE.MeshStandardMaterial({ color: '#c7cdd0', metalness: .95, roughness: .22, emissive: '#19c98f', emissiveIntensity: 0 });
+const glass = () => new THREE.MeshPhysicalMaterial({ color: '#dfeeea', metalness: 0, roughness: .05, transmission: .9, thickness: .5, transparent: true, opacity: .55, emissive: '#19c98f', emissiveIntensity: 0 });
+const GEOS = [new THREE.SphereGeometry(.62, 48, 32), new THREE.BoxGeometry(.9, .9, .9), new THREE.DodecahedronGeometry(.62), new THREE.SphereGeometry(.38, 40, 24), new THREE.CylinderGeometry(.5, .5, .18, 40), new THREE.OctahedronGeometry(.6)];
+const rodG = new THREE.CylinderGeometry(.035, .035, 1, 12);
+let items = [], api, hov = -1, sel = -1, match = null, spin = .35, rotT = 0, rot = 0;
+function build(links){
+  const n = links.length;
+  links.forEach((L, k) => {
+    const o = new THREE.Group(), kind = k % GEOS.length, mat = kind === 4 ? glass() : metal();
+    const m = new THREE.Mesh(GEOS[kind], mat); m.userData.i = L.i; o.add(m);
+    const len = 1.4 + (k * 37 % 10) / 10 * 2.2, rod = new THREE.Mesh(rodG, new THREE.MeshStandardMaterial({ color: '#4c565b', metalness: .9, roughness: .3 }));
+    rod.scale.y = len; rod.position.y = len / 2 * (k % 2 ? 1 : -1); o.add(rod);
+    const tipBall = new THREE.Mesh(new THREE.SphereGeometry(.09, 16, 12), new THREE.MeshStandardMaterial({ color: '#19c98f', emissive: '#19c98f', emissiveIntensity: 1.2 })); tipBall.position.y = len * (k % 2 ? 1 : -1); o.add(tipBall);
+    const a = k / n * Math.PI * 2, r = 3.2 + (k % 3) * 1.15, y = ((k * 53) % 11 - 5) * .42;
+    o.userData = { a, r, y, rx: (k * 13 % 7 - 3) * .35, rz: (k * 29 % 9 - 4) * .3, ph: k * 1.7, i: L.i, mat, tip: tipBall };
+    o.rotation.set(o.userData.rx, 0, o.userData.rz);
+    group.add(o); items.push(o);
+  });
+}
+function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < 760 ? 58 : 38; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+const ray = new THREE.Raycaster(), mp = new THREE.Vector2();
+function pick(x, y){ mp.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1); ray.setFromCamera(mp, camera); const hit = ray.intersectObjects(items.map(o => o.children[0]), false).find(h => !match || match.has(h.object.userData.i)); return hit ? hit.object.userData.i : -1; }
+cv.addEventListener('pointermove', e => { const i = pick(e.clientX, e.clientY); if (i !== hov){ hov = i; api && api.hover(i); } cv.style.cursor = i >= 0 ? 'pointer' : '';
+  if (i >= 0 && !LH.touch){ const L = api.links[i]; tip.textContent = L.name; tip.style.left = e.clientX + 'px'; tip.style.top = e.clientY + 'px'; tip.classList.add('on');
+    ro.innerHTML = `<b>HOVER STATE</b>Name: ${LH.esc(L.name)}<br>Host: ${LH.esc(L.host)}<br>Node: ${String(i + 1).padStart(3, '0')}<br>Rate: ${(0.2 + (i % 7) / 10).toFixed(2)}`; } else tip.classList.remove('on'); });
+cv.addEventListener('pointerleave', () => { hov = -1; tip.classList.remove('on'); api && api.hover(-1); });
+cv.addEventListener('click', e => { const i = pick(e.clientX, e.clientY); if (i >= 0){ if (i === sel && e.detail > 1) api.open(i); else api.select(i); } });
+// núm xoay + thanh tốc độ
+const dial = document.getElementById('dial'); let dragging = false;
+dial.addEventListener('pointerdown', e => { dragging = true; dial.setPointerCapture(e.pointerId); });
+dial.addEventListener('pointermove', e => { if (!dragging) return; const r = dial.getBoundingClientRect(), a = Math.atan2(e.clientX - r.left - r.width / 2, -(e.clientY - r.top - r.height / 2)); dial.style.transform = `rotate(${a}rad)`; rotT = a; });
+dial.addEventListener('pointerup', () => { dragging = false; });
+document.getElementById('spd').addEventListener('input', e => { spin = e.target.value / 100; });
+const clock = new THREE.Clock(); let t = 0;
+function frame(){
+  const dt = Math.min(clock.getDelta(), .05); t += dt * (LH.reduce ? .2 : 1);
+  rot += (rotT - rot) * .08; group.rotation.y += dt * spin * .25;
+  items.forEach(o => { const u = o.userData, a = u.a + rot;
+    o.position.set(Math.cos(a) * u.r, u.y + Math.sin(t * .8 + u.ph) * .25, Math.sin(a) * u.r);
+    o.rotation.y += dt * .3; o.children[0].rotation.x += dt * .2;
+    const on = u.i === hov || u.i === sel, dim = match && !match.has(u.i);
+    u.mat.emissiveIntensity += ((on ? .35 : 0) - u.mat.emissiveIntensity) * .15;
+    const s = on ? 1.18 : 1; o.children[0].scale.lerp(new THREE.Vector3(s, s, s), .15);
+    u.mat.opacity = dim ? .15 : (u.mat.transmission ? .55 : 1); u.mat.transparent = dim || !!u.mat.transmission; o.visible = true;
+    u.tip.material.emissiveIntensity = on ? 3 : 1.2;
+  });
+  renderer.render(scene, camera); requestAnimationFrame(frame);
+}
+LH.start({ id: 'kinetic', title: 'LINKHUB: KINETIC ORBIT', cardTitle: 'NODE DETAIL', listTitle: 'FILTERING',
+  mount(links, a){ api = a; build(links); document.querySelector('.lh-title').innerHTML = 'LINKHUB: <em>KINETIC ORBIT</em>'; frame(); },
+  select(i){ sel = i; }, filter(m){ match = m; } });
+</script>
+</body>
+</html>

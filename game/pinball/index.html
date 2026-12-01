@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Pinball Arcade · Phòng game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Exo+2:wght@500;700&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../lh.css">
+<style>
+  body.lh{--ink:#f5e9ff;--dim:rgba(225,200,255,.6);--acc:#ff4fd8;--pbg:rgba(20,8,34,.86);--pbd:rgba(255,79,216,.6);--font:'Exo 2',sans-serif;--head:'Orbitron',sans-serif;--rad:8px;background:#0c0418}
+  .lh-title{background:linear-gradient(90deg,#ff5ad9,#c77dff 45%,#3ff0ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(255,90,217,.6));font-size:clamp(18px,2.6vw,36px)}
+  .lh-card,.lh-list{box-shadow:0 0 18px rgba(255,79,216,.35),inset 0 0 12px rgba(255,79,216,.15)}
+  .lh-go{background:linear-gradient(90deg,#ff4fd8,#9a5cff);border:0;color:#fff}
+  .lh-go.alt{background:transparent;border:1px solid #3ff0ff;color:#3ff0ff}
+  .lh-list li button::before{content:"◆ ";color:#3ff0ff}
+  .table{position:absolute;border-radius:28px 28px 16px 16px;background:radial-gradient(ellipse at 50% 30%,#2c1946,#150a24 70%);box-shadow:0 0 0 6px #241238,0 0 0 9px #ff4fd8,0 0 30px 10px rgba(255,79,216,.35),0 0 0 14px #1a0d2a,0 30px 60px rgba(0,0,0,.6);overflow:hidden}
+  .table svg.art{position:absolute;inset:0;width:100%;height:100%}
+  .table canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .bmp{position:absolute;transform:translate(-50%,-50%);width:16%;aspect-ratio:1;border-radius:50%;border:0;display:grid;place-items:center;padding:6px;text-align:center;
+    background:radial-gradient(circle at 50% 38%,var(--c2) 0 36%,var(--c) 37% 62%,#1a0d2a 63% 66%,var(--c) 67%);box-shadow:0 0 18px var(--c),0 6px 0 #0a0412;font:700 clamp(8px,.85vw,12px)/1.05 var(--head);color:#1a0626;transition:transform .15s,box-shadow .15s,opacity .35s,filter .35s}
+  .bmp span{max-width:70%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-break:break-word}
+  .bmp.hit,.bmp.hov,.bmp.sel,.bmp:focus-visible{transform:translate(-50%,-50%) scale(1.12);box-shadow:0 0 36px 6px var(--c),0 6px 0 #0a0412}
+  .tgt{position:absolute;transform:translate(-50%,-50%) rotate(var(--r,0deg));min-width:15%;max-width:24%;padding:5px 7px;border-radius:5px;border:1.5px solid var(--c);background:rgba(20,8,34,.85);color:var(--c);
+    font:600 clamp(8px,.78vw,11px)/1.1 var(--head);letter-spacing:.03em;text-shadow:0 0 6px var(--c);box-shadow:0 0 10px var(--c),inset 0 0 8px rgba(255,255,255,.08);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:transform .15s,background .15s,opacity .35s,filter .35s}
+  .tgt.hov,.tgt.sel,.tgt.hit,.tgt:focus-visible{background:var(--c);color:#14061f;text-shadow:none;transform:translate(-50%,-50%) rotate(var(--r,0deg)) scale(1.1);z-index:2}
+  .combo{position:fixed;z-index:12;right:max(18px,env(safe-area-inset-right,0px));top:84px;width:min(260px,24vw);padding:12px 14px;border:2px solid #3ff0ff;border-radius:8px;background:rgba(10,20,34,.85);box-shadow:0 0 18px rgba(63,240,255,.45);font:700 12px/1.4 var(--head);color:#bff8ff;letter-spacing:.08em}
+  .combo b{display:block;font-size:20px;color:#3ff0ff;text-shadow:0 0 10px #3ff0ff;margin-bottom:4px}
+  .combo .sc{display:flex;gap:4px;margin-top:8px}
+  .combo .sc i{flex:1;font-style:normal;text-align:center;padding:4px 0;border-radius:3px;background:#1a0626;color:#ff9be9;border:1px solid #ff4fd8;font-size:16px;text-shadow:0 0 6px #ff4fd8}
+  @media (max-width:760px){ .combo{display:none} .bmp{font-size:7.5px;padding:3px} .tgt{font-size:8px;padding:3px 5px} }
+</style>
+</head>
+<body>
+<div class="stage" id="stage"><canvas class="bg" id="cv"></canvas></div>
+<div class="combo" id="combo"><b>LIVE COMBO: x<span id="cx">1</span></b><span id="read">LINK READOUT —</span><div class="sc" id="sc"></div></div>
+<script src="../lh.js"></script>
+<script>
+(() => {
+  const cv = document.getElementById('cv'), g = cv.getContext('2d'), stage = document.getElementById('stage');
+  const COLS = [['#ff4fd8', '#ffd1f4'], ['#3ff0ff', '#d4fcff'], ['#ffd23f', '#fff4c4'], ['#9a5cff', '#e3d1ff'], ['#4fff9a', '#d8ffe8']];
+  const ART = `<svg class="art" viewBox="0 0 600 960" preserveAspectRatio="none" fill="none" stroke-linecap="round">
+    <defs><filter id="gl"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="haz" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="24" fill="#ff4fd8" opacity=".35"/></pattern></defs>
+    <g filter="url(#gl)">
+      <path d="M40 900V170Q40 40 300 40T560 170V900" stroke="#ff4fd8" stroke-width="5"/>
+      <path d="M80 820V200Q80 90 300 90T520 200V560" stroke="#c77dff" stroke-width="3" opacity=".8"/>
+      <path d="M120 300Q160 140 300 130T480 300" stroke="#ffd23f" stroke-width="4"/>
+      <path d="M90 600l110 150M510 600L400 750" stroke="#3ff0ff" stroke-width="5"/>
+      <path d="M130 640l55 80M470 640l-55 80" stroke="#ff4fd8" stroke-width="10" opacity=".7"/>
+      <circle cx="300" cy="560" r="60" stroke="#c77dff" stroke-width="3" stroke-dasharray="10 10"/>
+      <path d="M545 900V250" stroke="#3ff0ff" stroke-width="3" opacity=".6"/>
+      ${[0,1,2,3,4].map(k => `<path d="M${200 + k * 50} 470l12 -22 12 22z" fill="${['#ff4fd8','#3ff0ff','#ffd23f','#9a5cff','#4fff9a'][k]}" opacity=".7" stroke="none"/>`).join('')}
+    </g>
+    <rect x="40" y="880" width="80" height="80" fill="url(#haz)"/><rect x="480" y="880" width="80" height="80" fill="url(#haz)"/>
+  </svg>`;
+  let table, tc, tg, items = [], bumpers = [], score = 0, combo = 1, lastHit = 0, flip = 0, ball = { x: .9, y: .9, vx: 0, vy: -1.4 }, match = null;
+  function bg(){
+    const W = innerWidth, H = innerHeight, D = Math.min(devicePixelRatio || 1, 2); cv.width = W * D; cv.height = H * D; g.setTransform(D, 0, 0, D, 0, 0);
+    const b = g.createRadialGradient(W / 2, H * .4, 0, W / 2, H * .4, Math.max(W, H)); b.addColorStop(0, '#2a0f40'); b.addColorStop(1, '#07020e'); g.fillStyle = b; g.fillRect(0, 0, W, H);
+    // vạch cảnh báo và tủ máy hai bên
+    [0, W - W * .14].forEach(x => { g.fillStyle = '#1a0d2a'; g.fillRect(x, H * .3, W * .14, H * .7); g.save(); g.beginPath(); g.rect(x, H * .3, W * .14, 30); g.clip(); for (let k = -20; k < W * .14 + 40; k += 24){ g.fillStyle = '#ff4fd8aa'; g.beginPath(); g.moveTo(x + k, H * .3); g.lineTo(x + k + 12, H * .3); g.lineTo(x + k - 18, H * .3 + 30); g.lineTo(x + k - 30, H * .3 + 30); g.fill(); } g.restore(); });
+    g.strokeStyle = 'rgba(63,240,255,.25)'; for (let y = H * .62; y < H; y += 22){ g.beginPath(); g.moveTo(0, y); g.lineTo(W, y + (y - H * .62) * .3); g.stroke(); }
+  }
+  function layout(){
+    bg();
+    const A = LH.area(16), ar = .64; let h = A.h, w = h * ar; if (w > A.w){ w = A.w; h = w / ar; }
+    Object.assign(table.style, { left: A.x + (A.w - w) / 2 + 'px', top: A.y + (A.h - h) / 2 + 'px', width: w + 'px', height: h + 'px' });
+    const D = Math.min(devicePixelRatio || 1, 2); tc.width = w * D; tc.height = h * D; tg.setTransform(D * w, 0, 0, D * h, 0, 0);
+  }
+  // vị trí: nấm bật ở trên, mục tiêu xếp hàng ở giữa
+  const BUMP = [[.34, .2], [.66, .2], [.5, .3], [.3, .36], [.7, .36]];
+  function place(links){
+    const nb = Math.min(BUMP.length, links.length), rest = links.slice(nb), rows = Math.ceil(rest.length / 3);
+    links.forEach((L, k) => {
+      const c = COLS[k % COLS.length], el = document.createElement('button'); el.dataset.i = L.i; el.style.setProperty('--c', c[0]); el.style.setProperty('--c2', c[1]);
+      if (k < nb){ el.className = 'bmp'; el.innerHTML = `<span>${LH.esc(L.name)}</span>`; el.style.left = BUMP[k][0] * 100 + '%'; el.style.top = BUMP[k][1] * 100 + '%'; bumpers.push({ x: BUMP[k][0], y: BUMP[k][1], r: .08, el, i: L.i }); }
+      else { const j = k - nb, row = Math.floor(j / 3), col = j % 3, y = .47 + row * (.3 / Math.max(rows, 1)), x = .26 + col * .24 + (row % 2 ? .03 : -.03);
+        el.className = 'tgt'; el.textContent = L.name; el.style.left = x * 100 + '%'; el.style.top = y * 100 + '%'; el.style.setProperty('--r', (col - 1) * 6 + 'deg'); items.push({ x, y, el, i: L.i }); }
+      table.appendChild(el);
+    });
+  }
+  function hit(el){ el.classList.add('hit'); setTimeout(() => el.classList.remove('hit'), 160); const now = performance.now(); combo = now - lastHit < 1500 ? Math.min(30, combo + 1) : 1; lastHit = now; score += 100 * combo; showScore(); }
+  function showScore(){ document.getElementById('cx').textContent = combo; document.getElementById('sc').innerHTML = String(score % 1e6).padStart(6, '0').split('').map(d => `<i>${d}</i>`).join(''); }
+  function step(){
+    const asp = table.clientHeight / table.clientWidth || 1.56;
+    ball.vy += .012; ball.x += ball.vx / 60; ball.y += ball.vy / 60;
+    if (ball.x < .08){ ball.x = .08; ball.vx = Math.abs(ball.vx) * .9; } if (ball.x > .9){ ball.x = .9; ball.vx = -Math.abs(ball.vx) * .9; }
+    if (ball.y < .07){ ball.y = .07; ball.vy = Math.abs(ball.vy) * .8; }
+    bumpers.forEach(b => { const dx = ball.x - b.x, dy = (ball.y - b.y) * asp, d = Math.hypot(dx, dy); if (d < b.r){ const nx = dx / d, ny = dy / d, sp = Math.max(1.2, Math.hypot(ball.vx, ball.vy) * 1.05); ball.vx = nx * sp; ball.vy = ny * sp / asp; ball.x = b.x + nx * b.r; ball.y = b.y + ny * b.r / asp; hit(b.el); } });
+    items.forEach(t => { if (Math.abs(ball.x - t.x) < .08 && Math.abs(ball.y - t.y) < .016 && ball.vy < 0){ ball.vy = Math.abs(ball.vy) * .7; hit(t.el); } });
+    if (ball.y > .84 && ball.vy > 0 && Math.abs(ball.x - .5) < .2){ flip = 1; ball.vy = -(1.25 + Math.random() * .4); ball.vx = (ball.x - .5) * 3 + (Math.random() - .5) * .8; }
+    if (ball.y > .98){ ball.x = .9; ball.y = .92; ball.vx = -.15; ball.vy = -1.6; }
+    flip = Math.max(0, flip - .08);
+  }
+  function draw(){
+    if (!LH.reduce) step();
+    tg.clearRect(0, 0, 1, 1);
+    // cần gạt
+    const asp = table.clientHeight / table.clientWidth || 1.56;
+    [[.36, 1], [.64, -1]].forEach(([x, s]) => { tg.save(); tg.translate(x, .86); tg.scale(1, asp); tg.rotate(s * (.45 - flip * .7)); tg.fillStyle = '#ffd23f'; tg.shadowColor = '#ff4fd8'; tg.shadowBlur = .02;
+      tg.beginPath(); tg.roundRect(s > 0 ? 0 : -.13, -.012, .13, .024, .012); tg.fill(); tg.restore(); });
+    // bi thép
+    tg.save(); tg.translate(ball.x, ball.y); tg.scale(1, 1 / asp * asp); const r = .022; const bgr = tg.createRadialGradient(-r * .3, -r * .4, r * .1, 0, 0, r); bgr.addColorStop(0, '#ffffff'); bgr.addColorStop(.5, '#b9c0c8'); bgr.addColorStop(1, '#4a4f58');
+    tg.fillStyle = bgr; tg.beginPath(); tg.ellipse(0, 0, r, r / asp, 0, 0, 7); tg.fill(); tg.restore();
+    requestAnimationFrame(draw);
+  }
+  LH.start({ id: 'pinball', title: 'LINKHUB: THE PINBALL ARCADE', cardTitle: 'HIGH SCORES', listTitle: 'DESIGN · DEV · TOOLS',
+    mount(links){
+      table = document.createElement('div'); table.className = 'table'; table.innerHTML = ART; tc = document.createElement('canvas'); tg = tc.getContext('2d'); table.appendChild(tc); stage.appendChild(table);
+      place(links); layout(); addEventListener('resize', layout); showScore(); requestAnimationFrame(draw);
+    },
+    select(i){ const el = document.querySelector(`.table [data-i="${i}"]`); if (el) hit(el); }
+  }).then(api => { const read = document.getElementById('read');
+    document.addEventListener('pointerover', e => { const t = e.target.closest && e.target.closest('.table [data-i]'); if (t){ const L = api.links[+t.dataset.i]; read.textContent = 'LINK READOUT: ' + L.name.toUpperCase(); } }); });
+})();
+</script>
+</body>
+</html>

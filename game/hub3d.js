@@ -10,7 +10,7 @@ const SPHERE = { x: 836, y: 498, r: 116 };                 // quả cầu treo d
 const BLOCK = { top: [836, 40], left: [610, 196], right: [1062, 206], bottom: [838, 298] };   // mặt lưới dưới khối trần (hình thoi)
 const FLOOR_Y = [742, 800];                                // mưa chạm sàn trong khoảng này (theo độ xa gần)
 
-const ROOMS = (window.WIRED_ROOMS || []).slice(0, 9);
+const ROOMS = (window.WIRED_ROOMS || []).slice(0, 10);
 const $ = s => document.querySelector(s);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const touch = matchMedia('(hover: none)').matches;

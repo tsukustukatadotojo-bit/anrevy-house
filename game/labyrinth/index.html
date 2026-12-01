@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Labyrinth · Phòng game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Caveat:wght@500;700&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../lh.css">
+<style>
+  body.lh{--ink:#2e2414;--dim:rgba(46,36,20,.6);--acc:#5c7a2a;--pbg:rgba(238,226,196,.95);--pbd:rgba(96,74,40,.55);--font:'Caveat',cursive;--head:'Oswald',sans-serif;--rad:3px;background:#1d2a14}
+  .lh-title{color:#f1e4bf;text-align:left;font-size:clamp(20px,2.6vw,34px);letter-spacing:.04em;text-shadow:0 2px 6px rgba(0,0,0,.8)}
+  .lh-title span{color:#b9dd6a}
+  .lh-desc{font-size:19px;line-height:1.15}
+  .lh-list li button{font-size:18px}
+  .lh-list li button::before{content:"☐ ";color:#5c7a2a}
+  .lh-list li.on button::before{content:"☑ "}
+  .lh-card,.lh-list{background:linear-gradient(170deg,#f2e7c9,#ddc99c);box-shadow:3px 5px 0 rgba(0,0,0,.25);border-radius:2px}
+  .lh-go{background:#3f5a1e;border-color:#3f5a1e;color:#f6edd2}
+  .lh-go.alt{color:#3f5a1e}
+  .lh-back,.lh-search{background:rgba(238,226,196,.94)}
+  .tag{position:absolute;transform:translate(-50%,-50%) rotate(var(--r,0deg));border:0;padding:5px 9px 5px 15px;font:700 14px/1 'Caveat',cursive;color:#3a2a12;white-space:nowrap;max-width:130px;overflow:hidden;text-overflow:ellipsis;
+    background:linear-gradient(180deg,#f3e6c2,#d9c08c);clip-path:polygon(9px 0,100% 0,100% 100%,9px 100%,0 50%);filter:drop-shadow(1px 2px 1px rgba(0,0,0,.45));transition:transform .2s,opacity .35s,filter .35s}
+  .tag::before{content:"";position:absolute;left:7px;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:#7a5a30}
+  .tag.hov,.tag.sel,.tag:focus-visible{transform:translate(-50%,-50%) rotate(0) scale(1.18);z-index:3}
+  .tag.sel{background:linear-gradient(180deg,#d8ef9a,#a6c95a)}
+  .nav{position:fixed;z-index:12;top:50%;width:40px;height:40px;margin-top:-20px;border-radius:50%;border:1.5px solid #e9d9a8;background:rgba(30,40,20,.7);color:#f1e4bf;font-size:18px;cursor:pointer}
+  @media (max-width:760px){ .tag{font-size:12px;max-width:92px;padding:4px 7px 4px 13px} }
+</style>
+</head>
+<body>
+<div class="stage" id="stage"><canvas class="bg" id="cv"></canvas></div>
+<script src="../lh.js"></script>
+<script>
+(() => {
+  const cv = document.getElementById('cv'), g = cv.getContext('2d'), stage = document.getElementById('stage');
+  let W, H, DPR, tags = [], seed, geo, maze = null, sel = -1, match = null;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  function hedgeStroke(k, path, w){
+    k.lineCap = 'round'; k.lineJoin = 'round';
+    [[w + 6, '#132510'], [w, '#24481d'], [w * .72, '#356a28'], [w * .38, '#4c8c37']].forEach(([lw, c], j) => { k.save(); if (j === 3) k.translate(-1.5, -2); k.strokeStyle = c; k.lineWidth = lw; path(); k.stroke(); k.restore(); });
+  }
+  function leaves(k, w, h){ // lá li ti phủ lên toàn bộ lớp hàng rào (chỉ thấy trên phần xanh)
+    for (let i = 0; i < w * h / 55; i++){ const x = rnd() * w, y = rnd() * h; k.fillStyle = rnd() > .5 ? 'rgba(120,180,80,.35)' : 'rgba(10,30,8,.35)'; k.beginPath(); k.arc(x, y, 1 + rnd() * 1.6, 0, 7); k.fill(); }
+  }
+  function buildMaze(){
+    seed = 17;
+    const c = document.createElement('canvas'); c.width = W * DPR; c.height = H * DPR; const k = c.getContext('2d'); k.scale(DPR, DPR);
+    // nền lối đi lát gạch đỏ
+    k.fillStyle = '#a65a43'; k.fillRect(0, 0, W, H);
+    for (let y = 0; y < H; y += 9) for (let x = (y / 9 % 2) * 9; x < W; x += 18){ k.fillStyle = `rgba(${rnd() > .5 ? '70,25,15' : '230,150,110'},${.08 + rnd() * .1})`; k.fillRect(x, y, 17, 8); }
+    const { cx, cy, r0, step, K } = geo, hw = step * .46;
+    // khung hàng rào vuông ngoài cùng
+    const box = r0 + step * K + step * .9;
+    const hedgeLayer = document.createElement('canvas'); hedgeLayer.width = c.width; hedgeLayer.height = c.height; const h = hedgeLayer.getContext('2d'); h.scale(DPR, DPR);
+    // phần ngoài khung là bụi rậm
+    h.fillStyle = '#24481d'; h.fillRect(0, 0, W, H); h.globalCompositeOperation = 'destination-out'; h.beginPath(); h.roundRect(cx - box, cy - box, box * 2, box * 2, 30); h.fill(); h.globalCompositeOperation = 'source-over';
+    hedgeStroke(h, () => { h.beginPath(); h.roundRect(cx - box, cy - box, box * 2, box * 2, 30); }, hw * 1.1);
+    // các vòng hàng rào có khe hở
+    const gaps = [];
+    for (let ring = 1; ring <= K; ring++){
+      const r = r0 + step * ring, ng = ring === K ? 1 : 1 + (ring % 2), gs = Array.from({ length: ng }, (_, j) => (ring === K ? Math.PI / 2 : rnd() * 6.28 + j * Math.PI)), gw = step * 1.1 / r;
+      gaps.push(gs);
+      const cuts = gs.map(a => [a - gw / 2, a + gw / 2]).sort((p, q) => p[0] - q[0]);
+      hedgeStroke(h, () => { h.beginPath(); if (cuts.length === 1){ h.arc(cx, cy, r, cuts[0][1], cuts[0][0] + Math.PI * 2); } else { h.arc(cx, cy, r, cuts[0][1], cuts[1][0]); h.moveTo(cx + Math.cos(cuts[1][1]) * r, cy + Math.sin(cuts[1][1]) * r); h.arc(cx, cy, r, cuts[1][1], cuts[0][0] + Math.PI * 2); } }, hw);
+      // vách nối giữa hai vòng
+      if (ring < K) for (let j = 0; j < 2 + ring % 3; j++){ const a = rnd() * 6.28; if (gs.some(x => Math.abs(((a - x + 9.42) % 6.28) - 3.14) < gw * 1.5)) continue;
+        hedgeStroke(h, () => { h.beginPath(); h.moveTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); h.lineTo(cx + Math.cos(a) * (r + step), cy + Math.sin(a) * (r + step)); }, hw); }
+    }
+    leaves(h, W, H);
+    // giữ lá chỉ trên hàng rào: dùng hàng rào làm mặt nạ
+    k.drawImage(hedgeLayer, 0, 0, W, H);
+    // bụi hoa tím
+    for (let i = 0; i < 9; i++){ const a = rnd() * 6.28, d = r0 + step * (1.5 + Math.floor(rnd() * (K - 1))), x = cx + Math.cos(a) * d, y = cy + Math.sin(a) * d;
+      for (let j = 0; j < 16; j++){ k.fillStyle = ['#b07ad8', '#d9a6f0', '#8a56b8', '#f2d8ff'][j % 4]; k.beginPath(); k.arc(x + (rnd() - .5) * step * .5, y + (rnd() - .5) * step * .5, 2 + rnd() * 2.5, 0, 7); k.fill(); } }
+    // đồng hồ mặt trời ở giữa
+    const sr = r0 * .72; const sg = k.createRadialGradient(cx - sr * .3, cy - sr * .3, 2, cx, cy, sr); sg.addColorStop(0, '#f2efe6'); sg.addColorStop(1, '#a9a596');
+    k.fillStyle = 'rgba(0,0,0,.3)'; k.beginPath(); k.arc(cx + 4, cy + 6, sr, 0, 7); k.fill();
+    k.fillStyle = sg; k.beginPath(); k.arc(cx, cy, sr, 0, 7); k.fill(); k.strokeStyle = '#6c685c'; k.lineWidth = 2; k.stroke();
+    k.strokeStyle = '#55524a'; k.lineWidth = 1; for (let j = 0; j < 12; j++){ const a = j / 12 * 6.28; k.beginPath(); k.moveTo(cx + Math.cos(a) * sr * .78, cy + Math.sin(a) * sr * .78); k.lineTo(cx + Math.cos(a) * sr * .92, cy + Math.sin(a) * sr * .92); k.stroke(); }
+    k.font = `${Math.max(8, sr * .16)}px serif`; k.fillStyle = '#4a473f'; k.textAlign = 'center'; k.textBaseline = 'middle';
+    ['XII', 'III', 'VI', 'IX'].forEach((s, j) => { const a = j / 4 * 6.28 - Math.PI / 2; k.fillText(s, cx + Math.cos(a) * sr * .62, cy + Math.sin(a) * sr * .62); });
+    // cổng sắt ở dưới
+    const gy = cy + box, gx = cx; k.strokeStyle = '#1c1c1c'; k.lineWidth = 2.2; for (let j = -4; j <= 4; j++){ k.beginPath(); k.moveTo(gx + j * 6, gy - 14); k.lineTo(gx + j * 6, gy + 14); k.stroke(); }
+    k.beginPath(); k.arc(gx, gy - 14, 26, Math.PI * 1.15, Math.PI * 1.85); k.stroke();
+    maze = c;
+  }
+  const foot = [];
+  function draw(ts){
+    const t = ts / 1000, { cx, cy, r0, step, K } = geo;
+    g.drawImage(maze, 0, 0, W, H);
+    // kim bóng đồng hồ mặt trời quay theo giờ thật
+    const now = new Date(), ang = ((now.getHours() % 12) + now.getMinutes() / 60) / 12 * 6.28 - Math.PI / 2;
+    g.strokeStyle = 'rgba(30,28,24,.55)'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + Math.cos(ang) * r0 * .55, cy + Math.sin(ang) * r0 * .55); g.stroke();
+    g.fillStyle = '#3a3730'; g.beginPath(); g.moveTo(cx, cy - 4); g.lineTo(cx + Math.cos(ang - .1) * r0 * .5, cy + Math.sin(ang - .1) * r0 * .5); g.lineTo(cx, cy + 4); g.fill();
+    // dấu chân vàng đi dần vào trong
+    const lane = r0 + step * (K - .5), n = 14;
+    for (let j = 0; j < n; j++){ const u = ((t * .05 + j / n) % 1), a = Math.PI / 2 - u * 6.28 * .9, r = lane - u * step * (K - 1.2), x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r;
+      g.save(); g.translate(x, y); g.rotate(a - Math.PI); g.fillStyle = `rgba(255,214,90,${.75 * Math.sin(u * Math.PI)})`; g.beginPath(); g.ellipse(j % 2 ? 3 : -3, 0, 2.6, 4.6, 0, 0, 7); g.fill(); g.restore(); }
+    requestAnimationFrame(draw);
+  }
+  function layout(){
+    DPR = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * DPR; cv.height = H * DPR; g.setTransform(DPR, 0, 0, DPR, 0, 0);
+    const A = LH.area(0), K = 6, cx = A.x + A.w / 2, cy = A.y + A.h / 2 + (A.mob ? -10 : 8), R = Math.min(A.w, A.h) / 2 - 4, step = R / (K + 1.9), r0 = step * 1.1;
+    geo = { cx, cy, r0, step, K }; buildMaze();
+    // xếp thẻ giấy dọc theo các lối đi (giữa hai vòng hàng rào)
+    const lanes = []; for (let ring = 1; ring < K; ring++) lanes.push(r0 + step * (ring + .5));
+    const cap = lanes.map(r => Math.max(2, Math.floor(r * 6.28 / (A.mob ? 90 : 130)))), total = cap.reduce((a, b) => a + b, 0);
+    const cnts = cap.map(c => Math.floor(tags.length * c / total)); let left = tags.length - cnts.reduce((a, b) => a + b, 0);
+    for (let li = cnts.length - 1; left > 0; li = (li + cnts.length - 1) % cnts.length, left--) cnts[li]++;
+    let k = 0;
+    lanes.forEach((r, li) => { for (let j = 0; j < cnts[li]; j++, k++){ const a = j / cnts[li] * 6.28 + li * .7; tags[k].el.style.left = cx + Math.cos(a) * r + 'px'; tags[k].el.style.top = cy + Math.sin(a) * r + 'px'; } });
+  }
+  LH.start({ id: 'labyrinth', title: 'LINKHUB: THE LABYRINTH', cardTitle: 'WAYPOINT GUIDE', listTitle: 'PATH NODE LIST',
+    mount(links){
+      document.querySelector('.lh-title').innerHTML = 'LINKHUB: <span>THE LABYRINTH</span>';
+      tags = links.map((L, k) => { const el = document.createElement('button'); el.className = 'tag'; el.dataset.i = L.i; el.style.setProperty('--r', ((k * 37) % 30 - 15) + 'deg'); el.textContent = L.name; stage.appendChild(el); return { i: L.i, el }; });
+      layout(); addEventListener('resize', layout); requestAnimationFrame(draw);
+    } });
+})();
+</script>
+</body>
+</html>
