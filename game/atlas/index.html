@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Cartographer's Atlas · Phòng game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lh.css">
+<style>
+  body.lh{--ink:#3b2814;--dim:rgba(59,40,20,.62);--acc:#7a3b12;--pbg:rgba(236,219,180,.94);--pbd:rgba(110,70,30,.6);--font:'IM Fell English',Georgia,serif;--head:'IM Fell English SC',Georgia,serif;--rad:2px;background:#2a1c0e}
+  .lh-title{color:#5a3210;text-shadow:0 1px 0 rgba(255,240,200,.6);font-size:clamp(20px,2.8vw,38px)}
+  .lh-back,.lh-search{background:rgba(236,219,180,.92)}
+  .lh-go{background:#7a3b12;color:#f3e3bf;border-color:#7a3b12}
+  .lh-go.alt{color:#7a3b12}
+  .lh-card,.lh-list{background:linear-gradient(180deg,rgba(240,225,190,.96),rgba(225,203,160,.96));box-shadow:0 6px 18px rgba(40,20,0,.35);border-radius:2px}
+  .lh-list li button::before{content:"⚑ ";color:#7a3b12}
+  .lh-k{color:#5a3210;font-size:14px;letter-spacing:.06em;font-style:italic;font-family:'IM Fell English',serif;border-bottom:1px solid rgba(90,50,16,.35);padding-bottom:5px}
+  .mark{position:absolute;transform:translate(-50%,-78%);display:flex;flex-direction:column;align-items:center;border:0;background:none;padding:0}
+  .mark svg{width:58px;height:58px;filter:drop-shadow(0 3px 2px rgba(60,30,5,.35))}
+  .mark b{margin-top:-4px;padding:3px 12px 4px;font:400 13px/1 'IM Fell English SC',serif;color:#3b2814;white-space:nowrap;max-width:150px;overflow:hidden;text-overflow:ellipsis;
+    background:linear-gradient(180deg,#f4e6c4,#dcc394);border:1px solid #7a5a30;box-shadow:0 2px 3px rgba(60,30,5,.35);clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
+  .mark.hov svg,.mark.sel svg,.mark:focus-visible svg{transform:translateY(-4px) scale(1.08);transition:transform .2s}
+  .mark.sel b{background:#7a3b12;color:#f6e7c4}
+  .compass{position:absolute;width:120px;height:120px;opacity:.75;pointer-events:none}
+  @media (max-width:760px){ .mark svg{width:42px;height:42px} .mark b{font-size:11px;max-width:96px;padding:2px 8px 3px} .compass{width:70px;height:70px} }
+</style>
+</head>
+<body>
+<div class="stage" id="stage"><canvas class="bg" id="cv"></canvas></div>
+<script src="../lh.js"></script>
+<script>
+(() => {
+  const cv = document.getElementById('cv'), g = cv.getContext('2d'), stage = document.getElementById('stage');
+  let W, H, DPR, marks = [], match = null, seed = 5;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const INK = '#4a2e12';
+  // biểu tượng công trình vẽ tay
+  const ICONS = [
+    `<path d="M29 6l6 14h-12z" fill="#6a8fa0"/><rect x="24" y="20" width="10" height="26" fill="#cdb48a" stroke="${INK}"/><rect x="14" y="30" width="8" height="16" fill="#c2a777" stroke="${INK}"/><path d="M14 30l4-8 4 8z" fill="#6a8fa0" stroke="${INK}"/><rect x="36" y="28" width="8" height="18" fill="#c2a777" stroke="${INK}"/><path d="M36 28l4-9 4 9z" fill="#6a8fa0" stroke="${INK}"/><path d="M27 46v-7h4v7" fill="#5a3a1a"/>`,
+    `<path d="M10 24l19-12 19 12z" fill="#a8664a" stroke="${INK}"/><rect x="12" y="24" width="34" height="4" fill="#d8c29a" stroke="${INK}"/>${[15,22,29,36,43].map(x => `<rect x="${x - 1.5}" y="28" width="3" height="16" fill="#e6d4ae" stroke="${INK}" stroke-width=".7"/>`).join('')}<rect x="10" y="44" width="38" height="4" fill="#cdb48a" stroke="${INK}"/>`,
+    `<rect x="12" y="20" width="34" height="26" fill="#bfa47a" stroke="${INK}"/>${[12,20,28,36,44].map(x => `<rect x="${x - 2}" y="16" width="4" height="5" fill="#bfa47a" stroke="${INK}" stroke-width=".7"/>`).join('')}<rect x="24" y="10" width="10" height="36" fill="#cdb48a" stroke="${INK}"/><path d="M24 10l5-6 5 6" fill="#8a3a2a" stroke="${INK}"/><path d="M26 46v-8a3 3 0 016 0v8" fill="#4a2e12"/>`,
+    `<path d="M22 46l4-30h6l4 30z" fill="#e8dcc0" stroke="${INK}"/><path d="M25 22h8M24 30h10M23 38h12" stroke="#a8433a" stroke-width="3"/><rect x="24" y="10" width="10" height="6" fill="#f8e7a0" stroke="${INK}"/><path d="M23 10l6-5 6 5z" fill="#8a3a2a" stroke="${INK}"/><path d="M34 13l10-3M34 13l10 3" stroke="#f3cf6a" stroke-width="1.2"/>`,
+    `<path d="M14 46V24l6-4 6 4v22M30 46V18l8-6 8 6v28" fill="#b9a07a" stroke="${INK}"/><path d="M18 30h4M18 36h4M34 26h8M34 33h8" stroke="${INK}"/><path d="M8 46h42" stroke="${INK}"/><path d="M12 46q3-6 6 0M40 46q3-5 6 0" fill="#7a9a5a"/>`,
+    `<path d="M29 8l5 10h-10z" fill="#4aa894" stroke="${INK}"/><path d="M22 18h14l-2 28H24z" fill="#5fc0a8" opacity=".85" stroke="${INK}"/><path d="M29 18v28" stroke="#d8fff4"/><path d="M12 46c4-8 8-8 12 0M34 46c4-8 8-8 12 0" fill="#9a7a50" stroke="${INK}"/>`,
+    `<path d="M12 46l6-16 6 10 5-18 6 14 4-6 7 16z" fill="#a89a80" stroke="${INK}"/><path d="M26 22l3 6 3-4" fill="#fff" stroke="${INK}"/>`,
+    `<rect x="16" y="26" width="26" height="20" fill="#cbb088" stroke="${INK}"/><path d="M13 27l16-14 16 14z" fill="#8a4a2a" stroke="${INK}"/><rect x="25" y="34" width="8" height="12" fill="#5a3a1a"/><rect x="19" y="30" width="4" height="4" fill="#f8e7a0" stroke="${INK}" stroke-width=".6"/><rect x="35" y="30" width="4" height="4" fill="#f8e7a0" stroke="${INK}" stroke-width=".6"/>`
+  ];
+  const ROSE = `<svg viewBox="0 0 100 100" fill="none" stroke="${INK}"><circle cx="50" cy="50" r="34" stroke-width=".8"/><circle cx="50" cy="50" r="30" stroke-width=".5" stroke-dasharray="2 2"/>${[0,45,90,135,180,225,270,315].map(a => `<path d="M50 50 L${50 + Math.sin(a * Math.PI / 180) * (a % 90 ? 26 : 44)} ${50 - Math.cos(a * Math.PI / 180) * (a % 90 ? 26 : 44)}" stroke-width="${a % 90 ? .8 : 1.4}"/>`).join('')}<path d="M50 6l5 44-5 4-5-4z" fill="${INK}"/><path d="M50 94l5-44-5-4-5 4z" fill="#d8c29a"/><text x="50" y="5" font-size="9" text-anchor="middle" fill="${INK}" stroke="none" font-family="IM Fell English SC">N</text><text x="96" y="53" font-size="9" fill="${INK}" stroke="none">E</text><text x="0" y="53" font-size="9" fill="${INK}" stroke="none">W</text><text x="50" y="100" font-size="9" text-anchor="middle" fill="${INK}" stroke="none">S</text></svg>`;
+  function paper(){
+    g.fillStyle = '#e8d3a5'; g.fillRect(0, 0, W, H);
+    seed = 9;
+    for (let i = 0; i < 2600; i++){ g.fillStyle = `rgba(${rnd() > .5 ? '120,80,30' : '255,245,220'},${rnd() * .06})`; g.fillRect(rnd() * W, rnd() * H, rnd() * 3 + 1, rnd() * 3 + 1); }
+    for (let i = 0; i < 9; i++){ const x = rnd() * W, y = rnd() * H, r = 40 + rnd() * 160, s = g.createRadialGradient(x, y, r * .2, x, y, r); s.addColorStop(0, 'rgba(150,100,40,.0)'); s.addColorStop(.85, 'rgba(150,100,40,.10)'); s.addColorStop(1, 'rgba(150,100,40,0)'); g.fillStyle = s; g.fillRect(x - r, y - r, r * 2, r * 2); }
+    const v = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .35, W / 2, H / 2, Math.max(W, H) * .75); v.addColorStop(0, 'rgba(90,50,10,0)'); v.addColorStop(.8, 'rgba(90,50,10,.35)'); v.addColorStop(1, 'rgba(40,20,0,.85)');
+    g.fillStyle = v; g.fillRect(0, 0, W, H);
+  }
+  function island(A){
+    seed = 21;
+    const cx = A.x + A.w / 2, cy = A.y + A.h / 2, rx = A.w * .47, ry = A.h * .5, N = 140, ph = [rnd() * 6, rnd() * 6, rnd() * 6];
+    const pts = Array.from({ length: N }, (_, k) => { const a = k / N * Math.PI * 2, n = 1 + .08 * Math.sin(a * 3 + ph[0]) + .06 * Math.sin(a * 7 + ph[1]) + .03 * Math.sin(a * 17 + ph[2]) + (rnd() - .5) * .025; return [cx + Math.cos(a) * rx * n, cy + Math.sin(a) * ry * n]; });
+    const path = (sc) => { g.beginPath(); pts.forEach(([x, y], k) => { const X = cx + (x - cx) * sc, Y = cy + (y - cy) * sc; k ? g.lineTo(X, Y) : g.moveTo(X, Y); }); g.closePath(); };
+    // biển: tô xanh nhạt ngoài đảo + sóng nét bút
+    g.fillStyle = 'rgba(95,140,145,.22)'; g.fillRect(0, 0, W, H);
+    g.strokeStyle = 'rgba(60,100,110,.35)'; g.lineWidth = 1; for (let i = 0; i < 60; i++){ const x = rnd() * W, y = rnd() * H; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 6, y - 4, x + 12, y); g.quadraticCurveTo(x + 18, y + 4, x + 24, y); g.stroke(); }
+    // nước ven bờ
+    for (let k = 5; k >= 1; k--){ path(1 + k * .035); g.strokeStyle = `rgba(70,120,130,${.07 * (6 - k) / 2})`; g.lineWidth = 1; g.stroke(); }
+    path(1.03); g.fillStyle = 'rgba(110,160,165,.25)'; g.fill();
+    path(1); const fill = g.createRadialGradient(cx, cy, 0, cx, cy, Math.max(rx, ry)); fill.addColorStop(0, '#efdcae'); fill.addColorStop(1, '#d9bf86'); g.fillStyle = fill; g.fill();
+    g.strokeStyle = INK; g.lineWidth = 1.6; g.stroke();
+    // đồi núi và cây vẽ tay
+    for (let i = 0; i < 70; i++){ const a = rnd() * 6.28, d = Math.sqrt(rnd()) * .85, x = cx + Math.cos(a) * rx * d, y = cy + Math.sin(a) * ry * d;
+      g.strokeStyle = 'rgba(74,46,18,.55)'; g.lineWidth = 1; g.beginPath();
+      if (i % 3) { g.moveTo(x - 7, y); g.quadraticCurveTo(x, y - 9, x + 7, y); } else { g.moveTo(x, y); g.lineTo(x, y - 6); g.moveTo(x - 4, y - 4); g.arc(x, y - 7, 3.5, 0, 7); }
+      g.stroke(); }
+    // sông
+    g.strokeStyle = 'rgba(70,120,140,.6)'; g.lineWidth = 2; g.beginPath(); g.moveTo(cx - rx * .2, cy - ry * .9); g.bezierCurveTo(cx + rx * .1, cy - ry * .3, cx - rx * .3, cy + ry * .2, cx + rx * .05, cy + ry * .95); g.stroke();
+  }
+  function routes(){
+    g.setLineDash([5, 6]); g.strokeStyle = 'rgba(74,46,18,.75)'; g.lineWidth = 1.4;
+    const order = marks.slice().sort((a, b) => a.x - b.x);
+    for (let k = 1; k < order.length; k++){ const a = order[k - 1], b = order[k]; if (match && !(match.has(a.i) && match.has(b.i))) continue; g.beginPath(); g.moveTo(a.x, a.y); g.quadraticCurveTo((a.x + b.x) / 2, Math.min(a.y, b.y) - 30, b.x, b.y); g.stroke(); }
+    g.setLineDash([]);
+  }
+  function draw(){ g.setTransform(DPR, 0, 0, DPR, 0, 0); paper(); island(LH.area(10)); routes();
+    // chữ ghi chú nghiêng như sổ tay
+    g.font = 'italic 14px "IM Fell English", serif'; g.fillStyle = 'rgba(74,46,18,.55)';
+    [['Here be curious links', .82, .9], ['Terra incognita', .62, .13]].forEach(([s, x, y]) => g.fillText(s, x * W, y * H)); }
+  function layout(){
+    DPR = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * DPR; cv.height = H * DPR;
+    const A = LH.area(10), inner = { x: A.x + A.w * .12, y: A.y + A.h * .14, w: A.w * .76, h: A.h * .74 }, pts = LH.scatter(marks.length, inner, 3);
+    marks.forEach((m, k) => { m.x = pts[k].x; m.y = pts[k].y; m.el.style.left = m.x + 'px'; m.el.style.top = m.y + 'px'; });
+    document.querySelectorAll('.compass').forEach((c, k) => { const p = [[A.x + 6, A.y + A.h - 110], [A.x + A.w - 120, A.y + 4]][k]; c.style.left = p[0] + 'px'; c.style.top = p[1] + 'px'; });
+    draw();
+  }
+  LH.start({ id: 'atlas', title: "LINKHUB: THE CARTOGRAPHER'S ATLAS", cardTitle: 'Route Legend', listTitle: 'Index of Regions',
+    mount(links){
+      for (let k = 0; k < 2; k++){ const c = document.createElement('div'); c.className = 'compass'; c.innerHTML = ROSE; stage.appendChild(c); }
+      marks = links.map(L => { const el = document.createElement('button'); el.className = 'mark'; el.dataset.i = L.i;
+        el.innerHTML = `<svg viewBox="0 0 58 50">${ICONS[L.i % ICONS.length]}</svg><b>${LH.esc(L.name)}</b>`; stage.appendChild(el); return { i: L.i, el }; });
+      layout(); addEventListener('resize', layout);
+    },
+    filter(m){ match = m; if (W) draw(); } });
+})();
+</script>
+</body>
+</html>
