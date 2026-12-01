@@ -18,7 +18,8 @@
     document.body.insertAdjacentHTML('afterbegin', `
       <header class="lh-top">
         <a class="lh-back" href="../?hub" aria-label="Về sảnh">← SẢNH</a>
-        <h1 class="lh-title">${esc(cfg.title)}</h1>
+        <h1 class="lh-title">${esc(cfg.title || '')}</h1>
+        ${cfg.sound ? '<button class="lh-snd" id="lhSnd" aria-label="Bật / tắt âm thanh">♪ ÂM THANH</button>' : ''}
         <label class="lh-search"><span aria-hidden="true">⌕</span><input id="lhQ" type="search" placeholder="Tìm link…" autocomplete="off"></label>
         <span class="lh-count" id="lhCount"></span>
       </header>
@@ -47,7 +48,36 @@
     const top = mob ? 104 : 78, bottom = mob ? 70 : 20;
     return { x: (right || mob ? 0 : side) + pad, y: top + pad, w: W - side - pad * 2, h: H - top - bottom - pad * 2, mob };
   }
+  // âm thanh nền tự tạo bằng Web Audio (không cần tệp). Bật ở lần chạm/bấm đầu tiên, nhớ lựa chọn tắt/bật.
+  let AC = null, OUT = null, sndOn = true;
+  try { sndOn = localStorage.getItem('lh-sound') !== 'off'; } catch (e) {}
+  function sound(build){
+    const btn = $('#lhSnd'), show = () => btn.classList.toggle('off', !sndOn);
+    const go = () => {
+      if (!AC){ AC = new (window.AudioContext || window.webkitAudioContext)(); OUT = AC.createGain(); OUT.gain.value = 0; OUT.connect(AC.destination); build(AC, OUT); }
+      AC.resume(); OUT.gain.setTargetAtTime(sndOn ? 1 : 0, AC.currentTime, .6);
+    };
+    show();
+    btn.onclick = e => { e.stopPropagation(); sndOn = !sndOn; try { localStorage.setItem('lh-sound', sndOn ? 'on' : 'off'); } catch (er) {} show(); go(); };
+    const first = () => { if (sndOn) go(); removeEventListener('pointerdown', first, true); removeEventListener('keydown', first, true); };
+    addEventListener('pointerdown', first, true); addEventListener('keydown', first, true);
+    document.addEventListener('visibilitychange', () => { if (AC) document.hidden ? AC.suspend() : (sndOn && AC.resume()); });
+  }
+  // nhiễu trắng dùng chung cho các âm thanh
+  function noise(ac, sec = 2){ const b = ac.createBuffer(1, ac.sampleRate * sec, ac.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; const s = ac.createBufferSource(); s.buffer = b; s.loop = true; return s; }
+  // ảnh nền phủ kín màn hình (object-fit: cover): đổi toạ độ trong ảnh → toạ độ màn hình
+  function cover(iw, ih){ const W = innerWidth, H = innerHeight, k = Math.max(W / iw, H / ih), ox = (W - iw * k) / 2, oy = (H - ih * k) / 2; return { k, map: (x, y) => [ox + x * k, oy + y * k] }; }
+  // "thế giới" theo ảnh nền: phủ kín màn hình; điện thoại dọc thì vuốt ngang để xem cả ảnh
+  function world(iw, ih){
+    const st = $('.stage'), w = $('.world'), W = innerWidth, H = innerHeight, k = Math.max(W / iw, H / ih), ww = iw * k, wh = ih * k, pan = W < H;
+    Object.assign(w.style, { width: ww + 'px', height: wh + 'px', left: (pan ? 0 : (W - ww) / 2) + 'px', top: (pan ? 0 : (H - wh) / 2) + 'px' });
+    st.classList.toggle('pan', pan);
+    if (pan && !st.dataset.c){ st.scrollLeft = (ww - W) / 2; st.dataset.c = 1;
+      const h = document.createElement('div'); h.className = 'lh-swipe'; h.textContent = '← vuốt ngang để xem →'; document.body.appendChild(h); setTimeout(() => h.remove(), 4200); }
+    return { k, w: ww, h: wh };
+  }
   window.LH = {
+    noise, cover, world, get audio(){ return AC; }, get out(){ return OUT; }, get soundOn(){ return sndOn; },
     esc, host, ytId, touch, reduce, scatter, area,
     async start(cfg){
       document.body.classList.add('lh', 'lh-' + cfg.id);
@@ -57,6 +87,10 @@
         const d = await (await fetch('../links.json', { cache: 'no-cache' })).json();
         links = (d.links || []).filter(x => x.room === cfg.id && x.url).map((x, i) => ({ ...x, i, host: host(x.url), yt: ytId(x.url) }));
       } catch (e) { links = []; }
+      // link YouTube chưa có tên: tự lấy tên video (tối đa 3 giây)
+      await Promise.race([Promise.all(links.filter(L => !L.name && L.yt).map(L => fetch('https://noembed.com/embed?url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + L.yt)).then(r => r.json()).then(j => { if (j.title) L.name = j.title; if (j.author_name && !L.desc) L.desc = j.author_name; }).catch(() => {}))), new Promise(r => setTimeout(r, 3000))]);
+      links.forEach((L, k) => { if (!L.name) L.name = L.yt ? 'Video ' + (k + 1) : L.host; });
+      if (cfg.sound) sound(cfg.sound);
       const card = $('#lhCard'), list = $('#lhList'), panel = $('#lhPanel');
       let sel = -1, hov = -1, matches = null;
       const els = () => document.querySelectorAll('[data-i]');
@@ -81,7 +115,7 @@
           if (i === hov) return; hov = i;
           els().forEach(e => e.classList.toggle('hov', +e.dataset.i === i));
           if (cfg.hover) cfg.hover(i);
-          if (!touch && i >= 0 && sel < 0) api.preview(i);
+          if (!touch && !cfg.hidden && i >= 0 && sel < 0) api.preview(i);
         },
         preview(i){ const L = links[i]; if (!L) return; card.innerHTML = `<div class="lh-k">${esc(cfg.cardTitle || 'THÔNG TIN')}</div>${cfg.cardArt ? cfg.cardArt(L) : ''}<h2 class="lh-name">${esc(L.name)}</h2><p class="lh-desc">${esc(L.desc || '')}</p><div class="lh-host">${esc(L.host)} · bấm để chọn</div>`; },
         open(i){ const L = links[i]; if (L) window.open(L.url, '_blank', 'noopener'); },
@@ -92,7 +126,7 @@
       list.innerHTML = links.map(L => `<li data-n="${L.i}"><button>${esc(L.name)}</button></li>`).join('');
       list.addEventListener('click', e => { const li = e.target.closest('li'); if (li) api.select(+li.dataset.n, 'list'); });
       $('#lhFold').onclick = () => panel.classList.toggle('fold');
-      if (innerWidth < 760) panel.classList.add('fold');
+      if (innerWidth < 760 || cfg.hidden) panel.classList.add('fold');
       // tìm kiếm
       const q = $('#lhQ'), count = $('#lhCount');
       const runQ = () => {

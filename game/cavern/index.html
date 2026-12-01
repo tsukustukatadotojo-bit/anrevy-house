@@ -6,100 +6,85 @@
 <title>Cavern Archive · Phòng game</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@500;700&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="preload" as="image" href="../media/rooms/cavern.jpg">
 <link rel="stylesheet" href="../lh.css">
 <style>
-  body.lh{--ink:#d8fff4;--dim:rgba(170,240,220,.6);--acc:#3ff0c4;--pbg:rgba(3,22,22,.82);--pbd:rgba(63,240,196,.45);--font:'Rajdhani',sans-serif;--head:'Share Tech Mono',monospace;--rad:3px;background:#021012}
-  .lh-title{font-size:clamp(18px,2vw,26px);text-align:left;color:var(--acc);letter-spacing:.08em;text-shadow:0 0 14px rgba(63,240,196,.6)}
-  .lh-title::before{content:"✺ ";}
-  .lh-card,.lh-list{box-shadow:0 0 22px rgba(63,240,196,.12),inset 0 0 0 1px rgba(63,240,196,.08)}
-  .node{position:absolute;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:16px;display:grid;place-items:center;
-    background:radial-gradient(circle at 50% 35%,rgba(70,255,210,.22),rgba(4,40,38,.85) 70%);border:1.5px solid rgba(80,255,210,.55);
-    box-shadow:0 0 18px rgba(63,240,196,.35),inset 0 0 14px rgba(63,240,196,.25);transition:transform .25s,box-shadow .25s,opacity .35s,filter .35s}
-  .node svg{width:40px;height:40px;filter:drop-shadow(0 0 6px currentColor)}
-  .node b{position:absolute;top:100%;left:50%;transform:translate(-50%,6px);font:500 11px/1.1 var(--head);color:var(--ink);white-space:nowrap;padding:2px 5px;background:rgba(2,16,16,.75);border:1px solid rgba(63,240,196,.3);border-radius:2px;max-width:130px;overflow:hidden;text-overflow:ellipsis}
-  .node.hov,.node.sel,.node:focus-visible{transform:scale(1.14);box-shadow:0 0 30px rgba(63,240,196,.75),inset 0 0 18px rgba(63,240,196,.45);z-index:2}
-  .node.sel{border-color:#c9fff0}
-  .spec{width:100%;height:120px;margin:-2px 0 8px;display:block}
-  @media (max-width:760px){ .node{width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:12px} .node svg{width:32px;height:32px} .node b{font-size:10px;max-width:90px} }
+  body.lh{--ink:#d8fff4;--dim:rgba(170,240,220,.6);--acc:#3ff0c4;--pbg:rgba(3,22,22,.78);--pbd:rgba(63,240,196,.45);--font:'Rajdhani',sans-serif;--head:'Share Tech Mono',monospace;--rad:3px;background:#021012}
+  .lh-title{font-size:clamp(18px,2vw,26px);color:var(--acc);letter-spacing:.08em;text-shadow:0 0 14px rgba(63,240,196,.6)}
+  .gem{position:absolute;width:var(--s);height:var(--s);margin:calc(var(--s) / -2) 0 0 calc(var(--s) / -2);border:0;padding:0;background:none;animation:bob var(--d) ease-in-out infinite alternate}
+  .gem::before{content:"";position:absolute;inset:16%;transform:rotate(45deg) scaleY(1.35);border-radius:3px;
+    background:linear-gradient(135deg,#fff 0,var(--c) 30%,var(--c2) 75%);box-shadow:0 0 12px 3px var(--c),0 0 30px 6px var(--c2),inset 0 0 6px rgba(255,255,255,.8);animation:glow var(--g) ease-in-out infinite alternate}
+  @keyframes bob{from{transform:translate(0,-7px) rotate(-6deg)}to{transform:translate(4px,7px) rotate(6deg)}}
+  @keyframes glow{from{opacity:.7;filter:brightness(.9)}to{opacity:1;filter:brightness(1.4)}}
+  .gem.hov::before,.gem.sel::before,.gem:focus-visible::before{filter:brightness(1.8);box-shadow:0 0 22px 8px var(--c),0 0 50px 12px var(--c2)}
+  .gem.sel{animation-play-state:paused}
+  #ff{position:fixed;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
 </style>
 </head>
 <body class="right">
-<div class="stage" id="stage"><canvas class="bg" id="cv"></canvas></div>
+<div class="stage"><div class="world" id="world"><img class="bgimg" src="../media/rooms/cavern.jpg" alt=""></div></div>
+<canvas id="ff" aria-hidden="true"></canvas>
 <script src="../lh.js"></script>
 <script>
 (() => {
-  const cv = document.getElementById('cv'), g = cv.getContext('2d'), stage = document.getElementById('stage');
-  let W, H, DPR, nodes = [], edges = [], match = null, sel = -1;
-  const COLS = ['#5dffcf', '#8cff6a', '#c58bff', '#ffd37a', '#6ad9ff'];
-  const GLYPH = [
-    c => `<svg viewBox="0 0 40 40" style="color:${c}"><path d="M6 20c0-8 6.5-13 14-13s14 5 14 13H6z" fill="${c}" opacity=".85"/><path d="M16 20h8l-1.5 13h-5z" fill="#e8fff6"/><circle cx="14" cy="14" r="2" fill="#fff" opacity=".7"/><circle cx="25" cy="12" r="1.5" fill="#fff" opacity=".6"/></svg>`,
-    c => `<svg viewBox="0 0 40 40" style="color:${c}"><path d="M20 3l7 12-7 22-7-22z" fill="${c}" opacity=".85"/><path d="M11 13l5 6-3 14-6-12z M29 13l-5 6 3 14 6-12z" fill="${c}" opacity=".55"/><path d="M20 3l3 12-3 22" stroke="#fff" stroke-width="1" fill="none" opacity=".6"/></svg>`,
-    c => `<svg viewBox="0 0 40 40" style="color:${c}"><path d="M20 36V18" stroke="#bfffe6" stroke-width="2"/><path d="M20 22c-8 0-12-6-12-12 7 0 12 4 12 12zM20 18c0-7 4-12 12-12 0 7-4 12-12 12z" fill="${c}" opacity=".85"/></svg>`,
-    c => `<svg viewBox="0 0 40 40" style="color:${c}"><circle cx="20" cy="16" r="5" fill="#fff8d0"/>${[0,1,2,3,4].map(k => `<ellipse cx="20" cy="8" rx="4.5" ry="7" fill="${c}" opacity=".8" transform="rotate(${k * 72} 20 16)"/>`).join('')}<path d="M20 22v14" stroke="#9fffd8" stroke-width="2"/></svg>`,
-    c => `<svg viewBox="0 0 40 40" style="color:${c}"><path d="M8 34c0-10 4-16 12-16s12 6 12 16z" fill="${c}" opacity=".35"/>${[[12,26,3],[20,22,4],[28,27,3],[16,31,2.5],[25,32,2.5]].map(([x,y,r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`).join('')}</svg>`
-  ];
-  const R = (a, b) => a + Math.random() * (b - a);
-  const spores = Array.from({ length: 90 }, () => ({ x: Math.random(), y: Math.random(), r: R(.6, 2.2), v: R(.004, .015), p: R(0, 6) }));
-  const drips = Array.from({ length: 26 }, () => ({ x: Math.random(), y: Math.random(), v: R(.08, .22), l: R(6, 18) }));
-  let cave = null;
-  function buildCave(){
-    // vẽ sẵn vách hang, nhũ đá, tinh thể vào một canvas tĩnh
-    const c = document.createElement('canvas'); c.width = W * DPR; c.height = H * DPR; const k = c.getContext('2d'); k.scale(DPR, DPR);
-    const bg = k.createRadialGradient(W * .42, H * .5, 0, W * .42, H * .5, Math.max(W, H) * .75); bg.addColorStop(0, '#0f5a52'); bg.addColorStop(.45, '#06302f'); bg.addColorStop(1, '#010a0b');
-    k.fillStyle = bg; k.fillRect(0, 0, W, H);
-    // màn sáng xa
-    for (let i = 0; i < 6; i++){ const x = R(.1, .8) * W, gr = k.createLinearGradient(x, 0, x + 40, H); gr.addColorStop(0, 'rgba(120,255,220,.12)'); gr.addColorStop(1, 'rgba(120,255,220,0)'); k.fillStyle = gr; k.beginPath(); k.moveTo(x - 30, 0); k.lineTo(x + 40, 0); k.lineTo(x + 140, H); k.lineTo(x - 60, H); k.fill(); }
-    // các lớp vách đá
-    const layer = (col, depth, side) => { k.fillStyle = col; k.beginPath(); const x0 = side < 0 ? 0 : W; k.moveTo(x0, 0); for (let y = 0; y <= H; y += 24){ const w = depth * W * (.6 + .4 * Math.sin(y * .011 + side * 3) + R(-.08, .08)); k.lineTo(side < 0 ? w : W - w, y); } k.lineTo(x0, H); k.fill(); };
-    layer('rgba(3,28,26,.9)', .16, -1); layer('rgba(3,28,26,.9)', .14, 1); layer('rgba(1,12,12,.95)', .08, -1); layer('rgba(1,12,12,.95)', .07, 1);
-    // nhũ đá
-    for (let x = 0; x < W; x += R(18, 46)){ const h = R(30, 150) * (1 - Math.abs(x / W - .45) * .6), w = R(10, 30); const gr = k.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#021514'); gr.addColorStop(1, 'rgba(10,70,62,.9)');
-      k.fillStyle = gr; k.beginPath(); k.moveTo(x - w, 0); k.quadraticCurveTo(x - w * .2, h * .6, x, h); k.quadraticCurveTo(x + w * .2, h * .6, x + w, 0); k.fill(); }
-    // nước dưới đáy
-    const wg = k.createLinearGradient(0, H * .82, 0, H); wg.addColorStop(0, 'rgba(40,200,170,0)'); wg.addColorStop(1, 'rgba(40,200,170,.22)'); k.fillStyle = wg; k.fillRect(0, H * .82, W, H * .18);
-    // cụm tinh thể
-    const crystal = (x, y, s, col) => { for (let i = 0; i < 6; i++){ const a = R(-.7, .7), h = s * R(.5, 1.2), w = s * R(.12, .2); k.save(); k.translate(x + R(-s * .3, s * .3), y); k.rotate(a);
-      const gr = k.createLinearGradient(-w, 0, w, -h); gr.addColorStop(0, col + 'cc'); gr.addColorStop(.5, '#e8fffa'); gr.addColorStop(1, col + '88');
-      k.shadowColor = col; k.shadowBlur = 24; k.fillStyle = gr; k.beginPath(); k.moveTo(-w, 0); k.lineTo(-w, -h * .8); k.lineTo(0, -h); k.lineTo(w, -h * .8); k.lineTo(w, 0); k.fill(); k.restore(); } };
-    crystal(W * .06, H * .98, 120, '#3ff0c4'); crystal(W * .55, H * 1.0, 90, '#5fd8ff'); crystal(W * .2, H * .62, 50, '#3ff0c4'); crystal(W * .68, H * .45, 40, '#9fffe6');
-    // nấm phát sáng trên vách
-    for (let i = 0; i < 26; i++){ const x = i % 2 ? R(0, W * .15) : R(W * .6, W * .72), y = R(H * .3, H), r = R(3, 9); k.shadowColor = '#7dffcf'; k.shadowBlur = 14; k.fillStyle = 'rgba(140,255,210,.8)'; k.beginPath(); k.ellipse(x, y, r, r * .6, 0, Math.PI, 0); k.fill(); k.fillRect(x - .8, y, 1.6, r); }
-    k.shadowBlur = 0; cave = c;
+  const world = document.getElementById('world'), cv = document.getElementById('ff'), g = cv.getContext('2d');
+  const IW = 1376, IH = 768, COL = [['#7dffe0', '#19c99a'], ['#a8e6ff', '#2f8cff'], ['#e6a8ff', '#9a3cff'], ['#ffb8e6', '#ff3caa'], ['#fff2a8', '#ffb43c'], ['#b8ffa8', '#3cdc3c']];
+  let gems = [], flies = [];
+  function place(){
+    const { k } = LH.world(IW, IH);
+    // rải hình thoi trong vùng giữa ảnh (tránh mép tối)
+    const pts = LH.scatter(gems.length, { x: 150, y: 140, w: 1080, h: 520 }, 23);
+    gems.forEach((gm, n) => { gm.el.style.left = pts[n].x * k + 'px'; gm.el.style.top = pts[n].y * k + 'px'; });
+    const D = Math.min(devicePixelRatio || 1, 2); cv.width = innerWidth * D; cv.height = innerHeight * D; g.setTransform(D, 0, 0, D, 0, 0);
+    const n = Math.round(Math.min(220, innerWidth * innerHeight / 7000));
+    flies = Array.from({ length: n }, () => ({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, a: Math.random() * 6.28, v: .3 + Math.random() * .9, p: Math.random() * 6.28, f: .6 + Math.random() * 1.6, r: .8 + Math.random() * 1.8, c: Math.random() < .75 ? [210, 255, 120] : [120, 255, 220] }));
   }
-  function layout(){
-    DPR = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * DPR; cv.height = H * DPR; g.setTransform(DPR, 0, 0, DPR, 0, 0);
-    buildCave();
-    const A = LH.area(40), pts = LH.scatter(nodes.length, A, 11);
-    nodes.forEach((n, k) => { n.x = pts[k].x; n.y = pts[k].y; n.el.style.left = n.x + 'px'; n.el.style.top = n.y + 'px'; });
-    // nối mỗi nút với 2 nút gần nhất
-    edges = []; const seen = new Set();
-    nodes.forEach((a, i) => { nodes.map((b, j) => [j, Math.hypot(a.x - b.x, a.y - b.y)]).filter(([j]) => j !== i).sort((p, q) => p[1] - q[1]).slice(0, 2).forEach(([j]) => { const key = Math.min(i, j) + '-' + Math.max(i, j); if (!seen.has(key)){ seen.add(key); edges.push([i, j, Math.random()]); } }); });
-  }
+  // đom đóm bay liên tục, chớp sáng
   function draw(ts){
-    const t = ts / 1000;
-    g.drawImage(cave, 0, 0, W, H);
-    // dây nối phát sáng + xung chạy
-    edges.forEach(([i, j, ph]) => {
-      const a = nodes[i], b = nodes[j], mx = (a.x + b.x) / 2 + (a.y - b.y) * .18, my = (a.y + b.y) / 2 + (b.x - a.x) * .18;
-      const on = !match || (match.has(a.i) && match.has(b.i)), hi = a.i === sel || b.i === sel;
-      g.strokeStyle = `rgba(110,255,215,${on ? (hi ? .8 : .32) : .06})`; g.lineWidth = hi ? 2 : 1.2; g.beginPath(); g.moveTo(a.x, a.y); g.quadraticCurveTo(mx, my, b.x, b.y); g.stroke();
-      if (on){ const u = (t * .25 + ph) % 1, x = (1 - u) ** 2 * a.x + 2 * (1 - u) * u * mx + u * u * b.x, y = (1 - u) ** 2 * a.y + 2 * (1 - u) * u * my + u * u * b.y;
-        g.fillStyle = 'rgba(200,255,240,.9)'; g.shadowColor = '#5dffcf'; g.shadowBlur = 10; g.beginPath(); g.arc(x, y, 2, 0, 7); g.fill(); g.shadowBlur = 0; }
+    const t = ts / 1000, W = innerWidth, H = innerHeight; g.clearRect(0, 0, W, H);
+    g.globalCompositeOperation = 'lighter';
+    flies.forEach(f => {
+      f.a += (Math.sin(t * .7 + f.p) * .04) + (Math.random() - .5) * .12; f.x += Math.cos(f.a) * f.v; f.y += Math.sin(f.a) * f.v * .8 - .05;
+      if (f.x < -10) f.x = W + 10; if (f.x > W + 10) f.x = -10; if (f.y < -10) f.y = H + 10; if (f.y > H + 10) f.y = -10;
+      const b = Math.max(0, Math.sin(t * f.f + f.p)) ** 2, [r, gg, bb] = f.c, rad = f.r * 7;
+      const gr = g.createRadialGradient(f.x, f.y, 0, f.x, f.y, rad); gr.addColorStop(0, `rgba(${r},${gg},${bb},${.15 + .85 * b})`); gr.addColorStop(.25, `rgba(${r},${gg},${bb},${.25 * b})`); gr.addColorStop(1, `rgba(${r},${gg},${bb},0)`);
+      g.fillStyle = gr; g.beginPath(); g.arc(f.x, f.y, rad, 0, 7); g.fill();
     });
-    // giọt nước rơi
-    g.strokeStyle = 'rgba(140,255,225,.45)'; g.lineWidth = 1;
-    drips.forEach(d => { d.y += d.v / 60; if (d.y > 1) { d.y = 0; d.x = Math.random(); } g.beginPath(); g.moveTo(d.x * W, d.y * H); g.lineTo(d.x * W, d.y * H + d.l); g.stroke(); });
-    // bào tử bay
-    spores.forEach(s => { s.y -= s.v / 60; if (s.y < 0) s.y = 1; const x = (s.x + Math.sin(t * .5 + s.p) * .01) * W; g.fillStyle = `rgba(150,255,220,${.35 + .4 * Math.sin(t * 2 + s.p) ** 2})`; g.beginPath(); g.arc(x, s.y * H, s.r, 0, 7); g.fill(); });
+    g.globalCompositeOperation = 'source-over';
     requestAnimationFrame(draw);
   }
-  LH.start({ id: 'cavern', title: 'LINKHUB // CAVERN ARCHIVE', cardTitle: 'SPECIMEN STATS', listTitle: 'SPECIES DATA',
-    cardArt: L => { const k = L.i % GLYPH.length, c = COLS[L.i % COLS.length]; return `<div class="spec" style="display:grid;place-items:center;background:radial-gradient(circle,rgba(63,240,196,.18),transparent 70%)">${GLYPH[k](c).replace('<svg', '<svg width="96" height="96"')}</div>`; },
+  // âm thanh rừng đêm: gió lá, côn trùng, chim lích chích, và tiếng tu hú
+  function forest(ac, out){
+    const wind = LH.noise(ac, 4), lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 700; const wg = ac.createGain(); wg.gain.value = .08;
+    wind.connect(lp).connect(wg).connect(out); wind.start();
+    const lfo = ac.createOscillator(), lg = ac.createGain(); lfo.frequency.value = .07; lg.gain.value = .05; lfo.connect(lg).connect(wg.gain); lfo.start();
+    const leaves = LH.noise(ac, 3), hp = ac.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 3500; const lvg = ac.createGain(); lvg.gain.value = .012; leaves.connect(hp).connect(lvg).connect(out); leaves.start();
+    // dế kêu
+    const cr = ac.createOscillator(), crg = ac.createGain(), am = ac.createOscillator(), amg = ac.createGain(); cr.frequency.value = 4400; am.frequency.value = 28; amg.gain.value = .006; crg.gain.value = 0;
+    am.connect(amg).connect(crg.gain); cr.connect(crg).connect(out); cr.start(); am.start();
+    const chirp = () => { const t = ac.currentTime, n = 2 + Math.floor(Math.random() * 4), base = 2600 + Math.random() * 1800;
+      for (let j = 0; j < n; j++){ const o = ac.createOscillator(), gg = ac.createGain(), s = t + j * .12; o.type = 'sine'; o.frequency.setValueAtTime(base, s); o.frequency.exponentialRampToValueAtTime(base * 1.5, s + .06);
+        gg.gain.setValueAtTime(0, s); gg.gain.linearRampToValueAtTime(.03, s + .01); gg.gain.exponentialRampToValueAtTime(.0001, s + .09); o.connect(gg).connect(out); o.start(s); o.stop(s + .1); }
+      setTimeout(chirp, 3000 + Math.random() * 7000); };
+    // tu hú: "tu… HÚ" lên dần, lặp 4-6 lần
+    const koel = () => { const t0 = ac.currentTime + .1, reps = 4 + Math.floor(Math.random() * 3);
+      for (let j = 0; j < reps; j++){ const s = t0 + j * 1.05, up = 1 + j * .06, o = ac.createOscillator(), gg = ac.createGain(), bp = ac.createBiquadFilter(), vib = ac.createOscillator(), vg = ac.createGain();
+        bp.type = 'bandpass'; bp.frequency.value = 900 * up; bp.Q.value = 3; vib.frequency.value = 6; vg.gain.value = 8; vib.connect(vg).connect(o.frequency);
+        o.type = 'triangle'; o.frequency.setValueAtTime(620 * up, s); o.frequency.linearRampToValueAtTime(660 * up, s + .18);
+        o.frequency.setValueAtTime(760 * up, s + .26); o.frequency.linearRampToValueAtTime(900 * up, s + .62);
+        gg.gain.setValueAtTime(0, s); gg.gain.linearRampToValueAtTime(.07, s + .04); gg.gain.linearRampToValueAtTime(.02, s + .2); gg.gain.linearRampToValueAtTime(.09, s + .3); gg.gain.linearRampToValueAtTime(0, s + .7);
+        o.connect(bp).connect(gg).connect(out); o.start(s); o.stop(s + .75); vib.start(s); vib.stop(s + .75); }
+      setTimeout(koel, 14000 + Math.random() * 14000); };
+    setTimeout(chirp, 1500); setTimeout(koel, 3500);
+  }
+  LH.start({ id: 'cavern', title: 'CAVERN ARCHIVE', cardTitle: 'SPECIMEN STATS', listTitle: 'SPECIES DATA', hidden: true, sound: forest,
+    hint: 'Bấm vào một hình thoi phát sáng để xem link',
     mount(links){
-      nodes = links.map(L => { const el = document.createElement('button'); el.className = 'node'; el.dataset.i = L.i; el.innerHTML = GLYPH[L.i % GLYPH.length](COLS[L.i % COLS.length]) + `<b>${LH.esc(L.name)}</b>`; stage.appendChild(el); return { i: L.i, el }; });
-      layout(); addEventListener('resize', layout); requestAnimationFrame(draw);
-    },
-    select(i){ sel = i; }, filter(m){ match = m; } });
+      gems = links.map((L, n) => { const el = document.createElement('button'); el.className = 'gem'; el.dataset.i = L.i; const c = COL[n % COL.length];
+        el.style.cssText = `--c:${c[0]};--c2:${c[1]};--s:${26 + (n * 5) % 12}px;--d:${(2.4 + (n * 13 % 9) / 4).toFixed(2)}s;--g:${(1 + (n * 7 % 5) / 4).toFixed(2)}s;animation-delay:-${n * .6}s`;
+        world.appendChild(el); return { el, i: L.i }; });
+      place(); addEventListener('resize', place); requestAnimationFrame(draw);
+    } });
 })();
 </script>
 </body>

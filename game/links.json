@@ -1,16 +1,15 @@
 {
- "_ghi_chu": "Tất cả link của Game Room (10 phòng). Mỗi link: name (tên), desc (mô tả ngắn), url, room (mã phòng: orrery, cavern, atlas, kinetic, labyrinth, film, pinball, cassette, petri, tarot). Muốn chuyển link sang phòng khác chỉ cần đổi room; thêm link mới thì thêm một dòng, phòng tự xếp đồ vật cho link đó. Phòng film: link YouTube bấm vào sẽ phát trên màn hình tivi.",
+ "_ghi_chu": "Tất cả link của Game Room (9 phòng). Mỗi link: name (tên), desc (mô tả ngắn), url, room (mã phòng: orrery, cavern, atlas, labyrinth, film, pinball, cassette, petri, spider). Muốn chuyển link sang phòng khác chỉ cần đổi room; thêm link mới thì thêm một dòng, phòng tự xếp đồ vật cho link đó. Phòng film: link YouTube bấm vào sẽ phát trên màn hình tivi; để trống name thì trang tự lấy tên video.",
  "rooms": {
   "orrery": "The Orrery",
   "cavern": "Cavern Archive",
   "atlas": "The Cartographer's Atlas",
-  "kinetic": "Kinetic Orbit",
   "labyrinth": "The Labyrinth",
   "film": "Film Editing Bench",
   "pinball": "The Pinball Arcade",
   "cassette": "The Cassette Wall",
   "petri": "The Petri Dish",
-  "tarot": "Celestial Tarot"
+  "spider": "Spider"
  },
  "links": [
   {
@@ -191,19 +190,19 @@
    "name": "Hacker Typer",
    "desc": "Gõ bừa phím nào cũng thành hacker như trong phim",
    "url": "https://hackertyper.net/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "GeekTyper",
    "desc": "Giả lập màn hình hacker đủ kiểu",
    "url": "https://geektyper.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Bitburner",
    "desc": "Game lập trình: làm hacker trong thành phố cyberpunk",
    "url": "https://bitburner-official.github.io/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Untrusted",
@@ -215,31 +214,31 @@
    "name": "Flexbox Froggy",
    "desc": "Đưa ếch về lá sen bằng CSS",
    "url": "https://flexboxfroggy.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "CSS Diner",
    "desc": "Gọi món bằng CSS selector",
    "url": "https://flukeout.github.io/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Grid Garden",
    "desc": "Tưới vườn cà rốt bằng CSS Grid",
    "url": "https://cssgridgarden.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Monkeytype",
    "desc": "Đo tốc độ gõ phím, giao diện tối giản",
    "url": "https://monkeytype.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "TypeRacer",
    "desc": "Đua xe bằng tốc độ gõ phím với người khắp nơi",
    "url": "https://play.typeracer.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Neonflames",
@@ -257,61 +256,61 @@
    "name": "This Person Does Not Exist",
    "desc": "Gương mặt do AI vẽ, người này không có thật",
    "url": "https://thispersondoesnotexist.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Quick, Draw!",
    "desc": "Vẽ thật nhanh, AI đoán xem bạn vẽ gì",
    "url": "https://quickdraw.withgoogle.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Neural Network Playground",
    "desc": "Nghịch một mạng nơ-ron ngay trên web",
    "url": "https://playground.tensorflow.org/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Wired Sound for Wired People",
    "desc": "Trang fan Serial Experiments Lain — The Wired",
    "url": "https://fauux.neocities.org/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Neocities",
    "desc": "Tự làm trang web cá nhân kiểu Internet ngày xưa",
    "url": "https://neocities.org/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Bruno Simon",
    "desc": "Lái chiếc xe nhỏ đi khắp thế giới 3D",
    "url": "https://bruno-simon.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "noclip",
    "desc": "Bảo tàng số: đi xuyên qua các màn chơi game 3D kinh điển",
    "url": "https://noclip.website/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "sealo !",
    "desc": "Blog cá nhân dễ thương của sealington trên Neocities",
    "url": "https://sealo.neocities.org/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Nightscape Lounge",
    "desc": "Blog cá nhân kiểu quán bar đêm trên Neocities",
    "url": "https://message.neocities.org/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "club404",
    "desc": "Mạng lưới Neocities nhỏ: bức tường chung và các trang web cá nhân",
    "url": "https://club404.neocities.org/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Semantris",
@@ -323,31 +322,31 @@
    "name": "Teachable Machine",
    "desc": "Tự dạy máy nhận ra hình ảnh, âm thanh, tư thế",
    "url": "https://teachablemachine.withgoogle.com/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Mebious",
    "desc": "Trang Neocities lấy cảm hứng từ Serial Experiments Lain: đi tìm Mebious",
    "url": "https://mebious.neocities.org/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Terminal 00",
    "desc": "Màn hình terminal bí ẩn: đi tiếp hay quay lại?",
    "url": "https://angusnicneven.com/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "JODI",
    "desc": "Nghệ thuật mạng: trang web toàn mã rối %%%%",
    "url": "https://wwwwwwwww.jodi.org/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "The 88x31 Project",
    "desc": "Kho nút 88×31 tí hon của web ngày xưa",
    "url": "https://auvreil.github.io/88x31/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "neal.fun",
@@ -479,7 +478,7 @@
    "name": "WebGL Water",
    "desc": "Khuấy mặt nước 3D bằng chuột",
    "url": "https://madebyevan.com/webgl-water/",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "Orb.Farm",
@@ -497,7 +496,7 @@
    "name": "Planet",
    "desc": "Tự tạo một hành tinh nhỏ có biển, núi, rừng",
    "url": "https://www.oskarstalberg.com/game/planet/planet.html",
-   "room": "kinetic"
+   "room": "petri"
   },
   {
    "name": "EZ-Tree",
@@ -797,13 +796,13 @@
    "name": "Habbo",
    "desc": "Khách sạn pixel online, gặp gỡ trò chuyện",
    "url": "https://www.habbo.com/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Windows93",
    "desc": "Hệ điều hành giả kiểu 90s, đầy trò lạ",
    "url": "https://www.windows93.net/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Patatap",
@@ -827,13 +826,13 @@
    "name": "Windows 96",
    "desc": "Một hệ điều hành “Windows” chạy trên web",
    "url": "https://windows96.net/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Zoomquilt",
    "desc": "Bức tranh phóng to vô tận",
    "url": "https://zoomquilt.org/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Pug in a Rug",
@@ -875,7 +874,7 @@
    "name": "Cameron's World",
    "desc": "Bức ảnh ghép Internet thời GeoCities",
    "url": "https://www.cameronsworld.net/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "heeeeeeeey",
@@ -899,25 +898,25 @@
    "name": "Space Jam (1996)",
    "desc": "Trang web phim Space Jam năm 1996 vẫn còn nguyên",
    "url": "https://www.spacejam.com/1996/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "The Useless Web",
    "desc": "Bấm nút để tới một trang web vô dụng bất kỳ",
    "url": "https://theuselessweb.com/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Man in the Dark",
    "desc": "Có ai đó đang đứng trong bóng tối…",
    "url": "https://www.maninthedark.com/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Random Rabbit Hole",
    "desc": "Theo chân thỏ trắng tới một trang ngẫu nhiên",
    "url": "https://www.bored.com/category/random-rabbit-hole",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Optical Toys",
@@ -935,19 +934,19 @@
    "name": "973-eht-namuh-973",
    "desc": "Trang web kỳ quặc, đọc ngược mới hiểu",
    "url": "https://973-eht-namuh-973.com/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "Superbad",
    "desc": "Mê cung web từ thập niên 90, không có bản đồ",
    "url": "https://superbad.com/index1.html",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "C. McKenney",
    "desc": "Ảnh siêu thực, rờn rợn của Christopher McKenney",
    "url": "https://www.christophermckenneyart.com/",
-   "room": "tarot"
+   "room": "spider"
   },
   {
    "name": "The Godfather Part II",
@@ -1097,6 +1096,24 @@
    "name": "Retro TV",
    "desc": "Kênh phim và chương trình truyền hình cổ điển, xem trực tuyến",
    "url": "https://www.getafteritmedia.com/retrotv",
+   "room": "film"
+  },
+  {
+   "name": "",
+   "desc": "",
+   "url": "https://youtu.be/MBbPUqijj1w",
+   "room": "film"
+  },
+  {
+   "name": "",
+   "desc": "",
+   "url": "https://youtu.be/FYkfCAsy4q8",
+   "room": "film"
+  },
+  {
+   "name": "",
+   "desc": "",
+   "url": "https://youtu.be/nbo97-vmq4M",
    "room": "film"
   }
  ]

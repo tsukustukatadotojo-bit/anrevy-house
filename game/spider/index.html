@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spider · Phòng game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@500;700&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="preload" as="image" href="../media/rooms/spider.jpg">
+<link rel="stylesheet" href="../lh.css">
+<style>
+  body.lh{--ink:#e9e6e0;--dim:rgba(220,215,205,.6);--acc:#d9d4c8;--pbg:rgba(12,12,12,.82);--pbd:rgba(220,215,205,.35);--font:'Cormorant Garamond',serif;--head:'Cinzel',serif;--rad:4px;background:#070707}
+  .lh-title{color:#ece8de;letter-spacing:.4em;text-shadow:0 0 12px rgba(255,255,255,.25),0 2px 8px #000;font-weight:700}
+  .lh-desc{font-size:15.5px}
+  .lh-go{background:#e9e6e0;border-color:#e9e6e0;color:#111}
+  .lh-go.alt{background:transparent;color:#e9e6e0}
+  .lh-list li button::before{content:"◦ ";color:#e9e6e0}
+  .hole{position:absolute;width:var(--s);height:var(--s);margin:calc(var(--s) / -2) 0 0 calc(var(--s) / -2);border:0;padding:0;border-radius:50%;
+    background:radial-gradient(circle,rgba(0,0,0,.65) 0 34%,rgba(255,255,255,.95) 40%,rgba(235,235,230,.85) 52%,rgba(255,255,255,.25) 64%,transparent 72%);
+    box-shadow:0 0 14px 3px rgba(255,255,255,.35);animation:breath var(--d) ease-in-out infinite alternate}
+  .hole::after{content:"";position:absolute;inset:-35%;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.35) 0 2deg,transparent 2deg 22deg);-webkit-mask:radial-gradient(circle,transparent 38%,#000 42%,transparent 70%);mask:radial-gradient(circle,transparent 38%,#000 42%,transparent 70%)}
+  @keyframes breath{from{transform:scale(.92);box-shadow:0 0 10px 2px rgba(255,255,255,.25)}to{transform:scale(1.06);box-shadow:0 0 20px 5px rgba(255,255,255,.45)}}
+  .hole.hov,.hole.sel,.hole:focus-visible{animation:none;transform:scale(1.25);box-shadow:0 0 26px 8px rgba(255,255,255,.7)}
+</style>
+</head>
+<body>
+<div class="stage"><div class="world" id="world"><img class="bgimg" src="../media/rooms/spider.jpg" alt=""><canvas id="cv"></canvas></div></div>
+<script src="../lh.js"></script>
+<script>
+(() => {
+  const world = document.getElementById('world'), cv = document.getElementById('cv'), g = cv.getContext('2d'), IW = 1376, IH = 768;
+  // các lỗ tơ tròn quanh mạng nhện (toạ độ trong ảnh)
+  const SPOTS = [[625, 85], [737, 82], [869, 85], [1005, 128], [912, 178], [1104, 203], [485, 220], [627, 268], [440, 300], [970, 335], [1076, 335], [563, 377], [958, 412], [641, 438], [1012, 465], [1231, 460], [420, 508], [683, 513], [772, 525], [866, 548], [1068, 575], [643, 628], [1003, 663], [893, 680], [553, 688], [762, 140]];
+  const C = [810, 300];
+  let holes = [], k = 1;
+  const sp = { x: C[0], y: C[1], a: 0, tx: C[0], ty: C[1], wait: 0, step: 0, moving: false };
+  function place(){ k = LH.world(IW, IH).k; holes.forEach(h => { h.el.style.left = h.x * k + 'px'; h.el.style.top = h.y * k + 'px'; });
+    const D = Math.min(devicePixelRatio || 1, 2); cv.width = IW * k * D; cv.height = IH * k * D; g.setTransform(k * D, 0, 0, k * D, 0, 0); }
+  function pickTarget(){ // bò tới một điểm trên mạng: dọc sợi tơ hướng tâm hoặc vòng quanh tâm
+    const r0 = Math.hypot(sp.x - C[0], sp.y - C[1]), a0 = Math.atan2(sp.y - C[1], sp.x - C[0]);
+    let r, a; if (Math.random() < .5){ a = Math.round(a0 / (Math.PI / 12)) * (Math.PI / 12); r = 20 + Math.random() * 230; } else { r = Math.max(30, Math.min(240, r0 + (Math.random() - .5) * 40)); a = a0 + (Math.random() - .5) * 1.6; }
+    sp.tx = C[0] + Math.cos(a) * r; sp.ty = C[1] + Math.sin(a) * r * .95;
+  }
+  function leg(side, j, t){ // một chân: gốc ở thân trước, 2 đốt gập ra ngoài, bước luân phiên khi bò
+    const base = [-.9, -.35, .25, .85][j], ph = ((j + (side > 0 ? 1 : 0)) % 2) * Math.PI, sw = sp.moving ? Math.sin(t * 14 + ph) * .28 : Math.sin(t * 1.5 + j) * .03;
+    const a1 = (side > 0 ? 0 : Math.PI) + side * (base + sw), L1 = 26 + (j === 0 || j === 3 ? 6 : 0), L2 = 30 + (j === 0 ? 8 : 0);
+    const kx = Math.cos(a1) * L1, ky = Math.sin(a1) * L1 - 10 - (sp.moving ? Math.max(0, Math.sin(t * 14 + ph)) * 4 : 0);
+    const a2 = a1 + side * (j < 2 ? -.5 : .5), fx = kx + Math.cos(a2) * L2, fy = ky + Math.sin(a2) * L2 + 14;
+    g.beginPath(); g.moveTo(side * 4, (j - 1.5) * 2.4); g.quadraticCurveTo(kx * .6, ky - 6, kx, ky); g.lineTo(fx, fy); g.stroke();
+  }
+  function draw(ts){
+    const t = ts / 1000;
+    g.clearRect(0, 0, IW, IH);
+    if (!LH.reduce){
+      if (sp.wait > 0){ sp.wait -= 1 / 60; sp.moving = false; }
+      else { const dx = sp.tx - sp.x, dy = sp.ty - sp.y, d = Math.hypot(dx, dy);
+        if (d < 2){ sp.wait = Math.random() < .5 ? .6 + Math.random() * 2.5 : 0; pickTarget(); }
+        else { sp.moving = true; const want = Math.atan2(dy, dx) + Math.PI / 2; let da = ((want - sp.a + Math.PI * 3) % (Math.PI * 2)) - Math.PI; sp.a += da * .12;
+          const v = Math.min(d, .9 + .5 * Math.sin(t * 7)); sp.x += dx / d * v; sp.y += dy / d * v; } }
+    }
+    // sợi tơ thả từ tâm
+    g.strokeStyle = 'rgba(230,230,225,.35)'; g.lineWidth = .6; g.beginPath(); g.moveTo(C[0], C[1]); g.lineTo(sp.x, sp.y); g.stroke();
+    g.save(); g.translate(sp.x, sp.y); g.rotate(sp.a); g.scale(1.05, 1.05);
+    g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 12; g.shadowOffsetY = 8;
+    g.strokeStyle = '#2a221a'; g.lineWidth = 3.6; g.lineCap = 'round'; g.lineJoin = 'round';
+    for (let j = 0; j < 4; j++){ leg(1, j, t); leg(-1, j, t); }
+    g.strokeStyle = 'rgba(200,185,160,.75)'; g.lineWidth = 1.1; for (let j = 0; j < 4; j++){ leg(1, j, t); leg(-1, j, t); }
+    // bụng
+    const ab = g.createRadialGradient(-5, 22, 2, 0, 28, 24); ab.addColorStop(0, '#8a7660'); ab.addColorStop(.45, '#3a2f25'); ab.addColorStop(1, '#120e0a');
+    g.fillStyle = ab; g.beginPath(); g.ellipse(0, 28 + Math.sin(t * 3) * .6, 17, 23, 0, 0, 7); g.fill(); g.strokeStyle = 'rgba(220,205,180,.45)'; g.lineWidth = 1; g.stroke();
+    g.shadowBlur = 0; g.shadowOffsetY = 0;
+    g.fillStyle = 'rgba(200,170,120,.35)'; [[0, 18, 3], [-6, 28, 2.4], [6, 28, 2.4], [0, 38, 2.2]].forEach(([x, y, r]) => { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); });
+    // đầu ngực
+    const ce = g.createRadialGradient(-3, -4, 1, 0, 0, 13); ce.addColorStop(0, '#9a8670'); ce.addColorStop(1, '#1a140f');
+    g.fillStyle = ce; g.beginPath(); g.ellipse(0, 0, 11, 13, 0, 0, 7); g.fill();
+    g.fillStyle = '#c9b48a'; [[-3.5, -10], [3.5, -10], [-6, -7], [6, -7]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 1.4, 0, 7); g.fill(); });
+    g.strokeStyle = '#141210'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(-3, -12); g.quadraticCurveTo(-6, -20, -3, -22); g.moveTo(3, -12); g.quadraticCurveTo(6, -20, 3, -22); g.stroke();
+    g.restore();
+    requestAnimationFrame(draw);
+  }
+  LH.start({ id: 'spider', title: 'SPIDER', cardTitle: 'CAUGHT IN THE WEB', listTitle: 'COCOONS', hidden: true,
+    hint: 'Bấm vào một lỗ tơ trắng để xem link',
+    mount(links){
+      holes = links.map((L, n) => { const [x, y] = SPOTS[n % SPOTS.length]; const el = document.createElement('button'); el.className = 'hole'; el.dataset.i = L.i;
+        el.style.cssText = `--s:${26 + (n * 7) % 10}px;--d:${(1.6 + (n * 13 % 9) / 5).toFixed(2)}s;animation-delay:-${(n * .4).toFixed(1)}s`; world.appendChild(el); return { el, x: x + Math.floor(n / SPOTS.length) * 20, y }; });
+      place(); addEventListener('resize', place); pickTarget(); requestAnimationFrame(draw);
+    } });
+})();
+</script>
+</body>
+</html>
