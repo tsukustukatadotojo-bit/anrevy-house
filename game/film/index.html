@@ -96,7 +96,7 @@
   }
   function stop(){ tv.classList.remove('on'); shade.classList.remove('on'); setTimeout(() => { if (!tv.classList.contains('on')) scr.innerHTML = ''; }, 900); }
   document.getElementById('tvClose').onclick = stop; shade.onclick = stop;
-  LH.start({ id: 'film', title: 'LINKHUB: FILM EDITING BENCH', cardTitle: 'SPLICER NOTES', listTitle: 'ARCHIVES', hint: 'Bấm vào một tấm phim: tivi sẽ kéo xuống và phát ngay',
+  LH.start({ id: 'film', title: '', cardTitle: 'SPLICER NOTES', listTitle: 'ARCHIVES', hint: 'Bấm vào một tấm phim: tivi sẽ kéo xuống và phát ngay',
     cardArt: L => L.yt ? `<div style="aspect-ratio:16/9;margin-bottom:8px;background:#000 url(https://i.ytimg.com/vi/${L.yt}/mqdefault.jpg) center/cover;filter:sepia(.4);border:3px solid #1a0f08"></div>` : '',
     play, escape: stop,
     mount(ls){

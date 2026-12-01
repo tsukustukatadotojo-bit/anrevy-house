@@ -34,16 +34,11 @@
   .deck .vu i{position:absolute;left:50%;bottom:-6px;width:2px;height:38px;background:#b31f1f;transform-origin:50% 100%;animation:vu .5s ease-in-out infinite alternate}
   .deck .vu div:nth-child(2) i{animation-duration:.37s}
   @keyframes vu{from{transform:rotate(-38deg)}to{transform:rotate(22deg)}}
-  .transport{position:fixed;z-index:12;bottom:18px;display:flex;gap:6px;padding:8px;border-radius:6px;background:#3a3c3e;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 6px 14px rgba(0,0,0,.4)}
-  .transport button{width:46px;height:34px;border-radius:4px;border:1px solid #111;background:linear-gradient(180deg,#d9d6cf,#9c988f);font-size:13px;color:#222;cursor:pointer;box-shadow:0 3px 0 #555}
-  .transport button:first-child{background:linear-gradient(180deg,#e2574a,#a12a1f);color:#fff}
-  .transport button:active{transform:translateY(2px);box-shadow:0 1px 0 #555}
-  @media (max-width:760px){ .cas{width:104px;height:70px;padding:5px 6px} .cas .lab{height:32px;font-size:10px} .cas .win{width:54px;height:17px;margin-left:-27px;bottom:6px} .cas .win i{width:11px;height:11px} .paper,.transport{display:none} }
+  @media (max-width:760px){ .cas{width:104px;height:70px;padding:5px 6px} .cas .lab{height:32px;font-size:10px} .cas .win{width:54px;height:17px;margin-left:-27px;bottom:6px} .cas .win i{width:11px;height:11px} .paper{display:none} }
 </style>
 </head>
 <body class="right">
 <div class="stage" id="stage"><canvas class="bg" id="cv"></canvas></div>
-<div class="transport" id="tr"><button id="tRand" aria-label="Phát ngẫu nhiên">●</button><button id="tPrev" aria-label="Băng trước">⏮</button><button id="tPlay" aria-label="Mở băng đang chọn">▶</button><button id="tNext" aria-label="Băng sau">⏭</button></div>
 <script src="../lh.js"></script>
 <script>
 (() => {
@@ -64,16 +59,10 @@
     concrete();
     const A = LH.area(24), mob = A.mob, cw = mob ? 104 : 150, ch = mob ? 70 : 96, gap = 14, left = mob ? 0 : 170;
     const cols = Math.max(2, Math.floor((A.w - left + gap) / (cw + gap)));
-    Object.assign(wall.style, { left: A.x + left + 'px', top: A.y + 'px', width: A.w - left + 'px', height: A.h - (mob ? 0 : 60) + 'px', gridTemplateColumns: `repeat(${cols},${cw}px)` });
+    Object.assign(wall.style, { left: A.x + left + 'px', top: A.y + 'px', width: A.w - left + 'px', height: A.h + 'px', gridTemplateColumns: `repeat(${cols},${cw}px)` });
     document.querySelectorAll('.paper').forEach((p, k) => { p.style.left = A.x + 'px'; p.style.top = A.y + 10 + k * 190 + 'px'; });
-    const tr = document.getElementById('tr'); tr.style.left = A.x + left + (A.w - left) / 2 - 110 + 'px';
   }
-  const pick = d => { const n = links.length; if (!n) return; let i = api.selected; i = i < 0 ? 0 : (i + d + n) % n; api.select(i); };
-  document.getElementById('tPrev').onclick = () => pick(-1);
-  document.getElementById('tNext').onclick = () => pick(1);
-  document.getElementById('tRand').onclick = () => links.length && api.select(Math.floor(Math.random() * links.length));
-  document.getElementById('tPlay').onclick = () => { if (api.selected >= 0) api.open(api.selected); else pick(0); };
-  LH.start({ id: 'cassette', title: 'LINKHUB: THE CASSETTE WALL', cardTitle: 'CURRENTLY PLAYING', listTitle: 'PLAYLIST / HISTORY',
+  LH.start({ id: 'cassette', title: '', cardTitle: 'CURRENTLY PLAYING', listTitle: 'PLAYLIST / HISTORY',
     cardArt: L => `<div class="deck"><div class="cas" style="--c:${BODY[L.i % BODY.length]};--s:${STRIPE[L.i % STRIPE.length]};width:100%;transform:none;box-shadow:0 4px 0 #151515"><span class="lab"><em>${LH.esc(L.name)}</em></span><span class="win"><i style="animation-play-state:running"></i><i style="animation-play-state:running"></i></span></div><div class="vu"><div><i></i></div><div><i></i></div></div></div>`,
     mount(ls, a){
       api = a; links = ls;

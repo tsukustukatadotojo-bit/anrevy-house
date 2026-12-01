@@ -91,7 +91,7 @@
   // biểu đồ trang trí cho mỗi mẫu (cố định theo link)
   const series = (i, n, kind) => { let s = i * 97 + kind * 13 + 5; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; let v = .3; return Array.from({ length: n }, (_, k) => kind === 2 ? Math.min(1, k / n * 1.6 * (.8 + r() * .2)) : kind === 1 ? .2 + (k % 6 === 0 ? .7 : r() * .3) : (v = Math.max(.05, Math.min(1, v + (r() - .42) * .18)))); };
   const svgLine = (a, col) => `<svg class="chart" viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 30 ${a.map((v, k) => `L${k / (a.length - 1) * 100} ${30 - v * 28}`).join(' ')} L100 30z" fill="${col}22"/><path d="M${a.map((v, k) => `${k / (a.length - 1) * 100} ${30 - v * 28}`).join(' L')}" fill="none" stroke="${col}" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>`;
-  LH.start({ id: 'petri', title: 'LINKHUB: THE PETRI DISH', cardTitle: 'SPECIMEN INSPECTOR', listTitle: 'AMOEBA NODE INVENTORY',
+  LH.start({ id: 'petri', title: '', cardTitle: 'SPECIMEN INSPECTOR', listTitle: 'AMOEBA NODE INVENTORY',
     cardArt: L => `<div class="lbl"><span>Specimen Active: <b>Node-${String(L.i + 1).padStart(2, '0')}</b></span><span>Division: <b>${60 + (L.i * 7) % 39}%</b></span></div>
       <div class="lbl" style="margin-top:10px"><span>DIVISION RATE</span></div>${svgLine(series(L.i, 40, 0), '#7fe0b8')}
       <div class="lbl"><span>PULSE</span></div>${svgLine(series(L.i, 40, 1), '#9ad8ff')}
