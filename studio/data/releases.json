@@ -3,34 +3,40 @@
   {
    "d": "2026-11-25",
    "a": "Pretty Lights",
-   "w": "A Trip Thru Time Fantastic"
+   "w": "A Trip Thru Time Fantastic",
+   "g": "electronic, hip hop, soul"
   },
   {
    "d": "2026-11-25",
    "a": "Stray Kids",
    "w": "Suiatsu",
+   "g": "K-pop, hip-hop, electronic",
    "l": "Epic Japan"
   },
   {
    "d": "2026-11-26",
    "a": "Priya Ragu",
-   "w": "Madras"
+   "w": "Madras",
+   "g": "Pop"
   },
   {
    "d": "2026-11-27",
    "a": "Björk",
    "w": "Björk Orkestral with the Hamrahlíð Choir",
+   "g": "Art rock, avant=garde, electronic rock, experimental",
    "l": "One Little Independent"
   },
   {
    "d": "2026-11-27",
    "a": "Cliff Richard",
-   "w": "Only Number Ones"
+   "w": "Only Number Ones",
+   "g": "Rock and roll, pop, rockabilly, contemporary Christian music"
   },
   {
    "d": "2026-11-27",
    "a": "Contrarian",
    "w": "Escaping Depravity",
+   "g": "Technical death metal, progressive metal",
    "l": "Willowtip Records"
   },
   {
@@ -43,29 +49,34 @@
    "d": "2026-11-27",
    "a": "Jon Bryant",
    "w": "Harbour",
+   "g": "Indie rock, folk rock",
    "l": "Nettwerk Music Group"
   },
   {
    "d": "2026-11-27",
    "a": "King 810",
-   "w": "La Grande Mort or Silence of God"
+   "w": "La Grande Mort or Silence of God",
+   "g": "Nu metal, metalcore, rap metal, hard rock"
   },
   {
    "d": "2026-11-27",
    "a": "Leviathan",
    "w": "Die to This",
+   "g": "Black metal, dark ambient",
    "l": "Profound Lore"
   },
   {
    "d": "2026-11-27",
    "a": "Molly Hatchet",
    "w": "Lost Horizon",
+   "g": "Southern rock, hard rock, blues rock, boogie rock, jam rock",
    "l": "Steamhammer/SPV"
   },
   {
    "d": "2026-11-27",
    "a": "Morten Harket",
-   "w": "Human Grace"
+   "w": "Human Grace",
+   "g": "Synth-pop, new wave, pop rock, alternative rock"
   },
   {
    "d": "2026-11-27",
@@ -77,6 +88,7 @@
    "d": "2026-11-27",
    "a": "Mystic Prophecy",
    "w": "In Metal",
+   "g": "Power metal, heavy metal",
    "l": "Perception Records, Reigning Phoenix"
   },
   {
@@ -94,36 +106,42 @@
    "d": "2026-11-27",
    "a": "PeelingFlesh",
    "w": "PeelingFlesh",
+   "g": "Slam death metal, brutal death metal, beatdown hardcore",
    "l": "Unique Leader"
   },
   {
    "d": "2026-11-27",
    "a": "Peter Gabriel",
    "w": "O\\I",
+   "g": "Progressive rock, art rock, worldbeat, pop rock",
    "l": "Real World"
   },
   {
    "d": "2026-11-27",
    "a": "Purple Pilgrims",
    "w": "Given to the Night",
+   "g": "Dream pop",
    "l": "AD 93"
   },
   {
    "d": "2026-11-27",
    "a": "The Blue Aeroplanes",
    "w": "Tales from the Silver Lounge",
+   "g": "Alternative rock, post-punk, art rock",
    "l": "Artstar Records"
   },
   {
    "d": "2026-11-27",
    "a": "Whiplash",
    "w": "Roar",
+   "g": "Thrash metal, speed metal",
    "l": "Time To Kill Records"
   },
   {
    "d": "2026-11-30",
    "a": "Taeyeon",
    "w": "Unspecial",
+   "g": "K-pop, pop rock, R&B, soul",
    "l": "SM"
   },
   {
@@ -226,7 +244,72 @@
    "a": "The Twilight Sad",
    "w": "Inhospitable/Hospital",
    "l": "Rock Action"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Archon Angel",
+   "w": "Beyond the Grave",
+   "l": "Frontiers"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Doro",
+   "w": "Wild at Heart"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Keaton Henson",
+   "w": "Versions",
+   "l": "PIAS"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Nightwish",
+   "w": "The Greatest 30 Years on Earth",
+   "l": "Nuclear Blast"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Noah Kahan",
+   "w": "Live from The Great Divide",
+   "l": "Mercury"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Oklou and Rob",
+   "w": "In Waves",
+   "l": "Because Music"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Panda Bear",
+   "w": "PB Band Live 25 at Power Station",
+   "l": "Domino Documents"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Twenty One Pilots",
+   "w": "Supercycle (Live)",
+   "l": "Atlantic"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Warpaint",
+   "w": "Artifact",
+   "l": "Rough Trade"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Whitmer Thomas",
+   "w": "Green Room Blues",
+   "l": "Fire Talk Records"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Æther Realm",
+   "w": "Season of Bloodshed",
+   "l": "Napalm"
   }
  ],
- "updated": "2026-11-29T03:27:34Z"
+ "updated": "2026-12-01T07:20:51Z"
 }
