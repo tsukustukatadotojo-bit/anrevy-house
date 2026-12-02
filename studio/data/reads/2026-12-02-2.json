@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-02-2",
+ "date": "2026-12-02",
+ "title": "Một mét vuông nhà giá bao nhiêu: giải mã mét vuông quy đổi trong báo giá xây nhà",
+ "topic": "xây nhà: cách tính chi phí theo mét vuông",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 13,
+ "track": "B",
+ "role": "new",
+ "stage": 1,
+ "week": 2,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 2/4: Xây nhà, sửa nhà",
+ "summary": "Giá xây nhà theo mét vuông thường tính trên diện tích quy đổi, cộng cả móng và mái theo hệ số; bài giải thích vì sao, một mét gồm và không gồm gì, đặt giá thị trường cạnh bảng suất vốn của Bộ Xây dựng và đưa năm bước tự kiểm một báo giá.",
+ "body": "Hỏi ai đang định xây nhà \"dự tính hết bao nhiêu\", câu trả lời gần như luôn có dạng: \"Bên thầu báo bốn triệu rưỡi một mét, nhà mình khoảng hai trăm mét, tức là chín trăm triệu.\" Cách tính theo mét vuông nghe đơn giản đến mức ai cũng dùng được, và đó chính là lý do nó phổ biến. Nhưng đằng sau con số \"một mét\" ấy có ba câu hỏi mà người chủ nhà nên tự trả lời được: *mét vuông nào* (đất, sàn hay \"quy đổi\"), *một mét ấy gồm những gì*, và *vì sao cùng một mét mà nơi này rẻ, nơi kia đắt*. Bài này đi qua từng câu.\n\n## Vì sao người ta tính tiền nhà theo mét vuông\n\nMột ngôi nhà gồm hàng nghìn thứ: bao xi măng, cây thép, viên gạch, công thợ, cái bồn cầu. Liệt kê và tính giá từng thứ (lập **dự toán chi tiết**) là việc của kỹ sư, mất nhiều ngày và cần bản vẽ đầy đủ. Trong khi đó, người chủ nhà cần một con số ngay từ lúc mới có ý định, khi chưa có bản vẽ nào.\n\nNgười làm nghề nhận ra một quy luật: với những ngôi nhà cùng kiểu (cùng kết cấu khung bê tông, cùng mức hoàn thiện), **chi phí tăng gần như tỷ lệ với diện tích sàn**. Thêm một tầng là thêm một lớp sàn, cột, dầm, tường, gạch lát, sơn, mỗi thứ tăng theo diện tích. Vì thế, nhân diện tích với một đơn giá trung bình là cách ước lượng đủ tốt cho giai đoạn đầu. Đây chính là tinh thần của ước lượng Fermi trong bài thứ Hai: chia con số khó thành tích của những con số dễ đoán.\n\nVấn đề là một ngôi nhà không chỉ có sàn.\n\n## Mét vuông \"quy đổi\": cách nhà thầu tính cả những phần không phải sàn\n\n### Ý tưởng\n\nMóng nằm dưới đất, không ai đi lại trên đó, nhưng làm móng tốn rất nhiều tiền. Mái che phía trên, không phải một tầng, nhưng cũng tốn tiền. Nếu chỉ tính diện tích các sàn, nhà thầu sẽ lỗ; nếu tính móng và mái như một sàn đầy đủ, chủ nhà sẽ thiệt.\n\nGiải pháp của thị trường là **quy đổi**: mỗi bộ phận không phải sàn được tính bằng một tỷ lệ phần trăm của diện tích tương ứng, rồi cộng hết lại thành **diện tích xây dựng quy đổi**. Nhà thầu báo giá trên con số này.\n\n### Bảng hệ số hay gặp\n\nTheo cách tính mà các nhà thầu đang dùng, được VTC News dẫn lại trong các bài tháng 11/2026:\n\n- **Mỗi tầng sàn**: 100% diện tích.\n- **Móng băng**: khoảng 50% diện tích móng.\n- **Móng cọc**: khoảng 40% diện tích móng (tiền ép cọc thường tính riêng).\n- **Mái bằng bê tông**: 40–50% diện tích sàn mái.\n- **Mái Nhật**: 60–70%.\n- **Mái Thái**: 70–80%.\n\nNgoài ra, nhiều nhà thầu còn có hệ số riêng cho tầng hầm, sân thượng, ban công, khoảng trống giữa nhà (ô thông tầng), sân trước sân sau. Những hệ số này **không có chuẩn chung**, mỗi đơn vị một kiểu; tầng hầm thường bị nhân hệ số cao hơn hẳn một tầng thường vì phải đào, chắn đất, chống thấm.\n\nVì sao mái Thái lại \"đắt\" hơn mái bằng? Mái Thái dốc, có khung kèo, xà gồ, ngói, nhiều chi tiết thủ công hơn một tấm bê tông phẳng; mái bê tông dán ngói còn phải đổ bê tông nghiêng rồi mới lợp. Vì sao móng cọc lại có hệ số thấp hơn móng băng? Vì phần đắt của móng cọc là cây cọc và tiền ép, thường được tính riêng, còn phần đài móng ở trên khối lượng ít hơn.\n\n### Hai ví dụ tính tay\n\n**Nhà 2 tầng trên đất 6 x 12 m, móng băng, mái bằng.** Theo VTC News:\n\n- Hai sàn: 2 x 72 = 144 m².\n- Móng băng: 72 x 50% = 36 m².\n- Mái bằng: khoảng 72 x 50% = 36 m².\n- Tổng quy đổi: khoảng **216 m²**.\n\n**Nhà phố 5 tầng trên đất 40 m², móng cọc, mái Thái.** Theo một bài khác của VTC News:\n\n- Năm sàn: 5 x 40 = 200 m².\n- Móng cọc: 40 x 40% = 16 m².\n- Mái Thái: 40 x 70% = 28 m².\n- Tổng quy đổi: **244 m²**.\n\nĐể ý: ngôi nhà 2 tầng thật ra chỉ có 144 m² sàn để ở, nhưng bị tính tiền trên 216 m², tức là gấp rưỡi. Đó không phải là bị \"ăn gian\", mà là cách quy đổi phản ánh chi phí móng và mái. Nhưng điều này giải thích vì sao **nhà thấp tầng có giá mỗi mét sàn sử dụng cao hơn** nhà nhiều tầng: móng và mái được \"chia\" cho ít sàn hơn.\n\n## Một mét ấy gồm những gì\n\n### Phần thô, hoàn thiện và trọn gói\n\nCùng là \"một mét\", nhưng có ba loại báo giá rất khác nhau:\n\n- **Phần thô** (thường kèm nhân công hoàn thiện): nhà thầu lo vật tư và nhân công cho bộ khung (móng, cột, dầm, sàn, cầu thang, mái), xây tường, đi ống điện nước âm tường; chủ nhà tự mua vật tư hoàn thiện, nhà thầu chỉ lắp. Theo các bài của VTC News năm 2026, mức phổ biến khoảng **3,5–4,5 triệu đồng/m²** quy đổi.\n- **Hoàn thiện**: chống thấm, cán nền, ốp lát, sơn bả, cửa, thiết bị điện, thiết bị vệ sinh, lan can. Phần này chênh nhau nhiều nhất, vì một viên gạch, một bộ thiết bị vệ sinh có thể rẻ đắt gấp mấy lần.\n- **Trọn gói**: nhà thầu lo cả hai phần, khoảng **5–8 triệu đồng/m²** quy đổi tuỳ mức vật tư.\n\nÁp vào ví dụ: ngôi nhà 5 tầng 244 m² quy đổi, phần thô ở mức 4,3 triệu/m² là khoảng 1,05 tỷ đồng; trọn gói 7 triệu/m² là khoảng 1,7 tỷ. Còn ngôi nhà 2 tầng 216 m², phần thô khoảng 860 triệu, trọn gói khoảng 1,6 tỷ như bài thứ Hai đã nêu.\n\n### Những thứ thường không nằm trong \"một mét\"\n\nBáo Lâm Đồng (9/2026) nhắc một điều quan trọng: **\"trọn gói\" không có nghĩa là mọi hạng mục đều được tính**. Những thứ thường nằm ngoài đơn giá mét vuông:\n\n- **Thiết kế** (bản vẽ kiến trúc, kết cấu, điện nước).\n- **Ép cọc, khoan cọc** nếu đất yếu.\n- **Phá dỡ nhà cũ**, chống đỡ nhà hàng xóm, xử lý nền đặc biệt.\n- **Nội thất rời**: tủ, giường, bếp, rèm.\n- **Cổng, tường rào, sân, bể nước, điều hoà**, thiết bị điện tử.\n- **Giấy phép, đo đạc, đăng ký nhà vào sổ**.\n- **Phát sinh**: thay đổi thiết kế giữa chừng, đổi vật liệu.\n\nChính vì vậy, bài tư duy hôm qua (*Every Number Has a Fence*) khuyên đọc ranh giới của mỗi con số: một báo giá 4,5 triệu/m² \"đã gồm\" ít thứ có thể đắt hơn một báo giá 5 triệu/m² \"đã gồm\" nhiều thứ.\n\n## Vì sao cùng một mét mà giá khác nhau\n\n### Nhà Nước cũng có một bảng giá\n\nÍt người biết rằng Bộ Xây dựng hằng năm công bố **suất vốn đầu tư xây dựng**, tức chi phí bình quân trên mỗi mét vuông sàn cho từng loại công trình, dùng làm căn cứ lập dự án đầu tư công. Bộ suất vốn đầu tư năm 2025 (công bố năm 2026) có hẳn mục **nhà ở riêng lẻ**. Một vài con số (chi phí xây dựng, đã gồm VAT 10%, tính trên **mét vuông sàn thật**, không phải quy đổi):\n\n- Nhà 1 tầng tường gạch, mái tôn: khoảng **5,5 triệu đồng/m² sàn**.\n- Nhà 2–3 tầng khung bê tông, không hầm: khoảng **7,5 triệu đồng/m² sàn**.\n- Nhà 4–5 tầng không hầm: từ khoảng **6,6 triệu** (diện tích xây dựng từ 180 m² trở lên) đến **7,7 triệu đồng/m² sàn** (dưới 50 m²).\n- Nhà 4–5 tầng có một tầng hầm: khoảng **7,9–9,1 triệu đồng/m² sàn**.\n\nBảng này đã gồm phần ngầm, kết cấu, hoàn thiện, điện nước trong nhà, nhưng **chưa gồm thiết bị** và những yêu cầu hoàn thiện riêng. Nó được lập cho công trình theo chuẩn mực đầu tư công, nên chỉ là một mốc đối chiếu, không phải giá nhà dân phải theo.\n\nHai điều thú vị khi đặt bảng chính thức cạnh giá thị trường:\n\n1. **Nhà càng nhỏ, mỗi mét càng đắt.** Cùng 4–5 tầng, nhà chiếm dưới 50 m² đất đắt hơn mỗi mét sàn khoảng một triệu so với nhà từ 180 m² trở lên. Lý do: những thứ cố định (cầu thang, khu vệ sinh, móng biên, chi phí tổ chức thi công) bị chia cho ít mét vuông hơn; thêm nữa nhà nhỏ ở phố thường chật, vận chuyển vật tư khó.\n2. **Tầng hầm rất đắt.** So cùng loại nhà, có thêm một tầng hầm làm chi phí bình quân tăng khoảng 1,3–1,8 triệu đồng cho *mỗi* mét vuông sàn của cả ngôi nhà, không riêng tầng hầm, vì phải đào sâu, chắn đất, chống thấm.\n\nNếu quy đổi ngôi nhà 2 tầng 6 x 12 m ở trên theo bảng chính thức: 144 m² sàn x 7,5 triệu ≈ 1,08 tỷ đồng, chưa gồm thiết bị. Con số này nằm giữa giá phần thô (860 triệu) và giá trọn gói (1,6 tỷ) của thị trường, đúng như ta chờ đợi: bảng chính thức đã gồm hoàn thiện ở mức tiêu chuẩn nhưng không gồm thiết bị và những thứ cao cấp.\n\n### Những yếu tố đẩy giá lên xuống\n\n- **Mức vật tư**: gạch ốp, sơn, thiết bị vệ sinh, cửa là chỗ chênh lớn nhất.\n- **Nền đất**: đất yếu phải ép cọc, có khi hàng trăm triệu.\n- **Vị trí**: ngõ nhỏ xe không vào được thì công vận chuyển tăng; nội thành đắt hơn ven đô.\n- **Kiến trúc**: nhiều góc cạnh, mái dốc, ô thông tầng, ban công đua ra đều đắt hơn hình hộp đơn giản.\n- **Thời điểm**: giá vật liệu và nhân công thay đổi theo mùa và theo năm.\n\nVề thời điểm, cuối năm 2026 là ví dụ rõ. Báo Văn Hoá (12/11/2026) dẫn số liệu Sở Xây dựng Phú Thọ: từ đầu năm, xi măng tăng khoảng 3–5%, thép 4–5%, cát 7–12%, đá xây dựng 25–40% tuỳ mỏ, gạch nung 10–15%. Một nhà thầu ở TP.HCM kể giá cát từ 450 nghìn lên 560 nghìn đồng/m³, đá từ hơn 500 nghìn lên 750–780 nghìn. Bài báo tính thử: với ngôi nhà 2 tỷ đồng mà vật liệu chiếm khoảng 60%, giá vật liệu tăng bình quân 5% thì chi phí đội thêm khoảng 60 triệu, tăng 10% thì khoảng 120 triệu. Các chuyên gia khuyên ghi vào hợp đồng **thời điểm chốt giá, khối lượng vật tư và cách xử lý khi giá tăng**.\n\n## Tự kiểm một báo giá trong năm bước\n\nKhi cầm một báo giá theo mét vuông, Vy hoặc bố mẹ có thể tự làm mấy việc sau trước khi gật đầu:\n\n1. **Tự tính diện tích quy đổi.** Lấy diện tích từng sàn, rồi xin nhà thầu bảng hệ số họ dùng cho móng, mái, sân thượng, ban công, ô trống. Tự cộng lại và so với con số trong báo giá. Chênh nhiều thì hỏi chỗ nào.\n2. **Hỏi \"một mét\" gồm gì.** Xin danh mục vật tư kèm hãng, loại; hỏi rõ các hạng mục trong danh sách \"thường không gồm\" ở trên.\n3. **So táo với táo.** Hai báo giá chỉ so được khi cùng phạm vi công việc và cùng mức vật tư. Báo giá rẻ hơn mà thiếu chống thấm, thiếu ép cọc thì không rẻ.\n4. **Đối chiếu với một mốc độc lập.** Nhân diện tích sàn thật với khoảng 7–8 triệu đồng/m² theo bảng suất vốn của Bộ Xây dựng để có một con số \"đã gồm hoàn thiện tiêu chuẩn\". Báo giá trọn gói thấp hơn hẳn mốc ấy là tín hiệu nên hỏi kỹ.\n5. **Để dự phòng.** Cộng thêm một khoản cho phát sinh và biến động giá; nhà xây kéo dài qua Tết hay qua mùa mưa càng cần.\n\n## Mấy điều nên mang theo\n\n- **Một mét vuông trong báo giá thường là mét \"quy đổi\"**, gồm cả móng và mái theo hệ số, không phải mét sàn để ở.\n- **Nhà thấp tầng và nhà nhỏ có giá mỗi mét sàn cao hơn**, vì phần cố định bị chia cho ít mét hơn.\n- **Ba loại giá khác nhau**: phần thô, hoàn thiện, trọn gói; và \"trọn gói\" vẫn có những thứ không gồm.\n- **Bảng suất vốn của Bộ Xây dựng** là mốc đối chiếu miễn phí, công khai, tính trên mét sàn thật.\n- **Đơn giá chỉ để hình dung độ lớn.** Ký hợp đồng thì phải có bản vẽ, khối lượng, danh mục vật tư và điều khoản giá.",
+ "sources": [
+  {
+   "title": "VTC News: Xây nhà 5 tầng 40m² hết khoảng bao nhiêu tiền?",
+   "url": "https://vtcnews.vn/xay-nha-5-tang-40m-het-khoang-bao-nhieu-tien-ar1051806.html"
+  },
+  {
+   "title": "VTC News: Chi phí xây nhà 2 tầng 6x12m bao nhiêu tiền?",
+   "url": "https://vtcnews.vn/chi-phi-xay-nha-2-tang-6x12m-bao-nhieu-tien-ar1051573.html"
+  },
+  {
+   "title": "Bộ Xây dựng: Phụ lục suất vốn đầu tư xây dựng công trình năm 2025 (công bố 2026)",
+   "url": "https://moc.gov.vn/Images/FileVanBan/BXD_425-QD-BXD_30032026_Phuluc.pdf"
+  },
+  {
+   "title": "Báo Lâm Đồng: Cách phân biệt chi phí phần thô và hoàn thiện khi xây nhà",
+   "url": "https://baolamdong.vn/cach-phan-biet-chi-phi-phan-tho-va-hoan-thien-khi-xay-nha-466131.html"
+  },
+  {
+   "title": "Báo Văn Hoá: Giá vật liệu cuối năm vẫn chịu áp lực tăng, xây nhà có thể đội chi phí bao nhiêu",
+   "url": "https://baovanhoa.vn/gia-vat-lieu-xay-dung-tang-cuoi-nam-xay-nha-co-the-doi-chi-phi-bao-nhieu.html"
+  }
+ ],
+ "unsure": [
+  "Hệ số quy đổi và đơn giá theo mét vuông là thông lệ do nhà thầu, báo chí nêu, không có quy chuẩn nhà nước; hệ số cho tầng hầm, sân thượng, ban công, ô trống khác nhau giữa các đơn vị nên bài không đưa số.",
+  "Số hiệu quyết định công bố suất vốn đầu tư năm 2025 trên trang phụ lục để trống; tên file ghi 425/QĐ-BXD ngày 30/3/2026 nhưng chưa đối chiếu với trang quyết định. Chưa rõ suất vốn đã áp hệ số vùng nào (Hà Nội làm gốc hay bình quân).",
+  "Ví dụ nhà 2 tầng 6 x 12 m tính mái bằng 50% để ra khoảng 216 m² quy đổi theo VTC News; với mái 40% thì con số thấp hơn một chút.",
+  "Số liệu tăng giá vật liệu là của Phú Thọ, Hà Nội và lời kể một nhà thầu TP.HCM, không đại diện cho cả nước."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-01-4",
+   "why": "Bài kia dạy đọc ranh giới của một con số; bài này áp đúng điều ấy vào câu hỏi 'một mét vuông gồm những gì'."
+  },
+  {
+   "id": "2026-11-30-4",
+   "why": "Tính tiền nhà theo mét vuông là một phép ước lượng Fermi: tách con số khó thành diện tích nhân đơn giá, rồi kiểm bằng một đường khác như bảng suất vốn."
+  },
+  {
+   "id": "2026-12-01-1",
+   "why": "Hệ số quy đổi của móng và mái phản ánh chính các bộ phận trong 'bộ xương' ngôi nhà, như móng cọc hay móng băng mà bài kia giải thích."
+  }
+ ],
+ "check": [
+  {
+   "q": "Vì sao báo giá xây nhà tính trên 'diện tích quy đổi' chứ không chỉ cộng diện tích các sàn?",
+   "a": "Móng và mái không phải sàn để ở nhưng tốn nhiều tiền, nên được tính bằng một tỷ lệ phần trăm diện tích (móng băng khoảng 50%, mái bằng 40–50%, mái Thái 70–80%) rồi cộng vào; nhờ vậy đơn giá mét vuông phản ánh đủ chi phí."
+  },
+  {
+   "q": "Theo bảng suất vốn của Bộ Xây dựng, vì sao nhà 4–5 tầng trên mảnh đất dưới 50 m² lại đắt hơn mỗi mét sàn so với nhà trên đất từ 180 m²?",
+   "a": "Các phần cố định như cầu thang, khu vệ sinh, móng biên, chi phí tổ chức thi công bị chia cho ít mét vuông sàn hơn; nhà nhỏ ở phố còn chật và khó vận chuyển vật tư."
+  },
+  {
+   "q": "Hai báo giá trọn gói: một bên 4,8 triệu/m², một bên 5,5 triệu/m². Trước khi chọn bên rẻ, nên hỏi những gì?",
+   "a": "Hỏi bảng hệ số quy đổi để tự tính lại diện tích, hỏi danh mục vật tư kèm hãng, và hỏi những hạng mục không gồm như ép cọc, thiết kế, phá dỡ, cổng, sân, chống thấm; chỉ so khi hai bên cùng phạm vi công việc."
+  }
+ ],
+ "try": "Lấy kích thước một ngôi nhà quen (nhà mình, nhà người thân hoặc một tin rao bán), tự tính diện tích quy đổi theo bảng hệ số trong bài, nhân với giá phần thô và trọn gói, rồi đối chiếu với mốc 7–8 triệu đồng mỗi mét sàn của Bộ Xây dựng xem ba con số lệch nhau thế nào."
+}
