@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-02-4",
+ "date": "2026-12-02",
+ "title": "Chín câu giữa tuần: ôn xây nhà, ước lượng và những bài gia đình tuần trước",
+ "topic": "ôn tập: ôn giãn cách giữa tuần xây nhà, sửa nhà",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 10,
+ "track": "D",
+ "role": "review",
+ "stage": 1,
+ "week": 2,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 2/4: Xây nhà, sửa nhà",
+ "summary": "Chín câu ôn giãn cách: ba câu từ tuần này (ước lượng Fermi, đường truyền tải của ngôi nhà, chuyện chưa được tuổi làm nhà) và sáu câu từ tuần trước (sổ hộ khẩu và VNeID, hành vi theo vai, ra mắt nhà người yêu, vai giới trong việc nhà, tư duy ngược, phụ giúp ở đám giỗ).",
+ "body": "Hôm nay là bài ôn giữa tuần. Chín câu dưới đây đi qua hai mạch.\n\n**Mạch của tuần này** (ba câu): cách ước lượng Fermi cho một con số tưởng như không đoán được, đường đi của sức nặng từ sàn xuống đất, và cách ứng xử khi bố mẹ muốn hoãn làm nhà vì \"chưa được tuổi\". Ba bài này mới đọc từ hai ba hôm trước, nhưng chính lúc này nhớ lại bằng lời của mình mới là lúc ý tưởng bám chắc.\n\n**Mạch của tuần trước** (sáu câu): sổ hộ khẩu được thay bằng gì, vì sao hành vi đi theo vai, cách đọc từng người khi về ra mắt, vai giới trong việc nhà, tư duy ngược, và cách hỏi để phụ giúp ở đám giỗ. Tuần này không có bài nào từ chặng trước hay từ xa hơn, nên sáu câu đều lấy từ tuần gia đình, họ hàng; các bài ấy đã cách một tuần, đúng lúc đường cong quên bắt đầu dốc xuống.\n\nCách làm: đọc câu hỏi, tự trả lời trong đầu hoặc nói thành tiếng, rồi mới mở đáp án. Câu nào quên hẳn thì bấm vào bài gốc, đọc lại đúng đoạn ấy.\n\nNếu chỉ có thời gian đọc lại một bài, hãy chọn bài ước lượng Fermi (*Paper Scraps and Piano Tuners*): bài về cách tính tiền xây nhà theo mét vuông hôm nay dựa thẳng vào cách nghĩ ấy. Nếu sai từ hai câu ở mạch tuần trước, nên đọc lại bài *Same Person, Different Seats*, vì ý \"đổi chỗ ngồi chứ đừng chỉ trách người\" còn quay lại trong chuyện chủ nhà với thợ và với hàng xóm của tuần này.",
+ "sources": [],
+ "unsure": [],
+ "connect": [],
+ "check": [
+  {
+   "q": "Vì sao nhân nhiều con số đoán phỏng với nhau, như trong ước lượng Fermi, thường cho kết quả khá sát chứ không sai bét?",
+   "a": "Sai số của từng con số độc lập, chỗ đoán cao chỗ đoán thấp nên bù trừ một phần; nhân các số là cộng logarit nên sai số tổng tăng chậm như bước ngẫu nhiên, nhỏ hơn nhiều so với trường hợp xấu nhất.",
+   "from": "2026-11-30-4"
+  },
+  {
+   "q": "Kể lại đường đi của sức nặng trong một ngôi nhà khung bê tông cốt thép, và vì sao không được tự ý đục cột?",
+   "a": "Sàn nhận tải truyền sang dầm, dầm gom về cột, cột dồn xuống móng, móng trải tải ra đất. Cột là mắt xích dồn tải xuống, đục bớt là làm yếu cả đường truyền nên nhà có thể nứt, võng, lún.",
+   "from": "2026-12-01-1"
+  },
+  {
+   "q": "Bố mẹ muốn hoãn xây nhà hai năm vì chưa được tuổi trong khi nhà cũ đang dột. Vì sao không nên tranh luận 'tin hay không tin', và nên nói gì?",
+   "a": "Tranh luận niềm tin làm người lớn tự ái và bám chặt hơn vào lời thầy. Nên công nhận nỗi lo rồi đưa phương án: mượn tuổi, làm trước bản vẽ, giấy phép, chọn thợ để sẵn sàng.",
+   "from": "2026-12-01-3"
+  },
+  {
+   "q": "Sổ hộ khẩu giấy từng làm ba nhiệm vụ gì, và nay mỗi nhiệm vụ chuyển sang đâu?",
+   "a": "Ghi nơi ở, ghi quan hệ trong hộ, làm bằng chứng khi giao dịch. Nơi ở và quan hệ hộ nay nằm trong cơ sở dữ liệu dân cư, cư trú gắn với số định danh; bằng chứng là thẻ căn cước, VNeID hoặc giấy xác nhận cư trú.",
+   "from": "2026-11-26-2"
+  },
+  {
+   "q": "Thí nghiệm 'người hỏi đố' năm 1977 cho thấy lỗi quy kết cơ bản thế nào, và nó gợi ý gì khi một người trong họ trở nên khó tính sau nhiều năm gánh việc?",
+   "a": "Người quan sát đánh giá người ra câu đố giỏi hơn hẳn dù vai được bốc thăm ngẫu nhiên: ta nhầm lợi thế của vai thành phẩm chất của người. Vì vậy hãy hỏi nếu ai ngồi vào chỗ ấy cũng sẽ như thế không, và đổi chỗ ngồi (chia việc, cảm ơn) thay vì chỉ trách tính nết.",
+   "from": "2026-11-26-4"
+  },
+  {
+   "q": "Khi về ra mắt, ông bà, bố và mẹ người yêu thường để ý những điều gì khác nhau?",
+   "a": "Ông bà để ý lễ phép, quê quán, gia đình; bố để ý sự đứng đắn, chí thú với công việc; mẹ để ý nết ăn ở, sự chịu khó, biết quan tâm và kế hoạch tương lai.",
+   "from": "2026-11-27-3"
+  },
+  {
+   "q": "Giải thích bằng một vòng phản hồi vì sao chênh lệch thu nhập giữa vợ và chồng dễ tự lớn thêm.",
+   "a": "Chồng kiếm nhiều hơn nên khi con ốm vợ xin nghỉ; vợ nghỉ nhiều thì khó thăng tiến, thu nhập càng thua, lần sau càng 'hợp lý' để vợ nghỉ. Đó là vòng tăng cường.",
+   "from": "2026-11-28-1"
+  },
+  {
+   "q": "Tiền-khám-nghiệm (premortem) làm thế nào, và vì sao hỏi 'việc này sẽ hỏng ra sao' lại hữu ích hơn hỏi 'làm sao cho thành công'?",
+   "a": "Trước khi bắt đầu, cả nhóm tưởng tượng việc đã thất bại và mỗi người tự viết lý do, rồi sửa kế hoạch. Thất bại cụ thể, dễ hình dung hơn thành công, và câu hỏi ấy vượt qua sự lạc quan tự nhiên của ta.",
+   "from": "2026-11-28-4"
+  },
+  {
+   "q": "Ở đám giỗ, vì sao câu 'con nhặt rau hay bày bát ạ' tốt hơn 'có gì cần bác gọi con'?",
+   "a": "Câu sau đẩy việc nghĩ ra việc về phía người đang bận; câu trước đưa sẵn hai lựa chọn cụ thể nên người nấu chính trả lời nhanh và mình bắt tay vào việc ngay.",
+   "from": "2026-11-24-3"
+  }
+ ],
+ "try": ""
+}
