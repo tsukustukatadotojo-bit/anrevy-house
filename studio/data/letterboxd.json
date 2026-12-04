@@ -96,7 +96,7 @@
   }
  ],
  "films": {
-  "total": 272,
+  "total": 273,
   "items": [
    {
     "t": "13 Ngày Trước Khi Tôi Chết",
@@ -820,8 +820,25 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 513,
+  "total": 514,
   "items": [
+   {
+    "t": "Open House",
+    "y": "1998",
+    "s": "open-house-1998",
+    "f": "234226",
+    "k": "94460aa8",
+    "pc": 1
+   },
+   {
+    "t": "Candy",
+    "y": "2006",
+    "s": "candy-2006",
+    "f": "49334",
+    "k": "cec288e4",
+    "p": "https://m.media-amazon.com/images/M/MV5BYjdhNDA3MmItZDBkOC00NmEyLTljZDgtMmYyYWFmMDA1ZGRkXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
    {
     "t": "Samsara",
     "y": "2011",
@@ -4797,15 +4814,6 @@
     "p": "https://m.media-amazon.com/images/M/MV5BZjY3YWI5OTMtYTdlNy00ZTZiLWEwYjItN2M1MGVkMDM4ZDExXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
-    "t": "Girl, Interrupted",
-    "y": "1999",
-    "s": "girl-interrupted",
-    "f": "49671",
-    "k": "bca06999",
-    "pc": 1,
-    "p": "https://m.media-amazon.com/images/M/MV5BZWVhYzdiMTQtMzJkMC00YWEwLTkyNDEtNzkwMGQ3NTBhMzExXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
-   },
-   {
     "t": "Schindler's List",
     "y": "1993",
     "s": "schindlers-list",
@@ -5049,5 +5057,5 @@
    }
   ]
  },
- "updated": "2026-12-02T23:27:24Z"
+ "updated": "2026-12-04T18:58:37Z"
 }
