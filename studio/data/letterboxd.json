@@ -820,8 +820,32 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 514,
+  "total": 517,
   "items": [
+   {
+    "t": "The Perks of Being a Wallflower",
+    "y": "2012",
+    "s": "the-perks-of-being-a-wallflower",
+    "f": "71338",
+    "k": "d2c4c804",
+    "pc": 1
+   },
+   {
+    "t": "Goodbye First Love",
+    "y": "2011",
+    "s": "goodbye-first-love",
+    "f": "68801",
+    "k": "809611ca",
+    "pc": 1
+   },
+   {
+    "t": "Nine Letters to Berta",
+    "y": "1966",
+    "s": "nine-letters-to-berta",
+    "f": "122928",
+    "k": "867b5d68",
+    "pc": 1
+   },
    {
     "t": "Open House",
     "y": "1998",
@@ -836,8 +860,8 @@
     "s": "candy-2006",
     "f": "49334",
     "k": "cec288e4",
-    "p": "https://m.media-amazon.com/images/M/MV5BYjdhNDA3MmItZDBkOC00NmEyLTljZDgtMmYyYWFmMDA1ZGRkXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BYjdhNDA3MmItZDBkOC00NmEyLTljZDgtMmYyYWFmMDA1ZGRkXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "Samsara",
@@ -5057,5 +5081,5 @@
    }
   ]
  },
- "updated": "2026-12-04T18:58:37Z"
+ "updated": "2026-12-05T10:26:59Z"
 }
