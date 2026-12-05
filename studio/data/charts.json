@@ -2,1414 +2,1414 @@
  "charts": {
   "us": {
    "name": "US · Spotify top 200",
-   "date": "2026/12/03",
+   "date": "2026/12/04",
    "src": "https://kworb.net/spotify/country/us_daily.html",
    "items": [
     {
      "p": 1,
      "a": "Brenda Lee",
      "t": "Rockin' Around The Christmas Tree",
-     "c": "+1",
+     "c": "=",
      "sp": "2EjXfH91m7f8HiJN1yQg97"
     },
     {
      "p": 2,
+     "a": "Don Toliver",
+     "t": "VOGUE (w/ Tame Impala, FKA twigs)",
+     "c": "NEW",
+     "sp": "3QfpOyHrXIma6x7Im5n0MF"
+    },
+    {
+     "p": 3,
      "a": "Mariah Carey",
      "t": "All I Want for Christmas Is You",
      "c": "-1",
      "sp": "0bYg9bo50gSsH3LtXe2SQn"
     },
     {
-     "p": 3,
+     "p": 4,
      "a": "Bobby Helms",
      "t": "Jingle Bell Rock",
-     "c": "+1",
+     "c": "-1",
      "sp": "7vQbuQcyTflfCIOu3Uzzya"
     },
     {
-     "p": 4,
+     "p": 5,
      "a": "Wham!",
      "t": "Last Christmas",
      "c": "-1",
      "sp": "2FRnf9qhLbvw8fu4IBXx78"
     },
     {
-     "p": 5,
-     "a": "Ella Langley",
-     "t": "Choosin' Texas",
-     "c": "+2",
-     "sp": "7scFxt9VhL4FJwuPSfRlfN"
-    },
-    {
      "p": 6,
-     "a": "Andy Williams",
-     "t": "It's the Most Wonderful Time of the Year",
-     "c": "-1",
-     "sp": "1IcR6RlgvDczfvoWJSSY2A"
+     "a": "Don Toliver",
+     "t": "CENTERSTAGE (w/ Roy Blair)",
+     "c": "NEW",
+     "sp": "4yOhulDn0d2BiIfm0sgZGQ"
     },
     {
      "p": 7,
-     "a": "Ariana Grande",
-     "t": "Santa Tell Me",
-     "c": "-1",
-     "sp": "0lizgQ7Qw35od7CYaoMBZb"
+     "a": "Don Toliver",
+     "t": "$100,000,000",
+     "c": "NEW",
+     "sp": "0gWLY9naoQD8EHL1BWWGt6"
     },
     {
      "p": 8,
-     "a": "Kelly Clarkson",
-     "t": "Underneath the Tree",
-     "c": "=",
-     "sp": "3nAp4IvdMPPWEH9uuXFFV5"
+     "a": "Andy Williams",
+     "t": "It's the Most Wonderful Time of the Year",
+     "c": "-2",
+     "sp": "1IcR6RlgvDczfvoWJSSY2A"
     },
     {
      "p": 9,
-     "a": "Dean Martin",
-     "t": "Let It Snow! Let It Snow! Let It Snow!",
-     "c": "=",
-     "sp": "2uFaJJtFpPDc5Pa95XzTvg"
+     "a": "Kelly Clarkson",
+     "t": "Underneath the Tree",
+     "c": "-1",
+     "sp": "3nAp4IvdMPPWEH9uuXFFV5"
     },
     {
      "p": 10,
-     "a": "The Ronettes",
-     "t": "Sleigh Ride",
-     "c": "=",
-     "sp": "7fUYUcWy853HS8YJn0b3Sr"
+     "a": "Ella Langley",
+     "t": "Choosin' Texas",
+     "c": "-5",
+     "sp": "7scFxt9VhL4FJwuPSfRlfN"
     },
     {
      "p": 11,
-     "a": "Darlene Love",
-     "t": "Christmas (Baby Please Come Home)",
-     "c": "=",
-     "sp": "47ohYW8e7dxCYn9qbUMBCI"
+     "a": "Ariana Grande",
+     "t": "Santa Tell Me",
+     "c": "-4",
+     "sp": "0lizgQ7Qw35od7CYaoMBZb"
     },
     {
      "p": 12,
-     "a": "Nat King Cole",
-     "t": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-     "c": "+1",
-     "sp": "4cqLCCMzG6GQ9Bch2PBzFp"
+     "a": "Dean Martin",
+     "t": "Let It Snow! Let It Snow! Let It Snow!",
+     "c": "-3",
+     "sp": "2uFaJJtFpPDc5Pa95XzTvg"
     },
     {
      "p": 13,
-     "a": "José Feliciano",
-     "t": "Feliz Navidad",
-     "c": "+1",
-     "sp": "3qCeq0rWK67SoBDgFd2sId"
+     "a": "The Ronettes",
+     "t": "Sleigh Ride",
+     "c": "-3",
+     "sp": "7fUYUcWy853HS8YJn0b3Sr"
     },
     {
      "p": 14,
-     "a": "Justice",
-     "t": "Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
+     "a": "Nat King Cole",
+     "t": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
      "c": "-2",
-     "sp": "4HCOHRCSQelz2GPX8iTamO"
+     "sp": "4cqLCCMzG6GQ9Bch2PBzFp"
     },
     {
      "p": 15,
-     "a": "Olivia Rodrigo",
-     "t": "the cure",
-     "c": "=",
-     "sp": "55pBIZO1cqoldeqpp5WR7H"
+     "a": "Don Toliver",
+     "t": "MSG (w/ SZA)",
+     "c": "NEW",
+     "sp": "11f2eYD4HbhibztNRczhEH"
     },
     {
      "p": 16,
-     "a": "Olivia Rodrigo",
-     "t": "stupid song",
-     "c": "+1",
-     "sp": "49j6SvuvWfbEKZKzsHCdLJ"
+     "a": "Darlene Love",
+     "t": "Christmas (Baby Please Come Home)",
+     "c": "-5",
+     "sp": "47ohYW8e7dxCYn9qbUMBCI"
     },
     {
      "p": 17,
-     "a": "Michael Bublé",
-     "t": "It's Beginning to Look a Lot like Christmas",
-     "c": "-1",
-     "sp": "1rv46mRwDqMEhOBZ7vODg3"
+     "a": "José Feliciano",
+     "t": "Feliz Navidad",
+     "c": "-4",
+     "sp": "3qCeq0rWK67SoBDgFd2sId"
     },
     {
      "p": 18,
-     "a": "Malcolm Todd",
-     "t": "Earrings",
-     "c": "+3",
-     "sp": "0eAuGrXyGFYwur9ARUe7LJ"
+     "a": "Don Toliver",
+     "t": "DONCHELLA",
+     "c": "NEW",
+     "sp": "6MyfAIsVkBoDHRmkPvNuW4"
     },
     {
      "p": 19,
-     "a": "Ashe",
-     "t": "Stop The Wedding!",
-     "c": "-1",
-     "sp": "7MOO89Qv9AV7VZkt5mcqA8"
+     "a": "Don Toliver",
+     "t": "Are You In Love?",
+     "c": "NEW",
+     "sp": "1fwsVAkoCKuX7zFlC8qSuS"
     },
     {
      "p": 20,
-     "a": "Tate McRae",
-     "t": "Housewife",
-     "c": "=",
-     "sp": "2sFepQNyl1WjpROruP8bJ0"
+     "a": "Don Toliver",
+     "t": "NEW LIFE (w/ Ye)",
+     "c": "NEW",
+     "sp": "4KMiqxdXHoL0ibJ3thdUUT"
     },
     {
      "p": 21,
-     "a": "Sia",
-     "t": "Snowman",
-     "c": "-2",
-     "sp": "7uoFMmxln0GPXQ0AcCBXRq"
+     "a": "Don Toliver",
+     "t": "Party With The Boys",
+     "c": "RE",
+     "sp": "5d2Sj3lMKJFefwU26GInQu"
     },
     {
      "p": 22,
-     "a": "Michael Bublé",
-     "t": "Holly Jolly Christmas",
-     "c": "=",
-     "sp": "6tjituizSxwSmBB5vtgHZE"
+     "a": "Don Toliver",
+     "t": "Crème Brûlée (w/ YoungBoy Never Broke Again)",
+     "c": "NEW",
+     "sp": "3KlXQiQMbAnGz3cXADWMed"
     },
     {
      "p": 23,
-     "a": "Olivia Dean",
-     "t": "Man I Need",
-     "c": "+7",
-     "sp": "1qbmS6ep2hbBRaEZFpn7BX"
+     "a": "Justice",
+     "t": "Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
+     "c": "-9",
+     "sp": "4HCOHRCSQelz2GPX8iTamO"
     },
     {
      "p": 24,
-     "a": "Steve Lacy",
-     "t": "nothing",
-     "c": "-1",
-     "sp": "3lIHa4fUwNKOCSS5k3Za0i"
+     "a": "Sia",
+     "t": "Snowman",
+     "c": "-3",
+     "sp": "7uoFMmxln0GPXQ0AcCBXRq"
     },
     {
      "p": 25,
-     "a": "The Killers",
-     "t": "Mr. Brightside",
-     "c": "+2",
-     "sp": "003vvx7Niy0yvhvHt4a68B"
+     "a": "Don Toliver",
+     "t": "2 MUCH $ (w/ THE-DREAM)",
+     "c": "NEW",
+     "sp": "08WF1W7QWbLTJlECDXhRX4"
     },
     {
      "p": 26,
-     "a": "Perry Como",
-     "t": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",
-     "c": "=",
-     "sp": "2pXpURmn6zC5ZYDMms6fwa"
+     "a": "Michael Bublé",
+     "t": "It's Beginning to Look a Lot like Christmas",
+     "c": "-9",
+     "sp": "1rv46mRwDqMEhOBZ7vODg3"
     },
     {
      "p": 27,
-     "a": "Justin Bieber",
-     "t": "Mistletoe",
-     "c": "-2",
-     "sp": "7xapw9Oy21WpfEcib2ErSA"
+     "a": "Olivia Rodrigo",
+     "t": "the cure",
+     "c": "-12",
+     "sp": "55pBIZO1cqoldeqpp5WR7H"
     },
     {
      "p": 28,
-     "a": "ADÉLA",
-     "t": "Nicole Kidman",
-     "c": "-4",
-     "sp": "70cHKK8bHAfJrOGVnfRG9J"
+     "a": "Michael Bublé",
+     "t": "Holly Jolly Christmas",
+     "c": "-6",
+     "sp": "6tjituizSxwSmBB5vtgHZE"
     },
     {
      "p": 29,
-     "a": "Whiskey Myers",
-     "t": "Broken Window Serenade",
-     "c": "+5",
-     "sp": "1VOSSXuWRcBj2rpfxNdX9v"
+     "a": "Olivia Rodrigo",
+     "t": "stupid song",
+     "c": "-13",
+     "sp": "49j6SvuvWfbEKZKzsHCdLJ"
     },
     {
      "p": 30,
-     "a": "Chuck Berry",
-     "t": "Run Rudolph Run - Single Version",
-     "c": "-2",
-     "sp": "2pnPe4pJtq7689i5ydzvJJ"
+     "a": "Don Toliver",
+     "t": "War Hero",
+     "c": "NEW",
+     "sp": "1MH9aXI1L3NewjNZo9Um5P"
     },
     {
      "p": 31,
-     "a": "Bing Crosby",
-     "t": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
-     "c": "+2",
-     "sp": "3XsaSIPWvM61RIFfeb0BBR"
+     "a": "Don Toliver",
+     "t": "Headache",
+     "c": "NEW",
+     "sp": "7oYHj3XKoacyejHzPVqMaj"
     },
     {
      "p": 32,
-     "a": "Burl Ives",
-     "t": "A Holly Jolly Christmas - Single Version",
-     "c": "+5",
-     "sp": "77khP2fIVhSW23NwxrRluh"
+     "a": "Justin Bieber",
+     "t": "Mistletoe",
+     "c": "-5",
+     "sp": "7xapw9Oy21WpfEcib2ErSA"
     },
     {
      "p": 33,
-     "a": "Paul McCartney",
-     "t": "Wonderful Christmastime - Edited Version / Remastered 2011",
-     "c": "-1",
-     "sp": "1SV1fxF65n9NhRHp3KlBuu"
+     "a": "Chuck Berry",
+     "t": "Run Rudolph Run - Single Version",
+     "c": "-3",
+     "sp": "2pnPe4pJtq7689i5ydzvJJ"
     },
     {
      "p": 34,
-     "a": "Nat King Cole",
-     "t": "Deck The Hall - Remastered 1999",
-     "c": "+1",
-     "sp": "0gEB9vrVVCyXInp9BTY5Bf"
+     "a": "Ashe",
+     "t": "Stop The Wedding!",
+     "c": "-15",
+     "sp": "7MOO89Qv9AV7VZkt5mcqA8"
     },
     {
      "p": 35,
-     "a": "Noah Kahan",
-     "t": "Willing and Able",
-     "c": "-4",
-     "sp": "6pk6E0SZxILzfaAGFngxEs"
+     "a": "Tate McRae",
+     "t": "Housewife",
+     "c": "-15",
+     "sp": "2sFepQNyl1WjpROruP8bJ0"
     },
     {
      "p": 36,
-     "a": "Frank Sinatra",
-     "t": "Jingle Bells - Remastered 1999",
-     "c": "=",
-     "sp": "4HEOgBHRCExyYVeTyrXsnL"
+     "a": "Malcolm Todd",
+     "t": "Earrings",
+     "c": "-18",
+     "sp": "0eAuGrXyGFYwur9ARUe7LJ"
     },
     {
      "p": 37,
-     "a": "Eagles",
-     "t": "Please Come Home for Christmas - Eagles 2013 Remaster",
-     "c": "+1",
-     "sp": "3QIoEi8Enr9uHffwInGIsC"
+     "a": "Perry Como",
+     "t": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",
+     "c": "-11",
+     "sp": "2pXpURmn6zC5ZYDMms6fwa"
     },
     {
      "p": 38,
-     "a": "KAROL G",
-     "t": "BbY WOW (w/ Judeline, rusowsky)",
-     "c": "+3",
-     "sp": "3h5T5JypYU7huFiVYhv1dr"
+     "a": "Paul McCartney",
+     "t": "Wonderful Christmastime - Edited Version / Remastered 2011",
+     "c": "-5",
+     "sp": "1SV1fxF65n9NhRHp3KlBuu"
     },
     {
      "p": 39,
-     "a": "Elvis Presley",
-     "t": "Blue Christmas",
-     "c": "+3",
-     "sp": "3QiAAp20rPC3dcAtKtMaqQ"
+     "a": "Burl Ives",
+     "t": "A Holly Jolly Christmas - Single Version",
+     "c": "-7",
+     "sp": "77khP2fIVhSW23NwxrRluh"
     },
     {
      "p": 40,
-     "a": "Noah Kahan",
-     "t": "Orbiter",
-     "c": "-1",
-     "sp": "77fL8ATR0dpUDLI0XLmDBV"
+     "a": "Frank Sinatra",
+     "t": "Jingle Bells - Remastered 1999",
+     "c": "-4",
+     "sp": "4HEOgBHRCExyYVeTyrXsnL"
     },
     {
      "p": 41,
-     "a": "Steve Lacy",
-     "t": "the feeling",
-     "c": "-1",
-     "sp": "1OWBh1eVxUdA1Z6UA8r4nh"
+     "a": "ADÉLA",
+     "t": "Nicole Kidman",
+     "c": "-13",
+     "sp": "70cHKK8bHAfJrOGVnfRG9J"
     },
     {
      "p": 42,
-     "a": "Mykola Dmytrovych Leontovych",
-     "t": "Carol of the Bells (w/ John Williams)",
-     "c": "+1",
-     "sp": "4tHqQMWSqmL6YjXwsqthDI"
+     "a": "The Killers",
+     "t": "Mr. Brightside",
+     "c": "-17",
+     "sp": "003vvx7Niy0yvhvHt4a68B"
     },
     {
      "p": 43,
-     "a": "Bing Crosby",
-     "t": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters)",
-     "c": "+3",
-     "sp": "04vLj9QUXoKdRlsp3gkURo"
+     "a": "Don Toliver",
+     "t": "SURREAL (w/ SAILORR)",
+     "c": "NEW",
+     "sp": "4QvydooBXVVOYUpECgUOD4"
     },
     {
      "p": 44,
-     "a": "Eartha Kitt",
-     "t": "Santa Baby (w/ Henri René and His Orchestra)",
-     "c": "=",
-     "sp": "3EO3fBZjoiiNPozbdplKJf"
+     "a": "Nat King Cole",
+     "t": "Deck The Hall - Remastered 1999",
+     "c": "-10",
+     "sp": "0gEB9vrVVCyXInp9BTY5Bf"
     },
     {
      "p": 45,
-     "a": "Jamie Miller",
-     "t": "Babydoll",
-     "c": "=",
-     "sp": "1o9mAOmNm3wT2NdyGV1Ard"
+     "a": "Bing Crosby",
+     "t": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
+     "c": "-14",
+     "sp": "3XsaSIPWvM61RIFfeb0BBR"
     },
     {
      "p": 46,
-     "a": "John Lennon",
-     "t": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
-     "c": "+1",
-     "sp": "27RYrbL6S02LNVhDWVl38b"
+     "a": "Steve Lacy",
+     "t": "nothing",
+     "c": "-22",
+     "sp": "3lIHa4fUwNKOCSS5k3Za0i"
     },
     {
      "p": 47,
-     "a": "Ella Langley",
-     "t": "Be Her",
-     "c": "+4",
-     "sp": "13HD3tYTiz8oSRxWzXEq7g"
+     "a": "Olivia Dean",
+     "t": "Man I Need",
+     "c": "-24",
+     "sp": "1qbmS6ep2hbBRaEZFpn7BX"
     },
     {
      "p": 48,
-     "a": "The Beach Boys",
-     "t": "Little Saint Nick - Stereo Version",
-     "c": "+1",
-     "sp": "13UjUPSn3ChD6935ZRNuic"
+     "a": "Don Toliver",
+     "t": "Leave This Moment (w/ Malcolm Todd)",
+     "c": "NEW",
+     "sp": "2zCA6qiFmcRq36UsDz5Wmq"
     },
     {
      "p": 49,
-     "a": "Travis Scott",
-     "t": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-     "c": "-20",
-     "sp": "30YpKShBDGUAGfUx2BfVIb"
+     "a": "Don Toliver",
+     "t": "Company Pt. 4 (w/ USHER)",
+     "c": "NEW",
+     "sp": "65srnB2PPBmh0Svi3SrPbL"
     },
     {
      "p": 50,
-     "a": "Vince Guaraldi Trio",
-     "t": "Christmas Time Is Here - Vocal / Remastered 2026",
-     "c": "-2",
-     "sp": "7blMiCmiTPxpFuJVHWfCi8"
+     "a": "Whiskey Myers",
+     "t": "Broken Window Serenade",
+     "c": "-21",
+     "sp": "1VOSSXuWRcBj2rpfxNdX9v"
     },
     {
      "p": 51,
-     "a": "Drake",
-     "t": "Janice STFU",
-     "c": "+9",
-     "sp": "514joG57v4yKTsfQmz7stz"
+     "a": "Eagles",
+     "t": "Please Come Home for Christmas - Eagles 2013 Remaster",
+     "c": "-14",
+     "sp": "3QIoEi8Enr9uHffwInGIsC"
     },
     {
      "p": 52,
-     "a": "Gene Autry",
-     "t": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
-     "c": "+1",
-     "sp": "25leEEaz1gIpp7o21Fqyjo"
+     "a": "John Lennon",
+     "t": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
+     "c": "-6",
+     "sp": "27RYrbL6S02LNVhDWVl38b"
     },
     {
      "p": 53,
-     "a": "sombr",
-     "t": "back to friends",
-     "c": "+2",
-     "sp": "7qjZnBKE73H4Oxkopwulqe"
+     "a": "Elvis Presley",
+     "t": "Blue Christmas",
+     "c": "-14",
+     "sp": "3QiAAp20rPC3dcAtKtMaqQ"
     },
     {
      "p": 54,
-     "a": "Burl Ives",
-     "t": "Rudolph The Red-Nosed Reindeer",
-     "c": "-2",
-     "sp": "47otoIkhx3fkdivEXL5OB6"
+     "a": "KAROL G",
+     "t": "BbY WOW (w/ Judeline, rusowsky)",
+     "c": "-16",
+     "sp": "3h5T5JypYU7huFiVYhv1dr"
     },
     {
      "p": 55,
-     "a": "Frank Sinatra",
-     "t": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
-     "c": "+1",
-     "sp": "4kKdvXD0ez7jp1296JmAts"
+     "a": "Don Toliver",
+     "t": "Let's Get Back",
+     "c": "NEW",
+     "sp": "0nYZvrBhLzMN4PC6VMOM1K"
     },
     {
      "p": 56,
-     "a": "Olivia Rodrigo",
-     "t": "drop dead",
-     "c": "-2",
-     "sp": "3fRCAPMMZ8l8P9YKI6OCzD"
+     "a": "Mykola Dmytrovych Leontovych",
+     "t": "Carol of the Bells (w/ John Williams)",
+     "c": "-14",
+     "sp": "4tHqQMWSqmL6YjXwsqthDI"
     },
     {
      "p": 57,
-     "a": "ADÉLA",
-     "t": "Ain't In LA",
-     "c": "=",
-     "sp": "6U9VpmP3dEinuezxCJ2Zg9"
+     "a": "Bing Crosby",
+     "t": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters)",
+     "c": "-14",
+     "sp": "04vLj9QUXoKdRlsp3gkURo"
     },
     {
      "p": 58,
-     "a": "Kelly Clarkson",
-     "t": "Santa, Can’t You Hear Me (w/ Ariana Grande)",
-     "c": "=",
-     "sp": "2O3MQ6H3gjrIWDcpeTrikT"
+     "a": "Noah Kahan",
+     "t": "Willing and Able",
+     "c": "-23",
+     "sp": "6pk6E0SZxILzfaAGFngxEs"
     },
     {
      "p": 59,
-     "a": "The Neighbourhood",
-     "t": "Sweater Weather",
-     "c": "=",
-     "sp": "2QjOHCTQ1Jl3zawyYOpxh6"
+     "a": "Eartha Kitt",
+     "t": "Santa Baby (w/ Henri René and His Orchestra)",
+     "c": "-15",
+     "sp": "3EO3fBZjoiiNPozbdplKJf"
     },
     {
      "p": 60,
-     "a": "Arctic Monkeys",
-     "t": "505",
-     "c": "+1",
-     "sp": "58ge6dfP91o9oXMzq3XkIS"
+     "a": "The Beach Boys",
+     "t": "Little Saint Nick - Stereo Version",
+     "c": "-12",
+     "sp": "13UjUPSn3ChD6935ZRNuic"
     },
     {
      "p": 61,
-     "a": "Mac Miller",
-     "t": "Cinderella (w/ Ty Dolla $ign)",
-     "c": "+1",
-     "sp": "2lpygKqzPFtItQ4ss3cgfb"
+     "a": "Noah Kahan",
+     "t": "Orbiter",
+     "c": "-21",
+     "sp": "77fL8ATR0dpUDLI0XLmDBV"
     },
     {
      "p": 62,
-     "a": "Dominic Fike",
-     "t": "Babydoll",
-     "c": "+5",
-     "sp": "7yNf9YjeO5JXUE3JEBgnYc"
+     "a": "Vince Guaraldi Trio",
+     "t": "Christmas Time Is Here - Vocal / Remastered 2026",
+     "c": "-12",
+     "sp": "7blMiCmiTPxpFuJVHWfCi8"
     },
     {
      "p": 63,
-     "a": "Noah Kahan",
-     "t": "Draw You Out (w/ The Hunger Games)",
-     "c": "-13",
-     "sp": "5KTcGJKm4HgLhLt8Tc7EQ5"
+     "a": "Steve Lacy",
+     "t": "the feeling",
+     "c": "-22",
+     "sp": "1OWBh1eVxUdA1Z6UA8r4nh"
     },
     {
      "p": 64,
      "a": "Ella Langley",
-     "t": "weren't for the wind",
-     "c": "+14",
-     "sp": "2A22iI0x4EYAVXNpKPhNEM"
+     "t": "Be Her",
+     "c": "-17",
+     "sp": "13HD3tYTiz8oSRxWzXEq7g"
     },
     {
      "p": 65,
-     "a": "Ariana Grande",
-     "t": "hate that i made you love me",
-     "c": "-2",
-     "sp": "3iy2QuCtCzpWnR6tia39AB"
+     "a": "Jamie Miller",
+     "t": "Babydoll",
+     "c": "-20",
+     "sp": "1o9mAOmNm3wT2NdyGV1Ard"
     },
     {
      "p": 66,
-     "a": "Don Toliver",
-     "t": "E85",
-     "c": "+10",
-     "sp": "3B4cjvGlPvyBLNG3AzEgkZ"
+     "a": "Kelly Clarkson",
+     "t": "Santa, Can’t You Hear Me (w/ Ariana Grande)",
+     "c": "-8",
+     "sp": "2O3MQ6H3gjrIWDcpeTrikT"
     },
     {
      "p": 67,
-     "a": "Olivia Dean",
-     "t": "So Easy (To Fall In Love)",
-     "c": "+8",
-     "sp": "6sGIMrtIzQjdzNndVxe397"
+     "a": "Burl Ives",
+     "t": "Rudolph The Red-Nosed Reindeer",
+     "c": "-13",
+     "sp": "47otoIkhx3fkdivEXL5OB6"
     },
     {
      "p": 68,
-     "a": "Donny Hathaway",
-     "t": "This Christmas",
-     "c": "-3",
-     "sp": "7MSYSOobsombc1mbDWFxtD"
+     "a": "Gene Autry",
+     "t": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+     "c": "-16",
+     "sp": "25leEEaz1gIpp7o21Fqyjo"
     },
     {
      "p": 69,
-     "a": "Radiohead",
-     "t": "Creep",
-     "c": "-1",
-     "sp": "70LcF31zb1H0PyJoS1Sx1r"
+     "a": "Frank Sinatra",
+     "t": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
+     "c": "-14",
+     "sp": "4kKdvXD0ez7jp1296JmAts"
     },
     {
      "p": 70,
-     "a": "Bad Bunny",
-     "t": "DtMF",
-     "c": "+18",
-     "sp": "3sK8wGT43QFpWrvNQsrQya"
+     "a": "ADÉLA",
+     "t": "Ain't In LA",
+     "c": "-13",
+     "sp": "6U9VpmP3dEinuezxCJ2Zg9"
     },
     {
      "p": 71,
-     "a": "Dexter and The Moonrocks",
-     "t": "Freakin’ Out",
-     "c": "+9",
-     "sp": "2SaWT781xr3hHLdbVt5DB7"
+     "a": "Frank Sinatra",
+     "t": "Have Yourself A Merry Little Christmas - Remastered",
+     "c": "+2",
+     "sp": "2FPfeYlrbSBR8PwCU0zaqq"
     },
     {
      "p": 72,
+     "a": "Drake",
+     "t": "Janice STFU",
+     "c": "-21",
+     "sp": "514joG57v4yKTsfQmz7stz"
+    },
+    {
+     "p": 73,
+     "a": "Travis Scott",
+     "t": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+     "c": "-24",
+     "sp": "30YpKShBDGUAGfUx2BfVIb"
+    },
+    {
+     "p": 74,
+     "a": "Donny Hathaway",
+     "t": "This Christmas",
+     "c": "-6",
+     "sp": "7MSYSOobsombc1mbDWFxtD"
+    },
+    {
+     "p": 75,
+     "a": "sombr",
+     "t": "back to friends",
+     "c": "-22",
+     "sp": "7qjZnBKE73H4Oxkopwulqe"
+    },
+    {
+     "p": 76,
+     "a": "Gwen Stefani",
+     "t": "You Make It Feel Like Christmas (w/ Blake Shelton)",
+     "c": "+2",
+     "sp": "2OQ6a4CfUeYskpTTgyawyJ"
+    },
+    {
+     "p": 77,
+     "a": "The Neighbourhood",
+     "t": "Sweater Weather",
+     "c": "-18",
+     "sp": "2QjOHCTQ1Jl3zawyYOpxh6"
+    },
+    {
+     "p": 78,
      "a": "Pentatonix",
      "t": "Hallelujah",
      "c": "-6",
      "sp": "550rQQCGkrTzvp4SfpOPzx"
     },
     {
-     "p": 73,
-     "a": "Frank Sinatra",
-     "t": "Have Yourself A Merry Little Christmas - Remastered",
-     "c": "-9",
-     "sp": "2FPfeYlrbSBR8PwCU0zaqq"
-    },
-    {
-     "p": 74,
-     "a": "STELLA LEFTY",
-     "t": "Boston",
-     "c": "-4",
-     "sp": "36idurZmYRjJ56KQ8JD9bN"
-    },
-    {
-     "p": 75,
-     "a": "Djo",
-     "t": "End of Beginning",
-     "c": "+16",
-     "sp": "3qhlB30KknSejmIvZZLjOD"
-    },
-    {
-     "p": 76,
-     "a": "Foo Fighters",
-     "t": "Everlong",
-     "c": "-4",
-     "sp": "5UWwZ5lm5PKu6eKsHAGxOk"
-    },
-    {
-     "p": 77,
-     "a": "Noah Kahan",
-     "t": "The Great Divide",
-     "c": "-3",
-     "sp": "4ck9vo0gEmjVHWUb5q2rYe"
-    },
-    {
-     "p": 78,
-     "a": "Gwen Stefani",
-     "t": "You Make It Feel Like Christmas (w/ Blake Shelton)",
-     "c": "-7",
-     "sp": "2OQ6a4CfUeYskpTTgyawyJ"
-    },
-    {
      "p": 79,
-     "a": "Morgan Wallen",
-     "t": "I Got Better",
-     "c": "+11",
-     "sp": "4gfrYDtaRmp6HPvN80V2ob"
-    },
-    {
-     "p": 80,
      "a": "Jonas Brothers",
      "t": "Like It's Christmas",
-     "c": "-7",
+     "c": "+1",
      "sp": "1OjmlSFuzYflWjSMTCyTJv"
     },
     {
+     "p": 80,
+     "a": "Arctic Monkeys",
+     "t": "505",
+     "c": "-20",
+     "sp": "58ge6dfP91o9oXMzq3XkIS"
+    },
+    {
      "p": 81,
-     "a": "Olivia Rodrigo",
-     "t": "cigarette smoke",
-     "c": "-12",
-     "sp": "0e4u0sFRGxHL4U2iFBrUvZ"
+     "a": "Ella Langley",
+     "t": "weren't for the wind",
+     "c": "-17",
+     "sp": "2A22iI0x4EYAVXNpKPhNEM"
     },
     {
      "p": 82,
-     "a": "The Goo Goo Dolls",
-     "t": "Iris",
-     "c": "-1",
-     "sp": "6Qyc6fS4DsZjB2mRW9DsQs"
+     "a": "Noah Kahan",
+     "t": "Draw You Out (w/ The Hunger Games)",
+     "c": "-19",
+     "sp": "5KTcGJKm4HgLhLt8Tc7EQ5"
     },
     {
      "p": 83,
-     "a": "Fleetwood Mac",
-     "t": "Dreams - 2001 Remaster",
-     "c": "=",
-     "sp": "53qkszfgztIvkFyF31GfdQ"
+     "a": "STELLA LEFTY",
+     "t": "Boston",
+     "c": "-9",
+     "sp": "36idurZmYRjJ56KQ8JD9bN"
     },
     {
      "p": 84,
-     "a": "Sam Fender",
-     "t": "Rein Me In (w/ Olivia Dean)",
-     "c": "-7",
-     "sp": "0MUXBhPUDF8or0kfQ0EHwV"
+     "a": "Mac Miller",
+     "t": "Cinderella (w/ Ty Dolla $ign)",
+     "c": "-23",
+     "sp": "2lpygKqzPFtItQ4ss3cgfb"
     },
     {
      "p": 85,
-     "a": "Olivia Rodrigo",
-     "t": "deja vu",
-     "c": "-3",
-     "sp": "6HU7h9RYOaPRFeh0R3UeAr"
+     "a": "Radiohead",
+     "t": "Creep",
+     "c": "-16",
+     "sp": "70LcF31zb1H0PyJoS1Sx1r"
     },
     {
      "p": 86,
-     "a": "Noah Kahan",
-     "t": "Stick Season",
-     "c": "+3",
-     "sp": "0mflMxspEfB0VbI1kyLiAv"
+     "a": "Dominic Fike",
+     "t": "Babydoll",
+     "c": "-24",
+     "sp": "7yNf9YjeO5JXUE3JEBgnYc"
     },
     {
      "p": 87,
-     "a": "PinkPantheress",
-     "t": "Stateside + Zara Larsson (w/ Zara Larsson)",
-     "c": "+12",
-     "sp": "1DwscornXpj8fmOmYVlqZt"
+     "a": "Olivia Rodrigo",
+     "t": "drop dead",
+     "c": "-31",
+     "sp": "3fRCAPMMZ8l8P9YKI6OCzD"
     },
     {
      "p": 88,
-     "a": "Gigi Perez",
-     "t": "Sailor Song",
-     "c": "+9",
-     "sp": "21IYMdzTrzSe191Cy5eMap"
+     "a": "Don Toliver",
+     "t": "E85",
+     "c": "-22",
+     "sp": "3B4cjvGlPvyBLNG3AzEgkZ"
     },
     {
      "p": 89,
-     "a": "The Jackson 5",
-     "t": "I Saw Mommy Kissing Santa Claus",
-     "c": "-4",
-     "sp": "3lkYS3iMpWMVpaJ0yJAFrJ"
+     "a": "Bad Bunny",
+     "t": "DtMF",
+     "c": "-19",
+     "sp": "3sK8wGT43QFpWrvNQsrQya"
     },
     {
      "p": 90,
-     "a": "Drake",
-     "t": "Headlines",
-     "c": "+8",
-     "sp": "6LxSe8YmdPxy095Ux6znaQ"
+     "a": "Slayyyter",
+     "t": "brand new chanel$",
+     "c": "+44",
+     "sp": "3FZoov0ORtnr8TznSNI1y2"
     },
     {
      "p": 91,
-     "a": "Bing Crosby",
-     "t": "Do You Hear What I Hear? - Remastered 2006",
-     "c": "+1",
-     "sp": "35z5xJpu76nakf65i1BCMl"
+     "a": "The Jackson 5",
+     "t": "I Saw Mommy Kissing Santa Claus",
+     "c": "-2",
+     "sp": "3lkYS3iMpWMVpaJ0yJAFrJ"
     },
     {
      "p": 92,
-     "a": "sombr",
-     "t": "Homewrecker",
-     "c": "+3",
-     "sp": "7tICCrK3CcyRFKza7yrR0z"
+     "a": "Band Aid",
+     "t": "Do They Know It's Christmas? - 1984 Version",
+     "c": "+9",
+     "sp": "4Yg2w0P29BBBMixyeNjDtj"
     },
     {
      "p": 93,
-     "a": "Steve Lacy",
-     "t": "oh yeah?",
-     "c": "-7",
-     "sp": "22NHkFYbgxB2Zirj29Gbp8"
-    },
-    {
-     "p": 94,
-     "a": "Morgan Wallen",
-     "t": "Last Thing You Need (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-     "c": "-15",
-     "sp": "5qGziX9216V8hKJjGg8RtH"
-    },
-    {
-     "p": 95,
      "a": "Sabrina Carpenter",
      "t": "A Nonsense Christmas",
-     "c": "-8",
+     "c": "+2",
      "sp": "7yogx3TwxGwSxO2QITsT2q"
     },
     {
-     "p": 96,
-     "a": "Tame Impala",
-     "t": "Loser",
-     "c": "-2",
-     "sp": "7bxaFZ1O3cHkgLKMsdC3xR"
-    },
-    {
-     "p": 97,
-     "a": "Conan Gray",
-     "t": "Heather",
-     "c": "RE",
-     "sp": "4xqrdfXkTW4T0RauPLv3WA"
-    },
-    {
-     "p": 98,
-     "a": "Bruce Springsteen",
-     "t": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
-     "c": "-2",
-     "sp": "6s2wpWPFPAgKg2LXxi1Oee"
-    },
-    {
-     "p": 99,
-     "a": "Laufey",
-     "t": "Winter Wonderland",
-     "c": "-6",
-     "sp": "6eODMWDVi22dpEZJoqg5h7"
-    },
-    {
-     "p": 100,
+     "p": 94,
      "a": "FINNEAS",
      "t": "My Moon My Man",
-     "c": "-16",
+     "c": "+6",
      "sp": "3VYSKGBdjbGC4owpHULCPe"
     },
     {
+     "p": 95,
+     "a": "Olivia Dean",
+     "t": "So Easy (To Fall In Love)",
+     "c": "-28",
+     "sp": "6sGIMrtIzQjdzNndVxe397"
+    },
+    {
+     "p": 96,
+     "a": "Dexter and The Moonrocks",
+     "t": "Freakin’ Out",
+     "c": "-25",
+     "sp": "2SaWT781xr3hHLdbVt5DB7"
+    },
+    {
+     "p": 97,
+     "a": "Ariana Grande",
+     "t": "hate that i made you love me",
+     "c": "-32",
+     "sp": "3iy2QuCtCzpWnR6tia39AB"
+    },
+    {
+     "p": 98,
+     "a": "Elton John",
+     "t": "Step Into Christmas",
+     "c": "+6",
+     "sp": "11P4sSu6BH2lAbWk1sL6cK"
+    },
+    {
+     "p": 99,
+     "a": "Bing Crosby",
+     "t": "Do You Hear What I Hear? - Remastered 2006",
+     "c": "-8",
+     "sp": "35z5xJpu76nakf65i1BCMl"
+    },
+    {
+     "p": 100,
+     "a": "Foo Fighters",
+     "t": "Everlong",
+     "c": "-24",
+     "sp": "5UWwZ5lm5PKu6eKsHAGxOk"
+    },
+    {
      "p": 101,
-     "a": "Band Aid",
-     "t": "Do They Know It's Christmas? - 1984 Version",
-     "c": "+1",
-     "sp": "4Yg2w0P29BBBMixyeNjDtj"
+     "a": "Olivia Rodrigo",
+     "t": "take me home (4 christmas)",
+     "c": "+83",
+     "sp": "4UjYZS6Jbt3lee27qmiNOu"
     },
     {
      "p": 102,
      "a": "Olivia Rodrigo",
-     "t": "maggots for brains",
-     "c": "-1",
-     "sp": "6jfiwkcwt8iYCdkbLukxeI"
+     "t": "deja vu",
+     "c": "-17",
+     "sp": "6HU7h9RYOaPRFeh0R3UeAr"
     },
     {
      "p": 103,
-     "a": "Andy Williams",
-     "t": "Happy Holiday / The Holiday Season",
-     "c": "+6",
-     "sp": "1Wf14bTyb6UeKojy8ykPYm"
+     "a": "Olivia Rodrigo",
+     "t": "cigarette smoke",
+     "c": "-22",
+     "sp": "0e4u0sFRGxHL4U2iFBrUvZ"
     },
     {
      "p": 104,
-     "a": "Elton John",
-     "t": "Step Into Christmas",
-     "c": "-4",
-     "sp": "11P4sSu6BH2lAbWk1sL6cK"
+     "a": "Laufey",
+     "t": "Winter Wonderland",
+     "c": "-5",
+     "sp": "6eODMWDVi22dpEZJoqg5h7"
     },
     {
      "p": 105,
-     "a": "Jeff Buckley",
-     "t": "Lover, You Should've Come Over",
-     "c": "-1",
-     "sp": "6Jv7kjGkhY2fT4yuBF3aTz"
+     "a": "Fleetwood Mac",
+     "t": "Dreams - 2001 Remaster",
+     "c": "-22",
+     "sp": "53qkszfgztIvkFyF31GfdQ"
     },
     {
      "p": 106,
-     "a": "Alyssa Grace",
-     "t": "bloodstream",
-     "c": "+2",
-     "sp": "2oWFJJW9d1bIra3zHjR6GO"
+     "a": "Bruce Springsteen",
+     "t": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+     "c": "-8",
+     "sp": "6s2wpWPFPAgKg2LXxi1Oee"
     },
     {
      "p": 107,
-     "a": "Omar Apollo",
-     "t": "Evergreen",
-     "c": "+3",
-     "sp": "2TktkzfozZifbQhXjT6I33"
+     "a": "Morgan Wallen",
+     "t": "Last Thing You Need (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+     "c": "-13",
+     "sp": "5qGziX9216V8hKJjGg8RtH"
     },
     {
      "p": 108,
-     "a": "Harry Styles",
-     "t": "Coming Up Roses",
-     "c": "-5",
-     "sp": "0QPdjsMOUhwouq1NS3HwfQ"
+     "a": "The Goo Goo Dolls",
+     "t": "Iris",
+     "c": "-26",
+     "sp": "6Qyc6fS4DsZjB2mRW9DsQs"
     },
     {
      "p": 109,
-     "a": "SIENNA SPIRO",
-     "t": "Great Expectation",
-     "c": "-2",
-     "sp": "7ujApz6iFP3PmKIDGcaGbe"
+     "a": "Sam Fender",
+     "t": "Rein Me In (w/ Olivia Dean)",
+     "c": "-25",
+     "sp": "0MUXBhPUDF8or0kfQ0EHwV"
     },
     {
      "p": 110,
-     "a": "J. Cole",
-     "t": "No Role Modelz",
-     "c": "+1",
-     "sp": "68Dni7IE4VyPkTOH9mRWHr"
+     "a": "Drake",
+     "t": "Headlines",
+     "c": "-20",
+     "sp": "6LxSe8YmdPxy095Ux6znaQ"
     },
     {
      "p": 111,
-     "a": "Childish Gambino",
-     "t": "Les",
-     "c": "+1",
-     "sp": "7ghKr0pCYyPPyp7t1FH8k4"
+     "a": "Noah Kahan",
+     "t": "Stick Season",
+     "c": "-25",
+     "sp": "0mflMxspEfB0VbI1kyLiAv"
     },
     {
      "p": 112,
-     "a": "Miguel",
-     "t": "Sure Thing",
-     "c": "-7",
-     "sp": "0JXXNGljqupsJaZsgSbMZV"
+     "a": "Djo",
+     "t": "End of Beginning",
+     "c": "-37",
+     "sp": "3qhlB30KknSejmIvZZLjOD"
     },
     {
      "p": 113,
-     "a": "Bella Kay",
-     "t": "iloveitiloveitiloveit",
-     "c": "+9",
-     "sp": "5IMpnpD0tQVcqWlVIgtAtV"
+     "a": "Morgan Wallen",
+     "t": "I Got Better",
+     "c": "-34",
+     "sp": "4gfrYDtaRmp6HPvN80V2ob"
     },
     {
      "p": 114,
-     "a": "CODE KUNST",
-     "t": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
-     "c": "NEW",
-     "sp": "6DBSLZM0XwIeRtlb5RaFw7"
+     "a": "Andy Williams",
+     "t": "Happy Holiday / The Holiday Season",
+     "c": "-11",
+     "sp": "1Wf14bTyb6UeKojy8ykPYm"
     },
     {
      "p": 115,
-     "a": "Bad Bunny",
-     "t": "BAILE INoLVIDABLE",
-     "c": "+41",
-     "sp": "2lTm559tuIvatlT1u0JYG2"
+     "a": "Gigi Perez",
+     "t": "Sailor Song",
+     "c": "-27",
+     "sp": "21IYMdzTrzSe191Cy5eMap"
     },
     {
      "p": 116,
-     "a": "Alex Warren",
-     "t": "Ordinary",
-     "c": "+8",
-     "sp": "2RkZ5LkEzeHGRsmDqKwmaJ"
+     "a": "Nat King Cole",
+     "t": "Joy To The World - Remastered 1999",
+     "c": "+5",
+     "sp": "65YvxGS3GVnqDFjLCt5HUV"
     },
     {
      "p": 117,
      "a": "Mariah Carey",
      "t": "Christmas (Baby Please Come Home)",
-     "c": "-11",
+     "c": "=",
      "sp": "3PIDciSFdrQxSQSihim3hN"
     },
     {
      "p": 118,
-     "a": "Bad Bunny",
-     "t": "EoO",
-     "c": "+21",
-     "sp": "6J5kc12BW5HuP3d7C3vvx8"
+     "a": "Tame Impala",
+     "t": "Loser",
+     "c": "-22",
+     "sp": "7bxaFZ1O3cHkgLKMsdC3xR"
     },
     {
      "p": 119,
-     "a": "Temper City",
-     "t": "Self Aware",
-     "c": "+4",
-     "sp": "4qW3BbQAwZsrnu8a3ZRdyT"
-    },
-    {
-     "p": 120,
      "a": "Jeezy",
      "t": "Leave You Alone (w/ Ne-Yo)",
-     "c": "-5",
+     "c": "+1",
      "sp": "5GOqOUVv7vk0jWDdNToHtA"
     },
     {
+     "p": 120,
+     "a": "Steve Lacy",
+     "t": "oh yeah?",
+     "c": "-27",
+     "sp": "22NHkFYbgxB2Zirj29Gbp8"
+    },
+    {
      "p": 121,
-     "a": "Nat King Cole",
-     "t": "Joy To The World - Remastered 1999",
-     "c": "-7",
-     "sp": "65YvxGS3GVnqDFjLCt5HUV"
+     "a": "sombr",
+     "t": "Homewrecker",
+     "c": "-29",
+     "sp": "7tICCrK3CcyRFKza7yrR0z"
     },
     {
      "p": 122,
-     "a": "Ravyn Lenae",
-     "t": "Love Me Not",
-     "c": "-6",
-     "sp": "4WFgvKVfEhb3IUAFGrutTR"
+     "a": "Noah Kahan",
+     "t": "The Great Divide",
+     "c": "-45",
+     "sp": "4ck9vo0gEmjVHWUb5q2rYe"
     },
     {
      "p": 123,
-     "a": "TLC",
-     "t": "No Scrubs",
-     "c": "-10",
-     "sp": "1KGi9sZVMeszgZOWivFpxs"
+     "a": "SIENNA SPIRO",
+     "t": "Great Expectation",
+     "c": "-14",
+     "sp": "7ujApz6iFP3PmKIDGcaGbe"
     },
     {
      "p": 124,
-     "a": "SIENNA SPIRO",
-     "t": "Die On This Hill",
-     "c": "+1",
-     "sp": "2gYTC8DsplN3RNdpdBcCOQ"
+     "a": "J. Cole",
+     "t": "No Role Modelz",
+     "c": "-14",
+     "sp": "68Dni7IE4VyPkTOH9mRWHr"
     },
     {
      "p": 125,
-     "a": "Ella Langley",
-     "t": "I Can't Love You Anymore (w/ Morgan Wallen)",
-     "c": "+18",
-     "sp": "61rwYQu9An4QWrcCUyFUyq"
+     "a": "Childish Gambino",
+     "t": "Les",
+     "c": "-14",
+     "sp": "7ghKr0pCYyPPyp7t1FH8k4"
     },
     {
      "p": 126,
-     "a": "sombr",
-     "t": "My Body Isn't Ready",
-     "c": "-7",
-     "sp": "79RJg6MqIJlBuedcMqB9F0"
+     "a": "Alyssa Grace",
+     "t": "bloodstream",
+     "c": "-20",
+     "sp": "2oWFJJW9d1bIra3zHjR6GO"
     },
     {
      "p": 127,
-     "a": "Katy Perry",
-     "t": "The One That Got Away",
-     "c": "-1",
-     "sp": "2009X8GyWTqyxIdzAEYW6N"
-    },
-    {
-     "p": 128,
-     "a": "Faouzia",
-     "t": "UNETHICAL",
-     "c": "-10",
-     "sp": "7G8EmDx7L5zRHb6rBJDqEG"
-    },
-    {
-     "p": 129,
-     "a": "Evanescence",
-     "t": "Bring Me To Life",
-     "c": "-12",
-     "sp": "0COqiPhxzoWICwFCS4eZcp"
-    },
-    {
-     "p": 130,
-     "a": "sombr",
-     "t": "12 to 12",
-     "c": "+11",
-     "sp": "05od2qm2MTSKCHxy1GBp5W"
-    },
-    {
-     "p": 131,
-     "a": "Daniel Caesar",
-     "t": "Who Knows",
-     "c": "+7",
-     "sp": "6DH13QYXK7lKkYHSU88N48"
-    },
-    {
-     "p": 132,
-     "a": "Morgan Wallen",
-     "t": "Been By Now",
-     "c": "-5",
-     "sp": "3xwMjQriBVW0OGEvNKo9c0"
-    },
-    {
-     "p": 133,
-     "a": "A Boogie Wit da Hoodie",
-     "t": "Still Think About You",
-     "c": "+9",
-     "sp": "2FTeQQ5Rg9tBpgpTF5mnhE"
-    },
-    {
-     "p": 134,
-     "a": "Slayyyter",
-     "t": "brand new chanel$",
-     "c": "-13",
-     "sp": "3FZoov0ORtnr8TznSNI1y2"
-    },
-    {
-     "p": 135,
-     "a": "BigXthaPlug",
-     "t": "Hell At Night (w/ Ella Langley)",
-     "c": "+39",
-     "sp": "3pAVk6Ydn0dcGpG8gDyxSJ"
-    },
-    {
-     "p": 136,
-     "a": "Gayla Peevey",
-     "t": "I Want a Hippopotamus for Christmas (Hippo the Hero)",
-     "c": "-2",
-     "sp": "5P8Xvy5tzhmfyfA6GplQ8h"
-    },
-    {
-     "p": 137,
-     "a": "Taylor Swift",
-     "t": "The Fate of Ophelia",
-     "c": "+26",
-     "sp": "53iuhJlwXhSER5J2IYYv1W"
-    },
-    {
-     "p": 138,
-     "a": "F3miii",
-     "t": "NOBLE",
-     "c": "-7",
-     "sp": "4Jsus7N4d8hFB2G9gcRdBv"
-    },
-    {
-     "p": 139,
-     "a": "Don Toliver",
-     "t": "No Pole",
-     "c": "+14",
-     "sp": "0eaVIYo2zeOaGJeqZ5TwYz"
-    },
-    {
-     "p": 140,
-     "a": "Harry Styles",
-     "t": "Sign of the Times",
-     "c": "-3",
-     "sp": "5Ohxk2dO5COHF1krpoPigN"
-    },
-    {
-     "p": 141,
      "a": "Taylor Swift",
      "t": "Christmas Tree Farm",
-     "c": "-11",
+     "c": "+14",
      "sp": "2mvabkN1i2gLnGAPUVdwek"
     },
     {
-     "p": 142,
+     "p": 128,
+     "a": "TLC",
+     "t": "No Scrubs",
+     "c": "-5",
+     "sp": "1KGi9sZVMeszgZOWivFpxs"
+    },
+    {
+     "p": 129,
+     "a": "Jeff Buckley",
+     "t": "Lover, You Should've Come Over",
+     "c": "-24",
+     "sp": "6Jv7kjGkhY2fT4yuBF3aTz"
+    },
+    {
+     "p": 130,
+     "a": "Miguel",
+     "t": "Sure Thing",
+     "c": "-18",
+     "sp": "0JXXNGljqupsJaZsgSbMZV"
+    },
+    {
+     "p": 131,
+     "a": "PinkPantheress",
+     "t": "Stateside + Zara Larsson (w/ Zara Larsson)",
+     "c": "-44",
+     "sp": "1DwscornXpj8fmOmYVlqZt"
+    },
+    {
+     "p": 132,
+     "a": "Omar Apollo",
+     "t": "Evergreen",
+     "c": "-25",
+     "sp": "2TktkzfozZifbQhXjT6I33"
+    },
+    {
+     "p": 133,
+     "a": "Gayla Peevey",
+     "t": "I Want a Hippopotamus for Christmas (Hippo the Hero)",
+     "c": "+3",
+     "sp": "5P8Xvy5tzhmfyfA6GplQ8h"
+    },
+    {
+     "p": 134,
+     "a": "A Boogie Wit da Hoodie",
+     "t": "Still Think About You",
+     "c": "-1",
+     "sp": "2FTeQQ5Rg9tBpgpTF5mnhE"
+    },
+    {
+     "p": 135,
+     "a": "Alex Warren",
+     "t": "Ordinary",
+     "c": "-19",
+     "sp": "2RkZ5LkEzeHGRsmDqKwmaJ"
+    },
+    {
+     "p": 136,
      "a": "Olivia Rodrigo",
-     "t": "what’s wrong with me (w/ Robert Smith)",
-     "c": "-13",
-     "sp": "2e3YJ6Hm8tR5L5Zy8HzOtv"
+     "t": "maggots for brains",
+     "c": "-34",
+     "sp": "6jfiwkcwt8iYCdkbLukxeI"
     },
     {
-     "p": 143,
-     "a": "Mazzy Star",
-     "t": "Fade Into You",
-     "c": "-3",
-     "sp": "1LzNfuep1bnAUR9skqdHCK"
+     "p": 137,
+     "a": "Katy Perry",
+     "t": "The One That Got Away",
+     "c": "-10",
+     "sp": "2009X8GyWTqyxIdzAEYW6N"
     },
     {
-     "p": 144,
-     "a": "Taylor Swift",
-     "t": "Patient Zero",
-     "c": "-11",
-     "sp": "11hcBLPtbMp4aQI6zGQLub"
+     "p": 138,
+     "a": "Evanescence",
+     "t": "Bring Me To Life",
+     "c": "-9",
+     "sp": "0COqiPhxzoWICwFCS4eZcp"
     },
     {
-     "p": 145,
+     "p": 139,
      "a": "Perry Como",
      "t": "(There's No Place Like) Home for the Holidays - 1959 Version",
-     "c": "+3",
+     "c": "+6",
      "sp": "0hvN2v6fAcB6xWyW7UaooA"
     },
     {
+     "p": 140,
+     "a": "Bad Bunny",
+     "t": "EoO",
+     "c": "-22",
+     "sp": "6J5kc12BW5HuP3d7C3vvx8"
+    },
+    {
+     "p": 141,
+     "a": "Ella Langley",
+     "t": "I Can't Love You Anymore (w/ Morgan Wallen)",
+     "c": "-16",
+     "sp": "61rwYQu9An4QWrcCUyFUyq"
+    },
+    {
+     "p": 142,
+     "a": "sombr",
+     "t": "My Body Isn't Ready",
+     "c": "-16",
+     "sp": "79RJg6MqIJlBuedcMqB9F0"
+    },
+    {
+     "p": 143,
+     "a": "Harry Styles",
+     "t": "Coming Up Roses",
+     "c": "-35",
+     "sp": "0QPdjsMOUhwouq1NS3HwfQ"
+    },
+    {
+     "p": 144,
+     "a": "Temper City",
+     "t": "Self Aware",
+     "c": "-25",
+     "sp": "4qW3BbQAwZsrnu8a3ZRdyT"
+    },
+    {
+     "p": 145,
+     "a": "Ravyn Lenae",
+     "t": "Love Me Not",
+     "c": "-23",
+     "sp": "4WFgvKVfEhb3IUAFGrutTR"
+    },
+    {
      "p": 146,
-     "a": "Frank Ocean",
-     "t": "Novacane",
-     "c": "-10",
-     "sp": "4osgfFTICMkcGbbigdsa53"
+     "a": "Bad Bunny",
+     "t": "BAILE INoLVIDABLE",
+     "c": "-31",
+     "sp": "2lTm559tuIvatlT1u0JYG2"
     },
     {
      "p": 147,
-     "a": "Olivia Rodrigo",
-     "t": "honeybee",
-     "c": "+4",
-     "sp": "4kX7xkopoXZCfE1D6fNwl2"
+     "a": "CODE KUNST",
+     "t": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
+     "c": "-33",
+     "sp": "6DBSLZM0XwIeRtlb5RaFw7"
     },
     {
      "p": 148,
-     "a": "Riley Green",
-     "t": "Worst Way",
-     "c": "+6",
-     "sp": "1osfLqL6L2iQsirRf83ded"
+     "a": "BigXthaPlug",
+     "t": "Hell At Night (w/ Ella Langley)",
+     "c": "-13",
+     "sp": "3pAVk6Ydn0dcGpG8gDyxSJ"
     },
     {
      "p": 149,
-     "a": "Fuerza Regida",
-     "t": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-     "c": "-29",
-     "sp": "6VDw2mGBIa4csypjOhS6JT"
+     "a": "SIENNA SPIRO",
+     "t": "Die On This Hill",
+     "c": "-25",
+     "sp": "2gYTC8DsplN3RNdpdBcCOQ"
     },
     {
      "p": 150,
-     "a": "Noah Kahan",
-     "t": "Northern Attitude",
-     "c": "-4",
-     "sp": "4O2rRsoSPb5aN7N3tG6Y3v"
+     "a": "Morgan Wallen",
+     "t": "Been By Now",
+     "c": "-18",
+     "sp": "3xwMjQriBVW0OGEvNKo9c0"
     },
     {
      "p": 151,
-     "a": "Billie Eilish",
-     "t": "BIRDS OF A FEATHER",
-     "c": "+1",
-     "sp": "6dOtVTDdiauQNBQEDOtlAB"
+     "a": "Faouzia",
+     "t": "UNETHICAL",
+     "c": "-23",
+     "sp": "7G8EmDx7L5zRHb6rBJDqEG"
     },
     {
      "p": 152,
-     "a": "Justin Bieber",
-     "t": "Beauty And A Beat (w/ Nicki Minaj)",
-     "c": "+6",
-     "sp": "6QFCMUUq1T2Vf5sFUXcuQ7"
+     "a": "*NSYNC",
+     "t": "Merry Christmas, Happy Holidays",
+     "c": "+11",
+     "sp": "15coTBAzEN1bOeipoNDZAR"
     },
     {
      "p": 153,
      "a": "Frank Ocean",
-     "t": "Thinkin Bout You",
-     "c": "+2",
-     "sp": "7DfFc7a6Rwfi3YQMRbDMau"
+     "t": "Novacane",
+     "c": "-7",
+     "sp": "4osgfFTICMkcGbbigdsa53"
     },
     {
      "p": 154,
-     "a": "Feist",
-     "t": "My Moon My Man",
-     "c": "-19",
-     "sp": "4fQVQKIiidREPI0MhFEuDn"
+     "a": "Don Toliver",
+     "t": "No Pole",
+     "c": "-15",
+     "sp": "0eaVIYo2zeOaGJeqZ5TwYz"
     },
     {
      "p": 155,
-     "a": "Bruno Mars",
-     "t": "Risk It All",
-     "c": "+12",
-     "sp": "5y2ijHECwFYWqcAHKTZgzD"
+     "a": "Mazzy Star",
+     "t": "Fade Into You",
+     "c": "-12",
+     "sp": "1LzNfuep1bnAUR9skqdHCK"
     },
     {
      "p": 156,
-     "a": "J. Cole",
-     "t": "Power Trip (w/ Miguel)",
-     "c": "-11",
-     "sp": "2uwnP6tZVVmTovzX5ELooy"
+     "a": "Daniel Caesar",
+     "t": "Who Knows",
+     "c": "-25",
+     "sp": "6DH13QYXK7lKkYHSU88N48"
     },
     {
      "p": 157,
-     "a": "Kanye West",
-     "t": "Flashing Lights (w/ Dwele)",
-     "c": "+5",
-     "sp": "5TRPicyLGbAF2LGBFbHGvO"
+     "a": "Justin Bieber",
+     "t": "Beauty And A Beat (w/ Nicki Minaj)",
+     "c": "-5",
+     "sp": "6QFCMUUq1T2Vf5sFUXcuQ7"
     },
     {
      "p": 158,
-     "a": "Justin Bieber",
-     "t": "DAISIES",
-     "c": "+22",
-     "sp": "5BZsQlgw21vDOAjoqkNgKb"
+     "a": "Taylor Swift",
+     "t": "Patient Zero",
+     "c": "-14",
+     "sp": "11hcBLPtbMp4aQI6zGQLub"
     },
     {
      "p": 159,
-     "a": "Olivia Rodrigo",
-     "t": "expectations",
-     "c": "-10",
-     "sp": "4bkClAuofJULiaIZsuL3gT"
+     "a": "Bella Kay",
+     "t": "iloveitiloveitiloveit",
+     "c": "-46",
+     "sp": "5IMpnpD0tQVcqWlVIgtAtV"
     },
     {
      "p": 160,
-     "a": "Olivia Dean",
-     "t": "A Couple Minutes",
-     "c": "+15",
-     "sp": "312z6PZ8wwREck8613PkJk"
+     "a": "Harry Styles",
+     "t": "Sign of the Times",
+     "c": "-20",
+     "sp": "5Ohxk2dO5COHF1krpoPigN"
     },
     {
      "p": 161,
-     "a": "P!nk",
-     "t": "Just Give Me a Reason (w/ Nate Ruess)",
-     "c": "-17",
-     "sp": "1mKXFLRA179hdOWQBwUk9e"
+     "a": "Kanye West",
+     "t": "Flashing Lights (w/ Dwele)",
+     "c": "-4",
+     "sp": "5TRPicyLGbAF2LGBFbHGvO"
     },
     {
      "p": 162,
-     "a": "The Cranberries",
-     "t": "Linger - Remastered 2026",
-     "c": "-3",
-     "sp": "1WYrTfvKjQYaYfVziGG1ET"
+     "a": "sombr",
+     "t": "12 to 12",
+     "c": "-32",
+     "sp": "05od2qm2MTSKCHxy1GBp5W"
     },
     {
      "p": 163,
-     "a": "*NSYNC",
-     "t": "Merry Christmas, Happy Holidays",
-     "c": "-6",
-     "sp": "15coTBAzEN1bOeipoNDZAR"
+     "a": "J. Cole",
+     "t": "Power Trip (w/ Miguel)",
+     "c": "-7",
+     "sp": "2uwnP6tZVVmTovzX5ELooy"
     },
     {
      "p": 164,
-     "a": "Bad Bunny",
-     "t": "NUEVAYoL",
-     "c": "RE",
-     "sp": "5TFD2bmFKGhoCRbX61nXY5"
+     "a": "Frank Ocean",
+     "t": "Thinkin Bout You",
+     "c": "-11",
+     "sp": "7DfFc7a6Rwfi3YQMRbDMau"
     },
     {
      "p": 165,
-     "a": "Drake",
-     "t": "Passionfruit",
-     "c": "+11",
-     "sp": "7hDc8b7IXETo14hHIHdnhd"
+     "a": "Fuerza Regida",
+     "t": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+     "c": "-16",
+     "sp": "6VDw2mGBIa4csypjOhS6JT"
     },
     {
      "p": 166,
-     "a": "Noah Kahan",
-     "t": "Doors",
-     "c": "-1",
-     "sp": "3iU2qsthCTo5EeTE03l3Si"
+     "a": "P!nk",
+     "t": "Just Give Me a Reason (w/ Nate Ruess)",
+     "c": "-5",
+     "sp": "1mKXFLRA179hdOWQBwUk9e"
     },
     {
      "p": 167,
-     "a": "TV Girl",
-     "t": "Lovers Rock",
-     "c": "+1",
-     "sp": "6dBUzqjtbnIa1TwYbyw5CM"
+     "a": "Riley Green",
+     "t": "Worst Way",
+     "c": "-19",
+     "sp": "1osfLqL6L2iQsirRf83ded"
     },
     {
      "p": 168,
-     "a": "Panchiko",
-     "t": "D>E>A>T>H>M>E>T>A>L",
-     "c": "+5",
-     "sp": "0R7BWzdXe7BVtGgFV6jqay"
+     "a": "F3miii",
+     "t": "NOBLE",
+     "c": "-30",
+     "sp": "4Jsus7N4d8hFB2G9gcRdBv"
     },
     {
      "p": 169,
-     "a": "Tory Lanez",
-     "t": "The Color Violet",
-     "c": "+2",
-     "sp": "3azJifCSqg9fRij2yKIbWz"
-    },
-    {
-     "p": 170,
-     "a": "Cody Johnson",
-     "t": "Take Me Back (Leave Me There)",
-     "c": "-20",
-     "sp": "3eZcmEO0X0nsfV8E3NZelo"
-    },
-    {
-     "p": 171,
-     "a": "Zara Larsson",
-     "t": "Midnight Sun",
-     "c": "+1",
-     "sp": "1qRV1dKLOfH1s00b9J2LUQ"
-    },
-    {
-     "p": 172,
-     "a": "Bryson Tiller",
-     "t": "Don't",
-     "c": "-3",
-     "sp": "3pXF1nA74528Edde4of9CC"
-    },
-    {
-     "p": 173,
-     "a": "Kendrick Lamar",
-     "t": "luther",
-     "c": "+11",
-     "sp": "2CGNAOSuO1MEFCbBRgUzjd"
-    },
-    {
-     "p": 174,
-     "a": "Drake",
-     "t": "Hold On, We're Going Home (w/ Majid Jordan)",
-     "c": "-13",
-     "sp": "7nBFpFa8ZFMUqzwPmWaD6u"
-    },
-    {
-     "p": 175,
-     "a": "The Marías",
-     "t": "No One Noticed",
-     "c": "+10",
-     "sp": "3siwsiaEoU4Kuuc9WKMUy5"
-    },
-    {
-     "p": 176,
-     "a": "Kodak Black",
-     "t": "No Flockin",
-     "c": "RE",
-     "sp": "34oWbFBfGEElvgO0a5c9V4"
-    },
-    {
-     "p": 177,
-     "a": "Lady Gaga",
-     "t": "Die With A Smile (w/ Bruno Mars)",
-     "c": "+10",
-     "sp": "7so0lgd0zP2Sbgs2d7a1SZ"
-    },
-    {
-     "p": 178,
-     "a": "Zach Bryan",
-     "t": "I Remember Everything (w/ Kacey Musgraves)",
-     "c": "RE",
-     "sp": "4KULAymBBJcPRpk1yO4dOG"
-    },
-    {
-     "p": 179,
-     "a": "Pentatonix",
-     "t": "Mary, Did You Know?",
-     "c": "-2",
-     "sp": "4z8sz6E4YyFuEkv5o7IJni"
-    },
-    {
-     "p": 180,
-     "a": "The Red Clay Strays",
-     "t": "Wondering Why",
-     "c": "+8",
-     "sp": "1HbzxLqpNVPdiBXvpC7Ovb"
-    },
-    {
-     "p": 181,
-     "a": "Morgan Wallen",
-     "t": "I'm The Problem",
-     "c": "+8",
-     "sp": "7AeM1BGYM7emrqmQn1PuWv"
-    },
-    {
-     "p": 182,
      "a": "Bleachers",
      "t": "Merry Christmas, Please Don't Call",
-     "c": "-18",
+     "c": "+13",
      "sp": "0UOG0zUn7t8m8QcxfzR7AH"
     },
     {
-     "p": 183,
-     "a": "Arctic Monkeys",
-     "t": "Do I Wanna Know?",
-     "c": "-13",
-     "sp": "5FVd6KXrgO9B3JPmC8OPst"
+     "p": 170,
+     "a": "Billie Eilish",
+     "t": "BIRDS OF A FEATHER",
+     "c": "-19",
+     "sp": "6dOtVTDdiauQNBQEDOtlAB"
     },
     {
-     "p": 184,
-     "a": "Olivia Rodrigo",
-     "t": "take me home (4 christmas)",
-     "c": "-37",
-     "sp": "4UjYZS6Jbt3lee27qmiNOu"
+     "p": 171,
+     "a": "Taylor Swift",
+     "t": "The Fate of Ophelia",
+     "c": "-34",
+     "sp": "53iuhJlwXhSER5J2IYYv1W"
     },
     {
-     "p": 185,
+     "p": 172,
+     "a": "Morgan Wallen",
+     "t": "I'm The Problem",
+     "c": "+9",
+     "sp": "7AeM1BGYM7emrqmQn1PuWv"
+    },
+    {
+     "p": 173,
+     "a": "The Cranberries",
+     "t": "Linger - Remastered 2026",
+     "c": "-11",
+     "sp": "1WYrTfvKjQYaYfVziGG1ET"
+    },
+    {
+     "p": 174,
+     "a": "Justin Bieber",
+     "t": "DAISIES",
+     "c": "-16",
+     "sp": "5BZsQlgw21vDOAjoqkNgKb"
+    },
+    {
+     "p": 175,
+     "a": "Pentatonix",
+     "t": "Mary, Did You Know?",
+     "c": "+4",
+     "sp": "4z8sz6E4YyFuEkv5o7IJni"
+    },
+    {
+     "p": 176,
+     "a": "Feist",
+     "t": "My Moon My Man",
+     "c": "-22",
+     "sp": "4fQVQKIiidREPI0MhFEuDn"
+    },
+    {
+     "p": 177,
      "a": "Drake",
      "t": "One Dance (w/ Wizkid, Kyla)",
-     "c": "+14",
+     "c": "+8",
      "sp": "1zi7xx7UVEFkmKfv06H8x0"
     },
     {
-     "p": 186,
-     "a": "Treaty Oak Revival",
-     "t": "Missed Call",
-     "c": "RE",
-     "sp": "6ybZUqlfk938oS6WeBmDab"
+     "p": 178,
+     "a": "Olivia Dean",
+     "t": "A Couple Minutes",
+     "c": "-18",
+     "sp": "312z6PZ8wwREck8613PkJk"
     },
     {
-     "p": 187,
-     "a": "George Michael",
-     "t": "Cowboys and Angels - Remastered",
-     "c": "-21",
-     "sp": "1TDzHrMyt99Ey8IB72i7u9"
-    },
-    {
-     "p": 188,
-     "a": "Zach Bryan",
-     "t": "Something in the Orange",
-     "c": "-10",
-     "sp": "3WMj8moIAXJhHsyLaqIIHI"
-    },
-    {
-     "p": 189,
+     "p": 179,
      "a": "Carly Rae Jepsen",
      "t": "Run Away With Me",
-     "c": "-61",
+     "c": "+10",
      "sp": "5e0vgBWfwToyphURwynSXa"
     },
     {
-     "p": 190,
-     "a": "Cigarettes After Sex",
-     "t": "Apocalypse",
-     "c": "-8",
-     "sp": "1oAwsWBovWRIp7qLMGPIet"
+     "p": 180,
+     "a": "Olivia Rodrigo",
+     "t": "what’s wrong with me (w/ Robert Smith)",
+     "c": "-38",
+     "sp": "2e3YJ6Hm8tR5L5Zy8HzOtv"
     },
     {
-     "p": 191,
+     "p": 181,
+     "a": "Vince Guaraldi Trio",
+     "t": "O Tannenbaum - Remastered 2026",
+     "c": "RE",
+     "sp": "57q0jnnsH4ClTRlLobPPJD"
+    },
+    {
+     "p": 182,
+     "a": "Lady Gaga",
+     "t": "Die With A Smile (w/ Bruno Mars)",
+     "c": "-5",
+     "sp": "7so0lgd0zP2Sbgs2d7a1SZ"
+    },
+    {
+     "p": 183,
+     "a": "Kodak Black",
+     "t": "No Flockin",
+     "c": "-7",
+     "sp": "34oWbFBfGEElvgO0a5c9V4"
+    },
+    {
+     "p": 184,
+     "a": "Noah Kahan",
+     "t": "Northern Attitude",
+     "c": "-34",
+     "sp": "4O2rRsoSPb5aN7N3tG6Y3v"
+    },
+    {
+     "p": 185,
+     "a": "Kendrick Lamar",
+     "t": "luther",
+     "c": "-12",
+     "sp": "2CGNAOSuO1MEFCbBRgUzjd"
+    },
+    {
+     "p": 186,
+     "a": "Drake",
+     "t": "Passionfruit",
+     "c": "-21",
+     "sp": "7hDc8b7IXETo14hHIHdnhd"
+    },
+    {
+     "p": 187,
      "a": "Hoobastank",
      "t": "The Reason",
-     "c": "-12",
+     "c": "+4",
      "sp": "5B5eTk7DF8KVp1zpQoY1XY"
     },
     {
+     "p": 188,
+     "a": "George Michael",
+     "t": "Cowboys and Angels - Remastered",
+     "c": "-1",
+     "sp": "1TDzHrMyt99Ey8IB72i7u9"
+    },
+    {
+     "p": 189,
+     "a": "Zach Bryan",
+     "t": "Something in the Orange",
+     "c": "-1",
+     "sp": "3WMj8moIAXJhHsyLaqIIHI"
+    },
+    {
+     "p": 190,
+     "a": "Bryson Tiller",
+     "t": "Don't",
+     "c": "-18",
+     "sp": "3pXF1nA74528Edde4of9CC"
+    },
+    {
+     "p": 191,
+     "a": "Chris Stapleton",
+     "t": "Tennessee Whiskey",
+     "c": "RE",
+     "sp": "3fqwjXwUGN6vbzIwvyFMhx"
+    },
+    {
      "p": 192,
-     "a": "Noah Kahan",
-     "t": "Staying Still",
-     "c": "-9",
-     "sp": "35po0dhj4pRkbVDeooNVBW"
-    },
-    {
-     "p": 193,
-     "a": "Tate McRae",
-     "t": "Sports car",
-     "c": "-12",
-     "sp": "5UJbgR4XF4y1DvbkxEqe8S"
-    },
-    {
-     "p": 194,
      "a": "Brooks & Dunn",
      "t": "Neon Moon",
-     "c": "+3",
+     "c": "+2",
      "sp": "2M38X60UJnupGPbFTkVPNQ"
     },
     {
-     "p": 195,
-     "a": "Michael Jackson",
-     "t": "Billie Jean",
+     "p": 193,
+     "a": "Vince Guaraldi Trio",
+     "t": "Linus And Lucy - Remastered 2026",
      "c": "RE",
-     "sp": "7J1uxwnxfQLu4APicE5Rnj"
+     "sp": "4EUOJNXy3DKneFok6LeTAh"
     },
     {
-     "p": 196,
-     "a": "Tyler, The Creator",
-     "t": "See You Again (w/ Kali Uchis)",
-     "c": "-10",
-     "sp": "7KA4W4McWYRpgf0fWsJZWB"
-    },
-    {
-     "p": 197,
+     "p": 194,
      "a": "Waka Flocka Flame",
      "t": "No Hands (w/ Roscoe Dash, Wale)",
-     "c": "-7",
+     "c": "+3",
      "sp": "03tqyYWC9Um2ZqU0ZN849H"
     },
     {
-     "p": 198,
-     "a": "Julia Wolf",
-     "t": "In My Room",
+     "p": 195,
+     "a": "Cody Johnson",
+     "t": "Take Me Back (Leave Me There)",
+     "c": "-25",
+     "sp": "3eZcmEO0X0nsfV8E3NZelo"
+    },
+    {
+     "p": 196,
+     "a": "Britney Spears",
+     "t": "My Only Wish (This Year)",
      "c": "RE",
-     "sp": "2Ui2JtVjnbHZuExldryCOA"
+     "sp": "0YWUHZPJVg4iujddsJDwhM"
+    },
+    {
+     "p": 197,
+     "a": "Ed Sheeran",
+     "t": "Merry Christmas (w/ Elton John)",
+     "c": "RE",
+     "sp": "0hz5PNF2wejwUKCMpesQWt"
+    },
+    {
+     "p": 198,
+     "a": "TV Girl",
+     "t": "Lovers Rock",
+     "c": "-31",
+     "sp": "6dBUzqjtbnIa1TwYbyw5CM"
     },
     {
      "p": 199,
-     "a": "Malcolm Todd",
-     "t": "Roommates",
-     "c": "RE",
-     "sp": "5vPUv0xziXbV4lnWeVNXNq"
+     "a": "Tyler, The Creator",
+     "t": "See You Again (w/ Kali Uchis)",
+     "c": "-3",
+     "sp": "7KA4W4McWYRpgf0fWsJZWB"
     },
     {
      "p": 200,
-     "a": "sombr",
-     "t": "My Body Isn't Ready - Orchestral Version from Sound City",
-     "c": "-40",
-     "sp": "5wA2qmCu9hcu6KAqNE4FOC"
+     "a": "Drake",
+     "t": "Hold On, We're Going Home (w/ Majid Jordan)",
+     "c": "-26",
+     "sp": "7nBFpFa8ZFMUqzwPmWaD6u"
     }
    ]
   },
   "gb": {
    "name": "UK · Spotify top 200",
-   "date": "2026/12/03",
+   "date": "2026/12/04",
    "src": "https://kworb.net/spotify/country/gb_daily.html",
    "items": [
     {
@@ -1444,1373 +1444,1373 @@
      "p": 5,
      "a": "Brenda Lee",
      "t": "Rockin' Around The Christmas Tree",
-     "c": "+1",
+     "c": "=",
      "sp": "2EjXfH91m7f8HiJN1yQg97"
     },
     {
      "p": 6,
      "a": "Ariana Grande",
      "t": "Santa Tell Me",
-     "c": "-1",
+     "c": "=",
      "sp": "0lizgQ7Qw35od7CYaoMBZb"
     },
     {
      "p": 7,
-     "a": "Sam Fender",
-     "t": "Rein Me In (w/ Olivia Dean)",
-     "c": "+3",
-     "sp": "0MUXBhPUDF8or0kfQ0EHwV"
-    },
-    {
-     "p": 8,
      "a": "The Pogues",
      "t": "Fairytale of New York (w/ Kirsty MacColl)",
-     "c": "-1",
+     "c": "+1",
      "sp": "3VTNVsTTu05dmTsVFrmGpK"
     },
     {
-     "p": 9,
+     "p": 8,
      "a": "Bobby Helms",
      "t": "Jingle Bell Rock",
-     "c": "-1",
+     "c": "+1",
      "sp": "7vQbuQcyTflfCIOu3Uzzya"
     },
     {
-     "p": 10,
-     "a": "Ashe",
-     "t": "Stop The Wedding!",
-     "c": "-1",
-     "sp": "7MOO89Qv9AV7VZkt5mcqA8"
-    },
-    {
-     "p": 11,
-     "a": "Olivia Dean",
-     "t": "Man I Need",
-     "c": "+3",
-     "sp": "1qbmS6ep2hbBRaEZFpn7BX"
-    },
-    {
-     "p": 12,
+     "p": 9,
      "a": "Dean Martin",
      "t": "Let It Snow! Let It Snow! Let It Snow!",
-     "c": "-1",
+     "c": "+3",
      "sp": "2uFaJJtFpPDc5Pa95XzTvg"
     },
     {
-     "p": 13,
+     "p": 10,
+     "a": "Sam Fender",
+     "t": "Rein Me In (w/ Olivia Dean)",
+     "c": "-3",
+     "sp": "0MUXBhPUDF8or0kfQ0EHwV"
+    },
+    {
+     "p": 11,
      "a": "Sia",
      "t": "Snowman",
-     "c": "-1",
+     "c": "+2",
      "sp": "7uoFMmxln0GPXQ0AcCBXRq"
     },
     {
+     "p": 12,
+     "a": "Ashe",
+     "t": "Stop The Wedding!",
+     "c": "-2",
+     "sp": "7MOO89Qv9AV7VZkt5mcqA8"
+    },
+    {
+     "p": 13,
+     "a": "The Ronettes",
+     "t": "Sleigh Ride",
+     "c": "+8",
+     "sp": "7fUYUcWy853HS8YJn0b3Sr"
+    },
+    {
      "p": 14,
-     "a": "Band Aid",
-     "t": "Do They Know It's Christmas? - 1984 Version",
-     "c": "+3",
-     "sp": "4Yg2w0P29BBBMixyeNjDtj"
-    },
-    {
-     "p": 15,
-     "a": "José Feliciano",
-     "t": "Feliz Navidad",
-     "c": "+3",
-     "sp": "3qCeq0rWK67SoBDgFd2sId"
-    },
-    {
-     "p": 16,
      "a": "Paul McCartney",
      "t": "Wonderful Christmastime - Edited Version / Remastered 2011",
-     "c": "-1",
+     "c": "+2",
      "sp": "1SV1fxF65n9NhRHp3KlBuu"
     },
     {
-     "p": 17,
+     "p": 15,
      "a": "Andy Williams",
      "t": "It's the Most Wonderful Time of the Year",
      "c": "+2",
      "sp": "1IcR6RlgvDczfvoWJSSY2A"
     },
     {
+     "p": 16,
+     "a": "José Feliciano",
+     "t": "Feliz Navidad",
+     "c": "-1",
+     "sp": "3qCeq0rWK67SoBDgFd2sId"
+    },
+    {
+     "p": 17,
+     "a": "Band Aid",
+     "t": "Do They Know It's Christmas? - 1984 Version",
+     "c": "-3",
+     "sp": "4Yg2w0P29BBBMixyeNjDtj"
+    },
+    {
      "p": 18,
      "a": "Shakin' Stevens",
      "t": "Merry Christmas Everyone",
-     "c": "-2",
+     "c": "=",
      "sp": "2TE4xW3ImvpltVU0cPcKUn"
     },
     {
      "p": 19,
+     "a": "John Lennon",
+     "t": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
+     "c": "+4",
+     "sp": "27RYrbL6S02LNVhDWVl38b"
+    },
+    {
+     "p": 20,
+     "a": "Olivia Dean",
+     "t": "Man I Need",
+     "c": "-9",
+     "sp": "1qbmS6ep2hbBRaEZFpn7BX"
+    },
+    {
+     "p": 21,
+     "a": "Elton John",
+     "t": "Step Into Christmas",
+     "c": "+1",
+     "sp": "11P4sSu6BH2lAbWk1sL6cK"
+    },
+    {
+     "p": 22,
+     "a": "Darlene Love",
+     "t": "Christmas (Baby Please Come Home)",
+     "c": "-2",
+     "sp": "47ohYW8e7dxCYn9qbUMBCI"
+    },
+    {
+     "p": 23,
+     "a": "Chris Rea",
+     "t": "Driving Home for Christmas - 2019 Remaster",
+     "c": "+2",
+     "sp": "27qAMKrDdKEs8HDXcvR24R"
+    },
+    {
+     "p": 24,
+     "a": "Michael Bublé",
+     "t": "Holly Jolly Christmas",
+     "c": "+4",
+     "sp": "6tjituizSxwSmBB5vtgHZE"
+    },
+    {
+     "p": 25,
      "a": "Justice",
      "t": "Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
      "c": "-6",
      "sp": "4HCOHRCSQelz2GPX8iTamO"
     },
     {
-     "p": 20,
-     "a": "Darlene Love",
-     "t": "Christmas (Baby Please Come Home)",
-     "c": "=",
-     "sp": "47ohYW8e7dxCYn9qbUMBCI"
-    },
-    {
-     "p": 21,
-     "a": "The Ronettes",
-     "t": "Sleigh Ride",
-     "c": "=",
-     "sp": "7fUYUcWy853HS8YJn0b3Sr"
-    },
-    {
-     "p": 22,
-     "a": "Elton John",
-     "t": "Step Into Christmas",
-     "c": "=",
-     "sp": "11P4sSu6BH2lAbWk1sL6cK"
-    },
-    {
-     "p": 23,
-     "a": "John Lennon",
-     "t": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
-     "c": "+1",
-     "sp": "27RYrbL6S02LNVhDWVl38b"
-    },
-    {
-     "p": 24,
+     "p": 26,
      "a": "Michael Bublé",
      "t": "It's Beginning to Look a Lot like Christmas",
-     "c": "-1",
+     "c": "-2",
      "sp": "1rv46mRwDqMEhOBZ7vODg3"
     },
     {
-     "p": 25,
-     "a": "Chris Rea",
-     "t": "Driving Home for Christmas - 2019 Remaster",
-     "c": "=",
-     "sp": "27qAMKrDdKEs8HDXcvR24R"
-    },
-    {
-     "p": 26,
-     "a": "Tate McRae",
-     "t": "Housewife",
-     "c": "=",
-     "sp": "2sFepQNyl1WjpROruP8bJ0"
-    },
-    {
      "p": 27,
-     "a": "SIENNA SPIRO",
-     "t": "Great Expectation",
-     "c": "=",
-     "sp": "7ujApz6iFP3PmKIDGcaGbe"
-    },
-    {
-     "p": 28,
-     "a": "Michael Bublé",
-     "t": "Holly Jolly Christmas",
-     "c": "=",
-     "sp": "6tjituizSxwSmBB5vtgHZE"
-    },
-    {
-     "p": 29,
-     "a": "Ella Langley",
-     "t": "Choosin' Texas",
-     "c": "+6",
-     "sp": "7scFxt9VhL4FJwuPSfRlfN"
-    },
-    {
-     "p": 30,
-     "a": "Olivia Rodrigo",
-     "t": "the cure",
-     "c": "=",
-     "sp": "55pBIZO1cqoldeqpp5WR7H"
-    },
-    {
-     "p": 31,
      "a": "Justin Bieber",
      "t": "Mistletoe",
-     "c": "-2",
+     "c": "+4",
      "sp": "7xapw9Oy21WpfEcib2ErSA"
     },
     {
-     "p": 32,
-     "a": "Olivia Rodrigo",
-     "t": "stupid song",
-     "c": "-1",
-     "sp": "49j6SvuvWfbEKZKzsHCdLJ"
+     "p": 28,
+     "a": "Tate McRae",
+     "t": "Housewife",
+     "c": "-2",
+     "sp": "2sFepQNyl1WjpROruP8bJ0"
     },
     {
-     "p": 33,
-     "a": "sombr",
-     "t": "My Body Isn't Ready",
-     "c": "=",
-     "sp": "79RJg6MqIJlBuedcMqB9F0"
-    },
-    {
-     "p": 34,
+     "p": 29,
      "a": "Nat King Cole",
      "t": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-     "c": "+3",
+     "c": "+5",
      "sp": "4cqLCCMzG6GQ9Bch2PBzFp"
     },
     {
-     "p": 35,
+     "p": 30,
+     "a": "SIENNA SPIRO",
+     "t": "Great Expectation",
+     "c": "-3",
+     "sp": "7ujApz6iFP3PmKIDGcaGbe"
+    },
+    {
+     "p": 31,
+     "a": "Ella Langley",
+     "t": "Choosin' Texas",
+     "c": "-2",
+     "sp": "7scFxt9VhL4FJwuPSfRlfN"
+    },
+    {
+     "p": 32,
      "a": "Wizzard",
      "t": "I Wish It Could Be Christmas Everyday",
-     "c": "-1",
+     "c": "+3",
      "sp": "1mH6tZC6iXIHPI6EixCwxw"
     },
     {
-     "p": 36,
-     "a": "Carly Rae Jepsen",
-     "t": "Run Away With Me",
-     "c": "-4",
-     "sp": "5e0vgBWfwToyphURwynSXa"
-    },
-    {
-     "p": 37,
-     "a": "Noah Kahan",
-     "t": "Willing and Able",
-     "c": "-1",
-     "sp": "6pk6E0SZxILzfaAGFngxEs"
-    },
-    {
-     "p": 38,
-     "a": "sombr",
-     "t": "Homewrecker",
-     "c": "=",
-     "sp": "7tICCrK3CcyRFKza7yrR0z"
-    },
-    {
-     "p": 39,
-     "a": "Dave",
-     "t": "Raindance (w/ Tems)",
-     "c": "+4",
-     "sp": "3oTuTpF1F3A7rEC6RKsMRz"
-    },
-    {
-     "p": 40,
-     "a": "Bella Kay",
-     "t": "iloveitiloveitiloveit",
-     "c": "+1",
-     "sp": "5IMpnpD0tQVcqWlVIgtAtV"
-    },
-    {
-     "p": 41,
-     "a": "Mykola Dmytrovych Leontovych",
-     "t": "Carol of the Bells (w/ John Williams)",
-     "c": "-2",
-     "sp": "4tHqQMWSqmL6YjXwsqthDI"
-    },
-    {
-     "p": 42,
-     "a": "The Killers",
-     "t": "Mr. Brightside",
-     "c": "-2",
-     "sp": "003vvx7Niy0yvhvHt4a68B"
-    },
-    {
-     "p": 43,
+     "p": 33,
      "a": "Kelly Clarkson",
      "t": "Santa, Can’t You Hear Me (w/ Ariana Grande)",
-     "c": "-1",
+     "c": "+10",
      "sp": "2O3MQ6H3gjrIWDcpeTrikT"
     },
     {
-     "p": 44,
-     "a": "SIENNA SPIRO",
-     "t": "Die On This Hill",
-     "c": "+3",
-     "sp": "2gYTC8DsplN3RNdpdBcCOQ"
-    },
-    {
-     "p": 45,
-     "a": "Noah Kahan",
-     "t": "Orbiter",
-     "c": "=",
-     "sp": "77fL8ATR0dpUDLI0XLmDBV"
-    },
-    {
-     "p": 46,
+     "p": 34,
      "a": "sombr",
-     "t": "back to friends",
-     "c": "+3",
-     "sp": "7qjZnBKE73H4Oxkopwulqe"
+     "t": "My Body Isn't Ready",
+     "c": "-1",
+     "sp": "79RJg6MqIJlBuedcMqB9F0"
     },
     {
-     "p": 47,
-     "a": "Olivia Dean",
-     "t": "So Easy (To Fall In Love)",
-     "c": "+9",
-     "sp": "6sGIMrtIzQjdzNndVxe397"
-    },
-    {
-     "p": 48,
-     "a": "Season 25",
-     "t": "Shotta's.",
-     "c": "=",
-     "sp": "1ApUYfDejOBvrTnar2Wyf3"
-    },
-    {
-     "p": 49,
-     "a": "ADÉLA",
-     "t": "Nicole Kidman",
+     "p": 35,
+     "a": "Olivia Rodrigo",
+     "t": "the cure",
      "c": "-5",
-     "sp": "70cHKK8bHAfJrOGVnfRG9J"
+     "sp": "55pBIZO1cqoldeqpp5WR7H"
     },
     {
-     "p": 50,
-     "a": "sombr",
-     "t": "12 to 12",
-     "c": "+7",
-     "sp": "05od2qm2MTSKCHxy1GBp5W"
+     "p": 36,
+     "a": "Olivia Rodrigo",
+     "t": "stupid song",
+     "c": "-4",
+     "sp": "49j6SvuvWfbEKZKzsHCdLJ"
     },
     {
-     "p": 51,
+     "p": 37,
+     "a": "Don Toliver",
+     "t": "VOGUE (w/ Tame Impala, FKA twigs)",
+     "c": "NEW",
+     "sp": "3QfpOyHrXIma6x7Im5n0MF"
+    },
+    {
+     "p": 38,
+     "a": "Mykola Dmytrovych Leontovych",
+     "t": "Carol of the Bells (w/ John Williams)",
+     "c": "+3",
+     "sp": "4tHqQMWSqmL6YjXwsqthDI"
+    },
+    {
+     "p": 39,
+     "a": "Carly Rae Jepsen",
+     "t": "Run Away With Me",
+     "c": "-3",
+     "sp": "5e0vgBWfwToyphURwynSXa"
+    },
+    {
+     "p": 40,
+     "a": "Noah Kahan",
+     "t": "Willing and Able",
+     "c": "-3",
+     "sp": "6pk6E0SZxILzfaAGFngxEs"
+    },
+    {
+     "p": 41,
      "a": "Ed Sheeran",
      "t": "Merry Christmas (w/ Elton John)",
-     "c": "=",
+     "c": "+10",
      "sp": "0hz5PNF2wejwUKCMpesQWt"
     },
     {
-     "p": 52,
+     "p": 42,
+     "a": "sombr",
+     "t": "Homewrecker",
+     "c": "-4",
+     "sp": "7tICCrK3CcyRFKza7yrR0z"
+    },
+    {
+     "p": 43,
+     "a": "The Killers",
+     "t": "Mr. Brightside",
+     "c": "-1",
+     "sp": "003vvx7Niy0yvhvHt4a68B"
+    },
+    {
+     "p": 44,
+     "a": "Dave",
+     "t": "Raindance (w/ Tems)",
+     "c": "-5",
+     "sp": "3oTuTpF1F3A7rEC6RKsMRz"
+    },
+    {
+     "p": 45,
+     "a": "Nat King Cole",
+     "t": "Deck The Hall - Remastered 1999",
+     "c": "+8",
+     "sp": "0gEB9vrVVCyXInp9BTY5Bf"
+    },
+    {
+     "p": 46,
+     "a": "Bella Kay",
+     "t": "iloveitiloveitiloveit",
+     "c": "-6",
+     "sp": "5IMpnpD0tQVcqWlVIgtAtV"
+    },
+    {
+     "p": 47,
+     "a": "Season 25",
+     "t": "Shotta's.",
+     "c": "+1",
+     "sp": "1ApUYfDejOBvrTnar2Wyf3"
+    },
+    {
+     "p": 48,
+     "a": "ADÉLA",
+     "t": "Nicole Kidman",
+     "c": "+1",
+     "sp": "70cHKK8bHAfJrOGVnfRG9J"
+    },
+    {
+     "p": 49,
+     "a": "Perry Como",
+     "t": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",
+     "c": "+10",
+     "sp": "2pXpURmn6zC5ZYDMms6fwa"
+    },
+    {
+     "p": 50,
+     "a": "Slade",
+     "t": "Merry Xmas Everybody",
+     "c": "+11",
+     "sp": "0z5jr9YE1siursT3dJUwDV"
+    },
+    {
+     "p": 51,
      "a": "STELLA LEFTY",
      "t": "Boston",
-     "c": "-2",
+     "c": "+1",
      "sp": "36idurZmYRjJ56KQ8JD9bN"
     },
     {
+     "p": 52,
+     "a": "Olivia Rodrigo",
+     "t": "take me home (4 christmas)",
+     "c": "+59",
+     "sp": "4UjYZS6Jbt3lee27qmiNOu"
+    },
+    {
      "p": 53,
-     "a": "Nat King Cole",
-     "t": "Deck The Hall - Remastered 1999",
-     "c": "=",
-     "sp": "0gEB9vrVVCyXInp9BTY5Bf"
+     "a": "Eagles",
+     "t": "Please Come Home for Christmas - Eagles 2013 Remaster",
+     "c": "+15",
+     "sp": "3QIoEi8Enr9uHffwInGIsC"
     },
     {
      "p": 54,
      "a": "Olivia Dean",
-     "t": "Nice To Each Other",
-     "c": "+13",
-     "sp": "7gKxCvTDWwV9wBhdeBbr3l"
+     "t": "So Easy (To Fall In Love)",
+     "c": "-7",
+     "sp": "6sGIMrtIzQjdzNndVxe397"
     },
     {
      "p": 55,
-     "a": "Malcolm Todd",
-     "t": "Earrings",
-     "c": "=",
-     "sp": "0eAuGrXyGFYwur9ARUe7LJ"
-    },
-    {
-     "p": 56,
-     "a": "Travis Scott",
-     "t": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-     "c": "-10",
-     "sp": "30YpKShBDGUAGfUx2BfVIb"
-    },
-    {
-     "p": 57,
      "a": "ADÉLA",
      "t": "Ain't In LA",
-     "c": "-5",
+     "c": "+2",
      "sp": "6U9VpmP3dEinuezxCJ2Zg9"
     },
     {
+     "p": 56,
+     "a": "SIENNA SPIRO",
+     "t": "Die On This Hill",
+     "c": "-12",
+     "sp": "2gYTC8DsplN3RNdpdBcCOQ"
+    },
+    {
+     "p": 57,
+     "a": "Noah Kahan",
+     "t": "Orbiter",
+     "c": "-12",
+     "sp": "77fL8ATR0dpUDLI0XLmDBV"
+    },
+    {
      "p": 58,
-     "a": "Kingfishr",
-     "t": "The Sun Will Never Settle",
-     "c": "=",
-     "sp": "23SqhGYsqaZJNbDSc17wqA"
+     "a": "sombr",
+     "t": "back to friends",
+     "c": "-12",
+     "sp": "7qjZnBKE73H4Oxkopwulqe"
     },
     {
      "p": 59,
-     "a": "Perry Como",
-     "t": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",
-     "c": "=",
-     "sp": "2pXpURmn6zC5ZYDMms6fwa"
+     "a": "Laufey",
+     "t": "Winter Wonderland",
+     "c": "+12",
+     "sp": "6eODMWDVi22dpEZJoqg5h7"
     },
     {
      "p": 60,
      "a": "sombr",
-     "t": "My Body Isn't Ready - Orchestral Version from Sound City",
-     "c": "-6",
-     "sp": "5wA2qmCu9hcu6KAqNE4FOC"
+     "t": "12 to 12",
+     "c": "-10",
+     "sp": "05od2qm2MTSKCHxy1GBp5W"
     },
     {
      "p": 61,
-     "a": "Slade",
-     "t": "Merry Xmas Everybody",
-     "c": "-1",
-     "sp": "0z5jr9YE1siursT3dJUwDV"
-    },
-    {
-     "p": 62,
-     "a": "The Goo Goo Dolls",
-     "t": "Iris",
-     "c": "+1",
-     "sp": "6Qyc6fS4DsZjB2mRW9DsQs"
-    },
-    {
-     "p": 63,
-     "a": "Bleachers",
-     "t": "Merry Christmas, Please Don't Call",
-     "c": "-1",
-     "sp": "0UOG0zUn7t8m8QcxfzR7AH"
-    },
-    {
-     "p": 64,
-     "a": "Alex Warren",
-     "t": "Ordinary",
-     "c": "+4",
-     "sp": "2RkZ5LkEzeHGRsmDqKwmaJ"
-    },
-    {
-     "p": 65,
-     "a": "Djo",
-     "t": "End of Beginning",
-     "c": "+9",
-     "sp": "3qhlB30KknSejmIvZZLjOD"
-    },
-    {
-     "p": 66,
-     "a": "RAYE",
-     "t": "WHERE IS MY HUSBAND!",
-     "c": "+17",
-     "sp": "55lijDD6OAjLFFUHU9tcDm"
-    },
-    {
-     "p": 67,
      "a": "Leona Lewis",
      "t": "One More Sleep",
-     "c": "-2",
+     "c": "+6",
      "sp": "78pn8k7RogKo2oxl0DyX6d"
     },
     {
-     "p": 68,
-     "a": "Eagles",
-     "t": "Please Come Home for Christmas - Eagles 2013 Remaster",
-     "c": "-4",
-     "sp": "3QIoEi8Enr9uHffwInGIsC"
+     "p": 62,
+     "a": "Travis Scott",
+     "t": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+     "c": "-6",
+     "sp": "30YpKShBDGUAGfUx2BfVIb"
     },
     {
-     "p": 69,
-     "a": "Fleetwood Mac",
-     "t": "Dreams - 2001 Remaster",
-     "c": "+3",
-     "sp": "53qkszfgztIvkFyF31GfdQ"
+     "p": 63,
+     "a": "Don Toliver",
+     "t": "$100,000,000",
+     "c": "NEW",
+     "sp": "0gWLY9naoQD8EHL1BWWGt6"
     },
     {
-     "p": 70,
-     "a": "Coldplay",
-     "t": "Christmas Lights",
-     "c": "-4",
-     "sp": "4fzyvSu73BhGvi96p2zwjL"
-    },
-    {
-     "p": 71,
-     "a": "Laufey",
-     "t": "Winter Wonderland",
-     "c": "=",
-     "sp": "6eODMWDVi22dpEZJoqg5h7"
-    },
-    {
-     "p": 72,
+     "p": 64,
      "a": "Sabrina Carpenter",
      "t": "A Nonsense Christmas",
-     "c": "-2",
+     "c": "+8",
      "sp": "7yogx3TwxGwSxO2QITsT2q"
     },
     {
-     "p": 73,
-     "a": "P!nk",
-     "t": "Just Give Me a Reason (w/ Nate Ruess)",
-     "c": "-4",
-     "sp": "1mKXFLRA179hdOWQBwUk9e"
+     "p": 65,
+     "a": "Kingfishr",
+     "t": "The Sun Will Never Settle",
+     "c": "-7",
+     "sp": "23SqhGYsqaZJNbDSc17wqA"
     },
     {
-     "p": 74,
-     "a": "Noah Kahan",
-     "t": "Draw You Out (w/ The Hunger Games)",
+     "p": 66,
+     "a": "Coldplay",
+     "t": "Christmas Lights",
+     "c": "+4",
+     "sp": "4fzyvSu73BhGvi96p2zwjL"
+    },
+    {
+     "p": 67,
+     "a": "Olivia Dean",
+     "t": "Nice To Each Other",
      "c": "-13",
-     "sp": "5KTcGJKm4HgLhLt8Tc7EQ5"
+     "sp": "7gKxCvTDWwV9wBhdeBbr3l"
     },
     {
-     "p": 75,
+     "p": 68,
      "a": "Bruce Springsteen",
      "t": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
-     "c": "+1",
+     "c": "+7",
      "sp": "6s2wpWPFPAgKg2LXxi1Oee"
     },
     {
-     "p": 76,
-     "a": "TLC",
-     "t": "No Scrubs",
-     "c": "-3",
-     "sp": "1KGi9sZVMeszgZOWivFpxs"
-    },
-    {
-     "p": 77,
-     "a": "Ravyn Lenae",
-     "t": "Love Me Not",
-     "c": "+3",
-     "sp": "4WFgvKVfEhb3IUAFGrutTR"
-    },
-    {
-     "p": 78,
-     "a": "Fontaines D.C.",
-     "t": "Starburster",
-     "c": "=",
-     "sp": "09ttHg3ZNVgDlYBZa1ZBw0"
-    },
-    {
-     "p": 79,
-     "a": "The Neighbourhood",
-     "t": "Sweater Weather",
-     "c": "-4",
-     "sp": "2QjOHCTQ1Jl3zawyYOpxh6"
-    },
-    {
-     "p": 80,
-     "a": "Alyssa Grace",
-     "t": "bloodstream",
-     "c": "-3",
-     "sp": "2oWFJJW9d1bIra3zHjR6GO"
-    },
-    {
-     "p": 81,
-     "a": "Dominic Fike",
-     "t": "Babydoll",
-     "c": "+3",
-     "sp": "7yNf9YjeO5JXUE3JEBgnYc"
-    },
-    {
-     "p": 82,
-     "a": "Olivia Rodrigo",
-     "t": "drop dead",
-     "c": "=",
-     "sp": "3fRCAPMMZ8l8P9YKI6OCzD"
-    },
-    {
-     "p": 83,
-     "a": "Harry Styles",
-     "t": "Coming Up Roses",
-     "c": "-4",
-     "sp": "0QPdjsMOUhwouq1NS3HwfQ"
-    },
-    {
-     "p": 84,
-     "a": "Drake",
-     "t": "Janice STFU",
-     "c": "+19",
-     "sp": "514joG57v4yKTsfQmz7stz"
-    },
-    {
-     "p": 85,
+     "p": 69,
      "a": "Chuck Berry",
      "t": "Run Rudolph Run - Single Version",
-     "c": "-4",
+     "c": "+16",
      "sp": "2pnPe4pJtq7689i5ydzvJJ"
     },
     {
-     "p": 86,
-     "a": "Gwen Stefani",
-     "t": "You Make It Feel Like Christmas (w/ Blake Shelton)",
-     "c": "=",
-     "sp": "2OQ6a4CfUeYskpTTgyawyJ"
+     "p": 70,
+     "a": "Bleachers",
+     "t": "Merry Christmas, Please Don't Call",
+     "c": "-7",
+     "sp": "0UOG0zUn7t8m8QcxfzR7AH"
     },
     {
-     "p": 87,
-     "a": "Justin Bieber",
-     "t": "Beauty And A Beat (w/ Nicki Minaj)",
-     "c": "+9",
-     "sp": "6QFCMUUq1T2Vf5sFUXcuQ7"
+     "p": 71,
+     "a": "Malcolm Todd",
+     "t": "Earrings",
+     "c": "-16",
+     "sp": "0eAuGrXyGFYwur9ARUe7LJ"
     },
     {
-     "p": 88,
+     "p": 72,
+     "a": "Don Toliver",
+     "t": "CENTERSTAGE (w/ Roy Blair)",
+     "c": "NEW",
+     "sp": "4yOhulDn0d2BiIfm0sgZGQ"
+    },
+    {
+     "p": 73,
+     "a": "Alex Warren",
+     "t": "Ordinary",
+     "c": "-9",
+     "sp": "2RkZ5LkEzeHGRsmDqKwmaJ"
+    },
+    {
+     "p": 74,
+     "a": "The Goo Goo Dolls",
+     "t": "Iris",
+     "c": "-12",
+     "sp": "6Qyc6fS4DsZjB2mRW9DsQs"
+    },
+    {
+     "p": 75,
      "a": "Frank Sinatra",
      "t": "Jingle Bells - Remastered 1999",
-     "c": "+2",
+     "c": "+13",
      "sp": "4HEOgBHRCExyYVeTyrXsnL"
     },
     {
-     "p": 89,
-     "a": "Elvis Presley",
-     "t": "Blue Christmas",
-     "c": "+3",
-     "sp": "3QiAAp20rPC3dcAtKtMaqQ"
-    },
-    {
-     "p": 90,
-     "a": "Harry Styles",
-     "t": "Sign of the Times",
-     "c": "-1",
-     "sp": "5Ohxk2dO5COHF1krpoPigN"
-    },
-    {
-     "p": 91,
-     "a": "PinkPantheress",
-     "t": "Stateside + Zara Larsson (w/ Zara Larsson)",
-     "c": "+22",
-     "sp": "1DwscornXpj8fmOmYVlqZt"
-    },
-    {
-     "p": 92,
-     "a": "Arctic Monkeys",
-     "t": "Do I Wanna Know?",
+     "p": 76,
+     "a": "Fleetwood Mac",
+     "t": "Dreams - 2001 Remaster",
      "c": "-7",
-     "sp": "5FVd6KXrgO9B3JPmC8OPst"
+     "sp": "53qkszfgztIvkFyF31GfdQ"
     },
     {
-     "p": 93,
-     "a": "Noah Kahan",
-     "t": "Stick Season",
-     "c": "+9",
-     "sp": "0mflMxspEfB0VbI1kyLiAv"
+     "p": 77,
+     "a": "TLC",
+     "t": "No Scrubs",
+     "c": "-1",
+     "sp": "1KGi9sZVMeszgZOWivFpxs"
     },
     {
-     "p": 94,
-     "a": "Pentatonix",
-     "t": "Hallelujah",
-     "c": "=",
-     "sp": "550rQQCGkrTzvp4SfpOPzx"
+     "p": 78,
+     "a": "Gwen Stefani",
+     "t": "You Make It Feel Like Christmas (w/ Blake Shelton)",
+     "c": "+8",
+     "sp": "2OQ6a4CfUeYskpTTgyawyJ"
     },
     {
-     "p": 95,
-     "a": "sombr",
-     "t": "undressed",
-     "c": "+15",
-     "sp": "0TFTAtCYhp2tQ9KcJIZb55"
-    },
-    {
-     "p": 96,
-     "a": "Fontaines D.C.",
-     "t": "I Love You",
-     "c": "-3",
-     "sp": "5XhMgAWzou6EjDmQtoyoZE"
-    },
-    {
-     "p": 97,
-     "a": "Bing Crosby",
-     "t": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
-     "c": "=",
-     "sp": "3XsaSIPWvM61RIFfeb0BBR"
-    },
-    {
-     "p": 98,
-     "a": "Steve Lacy",
-     "t": "nothing",
-     "c": "-11",
-     "sp": "3lIHa4fUwNKOCSS5k3Za0i"
-    },
-    {
-     "p": 99,
+     "p": 79,
      "a": "Frank Sinatra",
      "t": "Have Yourself A Merry Little Christmas - Remastered",
-     "c": "+2",
+     "c": "+20",
      "sp": "2FPfeYlrbSBR8PwCU0zaqq"
     },
     {
-     "p": 100,
-     "a": "Zara Larsson",
-     "t": "Midnight Sun",
-     "c": "+14",
-     "sp": "1qRV1dKLOfH1s00b9J2LUQ"
+     "p": 80,
+     "a": "RAYE",
+     "t": "WHERE IS MY HUSBAND!",
+     "c": "-14",
+     "sp": "55lijDD6OAjLFFUHU9tcDm"
     },
     {
-     "p": 101,
-     "a": "Radiohead",
-     "t": "Creep",
+     "p": 81,
+     "a": "P!nk",
+     "t": "Just Give Me a Reason (w/ Nate Ruess)",
+     "c": "-8",
+     "sp": "1mKXFLRA179hdOWQBwUk9e"
+    },
+    {
+     "p": 82,
+     "a": "Elvis Presley",
+     "t": "Blue Christmas",
      "c": "+7",
-     "sp": "70LcF31zb1H0PyJoS1Sx1r"
+     "sp": "3QiAAp20rPC3dcAtKtMaqQ"
     },
     {
-     "p": 102,
-     "a": "Ariana Grande",
-     "t": "hate that i made you love me",
-     "c": "+13",
-     "sp": "3iy2QuCtCzpWnR6tia39AB"
+     "p": 83,
+     "a": "Djo",
+     "t": "End of Beginning",
+     "c": "-18",
+     "sp": "3qhlB30KknSejmIvZZLjOD"
     },
     {
-     "p": 103,
-     "a": "Gigi Perez",
-     "t": "Sailor Song",
-     "c": "+4",
-     "sp": "21IYMdzTrzSe191Cy5eMap"
-    },
-    {
-     "p": 104,
-     "a": "Snow Patrol",
-     "t": "Chasing Cars",
-     "c": "-5",
-     "sp": "5hnyJvgoWiQUYZttV4wXy6"
-    },
-    {
-     "p": 105,
+     "p": 84,
      "a": "Jona Lewie",
      "t": "Stop The Cavalry",
-     "c": "-7",
+     "c": "+21",
      "sp": "2bPQuniBB9x0fRtxDly0kr"
     },
     {
-     "p": 106,
-     "a": "Harry Styles",
-     "t": "American Girls",
-     "c": "+42",
-     "sp": "7gtG45ieyQzKtNKobfLd49"
+     "p": 85,
+     "a": "Bing Crosby",
+     "t": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
+     "c": "+12",
+     "sp": "3XsaSIPWvM61RIFfeb0BBR"
     },
     {
-     "p": 107,
+     "p": 86,
      "a": "The Beach Boys",
      "t": "Little Saint Nick - Stereo Version",
-     "c": "+4",
+     "c": "+21",
      "sp": "13UjUPSn3ChD6935ZRNuic"
     },
     {
-     "p": 108,
+     "p": 87,
+     "a": "Ravyn Lenae",
+     "t": "Love Me Not",
+     "c": "-10",
+     "sp": "4WFgvKVfEhb3IUAFGrutTR"
+    },
+    {
+     "p": 88,
+     "a": "Pentatonix",
+     "t": "Hallelujah",
+     "c": "+6",
+     "sp": "550rQQCGkrTzvp4SfpOPzx"
+    },
+    {
+     "p": 89,
+     "a": "Mud",
+     "t": "Lonely This Christmas",
+     "c": "+28",
+     "sp": "5DMItYJluCFc7YtFdP4aXo"
+    },
+    {
+     "p": 90,
+     "a": "Fontaines D.C.",
+     "t": "Starburster",
+     "c": "-12",
+     "sp": "09ttHg3ZNVgDlYBZa1ZBw0"
+    },
+    {
+     "p": 91,
+     "a": "Slayyyter",
+     "t": "brand new chanel$",
+     "c": "+38",
+     "sp": "3FZoov0ORtnr8TznSNI1y2"
+    },
+    {
+     "p": 92,
+     "a": "Don Toliver",
+     "t": "MSG (w/ SZA)",
+     "c": "NEW",
+     "sp": "11f2eYD4HbhibztNRczhEH"
+    },
+    {
+     "p": 93,
+     "a": "The Neighbourhood",
+     "t": "Sweater Weather",
+     "c": "-14",
+     "sp": "2QjOHCTQ1Jl3zawyYOpxh6"
+    },
+    {
+     "p": 94,
+     "a": "Noah Kahan",
+     "t": "Draw You Out (w/ The Hunger Games)",
+     "c": "-20",
+     "sp": "5KTcGJKm4HgLhLt8Tc7EQ5"
+    },
+    {
+     "p": 95,
+     "a": "Frank Sinatra",
+     "t": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
+     "c": "+23",
+     "sp": "4kKdvXD0ez7jp1296JmAts"
+    },
+    {
+     "p": 96,
+     "a": "sombr",
+     "t": "My Body Isn't Ready - Orchestral Version from Sound City",
+     "c": "-36",
+     "sp": "5wA2qmCu9hcu6KAqNE4FOC"
+    },
+    {
+     "p": 97,
+     "a": "Justin Bieber",
+     "t": "Beauty And A Beat (w/ Nicki Minaj)",
+     "c": "-10",
+     "sp": "6QFCMUUq1T2Vf5sFUXcuQ7"
+    },
+    {
+     "p": 98,
+     "a": "Dominic Fike",
+     "t": "Babydoll",
+     "c": "-17",
+     "sp": "7yNf9YjeO5JXUE3JEBgnYc"
+    },
+    {
+     "p": 99,
+     "a": "Alyssa Grace",
+     "t": "bloodstream",
+     "c": "-19",
+     "sp": "2oWFJJW9d1bIra3zHjR6GO"
+    },
+    {
+     "p": 100,
      "a": "HUGEL",
      "t": "Movin' To The Sun (w/ Imael Angel, Ultra Naté)",
-     "c": "+9",
+     "c": "+8",
      "sp": "4vTsKN15Kqo3Geo9r7FhAN"
     },
     {
+     "p": 101,
+     "a": "Eartha Kitt",
+     "t": "Santa Baby (w/ Henri René and His Orchestra)",
+     "c": "+33",
+     "sp": "3EO3fBZjoiiNPozbdplKJf"
+    },
+    {
+     "p": 102,
+     "a": "Harry Styles",
+     "t": "Coming Up Roses",
+     "c": "-19",
+     "sp": "0QPdjsMOUhwouq1NS3HwfQ"
+    },
+    {
+     "p": 103,
+     "a": "Noah Kahan",
+     "t": "Stick Season",
+     "c": "-10",
+     "sp": "0mflMxspEfB0VbI1kyLiAv"
+    },
+    {
+     "p": 104,
+     "a": "Finn Askew",
+     "t": "Music All Over Her Body",
+     "c": "+10",
+     "sp": "6oR9Lb8TWwZ60ybem3SHF8"
+    },
+    {
+     "p": 105,
+     "a": "Harry Styles",
+     "t": "Sign of the Times",
+     "c": "-15",
+     "sp": "5Ohxk2dO5COHF1krpoPigN"
+    },
+    {
+     "p": 106,
+     "a": "Don Toliver",
+     "t": "NEW LIFE (w/ Ye)",
+     "c": "NEW",
+     "sp": "4KMiqxdXHoL0ibJ3thdUUT"
+    },
+    {
+     "p": 107,
+     "a": "Arctic Monkeys",
+     "t": "Do I Wanna Know?",
+     "c": "-15",
+     "sp": "5FVd6KXrgO9B3JPmC8OPst"
+    },
+    {
+     "p": 108,
+     "a": "Mariah Carey",
+     "t": "Christmas (Baby Please Come Home)",
+     "c": "+56",
+     "sp": "3PIDciSFdrQxSQSihim3hN"
+    },
+    {
      "p": 109,
-     "a": "Taylor Swift",
-     "t": "The Fate of Ophelia",
-     "c": "+38",
-     "sp": "53iuhJlwXhSER5J2IYYv1W"
+     "a": "Drake",
+     "t": "Janice STFU",
+     "c": "-25",
+     "sp": "514joG57v4yKTsfQmz7stz"
     },
     {
      "p": 110,
-     "a": "Miguel",
-     "t": "Sure Thing",
-     "c": "-15",
-     "sp": "0JXXNGljqupsJaZsgSbMZV"
+     "a": "Don Toliver",
+     "t": "Party With The Boys",
+     "c": "RE",
+     "sp": "5d2Sj3lMKJFefwU26GInQu"
     },
     {
      "p": 111,
      "a": "Olivia Rodrigo",
-     "t": "take me home (4 christmas)",
-     "c": "-23",
-     "sp": "4UjYZS6Jbt3lee27qmiNOu"
+     "t": "drop dead",
+     "c": "-29",
+     "sp": "3fRCAPMMZ8l8P9YKI6OCzD"
     },
     {
      "p": 112,
-     "a": "SIENNA SPIRO",
-     "t": "Pure",
-     "c": "+18",
-     "sp": "31IKMjvv6Oskp4hjGVeYsT"
+     "a": "Jonas Brothers",
+     "t": "Like It's Christmas",
+     "c": "+30",
+     "sp": "1OjmlSFuzYflWjSMTCyTJv"
     },
     {
      "p": 113,
-     "a": "Temper City",
-     "t": "Self Aware",
-     "c": "+7",
-     "sp": "4qW3BbQAwZsrnu8a3ZRdyT"
-    },
-    {
-     "p": 114,
-     "a": "Finn Askew",
-     "t": "Music All Over Her Body",
-     "c": "-8",
-     "sp": "6oR9Lb8TWwZ60ybem3SHF8"
-    },
-    {
-     "p": 115,
-     "a": "Noah Kahan",
-     "t": "The Great Divide",
-     "c": "+8",
-     "sp": "4ck9vo0gEmjVHWUb5q2rYe"
-    },
-    {
-     "p": 116,
-     "a": "Faouzia",
-     "t": "UNETHICAL",
-     "c": "-16",
-     "sp": "7G8EmDx7L5zRHb6rBJDqEG"
-    },
-    {
-     "p": 117,
-     "a": "Mud",
-     "t": "Lonely This Christmas",
-     "c": "-8",
-     "sp": "5DMItYJluCFc7YtFdP4aXo"
-    },
-    {
-     "p": 118,
-     "a": "Frank Sinatra",
-     "t": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
-     "c": "=",
-     "sp": "4kKdvXD0ez7jp1296JmAts"
-    },
-    {
-     "p": 119,
-     "a": "Tame Impala",
-     "t": "Loser",
-     "c": "-3",
-     "sp": "7bxaFZ1O3cHkgLKMsdC3xR"
-    },
-    {
-     "p": 120,
-     "a": "Mac Miller",
-     "t": "Cinderella (w/ Ty Dolla $ign)",
-     "c": "-1",
-     "sp": "2lpygKqzPFtItQ4ss3cgfb"
-    },
-    {
-     "p": 121,
-     "a": "FINNEAS",
-     "t": "My Moon My Man",
-     "c": "-17",
-     "sp": "3VYSKGBdjbGC4owpHULCPe"
-    },
-    {
-     "p": 122,
-     "a": "Dua Lipa",
-     "t": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-     "c": "-31",
-     "sp": "7koaKeYj2Xkw1vItkRUlX4"
-    },
-    {
-     "p": 123,
-     "a": "Katy Perry",
-     "t": "The One That Got Away",
-     "c": "+2",
-     "sp": "2009X8GyWTqyxIdzAEYW6N"
-    },
-    {
-     "p": 124,
-     "a": "The Cranberries",
-     "t": "Linger - Remastered 2026",
-     "c": "+10",
-     "sp": "1WYrTfvKjQYaYfVziGG1ET"
-    },
-    {
-     "p": 125,
-     "a": "Kings of Leon",
-     "t": "Sex on Fire",
-     "c": "-3",
-     "sp": "0ntQJM78wzOLVeCUAW7Y45"
-    },
-    {
-     "p": 126,
-     "a": "Justin Bieber",
-     "t": "DAISIES",
-     "c": "+39",
-     "sp": "5BZsQlgw21vDOAjoqkNgKb"
-    },
-    {
-     "p": 127,
-     "a": "SIENNA SPIRO",
-     "t": "Material Lover - from The Devil Wears Prada 2 Original Motion Picture",
-     "c": "+11",
-     "sp": "2aQcGu5C6qFcicPsaywTEK"
-    },
-    {
-     "p": 128,
-     "a": "Alex Warren",
-     "t": "FEVER DREAM",
-     "c": "+36",
-     "sp": "7ogpGbKc4Io6NCU6ydxXwZ"
-    },
-    {
-     "p": 129,
-     "a": "Slayyyter",
-     "t": "brand new chanel$",
-     "c": "-17",
-     "sp": "3FZoov0ORtnr8TznSNI1y2"
-    },
-    {
-     "p": 130,
-     "a": "Disco Lines",
-     "t": "No Broke Boys (w/ Tinashe)",
-     "c": "+21",
-     "sp": "3cZajhyr8LmtPfHZ9296tj"
-    },
-    {
-     "p": 131,
-     "a": "Olivia Rodrigo",
-     "t": "cigarette smoke",
-     "c": "-10",
-     "sp": "0e4u0sFRGxHL4U2iFBrUvZ"
-    },
-    {
-     "p": 132,
-     "a": "Gracie Abrams",
-     "t": "That’s So True",
-     "c": "-3",
-     "sp": "7ne4VBA60CxGM75vw0EYad"
-    },
-    {
-     "p": 133,
-     "a": "Olivia Dean",
-     "t": "The Hardest Part",
-     "c": "+28",
-     "sp": "3cPoiK69oQ1SdbB2j2ulGm"
-    },
-    {
-     "p": 134,
-     "a": "Eartha Kitt",
-     "t": "Santa Baby (w/ Henri René and His Orchestra)",
-     "c": "-6",
-     "sp": "3EO3fBZjoiiNPozbdplKJf"
-    },
-    {
-     "p": 135,
-     "a": "Drake",
-     "t": "Headlines",
-     "c": "+8",
-     "sp": "6LxSe8YmdPxy095Ux6znaQ"
-    },
-    {
-     "p": 136,
-     "a": "Prospa",
-     "t": "Free Your Mind (w/ Cloonee)",
-     "c": "+13",
-     "sp": "39hHUnYBmyMwprzRaPODCX"
-    },
-    {
-     "p": 137,
      "a": "Michael Bublé",
      "t": "Christmas (Baby Please Come Home)",
-     "c": "-10",
+     "c": "+24",
      "sp": "66WPXyhXqMlkM1kZhyEXWK"
     },
     {
+     "p": 114,
+     "a": "FINNEAS",
+     "t": "My Moon My Man",
+     "c": "+7",
+     "sp": "3VYSKGBdjbGC4owpHULCPe"
+    },
+    {
+     "p": 115,
+     "a": "Bing Crosby",
+     "t": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters)",
+     "c": "+38",
+     "sp": "04vLj9QUXoKdRlsp3gkURo"
+    },
+    {
+     "p": 116,
+     "a": "Dua Lipa",
+     "t": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+     "c": "+6",
+     "sp": "7koaKeYj2Xkw1vItkRUlX4"
+    },
+    {
+     "p": 117,
+     "a": "Zara Larsson",
+     "t": "Midnight Sun",
+     "c": "-17",
+     "sp": "1qRV1dKLOfH1s00b9J2LUQ"
+    },
+    {
+     "p": 118,
+     "a": "The Jackson 5",
+     "t": "Santa Claus Is Coming To Town",
+     "c": "+51",
+     "sp": "6a1hzBiTkgqTsDA0Xgfh9z"
+    },
+    {
+     "p": 119,
+     "a": "Miguel",
+     "t": "Sure Thing",
+     "c": "-9",
+     "sp": "0JXXNGljqupsJaZsgSbMZV"
+    },
+    {
+     "p": 120,
+     "a": "Don Toliver",
+     "t": "War Hero",
+     "c": "NEW",
+     "sp": "1MH9aXI1L3NewjNZo9Um5P"
+    },
+    {
+     "p": 121,
+     "a": "Freya Skye",
+     "t": "2000 Miles - Spotify Singles Holiday",
+     "c": "+27",
+     "sp": "1HftwnsmpwF97Q3hnbyYWg"
+    },
+    {
+     "p": 122,
+     "a": "The Jackson 5",
+     "t": "I Saw Mommy Kissing Santa Claus",
+     "c": "+39",
+     "sp": "3lkYS3iMpWMVpaJ0yJAFrJ"
+    },
+    {
+     "p": 123,
+     "a": "sombr",
+     "t": "undressed",
+     "c": "-28",
+     "sp": "0TFTAtCYhp2tQ9KcJIZb55"
+    },
+    {
+     "p": 124,
+     "a": "Radiohead",
+     "t": "Creep",
+     "c": "-23",
+     "sp": "70LcF31zb1H0PyJoS1Sx1r"
+    },
+    {
+     "p": 125,
+     "a": "Taylor Swift",
+     "t": "Christmas Tree Farm",
+     "c": "+46",
+     "sp": "2mvabkN1i2gLnGAPUVdwek"
+    },
+    {
+     "p": 126,
+     "a": "Snow Patrol",
+     "t": "Chasing Cars",
+     "c": "-22",
+     "sp": "5hnyJvgoWiQUYZttV4wXy6"
+    },
+    {
+     "p": 127,
+     "a": "Steve Lacy",
+     "t": "nothing",
+     "c": "-29",
+     "sp": "3lIHa4fUwNKOCSS5k3Za0i"
+    },
+    {
+     "p": 128,
+     "a": "Prospa",
+     "t": "Free Your Mind (w/ Cloonee)",
+     "c": "+8",
+     "sp": "39hHUnYBmyMwprzRaPODCX"
+    },
+    {
+     "p": 129,
+     "a": "Don Toliver",
+     "t": "DONCHELLA",
+     "c": "NEW",
+     "sp": "6MyfAIsVkBoDHRmkPvNuW4"
+    },
+    {
+     "p": 130,
+     "a": "Fontaines D.C.",
+     "t": "I Love You",
+     "c": "-34",
+     "sp": "5XhMgAWzou6EjDmQtoyoZE"
+    },
+    {
+     "p": 131,
+     "a": "Don Toliver",
+     "t": "Are You In Love?",
+     "c": "NEW",
+     "sp": "1fwsVAkoCKuX7zFlC8qSuS"
+    },
+    {
+     "p": 132,
+     "a": "PinkPantheress",
+     "t": "Stateside + Zara Larsson (w/ Zara Larsson)",
+     "c": "-41",
+     "sp": "1DwscornXpj8fmOmYVlqZt"
+    },
+    {
+     "p": 133,
+     "a": "Justin Bieber",
+     "t": "DAISIES",
+     "c": "-7",
+     "sp": "5BZsQlgw21vDOAjoqkNgKb"
+    },
+    {
+     "p": 134,
+     "a": "Taylor Swift",
+     "t": "The Fate of Ophelia",
+     "c": "-25",
+     "sp": "53iuhJlwXhSER5J2IYYv1W"
+    },
+    {
+     "p": 135,
+     "a": "Temper City",
+     "t": "Self Aware",
+     "c": "-22",
+     "sp": "4qW3BbQAwZsrnu8a3ZRdyT"
+    },
+    {
+     "p": 136,
+     "a": "Disco Lines",
+     "t": "No Broke Boys (w/ Tinashe)",
+     "c": "-6",
+     "sp": "3cZajhyr8LmtPfHZ9296tj"
+    },
+    {
+     "p": 137,
+     "a": "Donny Hathaway",
+     "t": "This Christmas",
+     "c": "+47",
+     "sp": "7MSYSOobsombc1mbDWFxtD"
+    },
+    {
      "p": 138,
-     "a": "The Cranberries",
-     "t": "Zombie - 2025 Remastered",
-     "c": "+2",
-     "sp": "3gjHnylel3PTRpjS44ocqr"
+     "a": "Tame Impala",
+     "t": "Loser",
+     "c": "-19",
+     "sp": "7bxaFZ1O3cHkgLKMsdC3xR"
     },
     {
      "p": 139,
      "a": "Michael Jackson",
      "t": "Billie Jean",
-     "c": "+23",
+     "c": "=",
      "sp": "7J1uxwnxfQLu4APicE5Rnj"
     },
     {
      "p": 140,
-     "a": "Evanescence",
-     "t": "Bring Me To Life",
-     "c": "-1",
-     "sp": "0COqiPhxzoWICwFCS4eZcp"
+     "a": "Faouzia",
+     "t": "UNETHICAL",
+     "c": "-24",
+     "sp": "7G8EmDx7L5zRHb6rBJDqEG"
     },
     {
      "p": 141,
-     "a": "Olivia Dean",
-     "t": "A Couple Minutes",
-     "c": "+27",
-     "sp": "312z6PZ8wwREck8613PkJk"
+     "a": "Gigi Perez",
+     "t": "Sailor Song",
+     "c": "-38",
+     "sp": "21IYMdzTrzSe191Cy5eMap"
     },
     {
      "p": 142,
-     "a": "Jonas Brothers",
-     "t": "Like It's Christmas",
-     "c": "-6",
-     "sp": "1OjmlSFuzYflWjSMTCyTJv"
+     "a": "Katy Perry",
+     "t": "The One That Got Away",
+     "c": "-19",
+     "sp": "2009X8GyWTqyxIdzAEYW6N"
     },
     {
      "p": 143,
-     "a": "Vance Joy",
-     "t": "Riptide",
-     "c": "-11",
-     "sp": "7yq4Qj7cqayVTp3FF9CWbm"
+     "a": "Britney Spears",
+     "t": "My Only Wish (This Year)",
+     "c": "+32",
+     "sp": "0YWUHZPJVg4iujddsJDwhM"
     },
     {
      "p": 144,
-     "a": "Arctic Monkeys",
-     "t": "505",
-     "c": "=",
-     "sp": "58ge6dfP91o9oXMzq3XkIS"
+     "a": "The Cranberries",
+     "t": "Linger - Remastered 2026",
+     "c": "-20",
+     "sp": "1WYrTfvKjQYaYfVziGG1ET"
     },
     {
      "p": 145,
      "a": "Kings of Leon",
-     "t": "Wait for Me",
-     "c": "-21",
-     "sp": "2nO1DYEg1X5GHi8SSuNJQj"
+     "t": "Sex on Fire",
+     "c": "-20",
+     "sp": "0ntQJM78wzOLVeCUAW7Y45"
     },
     {
      "p": 146,
-     "a": "Jeff Buckley",
-     "t": "Lover, You Should've Come Over",
-     "c": "-15",
-     "sp": "6Jv7kjGkhY2fT4yuBF3aTz"
+     "a": "Ariana Grande",
+     "t": "hate that i made you love me",
+     "c": "-44",
+     "sp": "3iy2QuCtCzpWnR6tia39AB"
     },
     {
      "p": 147,
-     "a": "Foo Fighters",
-     "t": "Everlong",
-     "c": "-5",
-     "sp": "5UWwZ5lm5PKu6eKsHAGxOk"
+     "a": "Don Toliver",
+     "t": "Crème Brûlée (w/ YoungBoy Never Broke Again)",
+     "c": "NEW",
+     "sp": "3KlXQiQMbAnGz3cXADWMed"
     },
     {
      "p": 148,
-     "a": "Freya Skye",
-     "t": "2000 Miles - Spotify Singles Holiday",
-     "c": "-15",
-     "sp": "1HftwnsmpwF97Q3hnbyYWg"
+     "a": "Don Toliver",
+     "t": "2 MUCH $ (w/ THE-DREAM)",
+     "c": "NEW",
+     "sp": "08WF1W7QWbLTJlECDXhRX4"
     },
     {
      "p": 149,
-     "a": "Florence + The Machine",
-     "t": "Dog Days Are Over",
-     "c": "-4",
-     "sp": "456WNXWhDwYOSf5SpTuqxd"
+     "a": "Mac Miller",
+     "t": "Cinderella (w/ Ty Dolla $ign)",
+     "c": "-29",
+     "sp": "2lpygKqzPFtItQ4ss3cgfb"
     },
     {
      "p": 150,
-     "a": "Feist",
-     "t": "My Moon My Man",
-     "c": "-24",
-     "sp": "4fQVQKIiidREPI0MhFEuDn"
+     "a": "SIENNA SPIRO",
+     "t": "Material Lover - from The Devil Wears Prada 2 Original Motion Picture",
+     "c": "-23",
+     "sp": "2aQcGu5C6qFcicPsaywTEK"
     },
     {
      "p": 151,
-     "a": "Prince",
-     "t": "Purple Rain",
-     "c": "+5",
-     "sp": "1uvyZBs4IZYRebHIB1747m"
-    },
-    {
-     "p": 152,
-     "a": "Sam Fender",
-     "t": "People Watching",
-     "c": "+20",
-     "sp": "6gBjUipB0ZxHd1BvwdJTDQ"
-    },
-    {
-     "p": 153,
-     "a": "Bing Crosby",
-     "t": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters)",
-     "c": "+2",
-     "sp": "04vLj9QUXoKdRlsp3gkURo"
-    },
-    {
-     "p": 154,
-     "a": "Sam Fender",
-     "t": "Seventeen Going Under",
-     "c": "+32",
-     "sp": "5rF6YUIlgiat22OT1lWspJ"
-    },
-    {
-     "p": 155,
-     "a": "Mazzy Star",
-     "t": "Fade Into You",
-     "c": "+4",
-     "sp": "1LzNfuep1bnAUR9skqdHCK"
-    },
-    {
-     "p": 156,
-     "a": "The Police",
-     "t": "Every Breath You Take",
-     "c": "+13",
-     "sp": "1JSTJqkT5qHq8MDJnJbRE1"
-    },
-    {
-     "p": 157,
-     "a": "Zara Larsson",
-     "t": "Lush Life",
-     "c": "+13",
-     "sp": "1rIKgCH4H52lrvDcz50hS8"
-    },
-    {
-     "p": 158,
-     "a": "Thekidszn",
-     "t": "IMPULSIVE",
-     "c": "-17",
-     "sp": "4TnnvhiNjsYdcHxODzNiKA"
-    },
-    {
-     "p": 159,
-     "a": "Zach Bryan",
-     "t": "Lies (w/ Lana Del Rey)",
-     "c": "-13",
-     "sp": "4EVSMqqVEehvyyOBmjNTlA"
-    },
-    {
-     "p": 160,
-     "a": "Olivia Dean",
-     "t": "Ok Love You Bye",
-     "c": "RE",
-     "sp": "66YywMJbAgzQrGkFKjnSsK"
-    },
-    {
-     "p": 161,
-     "a": "The Jackson 5",
-     "t": "I Saw Mommy Kissing Santa Claus",
-     "c": "-4",
-     "sp": "3lkYS3iMpWMVpaJ0yJAFrJ"
-    },
-    {
-     "p": 162,
-     "a": "Philip Bailey",
-     "t": "Easy Lover (w/ Phil Collins)",
-     "c": "-12",
-     "sp": "5LYJ631w9ps5h9tdvac7yP"
-    },
-    {
-     "p": 163,
-     "a": "Lola Young",
-     "t": "Messy",
-     "c": "+11",
-     "sp": "35ISBknsCeZQtq66xABI9g"
-    },
-    {
-     "p": 164,
-     "a": "Mariah Carey",
-     "t": "Christmas (Baby Please Come Home)",
-     "c": "-27",
-     "sp": "3PIDciSFdrQxSQSihim3hN"
-    },
-    {
-     "p": 165,
-     "a": "Bruno Mars",
-     "t": "I Just Might",
-     "c": "RE",
-     "sp": "6f68Ac5tt5BQOpwr0BV9oN"
-    },
-    {
-     "p": 166,
-     "a": "Taylor Swift",
-     "t": "Patient Zero",
-     "c": "-8",
-     "sp": "11hcBLPtbMp4aQI6zGQLub"
-    },
-    {
-     "p": 167,
-     "a": "Noah Kahan",
-     "t": "Northern Attitude",
-     "c": "=",
-     "sp": "4O2rRsoSPb5aN7N3tG6Y3v"
-    },
-    {
-     "p": 168,
-     "a": "The Script",
-     "t": "The Man Who Can't Be Moved",
-     "c": "-14",
-     "sp": "3nqqDo8CcCLke3ZoTgiOKf"
-    },
-    {
-     "p": 169,
-     "a": "The Jackson 5",
-     "t": "Santa Claus Is Coming To Town",
-     "c": "-6",
-     "sp": "6a1hzBiTkgqTsDA0Xgfh9z"
-    },
-    {
-     "p": 170,
-     "a": "Oasis",
-     "t": "Wonderwall - Remastered",
-     "c": "+7",
-     "sp": "5qqabIl2vWzo9ApSC317sa"
-    },
-    {
-     "p": 171,
-     "a": "Taylor Swift",
-     "t": "Christmas Tree Farm",
-     "c": "-11",
-     "sp": "2mvabkN1i2gLnGAPUVdwek"
-    },
-    {
-     "p": 172,
-     "a": "Fleetwood Mac",
-     "t": "The Chain - 2001 Remaster",
-     "c": "+8",
-     "sp": "2MRjYBbIbH1VTToIrO1mdi"
-    },
-    {
-     "p": 173,
-     "a": "Tears For Fears",
-     "t": "Everybody Wants To Rule The World",
-     "c": "+10",
-     "sp": "4RvWPyQ5RL0ao9LPZeSouE"
-    },
-    {
-     "p": 174,
-     "a": "Billie Eilish",
-     "t": "BIRDS OF A FEATHER",
-     "c": "+2",
-     "sp": "6dOtVTDdiauQNBQEDOtlAB"
-    },
-    {
-     "p": 175,
-     "a": "Britney Spears",
-     "t": "My Only Wish (This Year)",
-     "c": "=",
-     "sp": "0YWUHZPJVg4iujddsJDwhM"
-    },
-    {
-     "p": 176,
-     "a": "Dominic Fike",
-     "t": "White Keys",
-     "c": "RE",
-     "sp": "5ViLKrbyL3HD6wsq3AB9eI"
-    },
-    {
-     "p": 177,
-     "a": "Drake",
-     "t": "One Dance (w/ Wizkid, Kyla)",
-     "c": "+18",
-     "sp": "1zi7xx7UVEFkmKfv06H8x0"
-    },
-    {
-     "p": 178,
-     "a": "The Kooks",
-     "t": "Naive",
-     "c": "+10",
-     "sp": "7BHPGtpuuWWsvE7cCaMuEU"
-    },
-    {
-     "p": 179,
-     "a": "Fleetwood Mac",
-     "t": "Everywhere",
-     "c": "-1",
-     "sp": "38iKuyifRL4mQ36F2hIxmF"
-    },
-    {
-     "p": 180,
-     "a": "Olivia Dean",
-     "t": "Baby Steps",
-     "c": "RE",
-     "sp": "5SruEBX3KpgpDvEcIuN53P"
-    },
-    {
-     "p": 181,
-     "a": "Robyn",
-     "t": "Dancing On My Own",
-     "c": "-10",
-     "sp": "6aqNCrRA7vs7v6QvRpI50t"
-    },
-    {
-     "p": 182,
-     "a": "Tate McRae",
-     "t": "Sports car",
-     "c": "-16",
-     "sp": "5UJbgR4XF4y1DvbkxEqe8S"
-    },
-    {
-     "p": 183,
-     "a": "Childish Gambino",
-     "t": "Les",
-     "c": "-2",
-     "sp": "7ghKr0pCYyPPyp7t1FH8k4"
-    },
-    {
-     "p": 184,
-     "a": "Donny Hathaway",
-     "t": "This Christmas",
-     "c": "-2",
-     "sp": "7MSYSOobsombc1mbDWFxtD"
-    },
-    {
-     "p": 185,
-     "a": "Olivia Rodrigo",
-     "t": "expectations (w/ Chappell Roan)",
-     "c": "-50",
-     "sp": "3XmwAZpIMNpTJy8faw3ajD"
-    },
-    {
-     "p": 186,
-     "a": "RAYE",
-     "t": "Escapism. (w/ 070 Shake)",
-     "c": "RE",
-     "sp": "5mHdCZtVyb4DcJw8799hZp"
-    },
-    {
-     "p": 187,
-     "a": "SIENNA SPIRO",
-     "t": "The Visitor",
-     "c": "+2",
-     "sp": "36OpC3NK7kQzcOo8qiCHaA"
-    },
-    {
-     "p": 188,
-     "a": "ANOTR",
-     "t": "Talk To You (ft. 54 Ultra) (w/ 54 Ultra)",
-     "c": "RE",
-     "sp": "0eUP3XYOCAj7lGoz4LOhyQ"
-    },
-    {
-     "p": 189,
-     "a": "Olivia Rodrigo",
-     "t": "maggots for brains",
-     "c": "+3",
-     "sp": "6jfiwkcwt8iYCdkbLukxeI"
-    },
-    {
-     "p": 190,
-     "a": "Alicia Keys",
-     "t": "Un-thinkable (I'm Ready) (w/ Drake)",
-     "c": "-17",
-     "sp": "4o4wEDRqotccDTXiQ7TORu"
-    },
-    {
-     "p": 191,
-     "a": "Fontaines D.C.",
-     "t": "Japan",
-     "c": "-38",
-     "sp": "29USgREdEXy48zHm3OnhAZ"
-    },
-    {
-     "p": 192,
-     "a": "Chappell Roan",
-     "t": "Pink Pony Club",
-     "c": "+2",
-     "sp": "6393yGahSJ9slVdOwSxOVR"
-    },
-    {
-     "p": 193,
-     "a": "George Michael",
-     "t": "Cowboys and Angels - Remastered",
-     "c": "-14",
-     "sp": "1TDzHrMyt99Ey8IB72i7u9"
-    },
-    {
-     "p": 194,
-     "a": "Olivia Rodrigo",
-     "t": "deja vu",
-     "c": "RE",
-     "sp": "6HU7h9RYOaPRFeh0R3UeAr"
-    },
-    {
-     "p": 195,
-     "a": "Silva Bumpa",
-     "t": "On 2nite",
-     "c": "-4",
-     "sp": "2BoSbGSp2OaDBOx5NFHkrr"
-    },
-    {
-     "p": 196,
-     "a": "Fontaines D.C.",
-     "t": "Favourite",
-     "c": "RE",
-     "sp": "27w0RH5IDt6xU3B2j7QOuy"
-    },
-    {
-     "p": 197,
-     "a": "Mario",
-     "t": "Let Me Love You",
-     "c": "-12",
-     "sp": "7GaFYUqP2WdR4KTPk7cXoP"
-    },
-    {
-     "p": 198,
      "a": "Pretenders",
      "t": "2000 Miles - 2018 Remaster",
-     "c": "RE",
+     "c": "+47",
      "sp": "2d7DuwRgxXxh0IiR2JIPE3"
     },
     {
-     "p": 199,
-     "a": "J. Cole",
-     "t": "No Role Modelz",
+     "p": 152,
+     "a": "Harry Styles",
+     "t": "American Girls",
+     "c": "-46",
+     "sp": "7gtG45ieyQzKtNKobfLd49"
+    },
+    {
+     "p": 153,
+     "a": "Vance Joy",
+     "t": "Riptide",
+     "c": "-10",
+     "sp": "7yq4Qj7cqayVTp3FF9CWbm"
+    },
+    {
+     "p": 154,
+     "a": "The Cranberries",
+     "t": "Zombie - 2025 Remastered",
+     "c": "-16",
+     "sp": "3gjHnylel3PTRpjS44ocqr"
+    },
+    {
+     "p": 155,
+     "a": "SIENNA SPIRO",
+     "t": "The End Of The World",
+     "c": "NEW",
+     "sp": "5TD9DWILo3k2FG7GmxyXML"
+    },
+    {
+     "p": 156,
+     "a": "Gracie Abrams",
+     "t": "That’s So True",
+     "c": "-24",
+     "sp": "7ne4VBA60CxGM75vw0EYad"
+    },
+    {
+     "p": 157,
+     "a": "Zach Bryan",
+     "t": "Lies (w/ Lana Del Rey)",
+     "c": "+2",
+     "sp": "4EVSMqqVEehvyyOBmjNTlA"
+    },
+    {
+     "p": 158,
+     "a": "Evanescence",
+     "t": "Bring Me To Life",
+     "c": "-18",
+     "sp": "0COqiPhxzoWICwFCS4eZcp"
+    },
+    {
+     "p": 159,
+     "a": "SIENNA SPIRO",
+     "t": "Pure",
+     "c": "-47",
+     "sp": "31IKMjvv6Oskp4hjGVeYsT"
+    },
+    {
+     "p": 160,
+     "a": "Drake",
+     "t": "Headlines",
+     "c": "-25",
+     "sp": "6LxSe8YmdPxy095Ux6znaQ"
+    },
+    {
+     "p": 161,
+     "a": "Sam Fender",
+     "t": "People Watching",
+     "c": "-9",
+     "sp": "6gBjUipB0ZxHd1BvwdJTDQ"
+    },
+    {
+     "p": 162,
+     "a": "Florence + The Machine",
+     "t": "Dog Days Are Over",
+     "c": "-13",
+     "sp": "456WNXWhDwYOSf5SpTuqxd"
+    },
+    {
+     "p": 163,
+     "a": "East 17",
+     "t": "Stay Another Day",
      "c": "RE",
-     "sp": "68Dni7IE4VyPkTOH9mRWHr"
+     "sp": "4wYCe9tSmUolNU4WmJKbZy"
+    },
+    {
+     "p": 164,
+     "a": "Alex Warren",
+     "t": "FEVER DREAM",
+     "c": "-36",
+     "sp": "7ogpGbKc4Io6NCU6ydxXwZ"
+    },
+    {
+     "p": 165,
+     "a": "Zara Larsson",
+     "t": "Lush Life",
+     "c": "-8",
+     "sp": "1rIKgCH4H52lrvDcz50hS8"
+    },
+    {
+     "p": 166,
+     "a": "Sam Fender",
+     "t": "Seventeen Going Under",
+     "c": "-12",
+     "sp": "5rF6YUIlgiat22OT1lWspJ"
+    },
+    {
+     "p": 167,
+     "a": "Olivia Dean",
+     "t": "A Couple Minutes",
+     "c": "-26",
+     "sp": "312z6PZ8wwREck8613PkJk"
+    },
+    {
+     "p": 168,
+     "a": "Queen",
+     "t": "Thank God It's Christmas",
+     "c": "RE",
+     "sp": "2AEjZQblAZwdbcYA1qiexM"
+    },
+    {
+     "p": 169,
+     "a": "Olivia Rodrigo",
+     "t": "cigarette smoke",
+     "c": "-38",
+     "sp": "0e4u0sFRGxHL4U2iFBrUvZ"
+    },
+    {
+     "p": 170,
+     "a": "Noah Kahan",
+     "t": "The Great Divide",
+     "c": "-55",
+     "sp": "4ck9vo0gEmjVHWUb5q2rYe"
+    },
+    {
+     "p": 171,
+     "a": "Philip Bailey",
+     "t": "Easy Lover (w/ Phil Collins)",
+     "c": "-9",
+     "sp": "5LYJ631w9ps5h9tdvac7yP"
+    },
+    {
+     "p": 172,
+     "a": "Gene Autry",
+     "t": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+     "c": "RE",
+     "sp": "25leEEaz1gIpp7o21Fqyjo"
+    },
+    {
+     "p": 173,
+     "a": "Olivia Dean",
+     "t": "The Hardest Part",
+     "c": "-40",
+     "sp": "3cPoiK69oQ1SdbB2j2ulGm"
+    },
+    {
+     "p": 174,
+     "a": "Fleetwood Mac",
+     "t": "Everywhere",
+     "c": "+5",
+     "sp": "38iKuyifRL4mQ36F2hIxmF"
+    },
+    {
+     "p": 175,
+     "a": "Silva Bumpa",
+     "t": "On 2nite",
+     "c": "+20",
+     "sp": "2BoSbGSp2OaDBOx5NFHkrr"
+    },
+    {
+     "p": 176,
+     "a": "Lola Young",
+     "t": "Messy",
+     "c": "-13",
+     "sp": "35ISBknsCeZQtq66xABI9g"
+    },
+    {
+     "p": 177,
+     "a": "Arctic Monkeys",
+     "t": "505",
+     "c": "-33",
+     "sp": "58ge6dfP91o9oXMzq3XkIS"
+    },
+    {
+     "p": 178,
+     "a": "Cloonee",
+     "t": "Good Girl (w/ Prospa, Tristan Henry)",
+     "c": "RE",
+     "sp": "5LALKtB7ARRwCS5j06BfOf"
+    },
+    {
+     "p": 179,
+     "a": "Kings of Leon",
+     "t": "Wait for Me",
+     "c": "-34",
+     "sp": "2nO1DYEg1X5GHi8SSuNJQj"
+    },
+    {
+     "p": 180,
+     "a": "Thekidszn",
+     "t": "IMPULSIVE",
+     "c": "-22",
+     "sp": "4TnnvhiNjsYdcHxODzNiKA"
+    },
+    {
+     "p": 181,
+     "a": "Drake",
+     "t": "One Dance (w/ Wizkid, Kyla)",
+     "c": "-4",
+     "sp": "1zi7xx7UVEFkmKfv06H8x0"
+    },
+    {
+     "p": 182,
+     "a": "The Waitresses",
+     "t": "Christmas Wrapping",
+     "c": "RE",
+     "sp": "5nuDmbVFJAqUyxNr2mN0LX"
+    },
+    {
+     "p": 183,
+     "a": "Foo Fighters",
+     "t": "Everlong",
+     "c": "-36",
+     "sp": "5UWwZ5lm5PKu6eKsHAGxOk"
+    },
+    {
+     "p": 184,
+     "a": "Taylor Swift",
+     "t": "Patient Zero",
+     "c": "-18",
+     "sp": "11hcBLPtbMp4aQI6zGQLub"
+    },
+    {
+     "p": 185,
+     "a": "ANOTR",
+     "t": "Talk To You (ft. 54 Ultra) (w/ 54 Ultra)",
+     "c": "+3",
+     "sp": "0eUP3XYOCAj7lGoz4LOhyQ"
+    },
+    {
+     "p": 186,
+     "a": "Oasis",
+     "t": "Wonderwall - Remastered",
+     "c": "-16",
+     "sp": "5qqabIl2vWzo9ApSC317sa"
+    },
+    {
+     "p": 187,
+     "a": "Tears For Fears",
+     "t": "Everybody Wants To Rule The World",
+     "c": "-14",
+     "sp": "4RvWPyQ5RL0ao9LPZeSouE"
+    },
+    {
+     "p": 188,
+     "a": "The Police",
+     "t": "Every Breath You Take",
+     "c": "-32",
+     "sp": "1JSTJqkT5qHq8MDJnJbRE1"
+    },
+    {
+     "p": 189,
+     "a": "Mazzy Star",
+     "t": "Fade Into You",
+     "c": "-34",
+     "sp": "1LzNfuep1bnAUR9skqdHCK"
+    },
+    {
+     "p": 190,
+     "a": "Prince",
+     "t": "Purple Rain",
+     "c": "-39",
+     "sp": "1uvyZBs4IZYRebHIB1747m"
+    },
+    {
+     "p": 191,
+     "a": "RAYE",
+     "t": "Escapism. (w/ 070 Shake)",
+     "c": "-5",
+     "sp": "5mHdCZtVyb4DcJw8799hZp"
+    },
+    {
+     "p": 192,
+     "a": "Robyn",
+     "t": "Dancing On My Own",
+     "c": "-11",
+     "sp": "6aqNCrRA7vs7v6QvRpI50t"
+    },
+    {
+     "p": 193,
+     "a": "Chris Lorenzo",
+     "t": "Fancy Footwork (w/ Chromeo)",
+     "c": "RE",
+     "sp": "0BK6ACxpzK8nkWa3YKuunX"
+    },
+    {
+     "p": 194,
+     "a": "Tove Lo",
+     "t": "Blood In Your Eyes (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+     "c": "RE",
+     "sp": "4h3tY2zV4easaHEAbHVmgj"
+    },
+    {
+     "p": 195,
+     "a": "Fleetwood Mac",
+     "t": "The Chain - 2001 Remaster",
+     "c": "-23",
+     "sp": "2MRjYBbIbH1VTToIrO1mdi"
+    },
+    {
+     "p": 196,
+     "a": "Feist",
+     "t": "My Moon My Man",
+     "c": "-46",
+     "sp": "4fQVQKIiidREPI0MhFEuDn"
+    },
+    {
+     "p": 197,
+     "a": "Laufey",
+     "t": "Santa Baby",
+     "c": "RE",
+     "sp": "45fY77CtQcaLXPSzuDgIV0"
+    },
+    {
+     "p": 198,
+     "a": "The Script",
+     "t": "The Man Who Can't Be Moved",
+     "c": "-30",
+     "sp": "3nqqDo8CcCLke3ZoTgiOKf"
+    },
+    {
+     "p": 199,
+     "a": "Olivia Rodrigo",
+     "t": "expectations (w/ Chappell Roan)",
+     "c": "-14",
+     "sp": "3XmwAZpIMNpTJy8faw3ajD"
     },
     {
      "p": 200,
-     "a": "Olivia Rodrigo",
-     "t": "expectations",
-     "c": "-2",
-     "sp": "4bkClAuofJULiaIZsuL3gT"
+     "a": "Bruno Mars",
+     "t": "I Just Might",
+     "c": "-35",
+     "sp": "6f68Ac5tt5BQOpwr0BV9oN"
     }
    ]
   },
@@ -5229,5 +5229,5 @@
    ]
   }
  },
- "updated": "2026-12-05T21:27:22Z"
+ "updated": "2026-12-05T23:27:17Z"
 }
