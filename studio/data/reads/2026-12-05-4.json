@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-05-4",
+  "date": "2026-12-05",
+  "title": "Fix the Leak, Not the Stain: The Five Whys and Its Limits",
+  "topic": "tư duy: năm câu hỏi tại sao và tìm nguyên nhân gốc",
+  "kind": "small",
+  "lang": "en",
+  "minutes": 10,
+  "track": "D",
+  "role": "new",
+  "stage": 1,
+  "week": 2,
+  "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 2/4: Xây nhà, sửa nhà",
+  "summary": "The Five Whys, from Toyota's factory floor, moves you from where a problem shows up to where it is produced, as with a ceiling stain traced back to how a family decides on repairs; but real problems rarely have one root cause, and 'why' can slide into blaming 'who', so branch, check each answer, and ask 'how'.",
+  "body": "There is a yellow stain on the ceiling. You scrape it, fill it, paint it. Three months later it is back, a little wider. Today's second reading explained why: the stain is where water *shows up*, not where it *gets in*. Painting over it treats the symptom and leaves the cause untouched.\n\nThat pattern is not unique to houses. A report keeps arriving late, so you send a reminder. A citizen keeps coming back to the ward office (*phường*) with the same incomplete file, so you explain the requirements again. A family argument about the house repairs flares up every death anniversary (*đám giỗ*), so everyone agrees to \"not talk about it today.\" Each fix makes the problem go quiet for a while. None of them asks where the water is coming from.\n\nThis reading is about a simple tool for asking that question, called the **Five Whys**, and about its limits, which matter just as much.\n\n## Where the Five Whys comes from\n\nThe technique is usually traced to Toyota. Sakichi Toyoda, the loom inventor whose company later grew into the Toyota group, is often credited with the idea, and Taiichi Ohno, the engineer who built the Toyota Production System, made it a habit on the factory floor. Ohno called it \"the basis of Toyota's scientific approach\": by repeating \"why?\" five times, he said, the nature of a problem and its solution become clear.\n\nThe context matters. Ohno's system deliberately exposed problems. Machines were designed to stop themselves when something went wrong, and inventories were kept low so that defects could not hide behind piles of spare parts. Once a problem was visible, the Five Whys was the habit of not walking away from it too soon.\n\n## How it works\n\nThe method is almost embarrassingly simple:\n\n1. State the problem as a concrete, observable fact.\n2. Ask \"Why did this happen?\" and write down an answer that is itself a fact you can check.\n3. Ask \"why?\" about that answer.\n4. Keep going until you reach something you can actually change that would stop the problem from coming back.\n5. Fix that, and check whether the problem stays fixed.\n\nThe number five is a rule of thumb, not a law. The Institute for Healthcare Improvement, which teaches the tool to hospitals, says it typically takes about five rounds and adds a useful tip: treat your first answer as a probable symptom, not the cause.\n\n## Applied to this week: the stain on the ceiling\n\nHere is how a chain might look for the stain in the living room of Vy's parents' house:\n\n- **Why is there a stain on the living room ceiling?** Because water is seeping through the concrete slab above it.\n- **Why is water seeping through the slab?** Because the bathroom upstairs leaks at the corner where the floor meets the wall.\n- **Why does it leak at that corner?** Because the waterproofing layer stops at the floor and was never carried up the wall, and the joint has opened as the concrete and mortar shrank at different rates.\n- **Why was the waterproofing not carried up the wall?** Because when the bathroom was redone ten years ago, nobody specified it and the builder was paid by the job, so he did the minimum.\n- **Why did nobody specify it?** Because the family had no checklist for repairs and no one with technical knowledge looked at the plan.\n\nNotice what happens along the way. The first answer suggests repainting. The second suggests \"fix the bathroom.\" The third tells you exactly what to fix: re-do the floor waterproofing and carry it 30 to 50 centimetres up the walls, as builders recommend. The fourth and fifth are not about this leak at all. They are about *how the family makes repair decisions*, and fixing them would prevent the next leak, and the one after that.\n\nThat is the real value of the method: it moves you from the place where the problem appears to the place where it is produced.\n\n## Applied at work: the file that keeps coming back\n\nThe same chain works in an office. Suppose citizens keep returning to the one-stop desk (*bộ phận một cửa*) because their applications for a household procedure are missing a document.\n\n- Why do they come back? Because the file lacked document X.\n- Why did it lack X? Because they did not know X was required.\n- Why did they not know? Because the checklist they were given online lists X under a different name than the one people use.\n- Why is it listed that way? Because the checklist was copied from the legal text and never tested with real applicants.\n\nThe fix is not \"explain more patiently at the counter.\" It is \"rewrite one line of the checklist.\" A small change, but you only find it by asking past the third why.\n\n## Where the Five Whys goes wrong\n\nIt would be easy to stop here and call the Five Whys a master key. It is not, and the people who study accidents for a living have been blunt about it.\n\n### There is rarely one root cause\n\nIn 2016, a team of patient-safety researchers writing in *BMJ Quality & Safety* argued that the Five Whys should be abandoned as a tool for investigating serious incidents in hospitals. Their main points:\n\n- **It follows a single path.** Real problems usually have several contributing causes. Ask the same question with a different emphasis and you get a different, equally plausible chain. Their analysis suggested the method captures only a small fraction of the improvement opportunities a fuller causal map would reveal.\n- **It assumes the deepest cause is the best place to act.** Sometimes a fix close to the event works better. In the bathroom example, a simple flood test before tiling would have caught the problem regardless of who specified what.\n- **The fifth why is arbitrary.** Stopping at five has no special connection to where the cause lies.\n\nEven inside Toyota, not everyone thought it was enough. A former Toyota managing director of global purchasing, Teruyuki Minoura, called it \"too basic a tool\" to analyse root causes at the depth needed to make sure an issue is fixed.\n\n### The famous example was not quite true\n\nMany textbooks tell a story about the Jefferson Memorial in Washington: the stone was eroding because of harsh cleaning chemicals, used because of bird droppings, because birds came to eat spiders, because spiders came to eat insects, because insects were drawn by the lights. Turn the lights on later, and the problem is solved. The BMJ authors looked into it. The building was actually the Lincoln Memorial, the problem was water and swarms of midges rather than chemicals and pigeons, and delaying the lights did reduce the midges by around 85 percent. But tourists complained that they could not photograph the monument, and the lights went back on. The neat chain had ignored part of the system: the people who came to see it.\n\n### \"Why\" can quietly turn into \"who\"\n\nJohn Allspaw, who led engineering operations at the web company Etsy, wrote an essay in 2014 called \"The infinite hows.\" His warning was that asking \"why?\" too easily leads to an answer to \"who?\", a person to blame. \"Why did the bathroom leak?\" \"Because the builder was careless.\" End of investigation, and nothing learned. Allspaw suggested asking \"how?\" instead: *how* did it make sense, at the time, for the builder to stop the waterproofing at the floor? That question opens up the conditions (pay by the job, no specification, no inspection) rather than closing the case with a name. Following the safety researcher Sidney Dekker, he put it this way: cause is something we construct, not something we find.\n\nThis matters especially in Vietnamese family and office life, where face (*thể diện*) is never far away. A chain of whys that ends at a person will make that person defensive, and the conversation stops. A chain of hows that ends at a process lets everyone keep their dignity and still fix the problem.\n\n## Using it well: a short checklist\n\nPutting the strengths and the criticisms together, here is a way to use the tool without falling into its traps:\n\n1. **Start with a precise problem.** \"The ceiling stain grows after we use the upstairs shower\" is better than \"the house is damp.\"\n2. **Make each answer checkable.** If you cannot verify an answer by looking, testing or asking, mark it as a guess.\n3. **Branch when you can.** At each level, ask \"what else could explain this?\" and follow two chains if two answers are plausible.\n4. **Prefer how and what over who.** If an answer names a person, ask what made their action reasonable at the time.\n5. **Fix at more than one level.** A quick, close-to-the-event fix (a flood test, a corrected checklist line) plus a deeper fix (a habit of specifying repairs) beats either alone.\n6. **Check that it stayed fixed.** The stain is the test. If it returns, your chain was wrong somewhere.\n\n## How to practise\n\nPick one small, recurring annoyance this week: a stain, a late bus, a meeting that always runs over, an argument that keeps coming back. Write the problem in one sentence at the top of a page. Write five whys under it, then go back and, at the third level, write a second branch. Finally, rewrite any answer that names a person as a question beginning with \"how.\" You will often find that the most useful fix sits somewhere you would not have looked if you had stopped at the first answer, which, more often than not, was \"just paint over it.\"",
+  "sources": [
+    {
+      "title": "Five Whys (Wikiwand / Wikipedia)",
+      "url": "https://wikiwand.com/en/Five_Whys"
+    },
+    {
+      "title": "Assembly Magazine: The Creators of Toyota's DNA",
+      "url": "https://www.assemblymag.com/articles/84596-the-creators-of-toyota-s-dna"
+    },
+    {
+      "title": "Institute for Healthcare Improvement: 5 Whys, Finding the Root Cause",
+      "url": "https://www.ihi.org/library/tools/5-whys-finding-root-cause"
+    },
+    {
+      "title": "BMJ Quality & Safety (2016): The problem with root cause analysis / 5 whys",
+      "url": "https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full"
+    },
+    {
+      "title": "John Allspaw, O'Reilly Radar: The infinite hows (2014)",
+      "url": "https://oreilly.com/ideas/the-infinite-hows"
+    },
+    {
+      "title": "VnExpress: Cách chống thấm sàn nhà vệ sinh",
+      "url": "https://vnexpress.net/cach-chong-tham-san-nha-ve-sinh-4473109.html"
+    }
+  ],
+  "unsure": [
+    "The attribution of the technique to Sakichi Toyoda and the Ohno quotation come via Wikipedia's summary, not from reading Ohno's book directly.",
+    "The BMJ Quality & Safety article is cited from its full text page; the page as read did not display the authors' names, so they are not named here.",
+    "The 'Jefferson Memorial' version of the textbook story is the commonly told one; the correction (Lincoln Memorial, midges, about 85 percent reduction) follows the BMJ article.",
+    "The ward-office checklist example is an illustrative scenario, not a reported case."
+  ],
+  "connect": [
+    {
+      "id": "2026-12-05-2",
+      "why": "Today's reading on ceiling stains is the concrete case: the stain is where water shows up, and the Five Whys is the habit of tracing it back to where it gets in."
+    },
+    {
+      "id": "2026-11-24-4",
+      "why": "Branching causes and feedback loops from systems thinking are exactly what a single chain of whys misses."
+    },
+    {
+      "id": "2026-11-26-4",
+      "why": "Allspaw's warning that 'why' slides into 'who' is the fundamental attribution error applied to accident investigation."
+    }
+  ],
+  "check": [
+    {
+      "q": "In the ceiling stain example, what changes as you move from the first why to the fifth, and why does that matter?",
+      "a": "The answers move from where the problem appears (the stain) to where it is produced (missing waterproofing, then how the family decides on repairs); fixing deeper levels prevents the next problem, not just this one."
+    },
+    {
+      "q": "Give two criticisms of the Five Whys from the 2016 BMJ Quality & Safety article.",
+      "a": "It follows a single causal path although problems usually have several causes, and it assumes the deepest cause is the best place to act, when a fix close to the event may work better; stopping at five is also arbitrary."
+    },
+    {
+      "q": "Why does John Allspaw suggest asking 'how' instead of 'why', and why is that useful in a face-conscious setting?",
+      "a": "'Why' too easily ends at 'who' and blame; 'how did it make sense at the time' opens up the conditions behind an action, letting people keep face while the process gets fixed."
+    }
+  ],
+  "try": "Pick one recurring annoyance this week, write five whys under it, add a second branch at the third level, and rewrite any answer that names a person as a 'how' question."
+}
