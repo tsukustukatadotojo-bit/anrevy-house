@@ -1,147 +1,9 @@
 {
  "items": [
   {
-   "d": "2026-11-25",
-   "a": "Pretty Lights",
-   "w": "A Trip Thru Time Fantastic",
-   "g": "electronic, hip hop, soul"
-  },
-  {
-   "d": "2026-11-25",
-   "a": "Stray Kids",
-   "w": "Suiatsu",
-   "g": "K-pop, hip-hop, electronic",
-   "l": "Epic Japan"
-  },
-  {
-   "d": "2026-11-26",
-   "a": "Priya Ragu",
-   "w": "Madras",
-   "g": "Pop"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Björk",
-   "w": "Björk Orkestral with the Hamrahlíð Choir",
-   "g": "Art rock, avant=garde, electronic rock, experimental",
-   "l": "One Little Independent"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Cliff Richard",
-   "w": "Only Number Ones",
-   "g": "Rock and roll, pop, rockabilly, contemporary Christian music"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Contrarian",
-   "w": "Escaping Depravity",
-   "g": "Technical death metal, progressive metal",
-   "l": "Willowtip Records"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Factory Floor",
-   "w": "One Trip",
-   "l": "Phantasy Sound"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Jon Bryant",
-   "w": "Harbour",
-   "g": "Indie rock, folk rock",
-   "l": "Nettwerk Music Group"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "King 810",
-   "w": "La Grande Mort or Silence of God",
-   "g": "Nu metal, metalcore, rap metal, hard rock"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Leviathan",
-   "w": "Die to This",
-   "g": "Black metal, dark ambient",
-   "l": "Profound Lore"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Molly Hatchet",
-   "w": "Lost Horizon",
-   "g": "Southern rock, hard rock, blues rock, boogie rock, jam rock",
-   "l": "Steamhammer/SPV"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Morten Harket",
-   "w": "Human Grace",
-   "g": "Synth-pop, new wave, pop rock, alternative rock"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Mya Mehmi",
-   "w": "M1",
-   "l": "Dialled In Records"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Mystic Prophecy",
-   "w": "In Metal",
-   "g": "Power metal, heavy metal",
-   "l": "Perception Records, Reigning Phoenix"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Neal Morse and The Resonance",
-   "w": "River of Light"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Northlane",
-   "w": "Anemoia",
-   "l": "Immortal, Believe"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "PeelingFlesh",
-   "w": "PeelingFlesh",
-   "g": "Slam death metal, brutal death metal, beatdown hardcore",
-   "l": "Unique Leader"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Peter Gabriel",
-   "w": "O\\I",
-   "g": "Progressive rock, art rock, worldbeat, pop rock",
-   "l": "Real World"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Purple Pilgrims",
-   "w": "Given to the Night",
-   "g": "Dream pop",
-   "l": "AD 93"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "The Blue Aeroplanes",
-   "w": "Tales from the Silver Lounge",
-   "g": "Alternative rock, post-punk, art rock",
-   "l": "Artstar Records"
-  },
-  {
-   "d": "2026-11-27",
-   "a": "Whiplash",
-   "w": "Roar",
-   "g": "Thrash metal, speed metal",
-   "l": "Time To Kill Records"
-  },
-  {
    "d": "2026-11-30",
    "a": "Taeyeon",
    "w": "Unspecial",
-   "g": "K-pop, pop rock, R&B, soul",
    "l": "SM"
   },
   {
@@ -161,21 +23,32 @@
    "l": "Epic Japan"
   },
   {
+   "d": "2026-12-03",
+   "a": "5 Seconds of Summer",
+   "w": "Unplugged Vol. 2"
+  },
+  {
    "d": "2026-12-04",
    "a": "2 Chainz and Statik Selektah",
    "w": "Playaz Only Live Once"
   },
   {
    "d": "2026-12-04",
+   "a": "Brandi Carlile and I'm with Her",
+   "w": "Coat of Many Colors"
+  },
+  {
+   "d": "2026-12-04",
    "a": "Don Toliver",
    "w": "Nitrous",
-   "l": "Cactus Jack, Donnway & Co Records, Atlantic"
+   "g": "hip-hop",
+   "l": "Cactus Jack, Donnway & Co, Atlantic"
   },
   {
    "d": "2026-12-04",
    "a": "Eleine",
    "w": "The Water Taste of Blood",
-   "l": "Algoth Records"
+   "l": "Algoth"
   },
   {
    "d": "2026-12-04",
@@ -186,13 +59,13 @@
    "d": "2026-12-04",
    "a": "Forrest Frank",
    "w": "The Jesus Generation",
-   "l": "River House Records"
+   "l": "River House"
   },
   {
    "d": "2026-12-04",
    "a": "Harakiri for the Sky",
    "w": "Reliving the Trauma – Live at Theater Akzent",
-   "l": "AOP Records"
+   "l": "AOP"
   },
   {
    "d": "2026-12-04",
@@ -203,7 +76,7 @@
    "d": "2026-12-04",
    "a": "King Gizzard & the Lizard Wizard",
    "w": "Entropy",
-   "l": "(p)doom Records"
+   "l": "P(doom)"
   },
   {
    "d": "2026-12-04",
@@ -220,7 +93,7 @@
    "d": "2026-12-04",
    "a": "Parkway Drive",
    "w": "Home – Live at the Sydney Opera House",
-   "l": "Parkway Records, Civilians"
+   "l": "Parkway, Civilians"
   },
   {
    "d": "2026-12-04",
@@ -232,12 +105,13 @@
    "d": "2026-12-04",
    "a": "Slayyyter",
    "w": "Worst Man in America",
-   "l": "Records, Columbia"
+   "l": "Columbia"
   },
   {
    "d": "2026-12-04",
    "a": "Soak",
-   "w": "Decembers"
+   "w": "Decembers",
+   "l": "Rough Trade"
   },
   {
    "d": "2026-12-04",
@@ -278,7 +152,7 @@
    "d": "2026-12-11",
    "a": "Oklou and Rob",
    "w": "In Waves",
-   "l": "Because Music"
+   "l": "Because"
   },
   {
    "d": "2026-12-11",
@@ -302,14 +176,20 @@
    "d": "2026-12-11",
    "a": "Whitmer Thomas",
    "w": "Green Room Blues",
-   "l": "Fire Talk Records"
+   "l": "Fire Talk"
   },
   {
    "d": "2026-12-11",
    "a": "Æther Realm",
    "w": "Season of Bloodshed",
    "l": "Napalm"
+  },
+  {
+   "d": "2026-12-12",
+   "a": "Ariana Grande",
+   "w": "The Eternal Sunshine Tour Live",
+   "l": "Republic"
   }
  ],
- "updated": "2026-12-01T07:20:51Z"
+ "updated": "2026-12-05T14:27:24Z"
 }
