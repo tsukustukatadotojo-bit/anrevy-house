@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-06-4",
+ "date": "2026-12-06",
+ "title": "Mười câu Chủ nhật: tự kiểm tra tuần xây nhà, sửa nhà",
+ "topic": "tư duy: tự kiểm tra tuần xây nhà, sửa nhà",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 10,
+ "track": "D",
+ "role": "quiz",
+ "stage": 1,
+ "week": 2,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 2/4: Xây nhà, sửa nhà",
+ "summary": "Mười câu tự kiểm tra: bảy câu từ tuần xây nhà, sửa nhà (miễn giấy phép, đổ mái, nước trong bê tông, mét vuông quy đổi, biên bản hiện trạng, tìm nguồn thấm, năm câu hỏi tại sao) và ba câu từ tuần gia đình, họ hàng (dòng họ, vòng phản hồi, thông báo lưu trú).",
+ "body": "Mười câu dưới đây đi qua bảy bài của tuần xây nhà, sửa nhà và ba bài của tuần gia đình, họ hàng trước đó. Với mỗi câu, cố trả lời trong đầu hoặc nói thành tiếng trước khi mở đáp án; câu nào quên thì bấm vào bài gốc đọc lại đúng đoạn ấy. Ba câu cuối đã cách gần hai tuần, nhớ lại được lúc này là giữ được lâu.\n",
+ "sources": [
+  {
+   "title": "Bộ Xây dựng: Tài liệu giới thiệu nội dung cơ bản của Luật Xây dựng (2025)",
+   "url": "https://www.moc.gov.vn/Images/editor/files/Phobienphapluat/2026/Tai%20lieu%20gioi%20thieu%20noi%20dung%20co%20ban%20cua%20Luat%20XD.pdf"
+  },
+  {
+   "title": "Nghị định 217/2026/NĐ-CP về quản lý hoạt động xây dựng (PDF, cổng Hải Phòng)",
+   "url": "https://cdn.haiphong.gov.vn/gov-hpg/6866/tintuc/2026/7/nghi-dinh-217_2026_nd-cp639189458744453590.pdf"
+  },
+  {
+   "title": "VCCI: Từ 1/7/2026, 8 trường hợp được miễn giấy phép xây dựng",
+   "url": "https://www.vcci.com.vn/news/tu-1-7-2026-8-truong-hop-duoc-mien-giay-phep-xay-dung"
+  },
+  {
+   "title": "Tiền Phong: Xây dựng nhà ở riêng lẻ tại TPHCM: nộp hồ sơ trực tuyến, giải quyết trong 7 ngày",
+   "url": "https://tienphong.vn/xay-dung-nha-o-rieng-le-tai-tphcm-nop-ho-so-truc-tuyen-giai-quyet-trong-7-ngay-post1859425.tpo"
+  },
+  {
+   "title": "Báo Văn hóa: Từ 1/7, nhà ở riêng lẻ từ 7 tầng trở lên phải do tổ chức, cá nhân có chuyên môn thiết kế",
+   "url": "https://baovanhoa.vn/doi-song/tu-17-nha-o-rieng-le-tu-7-tang-tro-len-phai-do-to-chuc-ca-nhan-co-chuyen-mon-theo-quy-dinh-thiet-ke-237220.html"
+  },
+  {
+   "title": "Tiền Phong: Vi phạm trật tự xây dựng có thể bị phạt đến một tỷ đồng",
+   "url": "https://tienphong.vn/vi-pham-trat-tu-xay-dung-co-the-bi-phat-den-mot-ty-dong-post1873844.tpo"
+  }
+ ],
+ "unsure": [],
+ "connect": [
+  {
+   "id": "2026-12-06-1",
+   "why": "Bài tổng kết tuần kể lại bảy bài của phần này thành đời một ngôi nhà, nên đọc trước hoặc sau khi tự kiểm tra."
+  },
+  {
+   "id": "2026-12-02-4",
+   "why": "Bài ôn giữa tuần đã hỏi về Fermi, bộ xương ngôi nhà và kim lâu; bài này hỏi những bài còn lại của tuần."
+  }
+ ],
+ "check": [
+  {
+   "q": "Một ngôi nhà phố bốn tầng, 320 m² sàn, ở một phường nội đô có quy hoạch chung. Có được miễn giấy phép xây dựng theo Luật Xây dựng 2025 không? Vì sao?",
+   "a": "Thường là không. Dưới 7 tầng và dưới 500 m² mới chỉ là hai điều kiện; nhà còn phải nằm ngoài khu phát triển đô thị theo quy hoạch chung và khu có quy chế quản lý kiến trúc, mà đất nội đô thường thuộc các khu ấy.",
+   "from": "2026-11-30-1"
+  },
+  {
+   "q": "Vì sao hôm đổ mái phải đổ bê tông liền một mạch, và điều đó giải thích thế nào việc \"chọn ngày\" không chỉ là chuyện tâm linh?",
+   "a": "Ngắt quãng tạo mạch ngừng giữa bê tông đã đông và bê tông mới, thành chỗ yếu dễ nứt, thấm. Vì vậy ngày đổ phải là ngày thép, cốp pha, điện nước, thợ, xe bê tông và thời tiết đều sẵn sàng.",
+   "from": "2026-11-30-2"
+  },
+  {
+   "q": "Thợ muốn đổ thêm nước cho bê tông \"dễ bơm, dễ đầm\". Vì sao nên ngăn, và dựa vào đại lượng nào để nói?",
+   "a": "Cường độ bê tông phụ thuộc chủ yếu vào tỉ lệ nước trên xi măng; nước thừa bay hơi để lại lỗ rỗng làm bê tông yếu và dễ thấm. Độ dẻo cần thì đặt bằng độ sụt khi đặt bê tông, không thêm nước tại chỗ.",
+   "from": "2026-12-01-2"
+  },
+  {
+   "q": "Giải thích \"diện tích quy đổi\" bằng ví dụ móng và mái, và cho biết vì sao không thể so hai báo giá chỉ bằng đơn giá mỗi mét vuông.",
+   "a": "Móng và mái không để ở nhưng tốn tiền, nên được cộng vào theo tỷ lệ phần trăm (móng băng khoảng 50%, mái bằng 40–50%). Mỗi nhà thầu dùng hệ số khác nhau, nên đơn giá thấp trên diện tích quy đổi lớn hơn vẫn có thể ra tổng cao hơn.",
+   "from": "2026-12-02-2"
+  },
+  {
+   "q": "Trước khi khởi công, vì sao nên mời hàng xóm liền kề cùng chụp ảnh, lập biên bản hiện trạng nhà họ, và nên mở lời thế nào?",
+   "a": "Khi có tranh chấp, câu hỏi khó nhất là vết nứt có từ trước hay do công trình mới; biên bản có chữ ký hai bên trả lời ngay. Nên nói đó là việc bảo vệ cho chính họ: lỡ có nứt thì có cái để so mà sửa cho đúng.",
+   "from": "2026-12-02-3"
+  },
+  {
+   "q": "Nêu hai phép thử đơn giản để biết vệt ố trên trần có phải do khu vệ sinh hoặc đường ống tầng trên không.",
+   "a": "Khoá hết vòi rồi xem đồng hồ nước còn chạy không; bịt phễu thoát, ngâm một lớp nước mỏng trên sàn nhà tắm tầng trên rồi xem trần dưới có ướt thêm không.",
+   "from": "2026-12-05-2"
+  },
+  {
+   "q": "Kể hai giới hạn của phương pháp năm câu hỏi tại sao, và cách sửa mỗi giới hạn.",
+   "a": "Hiếm khi chỉ có một nguyên nhân gốc, nên rẽ nhánh và kiểm từng câu trả lời; \"tại sao\" dễ trượt thành \"tại ai\", nên hỏi \"việc ấy đã diễn ra thế nào, vì sao lúc đó nó hợp lý\" để giữ thể diện và sửa quy trình.",
+   "from": "2026-12-05-4"
+  },
+  {
+   "q": "Vì sao hai người cùng họ Nguyễn chưa chắc cùng một dòng họ, và người ta xác định một dòng họ bằng gì?",
+   "a": "Họ Nguyễn chiếm khoảng một phần ba dân số nên không thể là một dòng họ. Dòng họ được xác định bằng ông thuỷ tổ chung, quê gốc và gia phả, thường gọi kèm địa danh hoặc tên đệm.",
+   "from": "2026-11-24-1"
+  },
+  {
+   "q": "Phân biệt vòng phản hồi cân bằng và vòng phản hồi tăng cường, mỗi loại một ví dụ trong gia đình.",
+   "a": "Vòng cân bằng kéo một kho về mức đích, như con cái về thăm nhiều khi mẹ ốm, ít đi khi mẹ khoẻ. Vòng tăng cường khuếch đại thay đổi, như mỗi người trẻ rời làng lại làm việc rời làng dễ hơn cho người sau.",
+   "from": "2026-11-23-4"
+  },
+  {
+   "q": "Em họ từ quê lên ngủ lại nhà bạn hai đêm. Bạn phải làm gì, trước lúc nào?",
+   "a": "Thông báo lưu trú với công an cấp xã trước 23 giờ ngày em đến (đến sau 23 giờ thì trước 8 giờ sáng hôm sau), qua VNeID, điện thoại hay kênh khác; không mất phí.",
+   "from": "2026-11-26-2"
+  }
+ ],
+ "try": ""
+}
