@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "s": "nme",
+   "k": "news",
+   "t": "Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore’s ‘Free Palestine Tour’",
+   "u": "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
+   "d": "2026-12-06T11:42:30Z",
+   "x": "“The aim is to silence and intimidate, and the chilling effect extends far beyond one act”",
+   "f": "https://www.nme.com/news/music/feed",
+   "i": "https://www.nme.com/wp-content/uploads/2026/10/macklemore_live_2026-400x254.jpg"
+  },
+  {
    "s": "soompi",
    "k": "news",
    "t": "Stars Walk The Red Carpet At 2026 Asia Artist Awards – Day 2",
@@ -861,16 +871,6 @@
    "x": "The massive stadium tour kicks off in June with Phil Wickham, Chris Tomlin, Crowder, TobyMac, and more joining along the way. \n Forrest Frank Announces “The Jesus Generation World Tour 2027” \n\n Scoop Harrison",
    "f": "https://consequence.net/feed/",
    "i": "https://consequence.net/wp-content/uploads/2026/12/Forrest-Frank.jpeg?quality=80"
-  },
-  {
-   "s": "consequence",
-   "k": "news",
-   "t": "Brandi Carlile and I’m With Her Release Charity EP Benefiting Dolly Parton’s Imagination Library: Stream",
-   "u": "https://consequence.net/2026/12/brandi-carlile-im-with-her-coat-of-many-colors-live-ep/",
-   "d": "2026-12-04T15:54:01Z",
-   "x": "Carlile's Looking Out Foundation will match up to $20,000 in all funds raised during the first week of release. \n Brandi Carlile and I’m With Her Release Charity EP Benefiting Dolly Parton’s Imagination Library: Stream \n\n Eddie Fu",
-   "f": "https://consequence.net/feed/",
-   "i": "https://consequence.net/wp-content/uploads/2026/12/brandi-carlile-im-with-her-live-ep-imagination-library.jpg?quality=80"
   },
   {
    "s": "spin",
@@ -1954,7 +1954,7 @@
    "a": "Turquoise",
    "t": "écoute ta peine",
    "s": "Zone Nights",
-   "lv": 46,
+   "lv": 50,
    "i": "https://static.hypem.com/items_images/f9/3atfs_120.jpg",
    "u": "https://hypem.com/track/3atfs",
    "d": "2026-12-03T23:36:23Z"
@@ -1964,7 +1964,7 @@
    "a": "Josh Johnson",
    "t": "It Can Be Everywhere",
    "s": "Everything Is Noise",
-   "lv": 32,
+   "lv": 27,
    "i": "https://static.hypem.com/items_images/9f/3amwz_120.jpg",
    "u": "https://hypem.com/track/3amwz",
    "d": "2026-12-05T10:12:16Z"
@@ -1974,7 +1974,7 @@
    "a": "Odonis Odonis",
    "t": "No one is coming to save you",
    "s": "AnalogueTrash",
-   "lv": 14,
+   "lv": 16,
    "i": "https://static.hypem.com/items_images/fc/3as7w_120.jpg",
    "u": "https://hypem.com/track/3as7w",
    "d": "2026-12-04T19:52:32Z"
@@ -1984,7 +1984,7 @@
    "a": "Frog",
    "t": "Judy Garland",
    "s": "START-TRACK",
-   "lv": 177,
+   "lv": 163,
    "i": "https://static.hypem.com/items_images/57/2agjq_120.jpg",
    "u": "https://hypem.com/track/2agjq",
    "d": "2026-12-04T13:24:12Z"
@@ -1994,7 +1994,7 @@
    "a": "Lily Seabird",
    "t": "Election Day",
    "s": "Rosy Overdrive",
-   "lv": 11,
+   "lv": 14,
    "i": "https://static.hypem.com/items_images/d9/3a5es_120.jpg",
    "u": "https://hypem.com/track/3a5es",
    "d": "2026-12-04T10:52:29Z"
@@ -2014,23 +2014,13 @@
    "a": "Silent Forum",
    "t": "Driving Us Home for Christmas",
    "s": "Phonograph Me",
-   "lv": 17,
+   "lv": 18,
    "i": "https://static.hypem.com/items_images/8f/3at4f_120.jpg",
    "u": "https://hypem.com/track/3at4f",
    "d": "2026-12-03T21:08:11Z"
   },
   {
    "p": 8,
-   "a": "Matthew Shipp",
-   "t": "Swing Note from Deep Space",
-   "s": "Dada Strain",
-   "lv": 6,
-   "i": "https://static.hypem.com/items_images/28/2ye98_120.jpg",
-   "u": "https://hypem.com/track/2ye98",
-   "d": "2026-12-03T13:28:13Z"
-  },
-  {
-   "p": 9,
    "a": "Ed Harcourt",
    "t": "The Devil Came Down The Chimney",
    "s": "Christmas a Go Go",
@@ -2040,7 +2030,7 @@
    "d": "2026-12-05T17:04:22Z"
   },
   {
-   "p": 10,
+   "p": 9,
    "a": "Frog",
    "t": "All Dogs Go to Heaven",
    "s": "Niche Music",
@@ -2050,27 +2040,147 @@
    "d": "2026-12-05T04:52:20Z"
   },
   {
-   "p": 11,
+   "p": 10,
    "a": "Dub Store Records",
    "t": "Sister Nancy - Bam Bam",
    "s": "Super Super Sounds",
-   "lv": 44,
+   "lv": 47,
    "i": "https://static.hypem.com/items_images/67/32n37_120.jpg",
    "u": "https://hypem.com/track/32n37",
    "d": "2026-12-04T19:04:12Z"
   },
   {
-   "p": 12,
+   "p": 11,
    "a": "Magazine",
    "t": "Cut-Out Shapes",
    "s": "THE VINYL VILLAIN",
-   "lv": 19,
+   "lv": 21,
    "i": "https://static.hypem.com/items_images/c1/1a5e1_120.jpg",
    "u": "https://hypem.com/track/1a5e1",
    "d": "2026-12-04T05:16:35Z"
   },
   {
+   "p": 12,
+   "a": "Costa UK, TRIPL",
+   "t": "Higher Calling",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/78/3atvr_120.jpg",
+   "u": "https://hypem.com/track/3atvr",
+   "d": "2026-12-06T12:33:29Z"
+  },
+  {
    "p": 13,
+   "a": "BIDO",
+   "t": "Say Your Name",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/77/3atvq_120.jpg",
+   "u": "https://hypem.com/track/3atvq",
+   "d": "2026-12-06T12:33:19Z"
+  },
+  {
+   "p": 14,
+   "a": "Sehven",
+   "t": "ONEINAMILLION",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/76/3atvp_120.jpg",
+   "u": "https://hypem.com/track/3atvp",
+   "d": "2026-12-06T12:33:06Z"
+  },
+  {
+   "p": 15,
+   "a": "Tomachka",
+   "t": "I Want Margarita",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/75/3atvn_120.jpg",
+   "u": "https://hypem.com/track/3atvn",
+   "d": "2026-12-06T12:32:56Z"
+  },
+  {
+   "p": 16,
+   "a": "Milano Flash",
+   "t": "Cherry Shock",
+   "s": "Electrozombies",
+   "lv": 0,
+   "i": "https://static.hypem.com/images/albumart/50/1.png",
+   "u": "https://hypem.com/track/3atvw",
+   "d": "2026-12-06T12:56:29Z"
+  },
+  {
+   "p": 17,
+   "a": "Earthly Measures",
+   "t": "Un chameau dans la neige",
+   "s": "Joyzine",
+   "lv": 0,
+   "i": "https://static.hypem.com/images/albumart/50/2.png",
+   "u": "https://hypem.com/track/3atvs",
+   "d": "2026-12-06T12:56:12Z"
+  },
+  {
+   "p": 18,
+   "a": "Earthly Measures",
+   "t": "Sanhutanhu",
+   "s": "Joyzine",
+   "lv": 0,
+   "i": "https://static.hypem.com/images/albumart/50/3.png",
+   "u": "https://hypem.com/track/3atvt",
+   "d": "2026-12-06T12:56:18Z"
+  },
+  {
+   "p": 19,
+   "a": "Earthly Measures",
+   "t": "Nattey",
+   "s": "Joyzine",
+   "lv": 0,
+   "i": "https://static.hypem.com/images/albumart/50/2.png",
+   "u": "https://hypem.com/track/3atvv",
+   "d": "2026-12-06T12:56:24Z"
+  },
+  {
+   "p": 20,
+   "a": "Shaya & Shefa",
+   "t": "Ipanema",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/74/3atvm_120.jpg",
+   "u": "https://hypem.com/track/3atvm",
+   "d": "2026-12-06T12:32:30Z"
+  },
+  {
+   "p": 21,
+   "a": "Club Level Records",
+   "t": "WHATS UR NAME?",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/73/3atvk_120.jpg",
+   "u": "https://hypem.com/track/3atvk",
+   "d": "2026-12-06T12:32:15Z"
+  },
+  {
+   "p": 22,
+   "a": "Max Styler",
+   "t": "Love Forever (feat. Kuuda) (Joseph Capriati Remix)",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/72/3atvj_120.jpg",
+   "u": "https://hypem.com/track/3atvj",
+   "d": "2026-12-06T11:32:19Z"
+  },
+  {
+   "p": 23,
+   "a": "Mariche",
+   "t": "Intentions",
+   "s": "Grauu",
+   "lv": 0,
+   "i": "https://static.hypem.com/items_images/71/3atvh_120.jpg",
+   "u": "https://hypem.com/track/3atvh",
+   "d": "2026-12-06T11:32:09Z"
+  },
+  {
+   "p": 24,
    "a": "Sheherazaad",
    "t": "Registaan",
    "s": "Joyzine",
@@ -2080,27 +2190,27 @@
    "d": "2026-12-06T08:52:08Z"
   },
   {
-   "p": 14,
+   "p": 25,
    "a": "Sheherazaad",
    "t": "Haqeeqat",
    "s": "Joyzine",
    "lv": 1,
-   "i": "https://static.hypem.com/images/albumart/50/4.png",
+   "i": "https://static.hypem.com/images/albumart/50/3.png",
    "u": "https://hypem.com/track/3atvf",
    "d": "2026-12-06T08:52:15Z"
   },
   {
-   "p": 15,
+   "p": 26,
    "a": "Sheherazaad",
    "t": "Pakeezah",
    "s": "Joyzine",
    "lv": 0,
-   "i": "https://static.hypem.com/images/albumart/50/2.png",
+   "i": "https://static.hypem.com/images/albumart/50/4.png",
    "u": "https://hypem.com/track/3atvg",
    "d": "2026-12-06T08:52:21Z"
   },
   {
-   "p": 16,
+   "p": 27,
    "a": "Django Django",
    "t": "So Heavy",
    "s": "A few good times in my life",
@@ -2110,17 +2220,17 @@
    "d": "2026-12-06T07:44:08Z"
   },
   {
-   "p": 17,
+   "p": 28,
    "a": "Slater et Fils",
    "t": "Ça commence à ressembler beaucoup à noël",
    "s": "Christmas a Go Go",
    "lv": 0,
-   "i": "https://static.hypem.com/images/albumart/50/1.png",
+   "i": "https://static.hypem.com/images/albumart/50/2.png",
    "u": "https://hypem.com/track/3atvb",
    "d": "2026-12-06T06:08:08Z"
   },
   {
-   "p": 18,
+   "p": 29,
    "a": "Blur",
    "t": "Anniversary Waltz",
    "s": "THE VINYL VILLAIN",
@@ -2130,7 +2240,7 @@
    "d": "2026-12-06T05:36:51Z"
   },
   {
-   "p": 19,
+   "p": 30,
    "a": "Blur",
    "t": "Girls & Boys (Edit)",
    "s": "THE VINYL VILLAIN",
@@ -2140,37 +2250,37 @@
    "d": "2026-12-06T05:36:19Z"
   },
   {
-   "p": 20,
+   "p": 31,
    "a": "Blur",
    "t": "Magpie",
    "s": "THE VINYL VILLAIN",
    "lv": 0,
-   "i": "https://static.hypem.com/images/albumart/50/1.png",
+   "i": "https://static.hypem.com/images/albumart/50/3.png",
    "u": "https://hypem.com/track/3atv7",
    "d": "2026-12-06T05:36:26Z"
   },
   {
-   "p": 21,
+   "p": 32,
    "a": "Blur",
    "t": "People In Europe",
    "s": "THE VINYL VILLAIN",
    "lv": 0,
-   "i": "https://static.hypem.com/images/albumart/50/1.png",
+   "i": "https://static.hypem.com/images/albumart/50/0.png",
    "u": "https://hypem.com/track/3atv8",
    "d": "2026-12-06T05:36:33Z"
   },
   {
-   "p": 22,
+   "p": 33,
    "a": "Blur",
    "t": "Peter Panic",
    "s": "THE VINYL VILLAIN",
    "lv": 1,
-   "i": "https://static.hypem.com/images/albumart/50/4.png",
+   "i": "https://static.hypem.com/images/albumart/50/1.png",
    "u": "https://hypem.com/track/3atv9",
    "d": "2026-12-06T05:36:46Z"
   },
   {
-   "p": 23,
+   "p": 34,
    "a": "Jason Matu",
    "t": "Don't Fear the Reaper Part 2",
    "s": "ParaPOP ",
@@ -2180,7 +2290,7 @@
    "d": "2026-12-06T06:12:11Z"
   },
   {
-   "p": 24,
+   "p": 35,
    "a": "TOMA QUE TOMA",
    "t": "MC RD DJ DOUGLINHAS )",
    "s": "i'm just billdifferen",
@@ -2190,7 +2300,7 @@
    "d": "2026-12-06T00:39:37Z"
   },
   {
-   "p": 25,
+   "p": 36,
    "a": "MTG DIA 12 DE JUNHO",
    "t": "2K26 (WESLEY GONZAGA, LUCAS DE PAULA) Feat MC WK",
    "s": "i'm just billdifferen",
@@ -2200,7 +2310,7 @@
    "d": "2026-12-06T00:39:43Z"
   },
   {
-   "p": 26,
+   "p": 37,
    "a": "UNIAO DOS DJS 009",
    "t": "DJS, PH DA SERRA , TG DA INESTAN , GORDAO DO PC , JOÃO DO INESTAN , GUI MARQUES E SAMMER",
    "s": "i'm just billdifferen",
@@ -2210,7 +2320,7 @@
    "d": "2026-12-06T00:38:51Z"
   },
   {
-   "p": 27,
+   "p": 38,
    "a": "Licinha",
    "t": "PÓS BRUXARIA (Mc's cacau chuu, freitas zs)",
    "s": "i'm just billdifferen",
@@ -2220,7 +2330,7 @@
    "d": "2026-12-06T00:38:00Z"
   },
   {
-   "p": 28,
+   "p": 39,
    "a": "SEQUENCIA TIMAO E PUMBA 005",
    "t": "GORDÃO DO PC E DJ ZL",
    "s": "i'm just billdifferen",
@@ -2230,7 +2340,7 @@
    "d": "2026-12-06T00:38:34Z"
   },
   {
-   "p": 30,
+   "p": 41,
    "a": "DJ KOALA6",
    "t": "VAI SENTANDO PRO GERENTE @koala6xis @rodshawty )",
    "s": "i'm just billdifferen",
@@ -2240,7 +2350,7 @@
    "d": "2026-12-06T00:36:15Z"
   },
   {
-   "p": 31,
+   "p": 42,
    "a": "DJ Pedro Alencar",
    "t": "Na Treta com o Justin 2",
    "s": "i'm just billdifferen",
@@ -2250,7 +2360,7 @@
    "d": "2026-12-06T00:36:21Z"
   },
   {
-   "p": 32,
+   "p": 43,
    "a": "DJ Syncr0",
    "t": "BOTAÇÃO AVANÇADA",
    "s": "i'm just billdifferen",
@@ -2260,7 +2370,7 @@
    "d": "2026-12-06T00:36:27Z"
   },
   {
-   "p": 33,
+   "p": 44,
    "a": "AUTECHRE",
    "t": "EUTOW NO TAMBOR 4D",
    "s": "i'm just billdifferen",
@@ -2270,7 +2380,7 @@
    "d": "2026-12-06T00:36:49Z"
   },
   {
-   "p": 34,
+   "p": 45,
    "a": "dj keu sempre @dakell4forma",
    "t": "MEGA DO ACORDA ANTI RIVOTRIL (O DO SAMPLE MODINHA KKKK)",
    "s": "i'm just billdifferen",
@@ -2280,7 +2390,7 @@
    "d": "2026-12-06T00:36:56Z"
   },
   {
-   "p": 35,
+   "p": 46,
    "a": "DJ ALEXANDRE | ES",
    "t": "9 MINUTINHOS PRA CURAR DEPRESSÃO DJ ALEXANDRE )",
    "s": "i'm just billdifferen",
@@ -2290,7 +2400,7 @@
    "d": "2026-12-06T00:37:04Z"
   },
   {
-   "p": 36,
+   "p": 47,
    "a": "NVZ CORONA ☪︎",
    "t": "ARMANI NO CORPO COM PLUGNB 135 BPM )) ( PROD. NVZ CORONA )",
    "s": "i'm just billdifferen",
@@ -2300,7 +2410,7 @@
    "d": "2026-12-06T00:37:10Z"
   },
   {
-   "p": 37,
+   "p": 48,
    "a": "MTG",
    "t": "CURTI TUA FOTO NO INSTAGRAM { DJ JV DE VILA VELHA } COROOOOO",
    "s": "i'm just billdifferen",
@@ -2310,7 +2420,7 @@
    "d": "2026-12-06T00:37:20Z"
   },
   {
-   "p": 38,
+   "p": 49,
    "a": "DJ VN DE ARACRUZ",
    "t": "MEGA FUZUÊ NO PIQUE DE ARACRUZ 1.0 DJ VN DE ACZ))",
    "s": "i'm just billdifferen",
@@ -2320,7 +2430,7 @@
    "d": "2026-12-06T00:37:29Z"
   },
   {
-   "p": 39,
+   "p": 50,
    "a": "NAÇÃOREBOLATION69",
    "t": "NA RLK DO YONKERS DJ NENEIRO))",
    "s": "i'm just billdifferen",
@@ -2328,116 +2438,6 @@
    "i": "https://static.hypem.com/items_images/30/3atsg_120.jpg",
    "u": "https://hypem.com/track/3atsg",
    "d": "2026-12-06T00:37:36Z"
-  },
-  {
-   "p": 40,
-   "a": "𝙏𝙍 𝙎𝙄𝙇𝙑𝘼 𝙊𝙁𝘾®️",
-   "t": "# ´PIQUIZIN DE JF 02 [ TR SILVA ) ] 2026",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/31/3atsh_120.jpg",
-   "u": "https://hypem.com/track/3atsh",
-   "d": "2026-12-06T00:37:41Z"
-  },
-  {
-   "p": 41,
-   "a": "ĐJ BN DA ANTENA ᴴᴰ",
-   "t": "# MEGA FININHA DE BANDIDO DA ANTENA 009 { { DJ BN DA ANTENA } }",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/32/3atsj_120.jpg",
-   "u": "https://hypem.com/track/3atsj",
-   "d": "2026-12-06T00:37:48Z"
-  },
-  {
-   "p": 42,
-   "a": "DJ MURILIN",
-   "t": "QUE NÓS TACA O PAU NESSAS VAGABUNDA DJ MURILIN )) FININHA",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/33/3atsk_120.jpg",
-   "u": "https://hypem.com/track/3atsk",
-   "d": "2026-12-06T00:37:54Z"
-  },
-  {
-   "p": 43,
-   "a": "DJ JM DO TBJ 🏽",
-   "t": "3 MINUTINHOS DO CAFAJESTE DO BEAT FINO jmdotbjdj) CORETOOO",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/35/3atsn_120.jpg",
-   "u": "https://hypem.com/track/3atsn",
-   "d": "2026-12-06T00:38:06Z"
-  },
-  {
-   "p": 44,
-   "a": "MEGA PRAS INTERESSEIRAS",
-   "t": "Mc Rkostta, Mc Mr Bim (DJ LUCAS DE PAULA, DJ WESLEY GONZAGA)",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/36/3atsp_120.jpg",
-   "u": "https://hypem.com/track/3atsp",
-   "d": "2026-12-06T00:38:11Z"
-  },
-  {
-   "p": 45,
-   "a": "10+1 MINUTINHOS RITMADOS NO PIQUE CARNAVALESCO",
-   "t": "135BPM gbdoubled7))",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/37/3atsq_120.jpg",
-   "u": "https://hypem.com/track/3atsq",
-   "d": "2026-12-06T00:38:17Z"
-  },
-  {
-   "p": 46,
-   "a": "Alguem Quebra Meu Piru",
-   "t": "DJCARIMBO}]",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/39/3atss_120.jpg",
-   "u": "https://hypem.com/track/3atss",
-   "d": "2026-12-06T00:38:28Z"
-  },
-  {
-   "p": 47,
-   "a": "SO PAPO DE BOTA BOTA x OQUE QUE TU QUER",
-   "t": "DJ YAN DO FLAMENGO , DJ GEBE -DJ LUKAS LT",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/3b/3atsv_120.jpg",
-   "u": "https://hypem.com/track/3atsv",
-   "d": "2026-12-06T00:38:39Z"
-  },
-  {
-   "p": 48,
-   "a": "ALIEN Z",
-   "t": "IRMÃ GOSTOSA NO PIQUE DO AVICII (ALIEN Z X LERDNAY)",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/3c/3atsw_120.jpg",
-   "u": "https://hypem.com/track/3atsw",
-   "d": "2026-12-06T00:38:45Z"
-  },
-  {
-   "p": 49,
-   "a": "DJ FΛBITO",
-   "t": "ARTISTA ORIGINAL",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/3e/3atsy_120.jpg",
-   "u": "https://hypem.com/track/3atsy",
-   "d": "2026-12-06T00:39:00Z"
-  },
-  {
-   "p": 50,
-   "a": "DJ HB SMITH FXP",
-   "t": "5 MINUTINHOS PRA OUVIR NO CARRO NOVO DJ HB SMITH )",
-   "s": "i'm just billdifferen",
-   "lv": 0,
-   "i": "https://static.hypem.com/items_images/3f/3atsz_120.jpg",
-   "u": "https://hypem.com/track/3atsz",
-   "d": "2026-12-06T00:39:07Z"
   }
  ],
  "bandcamp": [
@@ -2449,7 +2449,7 @@
    "g": "experimental",
    "u": "https://tokyoinsider.bandcamp.com/album/free-playstation-4-usb-charging-cable-device",
    "i": "https://f4.bcbits.com/img/a3143294392_7.jpg",
-   "s": "https://t4.bcbits.com/stream/6d02b2f2a69cc2de8e8da736a98577b8/mp3-128/2543121?p=0&ts=1796642835&t=acfacbd359953eab560dd94495a652e278de6676&token=1796642835_5038db5d4830853d845fb58207fe76f85b2dc599",
+   "s": "https://t4.bcbits.com/stream/6d02b2f2a69cc2de8e8da736a98577b8/mp3-128/2543121?p=0&ts=1796650042&t=3f077e633c04e54f5b13619a447cefbddc61a526&token=1796650042_861cdefc373d2c0165ca074778bf4c9d87be907a",
    "ft": "誰しも時には罪を犯すものです",
    "dur": 100,
    "d": "2026-12-05T23:46:53Z"
@@ -2462,7 +2462,7 @@
    "g": "electronic",
    "u": "https://dublucid.bandcamp.com/album/dbld563-two-hearts",
    "i": "https://f4.bcbits.com/img/a3267771232_7.jpg",
-   "s": "https://t4.bcbits.com/stream/cf066049afc94998b8550b930b77a0d0/mp3-128/29934823?p=0&ts=1796642835&t=7775ebb0650f3fcea345cd98aae73234663e6ec1&token=1796642835_466f13d9aeb82392dd5362b780e1995dfd369124",
+   "s": "https://t4.bcbits.com/stream/cf066049afc94998b8550b930b77a0d0/mp3-128/29934823?p=0&ts=1796650042&t=0f1a929133152eecd894ce331c59c8e4179f0c91&token=1796650042_aec6cd1088193b02efb9bcd36db22fd2afaa9eef",
    "ft": "Two Hearts",
    "dur": 567,
    "d": "2026-12-05T23:46:52Z"
@@ -2475,7 +2475,7 @@
    "g": "ambient",
    "u": "https://cosmicarchives.bandcamp.com/album/deep-space-stellar-nursery",
    "i": "https://f4.bcbits.com/img/a3581345057_7.jpg",
-   "s": "https://t4.bcbits.com/stream/ffceb1dc2cbc2b9ee33b44a5925f87b1/mp3-128/3651510202?p=0&ts=1796642835&t=fd35d33fdade1b5751087bbfe1c3b96faa4df694&token=1796642835_349ef95b06d879552709d4d1b765a2936ad7cec2",
+   "s": "https://t4.bcbits.com/stream/ffceb1dc2cbc2b9ee33b44a5925f87b1/mp3-128/3651510202?p=0&ts=1796650042&t=d134bebd2e99fd17df570fb35f226d9ba6ffbcb0&token=1796650042_f338b762f6390ddf43a322131693630b96e8216c",
    "ft": "Cherubim Gathering",
    "dur": 318,
    "d": "2026-12-03T22:58:32Z"
@@ -2488,7 +2488,7 @@
    "g": "hip-hop/rap",
    "u": "https://bigkuyamoses.bandcamp.com/album/dont-be-dust",
    "i": "https://f4.bcbits.com/img/a2643941622_7.jpg",
-   "s": "https://t4.bcbits.com/stream/3a8216c7e131ef6b0d7cfe403fda1739/mp3-128/2026840753?p=0&ts=1796642835&t=061face0c9cbc28b9df38985c09ff1fe42c03109&token=1796642835_2ec28e25d400a5ce07ed26d5babc01f974131396",
+   "s": "https://t4.bcbits.com/stream/3a8216c7e131ef6b0d7cfe403fda1739/mp3-128/2026840753?p=0&ts=1796650042&t=6734df45ceafea39536edc16d947b476fff16be3&token=1796650042_a4a9f53ac94cbc898331c56188fab85e9813ff2c",
    "ft": "Green Tea & Ginger",
    "dur": 97,
    "d": "2026-12-01T02:22:40Z"
@@ -2501,7 +2501,7 @@
    "g": "electronic",
    "u": "https://psyoldsportal.bandcamp.com/album/waio-wicked-waio",
    "i": "https://f4.bcbits.com/img/a3349451423_7.jpg",
-   "s": "https://t4.bcbits.com/stream/5e8460c16345589f2b91d7e2d926edf4/mp3-128/1076257023?p=0&ts=1796642835&t=16e38b0a169ee87d1eabc67c69f49d5a2acecdf7&token=1796642835_4918b1fc4e4076587dd0cc01b9db30b153309b27",
+   "s": "https://t4.bcbits.com/stream/5e8460c16345589f2b91d7e2d926edf4/mp3-128/1076257023?p=0&ts=1796650042&t=43030df471c1d660606f03bf53a7b2417d722451&token=1796650042_ccfbf2496a3c317efa4a510b4acf22260f7d0cb0",
    "ft": "Waio - Wicked Waio",
    "dur": 445,
    "d": "2026-12-05T23:46:01Z"
@@ -2514,7 +2514,7 @@
    "g": "metal",
    "u": "https://goregondeathmetal.bandcamp.com/album/artificial-immolation",
    "i": "https://f4.bcbits.com/img/a3129356657_7.jpg",
-   "s": "https://t4.bcbits.com/stream/76b80695d9a2dcdb62b11d0c579f70aa/mp3-128/2362574997?p=0&ts=1796642835&t=2b3e5d07593b501385c2aac2ba714de7a8bdda22&token=1796642835_e593c2913a104f258fa281a80a09af0ae8d2d5d3",
+   "s": "https://t4.bcbits.com/stream/76b80695d9a2dcdb62b11d0c579f70aa/mp3-128/2362574997?p=0&ts=1796650042&t=f1f6fcb985dd88651821382f56dea7c689b8be75&token=1796650042_329c1ee8523da6c56ba35e166eb2d7b110722e00",
    "ft": "A Planetary Ring Full of Corpses",
    "dur": 236,
    "d": "2026-12-05T23:45:30Z"
@@ -2527,7 +2527,7 @@
    "g": "punk",
    "u": "https://unclemounty.bandcamp.com/album/carnival-of-fear-2",
    "i": "https://f4.bcbits.com/img/a2475585660_7.jpg",
-   "s": "https://t4.bcbits.com/stream/36f42300f7197d8471eed2fe4dc9a6ca/mp3-128/2562898697?p=0&ts=1796642835&t=81c2623a631af60d178644e7cd8627e07dd8e153&token=1796642835_2709f382e09e4968af9d8eb849c501df19ea4c32",
+   "s": "https://t4.bcbits.com/stream/36f42300f7197d8471eed2fe4dc9a6ca/mp3-128/2562898697?p=0&ts=1796650042&t=a01ee545af528b9fd57f11f83bc98312675bc455&token=1796650042_8bfd8cea9f7d28911e25403336542870ccfe44d1",
    "ft": "DON'T CALL MY PHONE",
    "dur": 150,
    "d": "2026-12-05T23:44:39Z"
@@ -2540,7 +2540,7 @@
    "g": "folk",
    "u": "https://maritimefolknet.bandcamp.com/album/pacific-northwest-tales-both-tall-and-true",
    "i": "https://f4.bcbits.com/img/a3310260690_7.jpg",
-   "s": "https://t4.bcbits.com/stream/71b7f125b8c39dd3a5d3fbd5db718187/mp3-128/1349692246?p=0&ts=1796642835&t=9deda2c5d1229465e83746a385641a34ebeb3979&token=1796642835_cd1234c361ea3ec610695331415a1ff58f8f5b55",
+   "s": "https://t4.bcbits.com/stream/71b7f125b8c39dd3a5d3fbd5db718187/mp3-128/1349692246?p=0&ts=1796650042&t=2f6eee1bc665c765f96b777bf702b407bddad623&token=1796650042_6ed4d97ca3ab8665d7a78e1ffe6280d365f2cd8a",
    "ft": "Running the Easting Down",
    "dur": 116,
    "d": "2026-12-05T23:39:16Z"
@@ -2553,7 +2553,7 @@
    "g": "experimental",
    "u": "https://egodeathbyproduct.bandcamp.com/album/2k24-2k25-loosies-vault",
    "i": "https://f4.bcbits.com/img/a1386152658_7.jpg",
-   "s": "https://t4.bcbits.com/stream/91ce48e38ff5ffed0a9650db86feb3d3/mp3-128/1465148543?p=0&ts=1796642835&t=28f1aa633cd219c0c6f4c61da7a4e083572a04b4&token=1796642835_2bb0b3b4fee67f7636235c1747260a6aa14c300b",
+   "s": "https://t4.bcbits.com/stream/91ce48e38ff5ffed0a9650db86feb3d3/mp3-128/1465148543?p=0&ts=1796650042&t=d53ade5a1c4524ffb0fb06ebc0f70e6427ce855f&token=1796650042_9c41d71c6141af2b34418d8bb6570ee8e1a958ad",
    "ft": "agonize my bonds.. ♡♡",
    "dur": 121,
    "d": "2026-12-05T22:35:43Z"
@@ -2566,7 +2566,7 @@
    "g": "electronic",
    "u": "https://cooperblack.bandcamp.com/album/amnesia-procedure",
    "i": "https://f4.bcbits.com/img/a2249588117_7.jpg",
-   "s": "https://t4.bcbits.com/stream/34d26b1871591e49a4466f9d24c20542/mp3-128/401675546?p=0&ts=1796642835&t=d2f8b3d50dfa61d68075d1a214877fa508ec98a3&token=1796642835_a692ed79f711ef4eda1c31ed39057362463c2a59",
+   "s": "https://t4.bcbits.com/stream/34d26b1871591e49a4466f9d24c20542/mp3-128/401675546?p=0&ts=1796650042&t=fba4b4d5e1bb54a8af516a39b9eae903a8047a50&token=1796650042_38bdc23e150a02a215b8d020f5b378a41e7fbdb6",
    "ft": "Hostile Sonic Architecture (Silent Moves)",
    "dur": 255,
    "d": "2026-12-02T21:17:42Z"
@@ -2579,7 +2579,7 @@
    "g": "electronic",
    "u": "https://lupay4017.bandcamp.com/album/40-boy",
    "i": "https://f4.bcbits.com/img/a543184800_7.jpg",
-   "s": "https://t4.bcbits.com/stream/f3a8e1c24385812b1b7d2d9f3c650217/mp3-128/3380955442?p=0&ts=1796642835&t=fa31a73767250d95a5d765389f8bbfffebdd19e6&token=1796642835_f45632e5524438f4295293456da06b9a25c3e7b8",
+   "s": "https://t4.bcbits.com/stream/f3a8e1c24385812b1b7d2d9f3c650217/mp3-128/3380955442?p=0&ts=1796650042&t=5663d891987db9b7dac722a4b8f02755ab33f98b&token=1796650042_5136e4bb64ae62ee3e6fe083da4e95e9bcb1af98",
    "ft": "D-NICE FOREVER",
    "dur": 224,
    "d": "2026-12-05T23:44:40Z"
@@ -2592,7 +2592,7 @@
    "g": "rock",
    "u": "https://dogbarkingindistance.bandcamp.com/album/ijsblauw-original-score",
    "i": "https://f4.bcbits.com/img/a1849210330_7.jpg",
-   "s": "https://t4.bcbits.com/stream/c6563cca768a83f5fce32db551473a3c/mp3-128/31112992?p=0&ts=1796642835&t=1e6db78c5e3fc060ab55dae7858bbb15245a2e63&token=1796642835_70f2879ebe2feb68d46a2768316c4f897a8bdc52",
+   "s": "https://t4.bcbits.com/stream/c6563cca768a83f5fce32db551473a3c/mp3-128/31112992?p=0&ts=1796650042&t=d45e0455c3ec3e3af84003156bb32720df92e487&token=1796650042_df74a2fb32e0a514b62bb12d5531c02804080511",
    "ft": "Noorderlicht in Nederland",
    "dur": 237,
    "d": "2026-12-05T23:44:37Z"
@@ -2605,7 +2605,7 @@
    "g": "experimental",
    "u": "https://johnolivermusic.bandcamp.com/album/symphony-no-4-burn",
    "i": "https://f4.bcbits.com/img/a1472554065_7.jpg",
-   "s": "https://t4.bcbits.com/stream/c387c1b4011512268efeac090d6392f5/mp3-128/2126968416?p=0&ts=1796642835&t=0c57a2b1334accaba0dd0f8a23f86bbb7b55ba07&token=1796642835_8bce3643a0246e0928f1b957b92c075a9a2e0b58",
+   "s": "https://t4.bcbits.com/stream/c387c1b4011512268efeac090d6392f5/mp3-128/2126968416?p=0&ts=1796650042&t=94c4ac5ad10c400bebf2150acf4e0a0171b31fe4&token=1796650042_33bff320855f6fb63a9038a0040e94d73948ef40",
    "ft": "Symphony No 4 - BURN, part 3",
    "dur": 296,
    "d": "2026-12-03T19:53:25Z"
@@ -2618,7 +2618,7 @@
    "g": "experimental",
    "u": "https://berrystateofmind.bandcamp.com/album/116-dont-dream-about-the-warning-sign-its-over",
    "i": "https://f4.bcbits.com/img/a4103656221_7.jpg",
-   "s": "https://t4.bcbits.com/stream/4fc94945c1e40c3dba9c0d6db204f978/mp3-128/1247213945?p=0&ts=1796642835&t=fe9ea3ac20f83a24e164dff3dada50a5a7f307b9&token=1796642835_76b174789fd53fe7c2a8fa8119ae96b8e7242f66",
+   "s": "https://t4.bcbits.com/stream/4fc94945c1e40c3dba9c0d6db204f978/mp3-128/1247213945?p=0&ts=1796650042&t=38cf6e5e01255516fff579f01534476d65a6fff6&token=1796650042_8470391e2f61d10b594001c71b0189d3c5914a04",
    "ft": "Don't Dream about the Warning Sign (It's Over)",
    "dur": 374,
    "d": "2026-12-05T23:42:45Z"
@@ -2631,7 +2631,7 @@
    "g": "electronic",
    "u": "https://woodleighresearchfacility.bandcamp.com/album/lodge-23",
    "i": "https://f4.bcbits.com/img/a2539330980_7.jpg",
-   "s": "https://t4.bcbits.com/stream/6ea2064611ec0c39571a2de9b80bb622/mp3-128/2192824724?p=0&ts=1796642835&t=87264bc28d915a44d10b4344bafae68f1eebe2d0&token=1796642835_68518b756dcec8b52672c9475e854d289db85361",
+   "s": "https://t4.bcbits.com/stream/6ea2064611ec0c39571a2de9b80bb622/mp3-128/2192824724?p=0&ts=1796650042&t=0e374e3a862196c8328fa0813367f7e00de3b499&token=1796650042_014ec161399080781ef32a0f86e7f8e24b3eab18",
    "ft": "LODGE 23 ONE",
    "dur": 1381,
    "d": "2026-12-03T16:50:21Z"
@@ -2644,7 +2644,7 @@
    "g": "electronic",
    "u": "https://audiosexsoundpornkannibalwenom.bandcamp.com/album/the-pushing-side-of-gravity",
    "i": "https://f4.bcbits.com/img/a1402096411_7.jpg",
-   "s": "https://t4.bcbits.com/stream/0c5a4b4e505718e5372332cc2ab85754/mp3-128/2243795918?p=0&ts=1796642835&t=060d62859e71fe85ed4d0c37853057ab6c7756eb&token=1796642835_24da8ff2fd5bac830fbb6fbfab3eab8c294321cc",
+   "s": "https://t4.bcbits.com/stream/0c5a4b4e505718e5372332cc2ab85754/mp3-128/2243795918?p=0&ts=1796650042&t=5e4315ca97eae19c7bbe96b5c2aa41b73c4361d1&token=1796650042_794f9e19f5074b7645c4294c5334d5bf4924d3bb",
    "ft": "BAL AGY Fw JOBB AGY Fw BALETT WATT SZíV PILLANAT TÖRTJEI GYOMOR MIND3AT",
    "dur": 212,
    "d": "2026-12-05T23:34:03Z"
@@ -2657,7 +2657,7 @@
    "g": "rock",
    "u": "https://spindlelord.bandcamp.com/album/bath-naps",
    "i": "https://f4.bcbits.com/img/a1192540084_7.jpg",
-   "s": "https://t4.bcbits.com/stream/dcc18e1a89ba4d9138e7ba6bf68b00f0/mp3-128/2309489813?p=0&ts=1796642835&t=9ec3198e0086dd7de96bc001844e66a9dfb957bf&token=1796642835_8299b1669e721881d11105c9567a7018cbf42b7b",
+   "s": "https://t4.bcbits.com/stream/dcc18e1a89ba4d9138e7ba6bf68b00f0/mp3-128/2309489813?p=0&ts=1796650042&t=bc24233ae4d4245a59b3392e42c6bc006622ebe6&token=1796650042_f447925dda556bd51fd36a7e6282facb04433f3a",
    "ft": "Echoes of a Virus",
    "dur": 210,
    "d": "2026-11-29T19:38:13Z"
@@ -2670,7 +2670,7 @@
    "g": "pop",
    "u": "https://joecortelli.bandcamp.com/album/creaition-1st",
    "i": "https://f4.bcbits.com/img/a3622941341_7.jpg",
-   "s": "https://t4.bcbits.com/stream/194d85f612ca3db05093a185846386ca/mp3-128/1226038550?p=0&ts=1796642835&t=c1f4f94b4e64acb75dc8bc064ed069537abc0d31&token=1796642835_08a6fb94acd603ad58ea8673392d921a7a69c62b",
+   "s": "https://t4.bcbits.com/stream/194d85f612ca3db05093a185846386ca/mp3-128/1226038550?p=0&ts=1796650042&t=538c477cdaf136a3db4550211ce1ab2792a505bf&token=1796650042_21fa0c66d5a1a451176198bf8ab1be45db2a49b5",
    "ft": "I Thought I Would",
    "dur": 269,
    "d": "2026-12-05T21:55:30Z"
@@ -2683,7 +2683,7 @@
    "g": "electronic",
    "u": "https://endlessdimensions.bandcamp.com/album/dream-less",
    "i": "https://f4.bcbits.com/img/a3351347885_7.jpg",
-   "s": "https://t4.bcbits.com/stream/7758bf93e5c4bb247bab332f0968eea8/mp3-128/3548900168?p=0&ts=1796642835&t=9b4b2d95c51a78fcd2dcbb81eae721478823ea84&token=1796642835_fa3634a0d635325f5ff6bc7f5e5894f9e36d3d03",
+   "s": "https://t4.bcbits.com/stream/7758bf93e5c4bb247bab332f0968eea8/mp3-128/3548900168?p=0&ts=1796650042&t=9936351769c362297b981dfcc50cff7473fc2444&token=1796650042_e1a6c594b74ee21f8f65fbabf1dee8e4179c0347",
    "ft": "Was It Nice?",
    "dur": 284,
    "d": "2026-12-04T08:20:51Z"
@@ -2696,7 +2696,7 @@
    "g": "soundtrack",
    "u": "https://pulgapixelmoir2.bandcamp.com/album/ii-dia",
    "i": "https://f4.bcbits.com/img/a2516374134_7.jpg",
-   "s": "https://t4.bcbits.com/stream/51f07b6082d1927fa2c330b8af9f3ce5/mp3-128/4127800634?p=0&ts=1796642835&t=fb87d05e006d7e2d46bf78a38720d3345b10d784&token=1796642835_50683058dc2cfa5b6123d2c5eb592fa97a2c3c87",
+   "s": "https://t4.bcbits.com/stream/51f07b6082d1927fa2c330b8af9f3ce5/mp3-128/4127800634?p=0&ts=1796650042&t=de10314efbf741770851612c54d242edc9749b55&token=1796650042_d640bc15f630fbfc8a4cb1371581d1b72aa291b7",
    "ft": "II dia",
    "dur": 2033,
    "d": "2026-12-05T16:42:01Z"
@@ -2709,7 +2709,7 @@
    "g": "electronic",
    "u": "https://twibbit.bandcamp.com/album/raw-butterfly-ep",
    "i": "https://f4.bcbits.com/img/a3917710339_7.jpg",
-   "s": "https://t4.bcbits.com/stream/40eab0c6d332a4e0a216c04838f19ff8/mp3-128/3597369367?p=0&ts=1796642835&t=566b72e5d22983e3deba1670e0af822cf4bb8cd0&token=1796642835_cd155406c172ed9ee8b3a414bf268399bf32836d",
+   "s": "https://t4.bcbits.com/stream/40eab0c6d332a4e0a216c04838f19ff8/mp3-128/3597369367?p=0&ts=1796650042&t=05b77a314ecc52edd2455ec5382754836d801c7c&token=1796650042_80d6b72921211b6e14b5710f2c215654863f2ded",
    "ft": "Hangman did nothing wrong",
    "dur": 244,
    "d": "2026-12-05T22:05:47Z"
@@ -2722,7 +2722,7 @@
    "g": "hip-hop/rap",
    "u": "https://acemonrowsaiyan.bandcamp.com/album/the-man-of-your-dreams-the-most-famous-person-in-the-world",
    "i": "https://f4.bcbits.com/img/a3678748046_7.jpg",
-   "s": "https://t4.bcbits.com/stream/91b7c81e7052b305f7e3e25d218d3c3c/mp3-128/2985406447?p=0&ts=1796642835&t=37480bfdabb84214a17c04d268cb7ea2a80c195e&token=1796642835_fa83c98affbefc37d4b4378efe37c4bb3a98d4a4",
+   "s": "https://t4.bcbits.com/stream/91b7c81e7052b305f7e3e25d218d3c3c/mp3-128/2985406447?p=0&ts=1796650042&t=ce92a164258ba81165f2cbb5e188438bda0768b3&token=1796650042_98a6e42951bba91079240c7a618a81cb10dafc56",
    "ft": "The Man Of Your Dreams",
    "dur": 151,
    "d": "2026-11-30T19:49:06Z"
@@ -2735,7 +2735,7 @@
    "g": "country",
    "u": "https://doncropper.bandcamp.com/album/cajun-swampwater-review",
    "i": "https://f4.bcbits.com/img/a1759193682_7.jpg",
-   "s": "https://t4.bcbits.com/stream/0f7a4eb9589078e178ae5015235caf4f/mp3-128/20907879?p=0&ts=1796642835&t=d7fb083190f34af380016e35ff4907c43022ca3c&token=1796642835_e801a54a109aeac36e859aea0671d295fb465767",
+   "s": "https://t4.bcbits.com/stream/0f7a4eb9589078e178ae5015235caf4f/mp3-128/20907879?p=0&ts=1796650042&t=7a51446f2980b1d4c1fe0ef2c98ac5eaaa70de8f&token=1796650042_ed11eb6951c1e54270f3057d8247c7ca0a6b0582",
    "ft": "Hurricane (CSR)",
    "dur": 193,
    "d": "2026-12-05T23:39:38Z"
@@ -2748,7 +2748,7 @@
    "g": "electronic",
    "u": "https://subdock.bandcamp.com/album/pop-up",
    "i": "https://f4.bcbits.com/img/a95378561_7.jpg",
-   "s": "https://t4.bcbits.com/stream/a20b8bcc284530e68050b55050c1105f/mp3-128/2257288335?p=0&ts=1796642835&t=f159cfa22d05e942997c65224c1f77e5afe3a50a&token=1796642835_323883bb56b9dc834131edb23f5a3e3e66ca6169",
+   "s": "https://t4.bcbits.com/stream/a20b8bcc284530e68050b55050c1105f/mp3-128/2257288335?p=0&ts=1796650042&t=9d3a1d49c2ab1571e6c0bba6ce2c2e88858a1f96&token=1796650042_2025855f52b2b87dc0e51a27b0abf71e46f8ff4c",
    "ft": "Spoutnik Starter",
    "dur": 211,
    "d": "2026-12-05T23:39:08Z"
@@ -2761,7 +2761,7 @@
    "g": "",
    "u": "https://feedingtuberecords.bandcamp.com/album/peace-frequencies-healing-frequencies",
    "i": "https://f4.bcbits.com/img/a3108442639_7.jpg",
-   "s": "https://t4.bcbits.com/stream/80b7d373fa7b569a71d890cc8b1016dc/mp3-128/4270788153?p=0&ts=1796642835&t=086f955ad5763a6a493c7029ae124b4967d42a8b&token=1796642835_cd061b47cb9c10e090fea7fd0495b276a887e870",
+   "s": "https://t4.bcbits.com/stream/80b7d373fa7b569a71d890cc8b1016dc/mp3-128/4270788153?p=0&ts=1796650042&t=fd6e32d5f27c5456a7b049acd91c5efdefe58ff4&token=1796650042_1d20f62f408d75694ede4ee91871d5b3fb4811b4",
    "ft": "Inspector Code",
    "dur": 325,
    "d": "2026-12-05T23:20:49Z"
@@ -2774,7 +2774,7 @@
    "g": "alternative",
    "u": "https://8-cartrain.bandcamp.com/album/love-is-patient",
    "i": "https://f4.bcbits.com/img/a4270286157_7.jpg",
-   "s": "https://t4.bcbits.com/stream/a49f4b39ff6c0db1c40a34260b566720/mp3-128/2526513603?p=0&ts=1796642835&t=1145eccca4c39b4afd12779c6d545859e801fe77&token=1796642835_d9ef7466601bdd32609c42a0a96f8cd8f10f2b55",
+   "s": "https://t4.bcbits.com/stream/a49f4b39ff6c0db1c40a34260b566720/mp3-128/2526513603?p=0&ts=1796650042&t=126ebd742fa3efd7f33d0070e406b7155090d905&token=1796650042_210ce7c3de255d989dacb7e0a844336dc0eab5f5",
    "ft": "Blame it on the Bottle",
    "dur": 296,
    "d": "2026-12-05T22:21:20Z"
@@ -2787,7 +2787,7 @@
    "g": "acoustic",
    "u": "https://benjaminfoleynyc.bandcamp.com/album/noise-in-the-night",
    "i": "https://f4.bcbits.com/img/a99654729_7.jpg",
-   "s": "https://t4.bcbits.com/stream/775873ed04f284133df0b409a27e9bdf/mp3-128/1316179290?p=0&ts=1796642835&t=02e0874cd8f859796afd68580148bde81caca881&token=1796642835_f33c7f1a8b313022cc3727bf2023aa3fb30ef41b",
+   "s": "https://t4.bcbits.com/stream/775873ed04f284133df0b409a27e9bdf/mp3-128/1316179290?p=0&ts=1796650042&t=a8f6a59b9097cd3cf52f5557c28625604cb74f5e&token=1796650042_5e955c6a3582e9e5615594f439ddab2997395f14",
    "ft": "Noise in the Night",
    "dur": 190,
    "d": "2026-12-05T22:46:01Z"
@@ -2800,7 +2800,7 @@
    "g": "experimental",
    "u": "https://yosincoser.bandcamp.com/album/en-vivo-desde-el-cc-la-piojera",
    "i": "https://f4.bcbits.com/img/a3235104597_7.jpg",
-   "s": "https://t4.bcbits.com/stream/51174a56cfdae45c911f79c3cb1b5b89/mp3-128/1495138934?p=0&ts=1796642835&t=6db79b6a8ced013c9ff3bb4417c995ecd853dfc1&token=1796642835_c995db69e04aadadca4af3f88ad06848506f9f6f",
+   "s": "https://t4.bcbits.com/stream/51174a56cfdae45c911f79c3cb1b5b89/mp3-128/1495138934?p=0&ts=1796650042&t=791c10b9d171a9b570741919e9f01a55747870ff&token=1796650042_bed30a5f0431c5ebdaa57f84bb19ff0ea1a2b39c",
    "ft": "Yo Sin Coser",
    "dur": 174,
    "d": "2026-12-05T22:50:49Z"
@@ -2813,7 +2813,7 @@
    "g": "electronic",
    "u": "https://psyoldsportal.bandcamp.com/album/avalon-distant-futures",
    "i": "https://f4.bcbits.com/img/a3707577801_7.jpg",
-   "s": "https://t4.bcbits.com/stream/a03169c026c196cf78b4ae2b7070e3d5/mp3-128/3971122045?p=0&ts=1796642835&t=19985f1f4a106b5052909bbe7d653e80ca8f6f72&token=1796642835_6863c4d8d20345efa9d3cd55d9d3083187602086",
+   "s": "https://t4.bcbits.com/stream/a03169c026c196cf78b4ae2b7070e3d5/mp3-128/3971122045?p=0&ts=1796650042&t=234417fa8997bec0a7078b515adcd6d5f0623e28&token=1796650042_1c70712e490844131b40b28b4e85fc14841f071e",
    "ft": "Avalon - Play It Bahia",
    "dur": 415,
    "d": "2026-12-05T23:34:46Z"
@@ -2826,7 +2826,7 @@
    "g": "experimental",
    "u": "https://jeremyklein1.bandcamp.com/album/percussing-the-world",
    "i": "https://f4.bcbits.com/img/a2791500753_7.jpg",
-   "s": "https://t4.bcbits.com/stream/1bc037de315e96962d31b83e81eea147/mp3-128/3962123217?p=0&ts=1796642835&t=6e1d0d2088877e91b4f25b21ef03a6a9d4a0f5cd&token=1796642835_1a10ad3910eaf7cc411d627011db383008d3f6dc",
+   "s": "https://t4.bcbits.com/stream/1bc037de315e96962d31b83e81eea147/mp3-128/3962123217?p=0&ts=1796650042&t=92f9584d70abc5ad98d4ce53ae9ee1f4e5cdc707&token=1796650042_3cea220c5906790f35b0e456284a5e1c415d46b4",
    "ft": "Techtone",
    "dur": 288,
    "d": "2026-12-05T23:32:56Z"
@@ -2839,7 +2839,7 @@
    "g": "folk",
    "u": "https://kevincaldwell1.bandcamp.com/album/soulcialism-vol-3",
    "i": "https://f4.bcbits.com/img/a322087446_7.jpg",
-   "s": "https://t4.bcbits.com/stream/318a38ef8d8e54c8eb1ac4ca397c9cd8/mp3-128/2394864175?p=0&ts=1796642835&t=a735eb6c541634bacc530aa4563e4decf9055320&token=1796642835_cade33d4ff53fecb5a0294750c5a4e42569fa943",
+   "s": "https://t4.bcbits.com/stream/318a38ef8d8e54c8eb1ac4ca397c9cd8/mp3-128/2394864175?p=0&ts=1796650042&t=34c4627020e28859c89a476c9582b18b064ee4b8&token=1796650042_c5343f86ba3bf51b7da76b59af2a5e8193290189",
    "ft": "Along the Border",
    "dur": 203,
    "d": "2026-12-05T23:31:13Z"
@@ -2852,7 +2852,7 @@
    "g": "ambient",
    "u": "https://ruvennunez.bandcamp.com/album/appendix-v-starmusic-telepath",
    "i": "https://f4.bcbits.com/img/a4224999022_7.jpg",
-   "s": "https://t4.bcbits.com/stream/3d980f5d8d0eead9cc81178e2b5e31d0/mp3-128/2241127290?p=0&ts=1796642835&t=816b3fa7ce10b9285270ddfcc8238ab542084ab8&token=1796642835_ce174aea710a7361b931f32afa84ee712f75330e",
+   "s": "https://t4.bcbits.com/stream/3d980f5d8d0eead9cc81178e2b5e31d0/mp3-128/2241127290?p=0&ts=1796650042&t=4d8c578f098decced07a043b0c3c6bb875e9287a&token=1796650042_14dac58c92c4dfde85b5fc77efaedb58cebd6c91",
    "ft": "Starmusic Telepath",
    "dur": 3546,
    "d": "2026-12-05T23:30:26Z"
@@ -2865,7 +2865,7 @@
    "g": "acoustic",
    "u": "https://benjaminfoleynyc.bandcamp.com/album/madly-scatterbrain",
    "i": "https://f4.bcbits.com/img/a2469105344_7.jpg",
-   "s": "https://t4.bcbits.com/stream/5ccc353860f0f8bd7cc9ce1a5908c5da/mp3-128/1933720908?p=0&ts=1796642835&t=16d77942aa28082dd5a22da1ba70a97e99410e2a&token=1796642835_9c553f087ed267ca278fdf25082964a1a27abf61",
+   "s": "https://t4.bcbits.com/stream/5ccc353860f0f8bd7cc9ce1a5908c5da/mp3-128/1933720908?p=0&ts=1796650042&t=9a38323710c2b8e2b37302daad94ed61c76315c0&token=1796650042_d3fc29258e9f33cff115b9efd003efda1c4ad9e8",
    "ft": "scatterbrain",
    "dur": 208,
    "d": "2026-12-05T23:30:13Z"
@@ -2878,7 +2878,7 @@
    "g": "ambient",
    "u": "https://theslowteller.bandcamp.com/album/redux-mixes-fs",
    "i": "https://f4.bcbits.com/img/a730978139_7.jpg",
-   "s": "https://t4.bcbits.com/stream/34044538f6f5540bc6569609b8f32680/mp3-128/1916796166?p=0&ts=1796642835&t=16f06d0f304e40da159e8403199bb21a51d1d089&token=1796642835_e3b2baeaecf1222bca41614ea7669bc7932f1398",
+   "s": "https://t4.bcbits.com/stream/34044538f6f5540bc6569609b8f32680/mp3-128/1916796166?p=0&ts=1796650042&t=0e00471519d5b8d997d9e86db0a38f3f2ba836f0&token=1796650042_455ed48f150c257c22d9eb9830b420721d18f8a9",
    "ft": "Listowel Redux",
    "dur": 169,
    "d": "2026-12-05T23:17:25Z"
@@ -2891,7 +2891,7 @@
    "g": "electronic",
    "u": "https://triple7recordings.bandcamp.com/album/hulk",
    "i": "https://f4.bcbits.com/img/a1599691923_7.jpg",
-   "s": "https://t4.bcbits.com/stream/00495a1f9693d7656c316253f282bf61/mp3-128/3295840044?p=0&ts=1796642835&t=40763e610191ded421889cb480d1effce2f006c8&token=1796642835_cd380872071be223bdd008a9d0cfbdf85a931643",
+   "s": "https://t4.bcbits.com/stream/00495a1f9693d7656c316253f282bf61/mp3-128/3295840044?p=0&ts=1796650042&t=fd9c367f3a521f017ad9101700a8e3d78783d390&token=1796650042_4dfde27cc87dadb4fc75c074de77b74f367f669c",
    "ft": "Hulk (Original Mix)",
    "dur": 272,
    "d": "2026-12-05T23:28:49Z"
@@ -2904,7 +2904,7 @@
    "g": "experimental",
    "u": "https://lychgateafters.bandcamp.com/album/10-track-demo-2",
    "i": "https://f4.bcbits.com/img/a671055652_7.jpg",
-   "s": "https://t4.bcbits.com/stream/04e554d2814ece40ab284d5fcdb768a4/mp3-128/1083160723?p=0&ts=1796642835&t=08606c97aec2d589da4cde66abcf721c1122b361&token=1796642835_4e24e384036e66732d6fb8d802b121885a849a7f",
+   "s": "https://t4.bcbits.com/stream/04e554d2814ece40ab284d5fcdb768a4/mp3-128/1083160723?p=0&ts=1796650042&t=a1bafd87b1eba4eeca83d8c35bbdacb8f00b99e5&token=1796650042_1fae12ad7e1b574ff8768682594dbb0a1b4eafdd",
    "ft": "slovobludie",
    "dur": 185,
    "d": "2026-12-05T23:27:58Z"
@@ -2917,7 +2917,7 @@
    "g": "alternative",
    "u": "https://paintedson.bandcamp.com/album/painted-son-3",
    "i": "https://f4.bcbits.com/img/a1535366581_7.jpg",
-   "s": "https://t4.bcbits.com/stream/3d15edab4381a067e6967321a92df4f9/mp3-128/2973936750?p=0&ts=1796642835&t=eb990ae0d8ab694121ca65c2881ea2075bd476b7&token=1796642835_04f82338c79cd2be5ea1d74e0c73a69a952e484b",
+   "s": "https://t4.bcbits.com/stream/3d15edab4381a067e6967321a92df4f9/mp3-128/2973936750?p=0&ts=1796650042&t=cb6d4656c2e06ade30d91e62faa6c39d9b94b26e&token=1796650042_52f55fe041cb4d2b33a5f5cd7d56972c434485c4",
    "ft": "Unfortunately",
    "dur": 230,
    "d": "2026-12-04T13:37:25Z"
@@ -2930,7 +2930,7 @@
    "g": "rock",
    "u": "https://brunomansini.bandcamp.com/album/oriental",
    "i": "https://f4.bcbits.com/img/a408697051_7.jpg",
-   "s": "https://t4.bcbits.com/stream/524b4f668b05da9a53263d47c3b0466d/mp3-128/1291508892?p=0&ts=1796642835&t=2396e35930e8816b75cf1eed1abc28eb3b4557b4&token=1796642835_0cbe1e59f8d8f702541666214fed2a32ffaf54c2",
+   "s": "https://t4.bcbits.com/stream/524b4f668b05da9a53263d47c3b0466d/mp3-128/1291508892?p=0&ts=1796650042&t=f231570dca62479675b9894e6adfeb4218cc7e63&token=1796650042_f0d28261c7fd9c149ddcec1e45f0d8e3c3e0f85f",
    "ft": "Misericordioso",
    "dur": 322,
    "d": "2026-12-05T23:27:05Z"
@@ -2943,7 +2943,7 @@
    "g": "electronic",
    "u": "https://personalpocketdice.bandcamp.com/album/kickin-christmas-christian-chicken",
    "i": "https://f4.bcbits.com/img/a2395941349_7.jpg",
-   "s": "https://t4.bcbits.com/stream/ad2d79f096e8b9f03043c94506b194ef/mp3-128/1832026684?p=0&ts=1796642835&t=1033c9636ef8a1af0edaf9679c5a805837c33f60&token=1796642835_552d8895f9a3f3336f4be842c44ef4025b23fb6f",
+   "s": "https://t4.bcbits.com/stream/ad2d79f096e8b9f03043c94506b194ef/mp3-128/1832026684?p=0&ts=1796650042&t=52b981f6e6b86c283b556fb95d38463d1f29e3ea&token=1796650042_6089ed5311537bad27f92af2136890ce3c1d35f8",
    "ft": "We Love Christmas!",
    "dur": 159,
    "d": "2026-12-05T23:26:52Z"
@@ -2956,7 +2956,7 @@
    "g": "electronic",
    "u": "https://downcircle.bandcamp.com/album/downcircle-va003",
    "i": "https://f4.bcbits.com/img/a1548056990_7.jpg",
-   "s": "https://t4.bcbits.com/stream/079cb4a3d17a88e6cfbb6f637bc2fd22/mp3-128/227297220?p=0&ts=1796642835&t=706eca5a6d536d06c810be5d680573744f21bc4b&token=1796642835_b5e30c5b481e795a95b5c0f255d8cf8a5236ce76",
+   "s": "https://t4.bcbits.com/stream/079cb4a3d17a88e6cfbb6f637bc2fd22/mp3-128/227297220?p=0&ts=1796650042&t=551d69d107446a2db988354c6ac61af5b1beb750&token=1796650042_f9fdb294a6080bbfc4bd621447d2b84bbb6268ae",
    "ft": "Dobre Sumerki",
    "dur": 419,
    "d": "2026-12-05T00:19:48Z"
@@ -2969,7 +2969,7 @@
    "g": "electronic",
    "u": "https://novalastic.bandcamp.com/album/tapestries-of-unknown-phenomena",
    "i": "https://f4.bcbits.com/img/a2709289739_7.jpg",
-   "s": "https://t4.bcbits.com/stream/f1f3b931d42b4f540023739790c64eac/mp3-128/3619091808?p=0&ts=1796642835&t=c3c55115a890634797c9c373919372645947adaf&token=1796642835_b7e44fff1d8cc678ba6ab9df561b38c4b0b41e43",
+   "s": "https://t4.bcbits.com/stream/f1f3b931d42b4f540023739790c64eac/mp3-128/3619091808?p=0&ts=1796650042&t=6e4be58a7fdf264c5c9d77461a28fe048964f5dd&token=1796650042_c03dd6d4ad80b2de67627bb4cc280742ee087515",
    "ft": "Tapestries Of Unknown Phenomena",
    "dur": 281,
    "d": "2026-12-05T23:26:06Z"
@@ -2982,7 +2982,7 @@
    "g": "electronic",
    "u": "https://lucid-avery.bandcamp.com/album/gray-areas",
    "i": "https://f4.bcbits.com/img/a3295961285_7.jpg",
-   "s": "https://t4.bcbits.com/stream/590205ba947973c38af6696d80d97361/mp3-128/2855450188?p=0&ts=1796642835&t=b0ac1a8224d2765dcb59283c3b90778ae28882f9&token=1796642835_c6b63684be988b69e6c5331f48be0c2c4a037bf1",
+   "s": "https://t4.bcbits.com/stream/590205ba947973c38af6696d80d97361/mp3-128/2855450188?p=0&ts=1796650042&t=bd2e6ff837173907d2cc0362a7a6356b300f179b&token=1796650042_966a30ce19ee56f8ededbea2f687e78eac24b606",
    "ft": "Trees In Somnoct",
    "dur": 78,
    "d": "2026-12-05T22:51:45Z"
@@ -2995,7 +2995,7 @@
    "g": "punk",
    "u": "https://stillillhardcore.bandcamp.com/album/for-the-love-of-death",
    "i": "https://f4.bcbits.com/img/a1379593115_7.jpg",
-   "s": "https://t4.bcbits.com/stream/2e1789456c08472af896e1d86ad9d37c/mp3-128/3343038330?p=0&ts=1796642835&t=9040675c9d9fbb68f72249d46f94174b1747e1e0&token=1796642835_3961db8b63dbe2a33f7339555de409c66f2e237b",
+   "s": "https://t4.bcbits.com/stream/2e1789456c08472af896e1d86ad9d37c/mp3-128/3343038330?p=0&ts=1796650042&t=43f6eeccaeed20b013ecf1f21a72eae6d1d960f4&token=1796650042_46c8a07def3ea063b518fe05cf3bb786a050d5f7",
    "ft": "Song #4",
    "dur": 118,
    "d": "2026-12-05T23:25:13Z"
@@ -3008,7 +3008,7 @@
    "g": "experimental",
    "u": "https://nervemaps.bandcamp.com/album/everyday-telepathy",
    "i": "https://f4.bcbits.com/img/a1808458844_7.jpg",
-   "s": "https://t4.bcbits.com/stream/fafa6a36ac63df8e1f7e7556ee5742f0/mp3-128/3602914545?p=0&ts=1796642835&t=403c96be08b883201cbc790500b62ff6a64334ff&token=1796642835_dce8a4f0a07bbf4969e6acc8e3b060e65f301cd4",
+   "s": "https://t4.bcbits.com/stream/fafa6a36ac63df8e1f7e7556ee5742f0/mp3-128/3602914545?p=0&ts=1796650042&t=b2f19258887b5d7c982a9341fcf2bbf3fa41cab6&token=1796650042_0c6705faf309f1f2880820fb4ee2c7653f4423ec",
    "ft": "Magenta",
    "dur": 936,
    "d": "2026-12-05T22:07:18Z"
@@ -3021,7 +3021,7 @@
    "g": "metal",
    "u": "https://wickedstitch.bandcamp.com/album/if-i-go-down-the-2021-acoustic-sessions",
    "i": "https://f4.bcbits.com/img/a1931633069_7.jpg",
-   "s": "https://t4.bcbits.com/stream/37f6e88666d4c4cf8695b61a846f4d45/mp3-128/3591134921?p=0&ts=1796642835&t=719f4a48801e729d8a106cd087a6be1df6eea76f&token=1796642835_46e26ea4d47f4bcc5ac9a414d41f267afe725e8b",
+   "s": "https://t4.bcbits.com/stream/37f6e88666d4c4cf8695b61a846f4d45/mp3-128/3591134921?p=0&ts=1796650042&t=e850ec7ae418718b1e8485d641f200648ed79f19&token=1796650042_7e6db1ad376f093c62aa9a72a927ad69d938dae9",
    "ft": "If I Go Down (Acoustic)",
    "dur": 227,
    "d": "2026-12-05T23:23:31Z"
@@ -3034,7 +3034,7 @@
    "g": "electronic",
    "u": "https://zoharum.bandcamp.com/album/fear-made-flesh",
    "i": "https://f4.bcbits.com/img/a211879653_7.jpg",
-   "s": "https://t4.bcbits.com/stream/4a1eb696302828011944733049641bbf/mp3-128/3433045241?p=0&ts=1796642835&t=32b77a76551a35e01a5b6a17177021c1ae3c30fc&token=1796642835_171e5b9931e4a1851c7231b0c63cd927ac4532a4",
+   "s": "https://t4.bcbits.com/stream/4a1eb696302828011944733049641bbf/mp3-128/3433045241?p=0&ts=1796650042&t=e9d88eff89f89f48a5e5bd73157b9c6d1d007244&token=1796650042_8e9e90f91506e73748fd1b008edceb40ad129878",
    "ft": "Rays Of Hope Smothered By Void's Clouds",
    "dur": 236,
    "d": "2026-12-01T14:51:55Z"
@@ -3047,7 +3047,7 @@
    "g": "experimental",
    "u": "https://nervemaps.bandcamp.com/album/a-forgetful-phase",
    "i": "https://f4.bcbits.com/img/a2344174705_7.jpg",
-   "s": "https://t4.bcbits.com/stream/e7e051ccbe5005c22f5c07e19f181eee/mp3-128/2234900547?p=0&ts=1796642835&t=90acd6e8bb05b7bf2d6188977a57794b6d1bee67&token=1796642835_5fac17fa1003a7168bbffe1f66bf75d76c0fe5df",
+   "s": "https://t4.bcbits.com/stream/e7e051ccbe5005c22f5c07e19f181eee/mp3-128/2234900547?p=0&ts=1796650042&t=44a26ed7191c7993b087a699f06fe4c1e4559208&token=1796650042_14fa7eb3f94e3e3000c4879f586ab1b3e769630e",
    "ft": "Routefinding",
    "dur": 132,
    "d": "2026-12-05T23:13:27Z"
@@ -3060,11 +3060,11 @@
    "g": "electronic",
    "u": "https://brescia160.bandcamp.com/album/its-my-party",
    "i": "https://f4.bcbits.com/img/a509217736_7.jpg",
-   "s": "https://t4.bcbits.com/stream/214a70858d78bb72b80e18d9068dbe97/mp3-128/650490112?p=0&ts=1796642835&t=a2f072174d6e779879acf8d0fa719a8815336016&token=1796642835_5621b34dd656d85c410422fc6aaaf0c6f80026d4",
+   "s": "https://t4.bcbits.com/stream/214a70858d78bb72b80e18d9068dbe97/mp3-128/650490112?p=0&ts=1796650042&t=3da5ad95eb1d67189d3adac429391215ff987a04&token=1796650042_ea74f6397d466f73a3be42f6ce09113e3ff96516",
    "ft": "It's My Party (The Factory Team Remix)",
    "dur": 281,
    "d": "2026-12-05T23:21:54Z"
   }
  ],
- "updated": "2026-12-06T11:27:15Z"
+ "updated": "2026-12-06T13:27:22Z"
 }
