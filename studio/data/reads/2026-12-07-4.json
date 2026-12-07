@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-07-4",
+ "date": "2026-12-07",
+ "title": "Cut the Suspects in Half: How Technicians Find a Fault by Elimination",
+ "topic": "tư duy: tìm lỗi bằng loại trừ và chia đôi",
+ "kind": "small",
+ "lang": "en",
+ "minutes": 10,
+ "track": "D",
+ "role": "new",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "Good troubleshooters don't try to prove which part is guilty; they run cheap, safe tests that clear as many suspects as possible at once, ideally half each time, so n suspects take about log2(n) tests. Applied to a tripping RCD, an office report error or slow Wi-Fi, the method finds where a fault is; root-cause thinking then finds why.",
+ "body": "Watch a good electrician arrive at a house where the RCD (cầu dao chống giật) keeps tripping, and you may be surprised by how little they *do* at first. They ask questions. They look at the panel. They unplug things. Only after a few minutes do they pick up a tool. A less experienced person often does the opposite: replace the breaker, replace the socket, replace the water heater element, and hope one of them was the problem.\n\nThe difference is not mainly about tools. As an article on half-splitting in *EC&M* magazine puts it, \"Contrary to popular belief, the act of troubleshooting is not always about your tools; it's often about your mind.\" This piece is about that mental method: **finding a fault by elimination**. It is one of the most transferable thinking tools there is, useful far beyond wires and pipes.\n\n## The core idea: shrink the suspect list\n\nEvery fault starts with a list of suspects. When an RCD trips, the suspects are every appliance on that circuit, every socket, every junction box, every metre of fixed wiring, and the RCD itself. Troubleshooting by elimination means you do not try to *prove* which suspect is guilty. Instead, you run tests that *clear* as many suspects as possible at once, until only one is left.\n\nTwo habits make this work:\n\n1. **Each test should split the suspects, not just poke at one.** \"Is it the kettle?\" clears one suspect. \"Does it still trip with everything unplugged?\" clears or convicts *all* the appliances in one move.\n2. **Each test should be cheap and safe before it is expensive and risky.** Unplugging things costs nothing. Opening the wall costs a lot. Good troubleshooters order their tests by cost.\n\n## Half-splitting: the most powerful version\n\nThe sharpest form of elimination is **half-splitting** (sometimes called \"divide and conquer\"): pick a test point that divides the suspect area roughly in half. Whatever the result, half the suspects are cleared. Then split the remaining half, and so on.\n\nThe *EC&M* article gives a classic example: twenty door switches wired in a series chain, and somewhere one is faulty. Checking them one by one might take nineteen tests. Instead, test across the first ten. If they are fine, the fault is in the other ten. Test five of those, then about three, then two, then one. Four or five tests find the culprit. The article compares it to a card trick: six yes-or-no questions are enough to identify one card out of fifty-two, because each answer halves the possibilities (2⁶ = 64).\n\nThe general rule: with *n* suspects, half-splitting needs roughly log₂(*n*) tests. Sixteen suspects need about four tests; a thousand need about ten. One-by-one checking scales with *n*; halving scales with its logarithm. That gap is why the method feels almost magical on big problems.\n\nA UK electrical training guide describes the same move on a lighting circuit with twelve fittings and an insulation fault: disconnect the cable after fitting six, test the first half, and you immediately know whether the fault is in fittings 1 to 6 or 7 to 12. Split again at fitting nine, and so on, until the damaged section is trapped between two points.\n\n## A small family of related techniques\n\nHalf-splitting is the headline, but technicians use a few cousins of it. A biomedical equipment troubleshooting textbook from eCampusOntario lists several:\n\n- **Substitution.** Swap a suspect part with an identical known-good one and see whether *the problem moves with the part*. At home: if the phone charger fails, try the same charger in another socket, and another charger in the same socket. If the fault follows the charger, it's the charger. If it stays with the socket, it's the socket.\n- **Removal.** Take components out one at a time and see whether things improve. This is exactly the \"unplug everything, then plug back one by one\" method from today's practical article on tripping breakers.\n- **Trapping the signal.** For faults that come and go (intermittent faults), you cannot test at the moment of failure, so you record conditions over time and look for the pattern: does the RCD only trip after rain? Only at night? Only when the washing machine reaches its heating cycle?\n\nThe same textbook adds a useful piece of experience about *where to look first*. For a system that has worked well for a long time and then fails, the likely causes, in order, are operator error, then bad wiring or connections, then power supply, then the components themselves. In plain terms: before you blame the expensive part, check that it is switched on, plugged in properly, and that nobody changed a setting.\n\n## Walking through a real case\n\nLet's apply this to the situation from today's other articles. Your RCD trips repeatedly.\n\n**Step 1: Gather information before touching anything.** Which device tripped, the RCD or an ordinary MCB (aptomat)? When does it trip: immediately, after a while, after rain? What changed recently: a new appliance, renovation work, a leak? This is the \"observe and understand the problem\" stage that the textbook puts first in its seven steps.\n\n**Step 2: The big split, appliances versus fixed wiring.** Unplug every appliance on the affected circuits and reset the RCD once. This single test splits the world into two halves. If it holds, the fault is in an appliance. If it trips immediately with nothing plugged in, the fault is in the fixed installation (or the RCD itself), and that is the moment to stop and call an electrician.\n\n**Step 3: Split the appliances.** If the RCD held, plug appliances back in. One by one is fine at home because the list is short. If the list were long, you could plug in half of them at once, then half of the guilty half.\n\n**Step 4: Split by circuit.** If your panel has several MCBs under one RCD, switch all MCBs off, reset the RCD, then turn the MCBs on one at a time. The circuit that trips the RCD contains the fault. This is half-splitting done by your panel's design, and it is one reason labelled, well-divided panels matter.\n\n**Step 5: Confirm, then ask why.** Suppose the water heater (bình nóng lạnh) trips it every time. Confirm by repeating. Then hand over to the five whys from last week's thinking article: *why* does the heater leak current? A corroded element? Damp wiring? Elimination finds *where* the fault is; root-cause thinking finds *why* it happened, so it does not return.\n\n## Rules that keep elimination honest\n\n**Change one thing at a time.** If you unplug three appliances and swap a socket at the same time, and the problem disappears, you have learned nothing about which change mattered.\n\n**Write it down.** \"Unplugged all, reset: held. Kettle: fine. Heater: tripped.\" A short log stops you from repeating tests or fooling yourself, and it is exactly what a technician wants to hear when you call. (Today's Vietnamese article on calling a repairman leans heavily on this.)\n\n**Beware the \"fixed it\" illusion.** Intermittent faults often vanish for a day on their own. If the RCD stopped tripping right after you replaced something, check that the original trigger conditions (rain, heavy load, the heating cycle) have actually recurred before declaring victory.\n\n**Do not let the cheapest test be the dangerous one.** Elimination at home means unplugging and switching. It does not mean opening panels or testing live wiring. The *EC&M* piece is blunt that live-circuit troubleshooting \"is very dangerous and should only be carried out by qualified individuals.\" The thinking method is for everyone; the instruments are not.\n\n**Don't follow a flowchart blindly.** The eCampusOntario textbook warns that troubleshooting charts only reflect the questions their authors thought to ask. Use them, but keep observing.\n\n## Beyond the fuse box\n\nThe method works anywhere a problem passes through a chain of steps.\n\n**At the office.** A summary report sent to your department shows a figure that is clearly wrong. The number passed through several hands: raw data from the ward-level offices (cấp xã), a spreadsheet consolidation, a formula sheet, a formatted table, and finally the document. Rather than rechecking everything, check the number at the *middle* of the chain, say in the consolidated spreadsheet. Correct there? The error is downstream, in the formulas or formatting. Wrong there? It came from the inputs. Two or three checks usually find it.\n\n**With technology.** The Wi-Fi is slow. Is it the device, the router, or the internet line? Test another device on the same Wi-Fi (substitution). Plug a laptop directly into the router with a cable (split Wi-Fi from the line). Each test clears a whole layer.\n\n**In conversations.** A colleague is upset after a meeting, and you're not sure why. Instead of guessing one cause at a time, ask questions that split: \"Was it about the decision itself, or about how it was announced?\" Either answer halves the territory, and it's gentler than a string of wrong guesses.\n\n## How to practise\n\n- **Play the number game.** Ask someone to think of a number from 1 to 100 and find it with yes-or-no questions. Aim for seven questions or fewer (2⁷ = 128). It trains the instinct to ask splitting questions.\n- **Rewrite one of your tests.** Next time you check something one item at a time, pause and ask: is there a test that would clear half of these at once?\n- **Keep a fault log for a week.** For any small breakdown at home or work (a printer jam, a dripping tap, a wrong figure), write the suspects, the tests you ran, and what each one cleared. You will quickly see where you wasted tests.\n\nThe habit underneath all of this is simple: when something breaks, resist the urge to fix the first thing you suspect. Make a list, find the test that cuts it in half, and let the evidence do the work.",
+ "sources": [
+  {
+   "title": "EC&M: The Beauty of Half-Splitting",
+   "url": "https://www.ecmweb.com/ops-amp-maintenance/beauty-half-splitting"
+  },
+  {
+   "title": "eCampusOntario: Biomedical Instrument Troubleshooting, 3.4 System and Specific Troubleshooting Techniques",
+   "url": "https://ecampusontario.pressbooks.pub/btec315biomedicalinstrumenttroubleshooting/chapter/chapter-3-troubleshooting/"
+  },
+  {
+   "title": "Open Exam Prep: 5.3 Half-Split Technique & Test Equipment",
+   "url": "https://open-exam-prep.com/study-guides/uk-am2-assessment/fault-diagnosis-rectification/half-split-technique"
+  },
+  {
+   "title": "VIOX: MCB, RCCB và RCBO ngắt mạch như thế nào",
+   "url": "https://viox.com/vi/mcb-vs-rccb-vs-rcbo-tripping/"
+  }
+ ],
+ "unsure": [
+  "The log2(n) rule is the general mathematics of halving; the EC&M article illustrates it with examples rather than stating the formula.",
+  "The office, Wi-Fi and conversation examples are illustrations written for this piece, not taken from the sources."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-07-2",
+   "why": "Today's practical article on tripping breakers is this method in action: unplug everything for the big split, then add back one by one or circuit by circuit."
+  },
+  {
+   "id": "2026-12-05-4",
+   "why": "Elimination locates where a fault is; the five whys from last week then asks why it happened so it does not come back."
+  },
+  {
+   "id": "2026-11-30-4",
+   "why": "Like Fermi estimation, half-splitting replaces a hopeless whole problem with a few well-chosen questions that each cut the uncertainty down."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why is 'Does it still trip with everything unplugged?' a better first test than 'Is it the kettle?'",
+   "a": "It splits all suspects into two groups (appliances vs fixed wiring) in one cheap test, clearing or convicting many at once, while asking about the kettle clears only one suspect."
+  },
+  {
+   "q": "Roughly how many half-splitting tests does it take to find one faulty item among 16, and among 1,000?",
+   "a": "About 4 for 16 and about 10 for 1,000, because each test halves the suspects, so the count grows with log2(n) rather than with n."
+  },
+  {
+   "q": "A wrong figure appears in a report that passed through several stages. How would you apply elimination?",
+   "a": "Check the figure at the middle of the chain; if it is already wrong there, the error came from earlier stages, if correct, from later ones. Keep splitting, changing and checking one thing at a time."
+  }
+ ],
+ "try": "This week, the next time something small breaks or goes wrong (a device, a tap, a spreadsheet figure), write down the list of suspects first and look for one test that would clear half of them before you try any fix."
+}

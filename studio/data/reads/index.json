@@ -1179,6 +1179,21 @@
    "stage": 1,
    "week": 3,
    "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà"
+  },
+  {
+   "id": "2026-12-07-4",
+   "date": "2026-12-07",
+   "title": "Cut the Suspects in Half: How Technicians Find a Fault by Elimination",
+   "topic": "tư duy: tìm lỗi bằng loại trừ và chia đôi",
+   "kind": "small",
+   "lang": "en",
+   "minutes": 10,
+   "summary": "Good troubleshooters don't try to prove which part is guilty; they run cheap, safe tests that clear as many suspects as possible at once, ideally half each time, so n suspects take about log2(n) tests. Applied to a tripping RCD, an office report error or slow Wi-Fi, the method finds where a fault is; root-cause thinking then finds why.",
+   "track": "D",
+   "role": "new",
+   "stage": 1,
+   "week": 3,
+   "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà"
   }
  ]
 }
