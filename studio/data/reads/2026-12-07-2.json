@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-07-2",
+ "date": "2026-12-07",
+ "title": "Tách một cái, tối om: aptomat và cầu dao chống giật nhảy là đang nói gì",
+ "topic": "điện trong nhà: aptomat nhảy, chống giật nhảy",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 13,
+ "track": "B",
+ "role": "new",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "Aptomat nhảy báo dây quá tải hoặc chập, cầu dao chống giật nhảy báo điện đang rò. Cách xử lý: an toàn trước, xem cái nào nhảy và nhảy lúc nào, rút hết thiết bị rồi bật lại từng thứ để khoanh vùng; lỗi ở dây cố định thì gọi thợ, và không bao giờ giữ cần gạt hay thay aptomat to hơn.",
+ "body": "Mười một giờ đêm, cả nhà đang dùng điều hoà, ai đó vừa cắm ấm siêu tốc pha mì, thì \"tách\" một cái, cả tầng hai tối om. Hoặc một buổi sáng sau trận mưa lớn, bật đèn không lên, xuống tủ điện thấy cái cầu dao có nút \"Test\" đã bật xuống. Gạt lên, nó nhảy lại ngay. Gạt lần nữa, lại nhảy.\n\nPhản xạ tự nhiên của nhiều người là cố gạt lên cho bằng được, hoặc gọi thợ đến \"thay cái aptomat to hơn cho khỏi nhảy\". Cả hai phản xạ đều có thể nguy hiểm. Bài này giải thích một cái cần gạt bật xuống đang muốn nói gì, và các bước bình tĩnh để biết lỗi ở đâu, cái gì tự xử lý được, cái gì phải để thợ.\n\n## Điều cần nhớ trước tiên: nhảy là nó đang làm đúng việc\n\nAptomat hay cầu dao chống giật nhảy không phải là \"hỏng\". Trong phần lớn trường hợp, nó đang làm đúng việc được thiết kế: phát hiện một điều bất thường và cắt điện trước khi điều đó gây cháy hay gây giật. Bài nền tảng hôm nay đã giải thích hai loại thiết bị này gác cho hai thứ khác nhau:\n\n- **Aptomat thường** (MCB) gác cho **dây dẫn**. Nó nhảy khi dòng điện quá lớn: hoặc **quá tải** (dùng nhiều thiết bị quá sức dây, cơ cấu nhiệt nhảy sau một lúc), hoặc **ngắn mạch** (hai dây chạm nhau, cơ cấu từ nhảy ngay lập tức).\n- **Cầu dao chống giật** (RCD, RCCB, ELCB) gác cho **con người**. Nó nhảy khi có **dòng rò**: một phần dòng điện không quay về theo dây trung tính mà thoát đi đâu đó, qua vỏ máy, qua tường ẩm, qua nước, hay qua người.\n- **RCBO** là loại hai trong một. Phiền là khi nó nhảy, nhìn cần gạt thường không biết chức năng nào đã tác động.\n\nVì thế câu hỏi đầu tiên không phải \"làm sao cho nó hết nhảy\", mà là \"nó vừa phát hiện điều gì\".\n\n## Bước 0: An toàn trước đã\n\nTrước khi đụng vào tủ điện, nhìn và ngửi một chút. Nếu có **khói, mùi khét, tiếng lách tách, tia lửa**, có **nước gần thiết bị điện** (nhà đang ngập, nước dột vào tủ điện, ổ cắm), hay **có người vừa bị giật**, thì không gạt gì lên cả. Để nguyên ở vị trí tắt, tránh xa, và gọi thợ hoặc điện lực. Ở TP HCM, ngành điện khuyến cáo khi thấy mùi khét, tiếng lép bép, tia lửa hay ngập sâu thì gọi tổng đài 1900 545454 hoặc dùng ứng dụng chăm sóc khách hàng của EVNHCMC; các tỉnh thành khác cũng có tổng đài điện lực riêng, nên lưu sẵn số trong điện thoại.\n\nTay khô, đứng trên sàn khô, và chỉ chạm vào cần gạt, không mở nắp che bên trong tủ.\n\n## Bước 1: Cái nào nhảy?\n\nNhìn hàng thiết bị trong tủ: cái nào có cần gạt ở vị trí xuống (hoặc ở giữa, tuỳ loại)?\n\n- Nếu là **một aptomat nhánh** (chỉ một mạch, ví dụ \"tầng 2\" hay \"bếp\" mất điện): lỗi nằm trong mạch đó.\n- Nếu là **cầu dao chống giật** (cái có nút Test): có dòng rò ở đâu đó trong các mạch nó bảo vệ.\n- Nếu là **aptomat tổng**: có thể quá tải toàn nhà, hoặc sự cố lớn.\n- Nếu **không có cái nào nhảy** mà cả nhà vẫn mất điện: có thể mất điện lưới. Nhìn sang nhà hàng xóm, xem đèn đường, rồi gọi điện lực. Đừng mở công tơ, đó là tài sản của điện lực.\n\nĐây là lúc tủ điện có ghi nhãn từng mạch phát huy giá trị. Không có nhãn, mình phải đoán.\n\n## Bước 2: Nó nhảy lúc nào?\n\nThời điểm nhảy là manh mối quan trọng, dù chỉ là manh mối chứ chưa phải kết luận:\n\n- **Nhảy sau khi nhiều thiết bị chạy một lúc** (điều hoà đã chạy, rồi bật thêm bình nóng lạnh, ấm siêu tốc, lò vi sóng; vài phút sau thì nhảy): nghiêng về **quá tải**. Aptomat đang nói: dây này đang gánh nhiều hơn sức nó.\n- **Nhảy ngay khi cắm hay bật một thiết bị**, kèm tiếng tách, đôi khi có tia lửa ở ổ cắm: nghiêng về **ngắn mạch** trong thiết bị đó, phích cắm hay ổ cắm đó.\n- **Cầu dao chống giật nhảy khi bật một thiết bị cụ thể** (hay gặp nhất là bình nóng lạnh, máy giặt, máy bơm, bếp từ): nghi thiết bị đó **rò điện**, chẳng hạn thanh đốt bình nóng lạnh bị nứt, dây trong máy giặt bị chuột cắn.\n- **Cầu dao chống giật nhảy sau mưa, khi trời nồm**, hoặc nhảy cả khi không bật gì: nghi **ẩm ở dây cố định**, ổ cắm ngoài trời, đèn ngoài cổng, hộp nối trên tường bị thấm, hay dây chạy trong tường ẩm.\n- **Nhảy lặp đi lặp lại không theo quy luật**: có thể là mối nối lỏng, cách điện xuống cấp, hoặc chính thiết bị bảo vệ đã cũ. Cần thợ có dụng cụ.\n\n## Bước 3: Khoanh vùng bằng cách rút bớt\n\nĐây là phần quan trọng nhất, và ai cũng làm được:\n\n1. **Tắt hoặc rút phích tất cả thiết bị** trong mạch bị mất điện mà mình tiếp cận được an toàn: điều hoà, bình nóng lạnh, máy giặt, ấm, sạc, tivi...\n2. **Gạt cầu dao/aptomat lên một lần.**\n3. Nếu nó **giữ được**: lỗi nằm ở một thiết bị nào đó (hoặc do tổng tải). **Bật lại từng thiết bị một**, mỗi lần chờ một chút. Thiết bị nào bật lên làm nó nhảy, khả năng cao thủ phạm là thiết bị đó. Để riêng nó ra, không dùng nữa cho đến khi được kiểm tra.\n4. Nếu bật lần lượt mọi thứ đều ổn, chỉ nhảy khi **bật nhiều thứ cùng lúc**: đó là quá tải. Giải pháp là chia tải (không chạy ấm siêu tốc, lò vi sóng và bình nóng lạnh cùng lúc trên một mạch), về lâu dài có thể nhờ thợ tách thêm mạch riêng cho thiết bị lớn.\n5. Nếu nó **nhảy lại ngay cả khi mọi thiết bị đã rút ra**: lỗi nằm ở **phần dây cố định** (dây trong tường, ổ cắm, công tắc, đèn, hộp nối) hoặc chính thiết bị bảo vệ. Đến đây dừng lại, để ở vị trí tắt, gọi thợ.\n\nNếu nhà có nhiều aptomat nhánh dưới một cầu dao chống giật chung, có thể khoanh vùng thêm một bước: gạt tắt hết các aptomat nhánh, đóng cầu dao chống giật lên, rồi bật lần lượt từng nhánh. Nhánh nào bật lên làm cầu dao chống giật nhảy thì lỗi nằm trong nhánh đó. Cách \"chia đôi dần\" này cũng là công cụ tư duy của bài tiếng Anh hôm nay.\n\n## Những việc tuyệt đối không làm\n\n- **Không giữ cần gạt** cho nó khỏi nhảy, không chèn, không buộc dây, không dán băng dính cố định cần gạt.\n- **Không thay aptomat to hơn** chỉ vì \"nó hay nhảy\". Aptomat được chọn theo cỡ dây; lắp to hơn thì dây quá tải mà không ai cắt, đó là một trong những con đường dẫn tới cháy nhà.\n- **Không bỏ cầu dao chống giật** hay đấu tắt qua nó vì \"nó nhạy quá, nhảy vớ vẩn\". Một cầu dao chống giật nhảy nhiều thường đang báo một dòng rò có thật. Bỏ nó đi là tháo chuông báo động vì nó kêu.\n- **Không gạt lên gạt xuống liên tục** nhiều lần. Mỗi lần đóng vào một mạch đang ngắn mạch là một lần dòng điện lớn và tia lửa. Gạt một lần không giữ được thì bắt đầu khoanh vùng, gạt lần thứ hai thứ ba vẫn nhảy thì dừng.\n- **Không tự mở tủ điện, tháo ổ cắm** khi chưa ngắt nguồn và không có kinh nghiệm.\n\n## Vài tình huống quen thuộc ở nhà Việt\n\n**\"Cứ bật bình nóng lạnh là cầu dao chống giật nhảy.\"** Đây là một trong những tình huống phổ biến nhất. Thanh đốt ngâm trong nước lâu năm có thể bị ăn mòn, nứt, điện rò ra nước. Trả lời VietNamNet, TS Trần Văn Thịnh (nguyên Trưởng bộ môn Thiết bị điện, điện tử, ĐH Bách khoa Hà Nội) kể thêm các nguyên nhân khác: dây điện đi chung với ống nước lâu ngày giòn, gioăng cao su cách điện hay vỏ bình bị nứt; ông cũng lưu ý rơ-le tự ngắt của bình chỉ để điều chỉnh nhiệt độ, không có chức năng chống rò điện. Cầu dao chống giật đang làm đúng việc của nó: chặn điện trước khi điện ra tới vòi sen. Không dùng bình nữa, gọi thợ hay trung tâm bảo hành kiểm tra, thường là thay thanh đốt hoặc thay bình.\n\n**\"Mỗi lần mưa to là nhảy.\"** Thường do nước vào ổ cắm, đèn hay hộp nối ngoài trời, hoặc dây đi trong tường bị thấm. Đây cũng là lúc nối với câu chuyện chữa thấm của tuần trước: nước đi tới đâu, rắc rối điện có thể theo tới đó. Tạm thời có thể tắt riêng mạch ngoài trời nếu nhà có tách mạch, rồi nhờ thợ thay ổ, đèn loại chịu nước và xử lý chỗ thấm.\n\n**\"Mùa hè, buổi tối, aptomat tầng hay nhảy.\"** Điều hoà, quạt, tủ lạnh, ấm, nồi cơm cùng chạy giờ cao điểm. Quá tải. Ngắn hạn: giãn việc dùng các thiết bị nóng (ấm, nồi chiên, lò vi sóng, bình nóng lạnh) ra. Dài hạn: nhờ thợ xem có cần tách mạch điều hoà, bình nóng lạnh riêng không.\n\n**\"Aptomat nóng, có mùi, có tiếng rè rè.\"** Aptomat không nên nóng rõ rệt khi chạm vào mặt ngoài. Nóng, có mùi khét, có vết ố quanh chỗ bắt dây, có thể là ốc bắt dây lỏng hoặc aptomat đã hỏng. Đây là việc của thợ, sớm.\n\n**\"Cầu dao chống giật cả năm chưa nhảy lần nào.\"** Không hẳn là tin tốt: có thể nó vẫn khoẻ, nhưng cũng có thể cơ cấu bên trong đã kẹt. Bấm nút Test: nó phải nhảy. Không nhảy thì cần thay. Bấm thử định kỳ theo hướng dẫn của hãng (thường vài tháng một lần) là một thói quen tốt.\n\n## Khi nào chắc chắn phải gọi thợ\n\nTóm lại, gọi thợ (hoặc dịch vụ kỹ thuật của điện lực) khi:\n\n1. Có khói, mùi khét, tia lửa, nước gần thiết bị điện, hay có người bị giật.\n2. Đã rút hết thiết bị mà vẫn nhảy ngay.\n3. Một thiết bị cố định (bình nóng lạnh, bếp từ, máy bơm) làm nhảy.\n4. Nhảy lặp lại không rõ quy luật.\n5. Aptomat hay ổ cắm nóng, cháy sém, có tiếng kêu.\n6. Muốn tách mạch, thêm tải lớn (lắp thêm điều hoà, bếp từ, sạc xe điện).\n\nKhi gọi, hãy kể lại đúng những gì đã quan sát ở các bước trên: cái nào nhảy, nhảy lúc nào, đã rút những gì, bật lại cái gì thì nhảy. Một mô tả như vậy giúp thợ tìm lỗi nhanh hơn nhiều, và cũng khiến mình khó bị \"vẽ bệnh\" hơn. Cách mô tả và hỏi giá khéo léo là chuyện của bài ứng xử hôm nay.\n\n## Tóm lại trong một đoạn\n\nCái cần gạt bật xuống là một câu nói ngắn: \"có gì đó không ổn\". Aptomat nói \"dây đang quá sức hoặc vừa có chập\"; cầu dao chống giật nói \"điện đang đi lạc\". Việc của mình là nghe cho ra: an toàn trước, xem cái nào nhảy, nhớ nó nhảy lúc nào, rút hết rồi bật lại từng thứ để khoanh vùng. Lỗi nằm ở một thiết bị thì cách ly thiết bị đó; lỗi nằm ở dây cố định thì để thợ. Và đừng bao giờ bịt miệng người gác cổng bằng cách giữ cần gạt hay thay aptomat to hơn.",
+ "sources": [
+  {
+   "title": "VIOX: MCB, RCCB và RCBO ngắt mạch như thế nào",
+   "url": "https://viox.com/vi/mcb-vs-rccb-vs-rcbo-tripping/"
+  },
+  {
+   "title": "SGGP: Giảm cháy nổ do điện: Lấy phòng làm chính",
+   "url": "https://www.sggp.org.vn/giam-chay-no-do-dien-lay-phong-lam-chinh-post875467.html"
+  },
+  {
+   "title": "VietNamNet: Thói quen chết người khi dùng bình nóng lạnh nhiều nhà vẫn mắc",
+   "url": "https://vietnamnet.vn/thoi-quen-chet-nguoi-khi-dung-binh-nong-lanh-nhieu-nha-van-mac-619470.html"
+  },
+  {
+   "title": "Tiền Phong: Hiểm hoạ khôn lường từ hệ thống điện sau công tơ, không thể chủ quan",
+   "url": "https://tienphong.vn/hiem-hoa-khon-luong-tu-he-thong-dien-sau-cong-to-khong-the-chu-quan-post1798184.tpo"
+  }
+ ],
+ "unsure": [
+  "Cách phân biệt nguyên nhân theo thời điểm nhảy chỉ là manh mối thực hành, không phải chẩn đoán chắc chắn; một số thiết bị có dòng khởi động lớn cũng làm aptomat nhảy ngay.",
+  "Tổng đài 1900 545454 là của EVNHCMC (TP HCM); bài không kiểm tra số tổng đài của các điện lực khác.",
+  "Tần suất bấm nút Test 'vài tháng một lần' là khuyến nghị thường gặp, nên theo hướng dẫn in trên thiết bị."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-07-1",
+   "why": "Bài nền tảng hôm nay giải thích vì sao aptomat gác cho dây dẫn còn cầu dao chống giật gác cho người; bài này dùng chính sự phân biệt ấy để đọc ra lỗi khi chúng nhảy."
+  },
+  {
+   "id": "2026-12-05-2",
+   "why": "Cầu dao chống giật nhảy sau mưa thường là dấu vết của nước thấm vào ổ cắm, hộp nối, chính những con đường của nước trong bài chữa thấm."
+  },
+  {
+   "id": "2026-12-05-4",
+   "why": "Rút hết rồi bật lại từng thiết bị chỉ tìm ra thứ gây nhảy; hỏi tiếp 'vì sao thiết bị ấy rò' là bước năm câu hỏi tại sao của bài tuần trước."
+  }
+ ],
+ "check": [
+  {
+   "q": "Cầu dao chống giật nhảy lại ngay cả khi đã rút hết thiết bị trong mạch. Điều đó gợi ý lỗi nằm ở đâu và nên làm gì?",
+   "a": "Lỗi nhiều khả năng nằm ở phần dây cố định (dây trong tường, ổ cắm, đèn, hộp nối bị ẩm hoặc hỏng) hoặc chính thiết bị bảo vệ. Để ở vị trí tắt và gọi thợ, không gạt lên gạt xuống nhiều lần."
+  },
+  {
+   "q": "Mô tả cách khoanh vùng khi aptomat nhảy mà không cần mở tủ điện.",
+   "a": "Tắt, rút phích mọi thiết bị trong mạch, gạt aptomat lên một lần; nếu giữ được thì bật lại từng thiết bị một, thiết bị nào làm nhảy là thủ phạm; nếu chỉ nhảy khi bật nhiều thứ cùng lúc thì là quá tải."
+  },
+  {
+   "q": "Vì sao 'cầu dao chống giật nhảy suốt nên bỏ đi cho đỡ phiền' là sai?",
+   "a": "Nó nhảy thường vì có dòng rò thật, ví dụ thanh đốt bình nóng lạnh nứt; bỏ nó đi là tháo chuông báo động, để điện rò ra nước hay vỏ máy mà không gì cắt."
+  }
+ ],
+ "try": "Lần tới có aptomat hay cầu dao chống giật nhảy (ở nhà hoặc cơ quan), hãy ghi lại ba điều trước khi gạt lên: cái nào nhảy, lúc đó đang chạy những thiết bị gì, và nó nhảy ngay hay sau một lúc."
+}
