@@ -109,7 +109,7 @@
   }
  ],
  "films": {
-  "total": 278,
+  "total": 279,
   "items": [
    {
     "t": "13 Ngày Trước Khi Tôi Chết",
@@ -833,7 +833,7 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 529,
+  "total": 528,
   "items": [
    {
     "t": "Loveless",
@@ -841,8 +841,8 @@
     "s": "loveless-2017",
     "f": "362360",
     "k": "0bd1a24c",
-    "p": "https://m.media-amazon.com/images/M/MV5BMzU3ODQ3MzQ5Nl5BMl5BanBnXkFtZTgwMDQwMDIzNDM@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BMzU3ODQ3MzQ5Nl5BMl5BanBnXkFtZTgwMDQwMDIzNDM@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "Lilya 4-ever",
@@ -858,8 +858,8 @@
     "s": "requiem-for-a-dream",
     "f": "51483",
     "k": "6e2573ae",
-    "p": "https://m.media-amazon.com/images/M/MV5BN2ZlMjIzZjctYzA2My00ZWYyLWI4ZjctMGI2NWYyNzFiZjAwXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BN2ZlMjIzZjctYzA2My00ZWYyLWI4ZjctMGI2NWYyNzFiZjAwXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "Salò, or the 120 Days of Sodom",
@@ -915,8 +915,8 @@
     "s": "christiane-f",
     "f": "47012",
     "k": "60906455",
-    "p": "https://m.media-amazon.com/images/M/MV5BOGIzNGMxYWQtNGI1Zi00ZGYxLThjZDUtODA1ZWU1NTM2NTM2XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BOGIzNGMxYWQtNGI1Zi00ZGYxLThjZDUtODA1ZWU1NTM2NTM2XkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "Ford v Ferrari",
@@ -5158,14 +5158,6 @@
     "pc": 1
    },
    {
-    "t": "Se7en",
-    "y": "1995",
-    "s": "se7en",
-    "f": "51345",
-    "k": "b4390103",
-    "pc": 1
-   },
-   {
     "t": "Knives Out",
     "y": "2019",
     "s": "knives-out-2019",
@@ -5193,5 +5185,5 @@
    }
   ]
  },
- "updated": "2026-12-07T21:46:30Z"
+ "updated": "2026-12-08T14:50:13Z"
 }
