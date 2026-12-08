@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-4",
+ "date": "2026-12-08",
+ "title": "Mop First, Then Find the Tap: Symptoms, Root Causes and When Each Deserves Your Attention",
+ "topic": "tư duy: triệu chứng và nguyên nhân gốc",
+ "kind": "small",
+ "lang": "en",
+ "minutes": 10,
+ "track": "D",
+ "role": "new",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "A symptom is what you notice, a cause is what produces it, and a root cause is the one you can change that stops it coming back. Contain the symptom fast, as Ford's 8D method does, but don't stop there; use a fishbone diagram because causes branch, and stop digging where the cause explains the problem, is within reach and prevents recurrence.",
+ "body": "It is eleven at night and the toilet is running again. You lift the lid off the cistern, jiggle the flush button, and the hiss stops. Problem solved, until tomorrow night. Most of us live with a handful of problems like this: the report that always comes back with the same formatting error, the colleague who is always late to the Monday meeting, the electricity bill that always causes a tense message in the flat's group chat. Each time, we deal with what we can see and move on.\n\nLast week's piece on the Five Whys (*Fix the Leak, Not the Stain*) argued for asking \"why\" until you get from where a problem shows up to where it is produced. This piece looks at the step before that question and the step after it: how to tell a symptom from a cause, why treating the symptom is sometimes exactly right, and how to stop at a root cause that is actually useful.\n\n## Symptom, cause, root cause\n\nThree words get used loosely, so it helps to pin them down.\n\n- A **symptom** is what you notice: the hiss in the cistern, the water bill that jumped, the ceiling stain.\n- A **cause** is what directly produces the symptom: water slipping past a worn rubber seal at the bottom of the cistern.\n- A **root cause** is the cause which, if you remove it, stops the problem from coming back, and which you can actually do something about: nobody in the house checks or replaces that seal, so it wears out unnoticed every few years.\n\nThe distinction matters because each level calls for a different action. Jiggling the button treats the symptom. Replacing the seal removes the cause. Putting \"check the toilet seals\" on the household's twice-yearly maintenance list addresses the root.\n\nBiologists and lawyers have their own version of this distinction: *proximate* cause (the immediate trigger) and *ultimate* cause (the deeper reason the trigger had an effect). The vocabulary changes; the idea is the same. Something near the event, something further back.\n\n## Treating the symptom is not a failure\n\nThe usual lesson is \"don't just treat symptoms\". That is half right. The other half is that you often *must* treat the symptom first, and quickly.\n\nEngineers at Ford formalised this in the 1980s in a problem-solving method later known as **8D** (eight disciplines), first documented in a 1987 team manual. One of its early steps is an **interim containment action**: something temporary that protects the customer while the team is still hunting for the root cause. Only later come the steps that verify the root cause and put in a **permanent corrective action**. Containment and correction are different jobs, done in that order.\n\nIn a house, containment is shutting the angle valve (*van khoá góc*) under a leaking basin before you go looking for the faulty part. It is putting a bucket under the drip from the ceiling. At work, it is phoning the citizen whose application was delayed and apologising, *before* the meeting about why applications are being delayed.\n\nSo the real mistake is not treating the symptom. It is **stopping there**: jiggling the toilet button every night for a year, repainting the stain every Tết, re-sending the corrected report every month without asking why the error keeps appearing. A useful rule of thumb:\n\n> Contain fast, then ask whether this will happen again. If it will, you are not done.\n\n## The opposite mistake: refusing to mop\n\nThere is a second failure that people who have just discovered root-cause thinking fall into. They refuse to deal with the symptom because \"that's just a band-aid\". The ceiling drips onto the floor while they draw diagrams. The citizen waits while the office debates process.\n\nRoot-cause analysis is slower than containment and needs calm. If the symptom is doing damage now, contain it first, then investigate. The two are partners, not rivals.\n\n## Why one chain of \"whys\" is often not enough\n\nThe Five Whys follows a single chain backwards. Real problems tend to branch. Take the tension in a shared flat over the electricity bill:\n\n1. Why was there an argument? Because the bill jumped and one person felt they were paying for someone else's air-conditioning.\n2. Why did that feel unfair? Because they split everything equally.\n3. Why equally? Because nobody ever discussed it; it was just the default.\n\nThat chain is real, but so are others. The bill also jumped because tiered pricing (*giá bậc thang*) makes the last kilowatt-hours the most expensive. And because the landlord may be charging above the regulated price. And because it was the hottest month of the year. Fix only one branch and the argument may come back in a new form.\n\nThis is where the **fishbone diagram** helps. Developed by the Japanese quality expert Kaoru Ishikawa, it puts the problem at the \"head\" and draws the main categories of possible cause as \"bones\" off the spine. The classic categories, often called the 6 Ms, are Materials, Machinery, Methods, Measurement, Manpower and Mother Nature (environment). You do not need to use those exact labels. For a household problem, something like *people, rules, equipment, prices, weather* works fine. The point is to force yourself to look in several directions before settling on \"the\" cause.\n\nFor the running toilet, a quick fishbone might show:\n\n- **Equipment**: a worn seal, a float set too high.\n- **Water**: hard water leaving deposits on the seal.\n- **Habits**: nobody notices because the sound is quiet.\n- **Rules**: no one is responsible for checking.\n\nEach bone suggests a different fix, and the cheapest lasting fix may be on a bone you would not have looked at first.\n\n## Where to stop digging\n\nAsk \"why\" enough times and you end up at gravity, human nature or the national economy. None of those are useful. A good place to stop has three features:\n\n1. **It explains the symptom.** If you removed it, the problem would not have happened.\n2. **It is within your reach.** You, your household or your team can change it.\n3. **Removing it prevents recurrence**, not just this one instance.\n\n\"The seal was worn\" passes the first test but not the third: you will replace it and it will wear out again. \"Nobody checks the seals\" passes all three, and leads to a cheap, permanent action. \"Rubber degrades over time\" fails the second test: you cannot change chemistry.\n\nAt work, \"the officer made a typing error\" explains one mistake. \"Officers re-type data from paper forms by hand\" explains why the mistakes keep coming, and is something a team can change. That is usually where root-cause thinking earns its keep in an office: it moves attention from *who slipped* to *what arrangement makes slipping likely*, which is also kinder to colleagues.\n\n## A short worked example\n\nA family's water bill doubles in one month.\n\n- **Contain**: check the meter overnight with every tap closed. The dial moves, so there is a leak. Shut the angle valve to the upstairs toilet; the dial stops. That is the leak isolated, and the bill stops climbing.\n- **Cause**: food colouring in the cistern shows water seeping past the flush valve. The seal is warped.\n- **Fishbone**: equipment (old seal), water (deposits), habits (the sound was heard for weeks and ignored), rules (no one checks).\n- **Root cause within reach**: no routine check. Corrective action: replace the seal now (the US Environmental Protection Agency suggests checking toilet flappers periodically and replacing them at least every five years), and add \"dye test every toilet\" to the list of things done when the seasons change.\n- **Check**: next month's bill and meter test.\n\nNotice that the first action was containment, the second was fixing the cause, and only the third touched the root.\n\n## How to practise\n\n- **Keep a two-column note** for one week. Each time you deal with a problem, at home or at work, write in the left column what you did to make it stop *now*, and in the right column what, if anything, you did so it will not come *back*. Empty right-hand cells are your list of unsolved problems.\n- **Ask the recurrence question** out loud once a day: \"Will this happen again?\" It is the shortest root-cause tool there is.\n- **Draw one fishbone** this week, by hand, for something that annoys you repeatedly. Five minutes, four or five bones. See whether the cause you assumed is the only one on the page.\n- **Name the stopping point.** When you think you have found the root, check it against the three tests: explains it, within reach, prevents recurrence.\n\nTreating symptoms keeps the house dry tonight. Finding root causes keeps it dry next year. A thoughtful person does both, in that order, and knows which one they are doing at any moment.",
+ "sources": [
+  {
+   "title": "Wikipedia: Eight disciplines problem solving",
+   "url": "https://en.wikipedia.org/wiki/Eight_disciplines_problem_solving"
+  },
+  {
+   "title": "ASQ: What is a Fishbone Diagram? Ishikawa Cause & Effect Diagram",
+   "url": "https://asq.org/quality-resources/fishbone"
+  },
+  {
+   "title": "US EPA WaterSense: Fix a Leak Week",
+   "url": "https://www.epa.gov/watersense/fix-leak-week"
+  }
+ ],
+ "unsure": [
+  "The proximate versus ultimate cause distinction is described from general knowledge; the reference page could not be opened in this session.",
+  "The three 'stopping tests' (explains it, within reach, prevents recurrence) are a teaching summary written for this piece, not a formal standard from 8D or another method."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-05-4",
+   "why": "That piece taught the Five Whys and its limits; this one adds what comes before (containing the symptom) and after (branching causes and where to stop)."
+  },
+  {
+   "id": "2026-12-07-4",
+   "why": "Elimination finds where a fault is; root-cause thinking asks why it happened and how to stop it returning."
+  },
+  {
+   "id": "2026-12-08-2",
+   "why": "The running toilet in today's repair piece is the worked example here: shut the valve, replace the seal, then fix the missing routine."
+  }
+ ],
+ "check": [
+  {
+   "q": "What is the difference between an interim containment action and a permanent corrective action, and in what order should they come?",
+   "a": "Containment is a temporary step that stops the damage now (shutting the valve, putting a bucket down); corrective action removes the verified cause so it does not recur. Contain first, then correct, and don't stop after containing."
+  },
+  {
+   "q": "Why might a single chain of 'whys' miss part of a problem, and what tool helps?",
+   "a": "Real problems usually have several contributing causes that branch; a fishbone (Ishikawa) diagram lays out categories of cause so you look in several directions before choosing a fix."
+  },
+  {
+   "q": "'The seal wore out' versus 'nobody checks the seals': which is the more useful root cause, and why?",
+   "a": "'Nobody checks the seals', because it explains the problem, is within the household's reach, and fixing it prevents recurrence; a worn seal will simply wear out again."
+  }
+ ],
+ "try": "For one week, keep a two-column note: what you did to make each small problem stop now, and what you did so it won't come back. At the end of the week, pick one empty right-hand cell and draw a quick fishbone for it."
+}
