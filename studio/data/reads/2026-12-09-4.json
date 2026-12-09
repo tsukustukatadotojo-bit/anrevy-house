@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-09-4",
+ "date": "2026-12-09",
+ "title": "Chín câu giữa tuần: ôn tìm lỗi trong nhà, báo giá, mái nóng và ba bài chặng trước",
+ "topic": "tư duy: ôn giãn cách giữa tuần",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 10,
+ "track": "D",
+ "role": "review",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "Chín câu ôn giãn cách: ba câu tuần điện nước (aptomat và chống giật, chia đôi nghi phạm, vòi rỉ và bồn cầu), ba câu tuần xây sửa nhà (hàng rào của báo giá, mái bê tông nóng, sửa nhà của bố mẹ) và ba câu chặng trước (động cơ xe máy, vì sao mây không mưa, Duy Tân Minh Trị).",
+ "body": "Giữa tuần, ôn lại chín bài ở ba khoảng cách khác nhau. Ba câu đầu lấy từ chính tuần này, tuần điện, nước và vận hành ngôi nhà: aptomat và cầu dao chống giật, cách tìm lỗi bằng chia đôi nghi phạm, và vòi rỉ, bồn cầu chảy. Ba câu tiếp theo quay về tuần xây nhà, sửa nhà: đọc báo giá xem nó bỏ sót gì, vì sao phòng dưới mái nóng như lò, và cách bàn với cả nhà khi sửa nhà của bố mẹ. Ba câu cuối đi xa hơn, về chặng trước: chiếc xe máy, hạt mưa và cuộc Duy Tân Minh Trị.\n\nCách ôn: đọc câu hỏi, tự trả lời thành tiếng hoặc trong đầu, rồi mới mở đáp án. Trả lời được ý chính là đủ, không cần đúng từng chữ. Câu nào bí, đừng đọc lại cả bài, chỉ mở bài gốc và tìm đúng đoạn có câu trả lời.\n\nHai mạch nên để ý hôm nay. Thứ nhất là mạch **tìm lỗi**: aptomat nhảy, bồn cầu chảy mãi, xe máy yếu khi leo dốc đều là những bài toán khoanh vùng, và bài chia đôi nghi phạm cho một cách làm chung. Thứ hai là mạch **nhìn ra phần bị giấu**: báo giá có hàng rào của nó, trần bê tông giữ nhiệt đến tận đêm, cuộc Duy Tân có nhiều cách đánh giá. Nếu chỉ có thời gian đọc lại một bài, hãy đọc lại bài chia đôi nghi phạm; nó nối được với gần như mọi việc sửa chữa trong tuần này và cả bài thông tắc bồn rửa hôm nay.",
+ "sources": [],
+ "unsure": [],
+ "connect": [
+  {
+   "id": "2026-12-07-4",
+   "why": "Bài chia đôi nghi phạm là sợi chỉ chung của ba câu tìm lỗi trong buổi ôn này, từ aptomat đến xe máy."
+  },
+  {
+   "id": "2026-12-01-4",
+   "why": "Bài hàng rào của con số là gốc của mạch thứ hai trong buổi ôn: hỏi xem một con số, một lời giải thích đang bỏ ngoài những gì."
+  }
+ ],
+ "check": [
+  {
+   "q": "Aptomat nhảy và cầu dao chống giật nhảy đang báo hai chuyện khác nhau nào? Khi cầu dao chống giật vẫn nhảy dù đã rút hết thiết bị thì nghĩ đến đâu?",
+   "a": "Aptomat nhảy báo quá tải hoặc chập; cầu dao chống giật nhảy báo đang có dòng rò. Rút hết thiết bị mà vẫn nhảy thì lỗi nhiều khả năng ở dây cố định, ổ cắm, hộp nối bị ẩm hay hỏng, hoặc chính thiết bị bảo vệ: để tắt và gọi thợ.",
+   "from": "2026-12-07-2"
+  },
+  {
+   "q": "Vì sao phép thử chia đôi nhóm nghi phạm hiệu quả hơn thử từng thứ một, và nó trả lời được câu hỏi gì, không trả lời được câu gì?",
+   "a": "Mỗi phép thử loại được một nửa số nghi phạm, nên n nghi phạm chỉ cần khoảng log2(n) lần thử (16 thứ khoảng 4 lần, 1.000 thứ khoảng 10 lần). Nó cho biết lỗi nằm ở đâu; còn vì sao lỗi xảy ra thì cần tư duy tìm nguyên nhân gốc.",
+   "from": "2026-12-07-4"
+  },
+  {
+   "q": "Làm sao biết bồn cầu chảy mãi là do rò qua van xả hay tràn qua ống tràn?",
+   "a": "Nhỏ vài giọt màu vào két, đợi 10–15 phút: màu xuống lòng bồn là rò qua van xả; không có màu mà nước vẫn chảy thì xem mực nước có chạm miệng ống tràn không, tức là phao đặt cao hoặc van cấp không đóng.",
+   "from": "2026-12-08-2"
+  },
+  {
+   "q": "Bốn câu hỏi nào nên đặt cho một bản báo giá trước khi so sánh tổng tiền?",
+   "a": "Đơn vị tính là gì; cái gì chắc chắn đã bao gồm; cái gì còn tạm tính và sẽ quyết toán ra sao; và những chi phí nào có thật nhưng không nằm trên giấy.",
+   "from": "2026-12-01-4"
+  },
+  {
+   "q": "Vì sao phòng dưới mái bê tông nóng nhất vào chập tối, và bật quạt không giải quyết được?",
+   "a": "Bê tông ngậm nhiệt, cần nhiều giờ để nhiệt đi hết bề dày rồi toả xuống đến tận đêm. Quạt chỉ làm không khí chuyển động, không tắt được cái trần đang nóng toả bức xạ xuống người.",
+   "from": "2026-12-06-2"
+  },
+  {
+   "q": "Khi sửa nhà của bố mẹ, vì sao nên bàn tiền với anh chị em cùng một lúc, và góp tiền sửa nhà có làm mình thành đồng chủ nhà không?",
+   "a": "Bàn cùng lúc để ai cũng nghe một thông tin, có tiếng nói và lựa chọn cách góp, tránh tin đi vòng. Góp tiền sửa không tự động thành đồng sở hữu; khi việc sửa chạm đến quyền ở, quyền sở hữu về sau thì nên làm giấy tờ đúng thủ tục.",
+   "from": "2026-12-05-3"
+  },
+  {
+   "q": "Trong động cơ bốn kỳ của xe máy, kỳ nào sinh ra lực, và vì sao xe vẫn quay đều qua ba kỳ còn lại?",
+   "a": "Chỉ kỳ nổ: bugi đánh lửa, hỗn hợp cháy đẩy piston xuống. Ba kỳ nạp, nén, xả không sinh công; trục khuỷu và bánh đà có quán tính đủ lớn để giữ đà quay qua các kỳ đó.",
+   "from": "2026-11-15-2"
+  },
+  {
+   "q": "Vì sao phần lớn các đám mây không bao giờ cho mưa xuống tới mặt đất?",
+   "a": "Cần khoảng một triệu giọt mây gộp lại mới thành một hạt mưa, qua va chạm kết hợp hoặc quá trình tinh thể băng, và việc đó cần thời gian và điều kiện: mây mỏng thiếu nước, dòng thăng yếu không giữ giọt đủ lâu, và mưa rơi xuống lớp không khí khô có thể bốc hơi hết trước khi chạm đất (virga).",
+   "from": "2026-11-15-4"
+  },
+  {
+   "q": "Nêu hai cách nhìn khác nhau của giới sử học về Duy Tân Minh Trị.",
+   "a": "Một cách xem đó là hình mẫu hiện đại hoá thành công: một nước ngoài phương Tây giữ được độc lập và công nghiệp hoá trong một thế hệ. Cách khác nối thể chế Minh Trị (quân đội trực thuộc Thiên hoàng, giáo dục đề cao trung thành) với chủ nghĩa quân phiệt dẫn tới 1945; người phản biện lại chỉ ra nền dân chủ Taishō và cho rằng khủng hoảng thập niên 1930 mới là nguyên nhân chính.",
+   "from": "2026-11-14-3"
+  }
+ ],
+ "try": ""
+}
