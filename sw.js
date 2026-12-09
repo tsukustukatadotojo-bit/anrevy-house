@@ -1,7 +1,7 @@
 /* Anrevy House — service worker: cho phép cài cả nhà thành app và mở được khi mạng chập chờn.
    Trang luôn lấy bản mới từ mạng trước; mất mạng thì dùng bản đã lưu gần nhất.
    Chỉ lưu trang + css/js/font nhỏ (không lưu ảnh gallery cho đỡ nặng máy). Studio có service worker riêng. */
-const CACHE = 'house-v2';
+const CACHE = 'house-v3';
 const SHELL = ['./', './login.html', './home.html', './site.webmanifest',
                './icons/icon-192.png', './icons/icon-512.png', './icons/favicon-32.png'];
 const KEEP = new Set(['style', 'script', 'font', 'manifest']);
