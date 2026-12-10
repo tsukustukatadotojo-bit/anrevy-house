@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-10-2",
+ "date": "2026-12-10",
+ "title": "Đừng hỏi bao nhiêu oát: đọc lumen, Kelvin và Ra để chọn bóng LED cho từng góc nhà",
+ "topic": "điện trong nhà: chọn bóng đèn LED",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 13,
+ "track": "B",
+ "role": "new",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "Oát đo điện đèn tiêu thụ, lumen mới đo độ sáng: muốn thay bóng tròn 60W thì tìm bóng LED khoảng 800 lumen. Bài giải thích hiệu suất lm/W, độ rọi lux cho từng phòng, nhiệt độ màu Kelvin, chỉ số hoàn màu Ra, tuổi thọ LED và cách chọn đèn bằng năm câu hỏi.",
+ "body": "Ngày trước đi mua bóng đèn, câu hỏi quen thuộc là \"bóng bao nhiêu oát?\". Bóng 40 oát cho phòng ngủ, 60 oát cho phòng khách, 100 oát cho chỗ cần sáng thật sáng. Với bóng sợi đốt, con số oát gần như nói hết: oát càng to, đèn càng sáng.\n\nBây giờ cầm một hộp bóng LED lên, mình thấy cả một dãy con số: 9W, 720 lm, 3000K, Ra > 80, 20.000 giờ, 150–250V. Hỏi \"bóng này sáng bằng bóng 60 oát ngày xưa không?\" thì người bán mỗi người nói một kiểu. Bài này giải thích các con số ấy nghĩa là gì, vì sao oát không còn là thước đo độ sáng, và cách chọn đèn cho từng góc nhà mà không phải đoán.\n\n## Oát là tiền điện, lumen mới là ánh sáng\n\nHiểu cho gọn:\n\n- **Oát (W)** đo **công suất tiêu thụ**: đèn ăn bao nhiêu điện mỗi giờ. Nó quyết định tiền điện.\n- **Lumen (lm)**, hay quang thông, đo **lượng ánh sáng** đèn phát ra. Nó quyết định độ sáng.\n\nVới bóng sợi đốt, hai con số này đi cùng nhau vì công nghệ của mọi bóng sợi đốt na ná nhau: dòng điện nung một sợi dây kim loại nóng đến phát sáng. Phần lớn năng lượng biến thành nhiệt chứ không thành ánh sáng. Theo chương trình Energy Star của Mỹ, bóng sợi đốt thải khoảng 90% năng lượng dưới dạng nhiệt. Ai từng chạm tay vào bóng đèn tròn vừa tắt đều biết điều đó.\n\nLED thì khác. Nó phát sáng nhờ một chất bán dẫn, gần như không phải \"nung\" gì cả. Energy Star cho biết LED tạo ra ánh sáng hiệu quả hơn bóng sợi đốt tới khoảng 90%. Kết quả là một bóng LED chỉ 8 đến 10 oát đã sáng ngang bóng sợi đốt 60 oát. Lúc này, nhìn oát để đoán độ sáng là nhìn nhầm chỗ.\n\n### Bảng quy đổi dễ nhớ\n\nEnergy Star đưa ra mức lumen tối thiểu để một bóng LED được coi là tương đương với bóng sợi đốt quen thuộc:\n\n- Tương đương bóng 40W: khoảng **450 lumen**\n- Tương đương bóng 60W: khoảng **800 lumen**\n- Tương đương bóng 75W: khoảng **1.100 lumen**\n- Tương đương bóng 100W: khoảng **1.600 lumen**\n\nCách nhớ thô: bóng sợi đốt cũ cứ 1 oát tạo chừng 11 đến 16 lumen (suy ra từ bảng trên). Khi muốn thay một bóng tròn 60 oát của bà, hãy tìm bóng LED khoảng 800 lumen, chứ đừng tìm \"bóng 60 oát LED\".\n\n### Hiệu suất: lumen chia cho oát\n\nKhi đã có cả hai con số, chia lumen cho oát, mình có **hiệu suất phát quang** (lm/W): mỗi oát điện cho ra bao nhiêu lumen. Đây là con số cho biết bóng nào tiết kiệm điện hơn.\n\nLấy ví dụ một bóng LED bulb phổ biến của Rạng Đông, mẫu A60N1 9W ánh sáng 3000K: quang thông 720 lm, tức khoảng 80 lm/W. Nếu cùng chỗ đó có một bóng khác cũng 720 lm nhưng chỉ ăn 7W, bóng thứ hai tiết kiệm điện hơn khoảng một phần năm. Lời khuyên của nhóm bảo vệ người tiêu dùng PIRG (Mỹ) rất thực tế: giữa hai bóng LED có cùng lumen, cùng màu ánh sáng và cùng chỉ số hoàn màu, bóng nào ít oát hơn thì tiết kiệm hơn.\n\nỞ Việt Nam, Nhà nước cũng đang loại dần đèn kém hiệu suất. Theo Quyết định 14/2023/QĐ-TTg, có hiệu lực từ 15/7/2023, bóng huỳnh quang compact (đèn \"com-pắc\") kém hiệu suất bị loại bỏ ngay từ ngày quyết định có hiệu lực, còn bóng LED không đạt mức hiệu suất tối thiểu theo tiêu chuẩn TCVN 11844:2017 bị loại bỏ từ 1/4/2025. Mua đèn ở nơi đàng hoàng, có thương hiệu rõ ràng là cách đơn giản để tránh hàng không đạt chuẩn.\n\n## Bao nhiêu lumen là đủ cho một căn phòng\n\nLumen đo ánh sáng đèn phát ra, nhưng thứ mắt mình cảm nhận là ánh sáng **rơi xuống bề mặt**: mặt bàn, trang sách, sàn bếp. Đại lượng này gọi là **độ rọi**, đo bằng **lux**. Một lux là một lumen trải đều trên một mét vuông.\n\nCông thức đơn giản: độ rọi (lux) = quang thông (lm) chia diện tích (m²). Một nguồn 1.000 lm chiếu đều lên 10 m² cho khoảng 100 lux.\n\nCác mức độ rọi thường được khuyến nghị cho nhà ở:\n\n- **Phòng ngủ, hành lang, ban công:** từ 100 lux trở lên\n- **Phòng khách:** từ 300 lux trở lên\n- **Bàn học, chỗ đọc sách:** khoảng 300 lux trở lên (mức thường dùng cho phòng học)\n- **Bếp:** từ 500 lux trở lên, vì đây là nơi cầm dao, nhìn màu thức ăn\n\n### Thử tính cho một phòng khách\n\nPhòng khách 15 m², muốn đạt 300 lux. Theo công thức, cần 300 × 15 = 4.500 lumen. Nhưng thực tế không phải lumen nào cũng rơi đúng xuống mặt phòng: một phần bị tường, trần hấp thụ, một phần bị chao đèn che, đèn lâu ngày cũng giảm sáng. Vì vậy con số tính được nên xem là mức tối thiểu, và nên dư ra một chút.\n\nVới bóng 720 lm như ví dụ trên, 4.500 lm tương đương khoảng 6 bóng, tổng chừng 54W. Nghe nhiều, nhưng nhiều nhà thực tế chia ra: một đèn trần chính, vài đèn âm trần, một đèn cây cạnh sofa. Không cần mọi chỗ trong phòng đều sáng như nhau; chỗ ngồi đọc cần sáng, góc tủ trang trí thì không.\n\nHai mẹo cho người không muốn tính:\n\n- **Phòng tường sáng màu** cần ít đèn hơn phòng tường tối, vì tường trắng hắt sáng lại.\n- **Chia lớp ánh sáng**: một nguồn sáng chung cho cả phòng, cộng với đèn riêng cho chỗ làm việc (bàn học, bếp, gương). Cách này vừa đủ sáng ở chỗ cần, vừa đỡ tốn điện ở chỗ không cần.\n\n## Ánh sáng vàng hay trắng: nhiệt độ màu\n\nCon số **K (Kelvin)** trên hộp đèn không phải là độ nóng của bóng, mà là **màu** của ánh sáng. K càng thấp, ánh sáng càng ngả vàng ấm; K càng cao, càng ngả trắng xanh. Theo Energy Star:\n\n- **2.200 đến 3.000K** (trắng ấm, vàng): hợp với phần lớn không gian trong nhà, nhất là phòng ngủ, phòng khách buổi tối\n- **3.500 đến 4.100K** (trắng trung tính): hợp với bếp, chỗ làm việc\n- **5.000 đến 6.500K** (ánh sáng ban ngày, trắng xanh): hợp cho việc đọc, nơi cần nhìn rõ chi tiết\n\nỞ Việt Nam, rất nhiều nhà quen dùng đèn trắng 6.500K cho mọi phòng, vì đèn tuýp huỳnh quang ngày trước chủ yếu là ánh sáng trắng, và \"trắng thì sáng\". Nhóm PIRG lưu ý ánh sáng trên 5.000K, xanh như ban ngày, thường không được ưa chuộng trong nhà ở. Đó là chuyện gu và thói quen, không có đúng sai tuyệt đối. Nhưng nếu phòng khách nhà mình buổi tối cứ thấy \"lạnh lẽo như phòng khám\", rất có thể thủ phạm là con số 6.500K.\n\nCách chọn gợi ý:\n\n- Phòng ngủ: 2.700 đến 3.000K\n- Phòng khách: 3.000 đến 4.000K, hoặc chọn bóng đổi màu được\n- Bếp, nhà tắm: 3.000 đến 4.000K\n- Bàn học, bàn làm việc: 4.000 đến 5.000K\n- Ngoài sân, cầu thang: tuỳ ý, ưu tiên đủ sáng\n\nMột mẹo nhỏ: trong cùng một phòng, nên dùng bóng cùng nhiệt độ màu. Một bóng vàng cạnh một bóng trắng xanh làm căn phòng trông lệch và chắp vá.\n\n## Màu thức ăn có \"thật\" không: chỉ số hoàn màu\n\nCon số **Ra** hoặc **CRI** (chỉ số hoàn màu) cho biết dưới ánh đèn ấy, màu sắc của đồ vật hiện lên tự nhiên đến đâu, thang từ 0 đến 100. Ánh sáng mặt trời được coi là chuẩn.\n\n- **Ra trên 80**: mức phổ biến của bóng LED gia dụng tử tế, đủ cho sinh hoạt bình thường.\n- **Ra trên 90**: màu sắc trung thực hơn rõ; đáng chọn cho bếp (nhìn thịt cá có tươi không), bàn trang điểm, chỗ chọn quần áo, vẽ tranh.\n\nPIRG khuyên chọn CRI trên 90 khi có thể, nhưng cũng lưu ý nhà sản xuất không bắt buộc phải công bố con số này, nên không phải hộp đèn nào cũng ghi. Thiếu thông tin thì xem đánh giá của người mua hoặc chọn hãng có thông số rõ ràng.\n\n## Tuổi thọ 20.000 giờ nghĩa là gì\n\nBóng sợi đốt \"chết\" theo kiểu đứt dây tóc: đang sáng thì phụt tắt. LED thường không chết như thế. Theo Energy Star, LED chủ yếu **mờ dần** theo thời gian. Vì vậy tuổi thọ của LED được định nghĩa là thời điểm ánh sáng **giảm 30%** so với ban đầu, chứ không phải lúc bóng tắt hẳn.\n\nCon số 20.000 giờ trên hộp, nếu bật 5 giờ mỗi ngày, tương đương hơn 10 năm. Nhưng hai điều cần biết:\n\n- **Nhiệt là kẻ thù của LED.** Energy Star nói quản lý nhiệt là yếu tố quan trọng nhất với hiệu năng của LED: bóng chạy càng nóng, ánh sáng giảm càng nhanh, tuổi thọ càng ngắn. Bóng LED nhét trong chao kín, hộp đèn kín, đèn âm trần không thoát nhiệt sẽ nhanh \"già\" hơn. PIRG khuyên với những chỗ kín như vậy, nên chọn loại bóng ghi rõ là dùng được cho đèn kín.\n- **Phần hay hỏng nhất thường là bộ nguồn** bên trong bóng (mạch biến dòng điện xoay chiều thành dòng phù hợp cho chip LED), chứ không phải chip. Bóng rẻ tiền tiết kiệm ở chỗ này. Điện áp chập chờn, lúc cao lúc thấp cũng làm bộ nguồn mau hỏng. Bóng ghi dải điện áp rộng (ví dụ 150 đến 250V) chịu được điện yếu ở vùng xa tốt hơn.\n\n## Mấy chuyện hay gặp\n\n### Bóng LED cắm vào dimmer cũ thì nhấp nháy, kêu rè\n\nKhông phải bóng LED nào cũng chỉnh độ sáng được. Nếu nhà có công tắc chiết áp (dimmer), phải chọn bóng ghi \"dimmable\" và hợp với loại dimmer đó. PIRG cảnh báo lắp sai có thể gây nhấp nháy, kêu rè và làm bóng mau hỏng.\n\n### Đèn hơi nhấp nháy, nhìn lâu mỏi mắt\n\nMột số bóng giá rẻ có bộ nguồn kém, ánh sáng dao động rất nhanh mà mắt không nhận ra rõ nhưng có thể gây mỏi. Một cách kiểm tra nhiều người dùng là soi camera điện thoại vào bóng đèn: nếu màn hình hiện các sọc đen chạy ngang, đèn có thể đang nhấp nháy. Cách này chỉ là kiểm tra thô, không thay được thiết bị đo. Với đèn bàn học của trẻ, nên chọn loại có công bố \"không nhấp nháy\".\n\n### Tắt công tắc rồi mà bóng vẫn le lói\n\nHiện tượng bóng LED còn sáng mờ hay chớp chớp khi đã tắt công tắc thường liên quan đến cách đi dây hoặc công tắc có đèn báo, khiến một dòng điện rất nhỏ vẫn chạy qua. Nó không nhất thiết nguy hiểm, nhưng nếu công tắc đang ngắt dây trung tính thay vì dây pha thì nên nhờ thợ điện xem lại, vì khi đó đuôi đèn vẫn có điện dù đã tắt.\n\n## Tiền điện của một bóng đèn\n\nThử so một chỗ bật đèn 5 giờ mỗi ngày, 30 ngày:\n\n- Bóng sợi đốt 60W: 60 × 5 × 30 = 9.000 Wh, tức **9 số điện** mỗi tháng.\n- Bóng LED 9W sáng gần tương đương: 9 × 5 × 30 = 1.350 Wh, tức khoảng **1,35 số điện**.\n\nTheo biểu giá điện từ 1/11/2026, nếu số điện ấy rơi vào bậc 3 (2.894 đồng/kWh chưa thuế, khoảng 3.130 đồng sau thuế 8%), bóng sợi đốt tốn khoảng 28.000 đồng mỗi tháng, bóng LED khoảng 4.200 đồng. Với một ngôi nhà có mười mấy bóng, chênh lệch không nhỏ, và nhớ rằng số điện thêm vào cuối tháng luôn là số đắt nhất.\n\nNgày nay bóng sợi đốt gần như đã biến mất khỏi nhà ở, nên phép so sánh thực tế hơn là giữa hai bóng LED. Ở đó, lumen trên oát và chất lượng bộ nguồn mới là điều đáng bận tâm.\n\n## Tóm lại: năm câu hỏi khi đứng trước kệ đèn\n\n1. **Chỗ này cần sáng bao nhiêu?** Nhìn lumen, không nhìn oát. Thay bóng tròn 60W thì tìm khoảng 800 lm.\n2. **Ánh sáng màu gì?** Phòng nghỉ thì ấm (2.700 đến 3.000K), chỗ làm việc thì trung tính đến trắng (4.000 đến 5.000K).\n3. **Màu đồ vật có cần trung thực không?** Bếp, bàn trang điểm thì chọn Ra trên 90 nếu có.\n4. **Bóng sẽ nằm ở đâu?** Chao kín, âm trần thì cần bóng chịu nhiệt; có dimmer thì cần bóng dimmable.\n5. **Cùng độ sáng, bóng nào ít oát hơn?** Chọn hãng có thông số rõ ràng, dải điện áp rộng nếu điện nhà hay chập chờn.\n\nHiểu năm câu này, lần sau đứng trước kệ đèn trong siêu thị điện máy, mình sẽ không cần hỏi \"bóng này bằng mấy oát ngày xưa\" nữa.",
+ "sources": [
+  {
+   "title": "ENERGY STAR: Light Bulb Purchasing Guide (2020)",
+   "url": "https://www.energystar.gov/sites/default/files/asset/document/Light%20Bulb%20Purchasing%20Guide%5F16Mar2020.pdf"
+  },
+  {
+   "title": "ENERGY STAR: Learn About LED Lighting",
+   "url": "https://www.energystar.gov/products/lighting_fans/light_bulbs/learn_about_led_bulbs"
+  },
+  {
+   "title": "PIRG: Buying LED bulbs: What to look for",
+   "url": "https://pirg.org/resources/buying-led-bulbs-what-to-look-for/"
+  },
+  {
+   "title": "FPT Shop: Độ rọi là gì? Cách tính độ rọi và độ rọi tiêu chuẩn của một số không gian",
+   "url": "https://fptshop.com.vn/tin-tuc/dien-may/do-roi-la-gi-162244"
+  },
+  {
+   "title": "Bảo An: Thông số bóng LED bulb Rạng Đông A60N1/9W.H (3000K)",
+   "url": "https://baoanjsc.com.vn/products/led-bulb-rangdong-A60N1-9W-H-3000K_471326_en.aspx"
+  },
+  {
+   "title": "LuatVietnam (English): Quyết định 14/2023/QĐ-TTg về danh mục và lộ trình loại bỏ phương tiện, thiết bị hiệu suất năng lượng thấp",
+   "url": "https://english.luatvietnam.vn/dien-luc/decision-14-2023-qd-ttg-list-of-energy-consuming-devices-and-equipment-subject-to-elimination-253382-d1.html"
+  }
+ ],
+ "unsure": [
+  "Các mức độ rọi cho nhà ở (phòng khách từ 300 lux, phòng ngủ từ 100 lux, bếp từ 500 lux) lấy từ một bài phổ biến kiến thức, bài ấy không dẫn tiêu chuẩn Việt Nam cụ thể.",
+  "Mẹo soi camera điện thoại để phát hiện đèn nhấp nháy là kinh nghiệm phổ biến, không phải phương pháp đo chuẩn.",
+  "Giải thích về bóng LED còn sáng mờ khi tắt công tắc và chuyện công tắc ngắt nhầm dây trung tính là kiến thức điện phổ thông, không lấy từ nguồn đã mở; nên để thợ điện kiểm tra thực tế.",
+  "Nhận định bộ nguồn là bộ phận hay hỏng nhất của bóng LED là kinh nghiệm chung, chưa có số liệu kiểm chứng trong bài."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-09-1",
+   "why": "Phép tính tiền điện của bóng đèn dùng biểu giá 5 bậc từ bài hoá đơn điện, và nhắc lại rằng số điện thêm vào cuối tháng là số đắt nhất."
+  },
+  {
+   "id": "2026-12-07-1",
+   "why": "Bài điện trong nhà giải thích dây pha và dây trung tính, giúp hiểu vì sao công tắc phải ngắt dây pha và vì sao bóng còn le lói khi tắt có thể là dấu hiệu đi dây sai."
+  },
+  {
+   "id": "2026-12-10-1",
+   "why": "Cùng ngày, bài bếp gas so hiệu suất bếp gas với bếp từ; bài này áp cùng một ý, hiệu suất lumen trên oát, vào chuyện chọn bóng đèn."
+  }
+ ],
+ "check": [
+  {
+   "q": "Muốn thay một bóng sợi đốt 60W bằng bóng LED sáng tương đương, nên nhìn con số nào trên hộp và chọn khoảng bao nhiêu?",
+   "a": "Nhìn lumen chứ không nhìn oát; bóng 60W cũ tương đương khoảng 800 lumen."
+  },
+  {
+   "q": "Hai bóng LED cùng 720 lumen, cùng 3000K, một bóng 9W, một bóng 7W: bóng nào tốt hơn về tiền điện, và con số nào cho biết điều đó?",
+   "a": "Bóng 7W, vì hiệu suất lumen trên oát cao hơn (khoảng 103 lm/W so với 80 lm/W), cùng độ sáng mà tốn ít điện hơn."
+  },
+  {
+   "q": "Vì sao bóng LED đặt trong chao kín hay âm trần không thoát nhiệt lại nhanh mờ hơn, và tuổi thọ LED được tính thế nào?",
+   "a": "Nhiệt làm LED giảm sáng nhanh và rút ngắn tuổi thọ. Tuổi thọ LED tính đến lúc ánh sáng giảm 30% so với ban đầu, chứ không phải lúc bóng tắt hẳn."
+  }
+ ],
+ "try": "Tuần này lấy một bóng đèn trong nhà (hoặc hộp của nó) và đọc ba con số: lumen, Kelvin, Ra. Thử đoán căn phòng ấy đang được bao nhiêu lux bằng cách chia tổng lumen cho diện tích, rồi xem cảm giác sáng tối của mình có khớp không."
+}
