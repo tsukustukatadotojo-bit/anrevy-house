@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-12-2",
+ "date": "2026-12-12",
+ "title": "Điều hoà không làm ra lạnh: bơm nhiệt, inverter và vì sao nên đặt 26 độ",
+ "topic": "điện trong nhà: điều hoà vận hành và dùng tiết kiệm",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 13,
+ "track": "B",
+ "role": "new",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "Điều hoà không tạo ra lạnh mà bơm nhiệt từ trong phòng ra ngoài trời nhờ môi chất bay hơi ở dàn lạnh và ngưng tụ ở dàn nóng; chênh lệch trong ngoài càng lớn thì càng tốn điện, nên 26 độ cộng một chiếc quạt là điểm cân bằng hợp lý. Bài giải thích inverter lời ở đâu, cách chọn công suất, đọc CSPF trên nhãn và tự vệ sinh lưới lọc.",
+ "body": "Giữa trưa tháng Sáu, ngoài trời 37 độ, bấm một cái nút, mười phút sau căn phòng mát rượi. Chiếc điều hoà đã thành thứ quen thuộc đến mức ít ai tự hỏi: cái lạnh ấy từ đâu ra? Vì sao EVN năm nào cũng khuyên đặt 26 độ trở lên, chứ không phải 22 hay 24? Vì sao máy \"inverter\" đắt hơn mà người bán vẫn nói là lời? Và vì sao một chiếc máy dùng vài năm không vệ sinh lại vừa kém mát vừa tốn điện hơn?\n\nTrả lời tận gốc mấy câu này cần đúng một ý: **điều hoà không tạo ra lạnh. Nó bơm nhiệt từ trong phòng ra ngoài trời.** Hiểu được ý đó, mọi lời khuyên dùng điều hoà cho đúng đều tự nhiên mà ra.\n\n## Lạnh không được \"làm ra\", nhiệt được \"chở đi\"\n\n### Mồ hôi và cồn trên tay\n\nThoa một ít cồn lên mu bàn tay, ta thấy mát ngay. Cồn bay hơi, và để bay hơi nó cần năng lượng, nó lấy năng lượng ấy từ da mình dưới dạng nhiệt. Mồ hôi làm mát cơ thể theo cùng cách. Chiều ngược lại cũng đúng: khi hơi nước ngưng tụ thành nước (như hơi nước trong nồi đọng lên vung), nó nhả nhiệt ra.\n\nĐiều hoà khai thác đúng cặp hiện tượng này, với một chất lỏng đặc biệt gọi là **môi chất lạnh** (người thợ quen gọi là \"gas điều hoà\", ví dụ R32, R410A). Môi chất này sôi ở nhiệt độ rất thấp, nên chỉ cần thay đổi áp suất là có thể bắt nó bay hơi ở trong nhà và ngưng tụ ở ngoài trời.\n\n### Bốn bộ phận, một vòng tròn kín\n\nMôi chất chạy mãi trong một vòng ống đồng kín nối giữa **dàn lạnh** (cục trong nhà) và **dàn nóng** (cục ngoài trời), qua bốn chặng:\n\n1. **Dàn lạnh: bay hơi, hút nhiệt.** Môi chất lỏng, áp suất thấp, rất lạnh, đi vào dàn lạnh. Quạt dàn lạnh thổi không khí trong phòng qua các lá tản nhiệt. Môi chất hút nhiệt của không khí, sôi lên thành hơi. Không khí mất nhiệt, thổi ra mát.\n2. **Máy nén: ép hơi.** Hơi môi chất được kéo ra ngoài, vào máy nén nằm trong cục nóng. Máy nén ép hơi lại, làm áp suất và nhiệt độ của nó tăng vọt, nóng hơn cả không khí ngoài trời giữa trưa hè. Đây là bộ phận ăn điện nhiều nhất.\n3. **Dàn nóng: ngưng tụ, nhả nhiệt.** Hơi nóng đi qua dàn nóng, quạt dàn nóng thổi gió ngoài trời qua. Vì môi chất nóng hơn không khí ngoài trời, nhiệt đi từ môi chất ra không khí; môi chất nguội đi và ngưng lại thành lỏng. Đó là luồng gió nóng hầm hập ta thấy phả ra từ cục nóng.\n4. **Van tiết lưu: hạ áp.** Môi chất lỏng áp suất cao đi qua một chỗ thắt hẹp (ống mao hoặc van tiết lưu), áp suất tụt đột ngột, nhiệt độ tụt theo, rồi quay lại dàn lạnh, bắt đầu vòng mới.\n\nNhư vậy, nhiệt trong phòng được môi chất \"chở\" ra ngoài, và điện chủ yếu được dùng để chạy máy nén, tức là để ép nhiệt đi ngược chiều tự nhiên của nó (từ chỗ mát ra chỗ nóng). Cái tủ lạnh trong bếp làm đúng việc ấy với khoang tủ.\n\n### Nước nhỏ giọt từ đâu\n\nKhông khí trong phòng mang theo hơi nước. Khi đi qua dàn lạnh lạnh buốt, hơi nước ngưng lại thành giọt trên lá tản nhiệt, như hơi nước đọng ngoài cốc trà đá. Nước ấy chảy vào máng rồi theo ống thoát ra ngoài. Vì thế điều hoà vừa làm mát vừa làm khô không khí, và chế độ \"Dry\" thực chất là cho máy chạy nhẹ để hút ẩm là chính. Ống thoát nước tắc hoặc dốc ngược là lý do quen thuộc khiến dàn lạnh chảy nước xuống tường.\n\n## Vì sao 26 độ\n\n### Bơm càng xa, càng tốn sức\n\nHình dung việc bơm nước từ ao lên bể. Bể càng cao so với mặt ao, máy bơm càng tốn điện cho mỗi khối nước. Điều hoà cũng vậy, chỉ thay độ cao bằng **chênh lệch nhiệt độ**: phòng càng lạnh so với ngoài trời, máy nén càng phải ép mạnh để đẩy nhiệt ra, và mỗi đơn vị nhiệt chở ra càng tốn điện hơn. Thêm nữa, phòng càng lạnh thì nhiệt từ tường, mái, cửa kính càng ùa vào nhanh, máy càng phải chạy nhiều.\n\nVì thế đặt 20 độ không làm phòng mát nhanh hơn đáng kể (máy vẫn chạy hết công suất như khi đặt 26 độ), nó chỉ làm máy chạy lâu hơn để kéo phòng xuống mức thấp hơn và giữ ở đó.\n\n### Mỗi độ đáng bao nhiêu\n\nCác con số được công bố khác nhau tuỳ nguồn và điều kiện. Cẩm nang tiết kiệm điện trong gia đình đăng trên cổng thông tin tỉnh Hà Nam (cũ) năm 2025 ghi: tăng nhiệt độ cài đặt thêm 1 độ tiết kiệm khoảng 1 đến 3% điện. Một chuyên gia năng lượng được Tạp chí Công Thương dẫn trong bài về chiến dịch \"Hà Nội 26+\" của EVNHANOI (tháng 5/2026) nói con số khoảng 3 đến 5%. Dù lấy mức nào, kéo từ 22 lên 26 độ là bốn bậc, cộng lại không nhỏ, nhất là khi điều hoà, theo cùng cuốn cẩm nang, có thể chiếm 30 đến 60% điện năng của một hộ gia đình mùa nóng. Nhớ lại bài về giá điện bậc thang đầu tuần: phần điện dùng thêm ấy rơi vào bậc giá cao nhất.\n\nBộ Công Thương từ nhiều năm nay khuyến nghị đặt 26 đến 27 độ trở lên và dùng kèm quạt. Cẩm nang nói trên còn gợi ý chỉnh theo trời: ngoài trời 30 độ thì trong phòng 24 đến 26; ngoài trời 34 độ thì 26 đến 28; trên 35 độ thì 27 đến 29. Ý chung là đừng để chênh lệch trong ngoài quá lớn, vừa đỡ tốn điện, vừa đỡ \"sốc nhiệt\" khi đi ra đi vào.\n\n### Quạt: món rẻ nhất trong phòng\n\nCảm giác nóng hay mát không chỉ phụ thuộc vào nhiệt độ mà còn vào gió trên da: gió giúp mồ hôi bay hơi nhanh hơn. Một chiếc quạt chạy số nhỏ tốn điện chỉ bằng một phần nhỏ của điều hoà, nhưng giúp 27 độ có gió dễ chịu không kém 25 độ lặng gió. Cẩm nang Hà Nam tính kết hợp quạt và đặt 26 đến 29 độ có thể tiết kiệm thêm 3 đến 5%.\n\n## Inverter: chạy đều thay vì bật tắt\n\n### Máy thường: hoặc hết sức, hoặc nghỉ\n\nMáy nén của điều hoà thường (non-inverter) chỉ có hai trạng thái: chạy hết công suất hoặc tắt. Phòng nóng thì máy chạy hết cỡ; đạt nhiệt độ cài đặt thì tắt; phòng ấm lên một chút lại khởi động hết cỡ. Mỗi lần khởi động là một lần tốn điện và gây tiếng \"cạch\" quen thuộc.\n\n### Máy inverter: chạy chậm lại\n\nMáy inverter có bộ biến tần điều khiển tốc độ máy nén. Khi phòng còn nóng, máy chạy nhanh; khi phòng đã mát, máy hạ tốc độ xuống thấp (theo bài của VietNamNet tháng 6/2026, khoảng 30 đến 40% công suất) và chạy đều để giữ nhiệt độ, không tắt hẳn. Giống như đi xe máy giữ đều ga trên đường trường thay vì cứ rồ ga rồi phanh.\n\nNhà sản xuất nói inverter tiết kiệm khoảng 20 đến 60% điện so với máy thường. Khoảng cách rộng như vậy vì mức tiết kiệm phụ thuộc nhiều vào cách dùng. Inverter **ít lợi** khi:\n\n- chỉ bật một hai tiếng rồi tắt (máy chưa kịp chuyển sang chạy chậm);\n- đặt nhiệt độ quá thấp, máy luôn phải chạy nhanh;\n- công suất máy không hợp với phòng;\n- phòng cách nhiệt kém, nắng chiếu thẳng (bài tuần trước về mái nóng);\n- máy bẩn.\n\nCũng theo VietNamNet, inverter thường đắt hơn khoảng 1 đến 2 triệu đồng so với máy thường cùng công suất, và đáng đầu tư nếu dùng trên 4 đến 6 tiếng mỗi ngày, nhất là ban đêm.\n\n## Chọn đúng cỡ và đọc nhãn\n\n### Công suất theo diện tích\n\nCẩm nang Hà Nam đưa ra mức tham khảo:\n\n- phòng dưới 15 m²: 9.000 BTU (khoảng 1 ngựa, tức 1 HP);\n- 15 đến 25 m²: 12.000 BTU (khoảng 1,5 HP);\n- 25 đến 35 m²: 18.000 BTU (khoảng 2 HP);\n- 35 đến 40 m²: 24.000 BTU (khoảng 2,5 HP).\n\nĐây chỉ là điểm xuất phát. Phòng tầng áp mái, nhiều kính, hướng tây, đông người thì cần lớn hơn. Panasonic giải thích hai cái sai ngược nhau: máy quá nhỏ phải chạy hết sức liên tục mà phòng vẫn không mát; máy quá lớn thì bật tắt liên tục, cũng tốn điện và hút ẩm kém.\n\n### Ngôi sao trên nhãn\n\nĐiều hoà bán ở Việt Nam phải dán nhãn năng lượng, với số sao từ 1 đến 5; càng nhiều sao càng hiệu quả. Chỉ số đứng sau các ngôi sao là **CSPF** (hiệu suất làm lạnh theo mùa): đại thể là trong một mùa nóng, mỗi đơn vị điện tiêu thụ chở được bao nhiêu đơn vị nhiệt ra ngoài. CSPF càng cao càng tốt. Tiêu chuẩn TCVN 7830:2021 về hiệu suất năng lượng của điều hoà không ống gió được áp dụng làm mức hiệu suất năng lượng tối thiểu từ 1/4/2025, nên những máy quá kém đã không còn được bán. Khi so hai máy cùng công suất, nhìn CSPF trên nhãn là cách nhanh nhất.\n\n## Vệ sinh và lắp đặt: phần mình tự làm được\n\n### Lưới lọc: mười lăm phút mỗi quý\n\nLưới lọc là tấm lưới nhựa mỏng ngay dưới nắp dàn lạnh. Bụi bám dày làm gió đi qua khó, dàn lạnh nhận ít không khí, máy kém mát và phải chạy lâu hơn. Cẩm nang Hà Nam khuyên vệ sinh lưới lọc ba tháng một lần và bảo dưỡng tổng thể mỗi năm một lần, giúp tiết kiệm khoảng 5 đến 7% điện. Các bước:\n\n1. Tắt máy bằng điều khiển, rồi ngắt aptomat của điều hoà.\n2. Mở nắp mặt dàn lạnh (thường lật lên), rút hai tấm lưới lọc ra.\n3. Hút bụi hoặc rửa lưới dưới vòi nước nhẹ, có thể dùng chút xà phòng loãng và bàn chải mềm. Không dùng nước nóng, không chà mạnh.\n4. Để lưới khô tự nhiên trong bóng râm rồi mới lắp lại.\n5. Đóng nắp, bật aptomat, bật máy.\n\nPhần bên trong (lá tản nhiệt dàn lạnh, quạt lồng sóc, dàn nóng, kiểm tra gas) nên để thợ làm khi bảo dưỡng hằng năm, vì có bo mạch điện tử và cần bơm rửa áp lực.\n\n### Dàn nóng cần thở\n\nDàn nóng là nơi nhiệt được đổ ra. Nếu nó bị kẹp sát tường, bị chuồng cọp vây kín, bị phơi đồ che, hay đặt ở góc nắng chiếu cả chiều, gió nóng thổi ra lại quẩn quanh rồi bị hút vào, máy phải làm việc vất vả hơn. Cẩm nang Hà Nam khuyên dàn nóng cách tường khoảng 15 cm và phía trước thông thoáng khoảng 1,5 m, có thể tiết kiệm 5 đến 10% điện.\n\n### Vài thói quen nhỏ\n\n- Đóng cửa phòng khi chạy máy; không là quần áo, sấy tóc trong phòng đang chạy điều hoà.\n- Chế độ làm lạnh nhanh (Turbo, Powerful) chỉ dùng lúc đầu, khoảng 20 phút rồi chuyển về bình thường.\n- Ban đêm dùng chế độ ngủ (Sleep): máy tự nâng nhiệt độ dần trong đêm, khi cơ thể cần ít mát hơn.\n- Ra khỏi phòng lâu thì tắt; không bật tắt liên tục trong khoảng ngắn.\n- Mùa nắng nóng, giờ cao điểm của hệ thống điện là trưa và tối; dùng điều hoà ở mức vừa phải vào những giờ ấy là góp phần cho lưới điện bớt quá tải.\n\n## Tóm lại\n\nĐiều hoà là một cái bơm nhiệt: dàn lạnh hút nhiệt trong phòng nhờ môi chất bay hơi, máy nén ép nhiệt lên, dàn nóng đổ nhiệt ra ngoài. Bơm càng xa (chênh lệch nhiệt độ càng lớn), càng tốn điện, nên 26 độ cộng một chiếc quạt là điểm cân bằng hợp lý. Inverter tiết kiệm nhờ chạy đều thay vì bật tắt, và chỉ thật lời khi dùng lâu. Phần còn lại nằm trong tay mình: chọn máy vừa phòng, nhìn CSPF trên nhãn, giữ lưới lọc sạch và để dàn nóng được thở.",
+ "sources": [
+  {
+   "title": "Cổng thông tin tỉnh Hà Nam: Cẩm nang tiết kiệm điện trong gia đình (2025)",
+   "url": "https://hanam.gov.vn/PublishingImages/Pages/04-30-2025/14-28-28/Cam%20nang%20tiet%20kiem%20dien%20trong%20gia%20dinh.pdf"
+  },
+  {
+   "title": "Bộ Công Thương: Muốn tiết kiệm điện mùa nóng, chỉ nên để điều hoà ở mức 26–27 độ (2021)",
+   "url": "https://moit.gov.vn/tin-tuc/tiet-kiem-nang-luong/muon-tiet-kiem-dien-mua-nong-chi-nen-dieu-hoa-o-muc-26-27-do.html"
+  },
+  {
+   "title": "Tạp chí Công Thương: 'Hà Nội 26+': Thay đổi nhỏ, góp phần giảm áp lực hệ thống điện mùa nắng nóng (5/2026)",
+   "url": "https://tapchicongthuong.vn/ha-noi-26--thay-doi-nho--gop-phan-giam-ap-luc-he-thong-dien-mua-nang-nong-520763.htm"
+  },
+  {
+   "title": "VietNamNet: Điều hoà inverter tiết kiệm điện hơn bao nhiêu (6/2026)",
+   "url": "https://vietnamnet.vn/dieu-hoa-inverter-tiet-kiem-dien-hon-bao-nhieu-2526993.html"
+  },
+  {
+   "title": "Panasonic Việt Nam: Cách chọn điều hoà không khí tiết kiệm năng lượng",
+   "url": "https://www.panasonic.com/vn/air-solutions/learn-more/how-to-choose-energy-efficient-air-con.html"
+  },
+  {
+   "title": "IEA: TCVN 7830:2021 Energy efficiency of non-ducted air conditioners",
+   "url": "https://www.iea.org/policies/28319"
+  }
+ ],
+ "unsure": [
+  "Mức tiết kiệm mỗi độ khác nhau giữa các nguồn (1–3% theo cẩm nang Hà Nam, 3–5% theo chuyên gia trong bài Tạp chí Công Thương); thực tế phụ thuộc máy, phòng và thời tiết.",
+  "Con số inverter tiết kiệm 20–60% là theo nhà sản xuất, do VietNamNet dẫn lại.",
+  "Việc điều hoà phải dán nhãn năng lượng 1–5 sao và cách hiểu CSPF ghi theo hiểu biết chung; trang IEA đã đọc chỉ xác nhận TCVN 7830:2021 là mức hiệu suất tối thiểu áp dụng từ 1/4/2025.",
+  "Bảng công suất theo diện tích là mức tham khảo của cẩm nang, không thay cho tư vấn của thợ khi phòng có nhiều nắng, kính hoặc mái nóng."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-09-1",
+   "why": "Điều hoà là món đẩy hoá đơn mùa hè lên bậc giá cao nhất; hiểu nó bơm nhiệt thế nào giải thích vì sao mỗi độ hạ thấp lại rơi vào phần điện đắt nhất."
+  },
+  {
+   "id": "2026-12-06-2",
+   "why": "Mái nóng làm nhiệt ùa vào phòng nhanh hơn, khiến điều hoà phải chạy nhiều; chống nóng mái là cách giảm việc cho chiếc bơm nhiệt từ gốc."
+  },
+  {
+   "id": "2026-12-07-1",
+   "why": "Điều hoà nên có aptomat riêng; bài về ba sợi dây giải thích vì sao thiết bị công suất lớn cần dây và aptomat đúng cỡ."
+  }
+ ],
+ "check": [
+  {
+   "q": "Giải thích bằng một câu vì sao nói điều hoà 'bơm nhiệt' chứ không 'tạo lạnh'.",
+   "a": "Môi chất bay hơi ở dàn lạnh hút nhiệt của không khí trong phòng, được máy nén ép lên rồi ngưng tụ ở dàn nóng để nhả nhiệt ra ngoài trời; nhiệt được chở từ trong ra ngoài chứ không có 'lạnh' nào được sinh ra."
+  },
+  {
+   "q": "Vì sao đặt 20 độ không làm phòng mát nhanh hơn mà chỉ tốn điện hơn?",
+   "a": "Máy vẫn chạy hết công suất như khi đặt 26 độ; nó chỉ chạy lâu hơn để kéo phòng xuống thấp hơn và giữ ở đó, mà chênh lệch trong ngoài càng lớn thì mỗi đơn vị nhiệt bơm ra càng tốn điện."
+  },
+  {
+   "q": "Một người chỉ bật điều hoà khoảng một tiếng buổi trưa. Mua máy inverter có chắc lời không, vì sao?",
+   "a": "Không chắc: inverter lời nhờ chạy chậm đều khi phòng đã mát, nên bật ngắn thì máy chưa kịp chuyển sang chế độ đó; inverter đáng tiền khi dùng nhiều giờ mỗi ngày, nhất là ban đêm."
+  }
+ ],
+ "try": "Trong tuần này, mở nắp dàn lạnh điều hoà ở phòng mình, xem lưới lọc sạch hay bẩn; nếu bẩn thì ngắt aptomat và rửa theo năm bước trong bài. Lần tới bật máy, thử đặt 26 độ kèm quạt số nhỏ một buổi tối và để ý mình có thấy khác không."
+}
