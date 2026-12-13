@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-13-4",
+ "date": "2026-12-13",
+ "title": "Mười câu Chủ nhật: tự kiểm tra tuần điện, nước và vận hành ngôi nhà",
+ "topic": "tư duy: tự kiểm tra tuần điện, nước",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 10,
+ "track": "D",
+ "role": "quiz",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "Mười câu tự kiểm tra: bảy câu từ tuần điện, nước (bồn mái, mỡ trong cống, bình gas, clo dư, lumen, danh sách kiểm tra, khói trong nhà ống) và ba câu ôn xa (đường truyền tải của ngôi nhà, dính quy hoạch, kỹ thuật dùng bình chữa cháy).",
+ "body": "Mười câu dưới đây đi qua bảy bài của tuần điện, nước và vận hành ngôi nhà (những bài chưa được hỏi trong bài ôn giữa tuần) và ba bài cũ hơn: hai bài tuần xây nhà, sửa nhà và một bài chặng trước. Cố trả lời trong đầu hoặc nói thành tiếng trước khi mở đáp án; câu nào quên thì bấm vào bài gốc đọc lại đúng đoạn ấy.",
+ "sources": [
+  {
+   "title": "Báo Pháp luật Việt Nam: Từ 1/11, giá điện sinh hoạt còn 5 bậc, cao nhất 3.844 đồng/kWh",
+   "url": "https://baophapluat.vn/tu-1-11-gia-dien-sinh-hoat-con-5-bac-cao-nhat-3-844-dong-kwh.html"
+  },
+  {
+   "title": "Tuổi Trẻ: Công an TP.HCM: Năm 2025 có 157 vụ cháy nhà ở riêng lẻ, 15 người tử vong",
+   "url": "https://tuoitre.vn/cong-an-tp-hcm-nam-2025-co-157-vu-chay-nha-o-rieng-le-15-nguoi-tu-vong-2026011516161264.htm"
+  },
+  {
+   "title": "ESFI: Reaching to Safety – Use Extension Cords Properly",
+   "url": "https://www.esfi.org/reaching-to-safety-use-extension-cords-properly"
+  }
+ ],
+ "unsure": [
+  "Đáp án lấy từ nội dung các bài gốc, không tra lại riêng cho bài tự kiểm tra."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-13-1",
+   "why": "Bài tổng kết tuần kể lại bảy bài của phần này thành ba dòng chảy của ngôi nhà, nên đọc trước hoặc sau khi tự kiểm tra."
+  },
+  {
+   "id": "2026-12-09-4",
+   "why": "Bài ôn giữa tuần đã hỏi aptomat, chia đôi nghi phạm và bồn cầu rò; bài này hỏi những bài còn lại của tuần."
+  }
+ ],
+ "check": [
+  {
+   "q": "Vì sao nhà phố ở ta thường có bể ngầm, máy bơm và bồn mái thay vì lấy nước thẳng từ đường ống thành phố?",
+   "a": "Áp lực mạng ống yếu và thất thường, nhất là giờ cao điểm và cuối nguồn. Bể ngầm hứng nước lúc có nước, bơm đẩy lên bồn mái, rồi nước tự chảy xuống nhờ trọng lực nên vòi có áp lực ổn định và nhà có nước dự trữ.",
+   "from": "2026-12-08-1"
+  },
+  {
+   "q": "Có người bảo cứ xả nước sôi sau khi rửa chảo mỡ là cống không tắc. Vì sao sai, và nên làm gì thay?",
+   "a": "Nước nóng chỉ giữ mỡ lỏng thêm một đoạn; xa hơn, gặp ống và nước nguội, mỡ lại đông và bám vào thành ống ở chỗ khó xử lý hơn. Nên lau mỡ, gạt rác trước khi rửa và đổ dầu thừa vào chai có nắp.",
+   "from": "2026-12-09-2"
+  },
+  {
+   "q": "Hai đặc tính nào của gas LPG giải thích hai lời khuyên: không đặt bình ở chỗ thấp kín, và khi ngửi mùi gas thì không bật công tắc?",
+   "a": "Gas nặng hơn không khí (khoảng 1,85 lần) nên rò ra sẽ đọng ở chỗ thấp, chỗ kín, tích tụ đến mức bắt lửa; gas vốn không mùi, được pha mùi để báo rò, và chỉ một tia lửa nhỏ ở công tắc, động cơ cũng đủ châm hỗn hợp.",
+   "from": "2026-12-10-1"
+  },
+  {
+   "q": "Vì sao mùi clo nhẹ trong nước máy thường là dấu hiệu tốt, nhưng vẫn nên đun sôi nước trước khi uống?",
+   "a": "Clo dư còn lại để tiếp tục diệt khuẩn trên đường ống. Nhưng nhà máy chỉ bảo đảm chất lượng ở đầu ra; ống cũ, bể ngầm, bồn mái có thể làm nước nhiễm bẩn lại, nên đun sôi là lớp bảo vệ cuối.",
+   "from": "2026-12-11-1"
+  },
+  {
+   "q": "Muốn thay bóng sợi đốt 60W bằng bóng LED sáng tương đương thì nhìn con số nào trên hộp, và hai bóng cùng độ sáng thì so tiền điện bằng gì?",
+   "a": "Nhìn lumen, khoảng 800 lumen. Cùng lumen thì bóng có hiệu suất lumen trên oát cao hơn (tức số oát thấp hơn) tốn ít điện hơn.",
+   "from": "2026-12-10-2"
+  },
+  {
+   "q": "Danh sách đóng nhà trước khi về quê ăn Tết nên là kiểu đọc-làm hay làm-xong-rồi-đối-chiếu, và một danh sách tốt cần những đặc điểm gì?",
+   "a": "Đọc-làm, vì đây là việc hiếm và dễ căng thẳng nên đi theo từng bước. Danh sách tốt ngắn (khoảng năm đến chín mục), chỉ giữ những mục quên là nguy hiểm, và gắn với một điểm dừng cố định.",
+   "from": "2026-12-11-4"
+  },
+  {
+   "q": "Vì sao trong một ngôi nhà ống bị cháy ở tầng một, người ở tầng trên cùng lại thường gặp nguy hiểm trước, và gia đình nên chuẩn bị gì?",
+   "a": "Cầu thang thẳng đóng vai ống khói, khói nóng bốc lên lấp đầy tầng trên rất nhanh, trong khi lối ra duy nhất lại là cầu thang đầy khói. Cần lối thoát thứ hai cho từng tầng, ví dụ một ô thoát nạn khoá được từ bên trong trên khung sắt ban công, chìa để chỗ cố định.",
+   "from": "2026-12-12-1"
+  },
+  {
+   "q": "Kể lại đường đi của sức nặng trong một ngôi nhà khung bê tông cốt thép, và vì sao điều đó cấm việc tự ý đục cột khi sửa nhà.",
+   "a": "Sàn nhận tải, truyền sang dầm; dầm gom về cột; cột dồn xuống móng; móng trải tải ra đất. Cột là một mắt xích của đường truyền ấy, đục cột là làm đứt đường đi của sức nặng.",
+   "from": "2026-12-01-1"
+  },
+  {
+   "q": "'Dính quy hoạch' có phải là đất đã bị thu hồi không, và muốn biết chắc thì làm gì?",
+   "a": "Không; đó là thửa đất được quy hoạch cho mục đích khác như làm đường, trường học, chưa phải quyết định thu hồi nhưng xây mới, cải tạo bị hạn chế. Muốn biết chắc thì gửi yêu cầu cung cấp thông tin quy hoạch để có văn bản trả lời.",
+   "from": "2026-12-02-1"
+  },
+  {
+   "q": "Bốn bước của kỹ thuật PASS khi dùng bình chữa cháy là gì, và khi nào phải bỏ bình mà chạy ra gọi 114?",
+   "a": "Rút chốt, nhắm vòi vào gốc lửa (không phải ngọn lửa), bóp cò, quét qua lại. Phải rời đi, đóng cửa phòng cháy và gọi 114 khi khói tràn nhanh hoặc đen dày, lửa đã lan lên tường, trần, rèm, nóng quá không đến gần được, bình hết mà lửa chưa tắt, hoặc khi phân vân.",
+   "from": "2026-11-14-4"
+  }
+ ],
+ "try": ""
+}
