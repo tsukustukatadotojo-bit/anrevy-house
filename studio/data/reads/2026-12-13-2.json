@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-13-2",
+ "date": "2026-12-13",
+ "title": "Phích ấm tay, lỗ cắm ngả màu: vì sao ổ cắm nối dài nóng lên và cắm thế nào cho khỏi cháy",
+ "topic": "điện trong nhà: ổ cắm nối dài và quá tải",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 13,
+ "track": "B",
+ "role": "new",
+ "stage": 1,
+ "week": 3,
+ "unit": "Chặng 1/12 · Ngôi nhà & gia đình Việt · Tuần 3/4: Điện, nước & vận hành ngôi nhà",
+ "summary": "Ổ cắm nóng lên vì dòng điện chen qua chỗ tiếp xúc lỏng và nhiệt tăng theo bình phương dòng điện; một chiếc ổ nối dài 10A chỉ chịu khoảng 2.200W và aptomat trong tủ điện không gác cho nó. Bài giải thích cách cộng công suất, sáu cách dùng làm ổ nóng, các dấu hiệu phải dừng, cách xử lý và cách chọn ổ có dấu hợp quy CR.",
+ "body": "Gần như nhà nào cũng có một chiếc ổ cắm nối dài nằm ở góc bếp. Ấm siêu tốc, nồi cơm điện, lò vi sóng, có khi cả phích sạc điện thoại, cùng cắm vào một dải nhựa trắng kéo từ ổ trên tường xuống. Ngày thường không sao. Rồi một sáng, cầm phích nồi cơm rút ra thấy nó ấm tay; một hôm khác ngửi thấy mùi nhựa khét thoang thoảng; lật ổ lên thì một lỗ cắm đã ngả màu nâu.\n\nNhững dấu hiệu nhỏ ấy là một quá trình đang diễn ra, và nó có cơ chế rất rõ ràng. Bài này trả lời ba câu: vì sao ổ cắm và phích cắm nóng lên, một chiếc ổ nối dài chịu được bao nhiêu, và dùng thế nào để nó không thành điểm khởi đầu của một đám cháy.\n\n## Dòng điện đi qua đâu cũng sinh nhiệt\n\nBài đầu tuần, *Ba sợi dây và hai người gác cổng*, đã nói: dòng điện đi qua dây dẫn làm dây nóng lên. Có hai điều cần nhớ thêm để hiểu chuyện ổ cắm.\n\n**Thứ nhất, nhiệt tăng nhanh hơn dòng điện.** Nhiệt sinh ra trên một đoạn dây tỉ lệ với bình phương dòng điện nhân với điện trở. Dòng tăng gấp đôi thì nhiệt tăng gấp bốn, chứ không phải gấp đôi. Vì thế cắm thêm một thiết bị lớn không chỉ làm ổ \"nóng hơn một chút\", mà có thể đẩy nó từ âm ấm sang nóng rẫy.\n\n**Thứ hai, chỗ nóng nhất thường không nằm ở sợi dây, mà ở chỗ tiếp xúc.** Bên trong mỗi lỗ cắm có hai lá đồng kẹp lấy chân phích. Khi lá đồng còn khít, diện tích tiếp xúc lớn và điện đi qua dễ dàng. Khi lá đồng đã giãn (do cắm rút nhiều lần, do hàng kém, do từng bị nóng), chân phích chỉ chạm vào vài điểm nhỏ. Dòng điện phải chen qua những điểm ấy, điện trở tăng, nhiệt dồn vào một chỗ.\n\nTừ đây sinh ra một vòng xoáy mà thợ điện nào cũng biết:\n\n1. Tiếp xúc lỏng làm chỗ cắm nóng lên.\n2. Nóng làm nhựa xung quanh mềm ra và lá đồng mất độ đàn hồi.\n3. Lá đồng càng lỏng, tiếp xúc càng kém, càng nóng hơn.\n4. Nhựa ngả màu, chảy, rồi có thể bén lửa.\n\nĐó là lý do một vết nâu nhỏ quanh lỗ cắm không phải \"vết bẩn\", mà là dấu vết của một chỗ đã từng quá nóng, và sẽ còn nóng nữa.\n\n## Đọc con số trên chiếc ổ: 10A nghĩa là bao nhiêu oát\n\nLật mặt dưới một chiếc ổ cắm nối dài, thường sẽ thấy dòng chữ kiểu \"10A 250V\" và đôi khi \"công suất tối đa 2200W\". Hai con số này là một:\n\n- Ở nhà mình, điện áp khoảng 220V.\n- Công suất bằng điện áp nhân dòng điện: 220V × 10A = 2.200W.\n\nNghĩa là **tổng công suất mọi thứ cắm vào chiếc ổ ấy cùng lúc không nên vượt khoảng 2.200W**. Một ví dụ cụ thể: một mẫu ổ cuộn 10A của một hãng trong nước ghi rõ công suất tối đa 2.200W, dây dài 10 m, tiết diện mỗi lõi 0,75 mm². Bản 15A của cùng dòng dùng dây to hơn. Sợi dây 0,75 mm² ấy mảnh hơn nhiều so với dây 2,5 mm² thợ thường đi trong tường cho mạch ổ cắm.\n\nĐiểm quan trọng nhất ở đây là: **aptomat trong tủ điện không bảo vệ cho chiếc ổ nối dài.** Aptomat của mạch ổ cắm thường được chọn theo sợi dây trong tường, ví dụ 16A hoặc 20A. Chiếc ổ nối dài 10A có thể đang gánh 14A, nóng dần lên, mà aptomat vẫn nằm yên vì với nó 14A vẫn là bình thường. Người gác cổng chỉ gác cho sợi dây mà nó được giao; sợi dây mảnh của chiếc ổ nối dài nằm ngoài tầm gác ấy. Bài *Build for the Load That Never Comes* gọi đó là chỗ **không còn biên an toàn**: phần dự phòng của mạch điện được thiết kế cho dây trong tường, còn chiếc ổ cắm thêm vào thì không có ai trông.\n\nNhiều ổ nối dài có cầu chì hoặc một nút bảo vệ quá tải nhỏ. Đó là một lớp bảo vệ tốt, nhưng chất lượng của nó phụ thuộc vào chất lượng chiếc ổ, và nó không cứu được một tiếp xúc lỏng đang nóng ở mức dòng điện vẫn \"trong giới hạn\".\n\n## Cộng công suất trước khi cắm\n\nKhông cần nhớ công suất của mọi thứ trong nhà, chỉ cần biết thiết bị nào thuộc nhóm \"nặng\". Con số chính xác in trên nhãn từng thiết bị; dưới đây chỉ là khoảng thường gặp để hình dung:\n\n- **Nhóm làm nóng, rất nặng**: ấm siêu tốc, bàn là, máy sấy tóc, máy sưởi, bếp từ, lò nướng. Nhiều chiếc từ khoảng 1.000W đến hơn 2.000W.\n- **Nhóm nặng vừa**: lò vi sóng, nồi cơm điện, nồi chiên không dầu, máy hút bụi. Thường vài trăm đến hơn một nghìn oát.\n- **Nhóm nhẹ**: tivi, máy tính xách tay, quạt, đèn, sạc điện thoại. Thường vài chục đến khoảng trăm oát.\n\nMột sáng bận rộn trong bếp: ấm siêu tốc 1.800W đang đun, nồi cơm 700W đang nấu. Cộng lại 2.500W, vượt mức 2.200W của chiếc ổ 10A. Chạy năm phút có thể chưa sao, nhưng lặp lại ngày này qua ngày khác, cộng thêm một lỗ cắm đã lỏng, chính là con đường dẫn đến vết nâu ở trên.\n\nQuy tắc dễ nhớ: **mỗi thiết bị làm nóng nên có một ổ cắm trên tường của riêng nó**, không đi qua ổ nối dài. Trên một chiếc ổ nối dài, cùng lúc chỉ nên có tối đa một thứ thuộc nhóm nặng, còn lại là đồ nhẹ.\n\n## Sáu cách dùng làm ổ nối dài nóng lên\n\nCác khuyến cáo của lực lượng phòng cháy ở ta và của các tổ chức an toàn điện nước ngoài khá giống nhau. Gom lại có sáu điều:\n\n1. **Cắm thiết bị công suất lớn.** Bình nóng lạnh, điều hoà, máy sưởi, ấm siêu tốc, bếp từ không nên chạy qua ổ nối dài. Tổ chức an toàn điện ESFI của Mỹ còn khuyên không dùng ổ nối dài cho máy sưởi và quạt.\n2. **Nối ổ này vào ổ kia.** Mỗi mối nối thêm là một chỗ tiếp xúc và một đoạn điện trở mới, dòng điện của cả chuỗi lại dồn qua chiếc ổ đầu tiên. Ổ nối dài nên cắm thẳng vào ổ trên tường.\n3. **Dùng ổ cuộn (rulo) mà không kéo hết dây.** Dây cuộn tròn không toả nhiệt được, các vòng dây nung nhau. Hướng dẫn của một hãng sản xuất ổ cuộn ở Đức nói rõ: phải kéo dây ra hết khi dùng thiết bị lớn; nhiều ổ cuộn có công tắc nhiệt tự ngắt khi lõi cuộn nóng đến khoảng 65°C.\n4. **Đè dây dưới thảm, nệm, đồ đạc, hoặc luồn qua khe cửa.** Dây bị che không toả được nhiệt, bị đè lâu còn dập lớp cách điện.\n5. **Dùng ổ nối dài thay cho đường dây cố định.** Ổ nối dài được làm cho việc tạm thời. Nếu ngày nào cũng cần nó ở một chỗ, đó là dấu hiệu nhà mình thiếu ổ cắm và nên nhờ thợ lắp thêm ổ trên tường.\n6. **Dùng ở chỗ ẩm hoặc ngoài trời.** Ổ thường làm cho chỗ khô trong nhà. Ban công hắt mưa, sàn nhà tắm, sân giặt là chỗ nước và điện gặp nhau, đúng chỗ cầu dao chống giật phải làm việc.\n\nThêm một điều đặc biệt đáng lưu ý ở nhà Việt: **sạc xe điện**. Bộ sạc xe máy điện, xe đạp điện chạy nhiều giờ liền, thường vào ban đêm, thường ở tầng một gần lối ra. Khuyến cáo của cơ quan phòng cháy là không sạc qua đêm, không sạc khi không có người ở nhà, và nên sạc từ ổ cố định trên tường thay vì một chiếc ổ nối dài kéo ra giữa nhà xe. Bài *Hai lối ra cho một ngôi nhà* đã nói vì sao một đám cháy ở tầng một lại nguy hiểm cho cả nhà.\n\n## Dấu hiệu nào nghĩa là phải dừng\n\nHãy coi mấy dấu hiệu dưới đây như cầu dao chống giật nhảy: chúng đang báo một chuyện thật.\n\n- Phích cắm hoặc ổ cắm **ấm hoặc nóng khi sờ** sau một lúc dùng. Ấm nhẹ ở dây của thiết bị làm nóng có thể chấp nhận; nóng ở chỗ phích cắm vào ổ thì không.\n- **Mùi nhựa khét**, nhất là mùi khét mà không tìm ra nguồn.\n- **Vết nâu, vết đen, nhựa biến dạng** quanh lỗ cắm hay chân phích.\n- **Phích cắm lỏng lẻo**, cắm vào lắc được, tự tuột ra, hoặc phải bẻ nghiêng mới có điện.\n- **Tiếng lách tách, tia lửa nhỏ** khi cắm rút hoặc khi thiết bị đang chạy.\n- **Đèn trong phòng tối đi** mỗi khi bật một thiết bị lớn, dấu hiệu có tiếp xúc kém ở đâu đó trên đường dây.\n- **Dây nứt vỏ, dây bị dập, dây quấn băng dính**.\n\n## Phát hiện rồi thì làm gì\n\nThứ tự xử lý giống hệt những gì cả tuần đã luyện: chặn dòng trước, tìm nguyên nhân sau.\n\n**Bước 1. Ngắt điện an toàn.** Nếu ổ chỉ âm ấm, tắt thiết bị rồi rút phích. Nếu ổ đang nóng rẫy, bốc mùi, có khói hay tia lửa, đừng cầm vào phích; ngắt aptomat của mạch ấy (hoặc aptomat tổng) trước. Có khói hay lửa thì xử lý như một đám cháy điện: ngắt điện, không dùng nước khi chưa ngắt điện, gọi 114 nếu không dập được ngay.\n\n**Bước 2. Tìm xem nóng ở đâu.** Phép chia đôi của bài *Cut the Suspects in Half* áp dụng được ở đây. Nóng ở phích của một thiết bị cụ thể, ở một lỗ cắm, ở cả chiếc ổ, hay ở ổ âm tường phía sau?\n\n- Nóng ở **một phích cắm**: phích đó có thể hỏng hoặc chân phích đã oxy hoá; thiết bị ấy cần thay phích hoặc mang đi kiểm tra.\n- Nóng ở **một lỗ cắm** của ổ nối dài: lá đồng đã lỏng. Bỏ cả chiếc ổ, đừng chỉ tránh lỗ đó, vì lá đồng các lỗ nằm chung một thanh và đã chịu chung đợt nóng.\n- Nóng ở **cả chiếc ổ** khi cắm nhiều thứ: đang quá tải. Chia thiết bị sang ổ khác.\n- Nóng hoặc cháy xém ở **ổ âm tường**: lỗi nằm trong phần điện cố định. Đây là việc của thợ, dùng cách mô tả sự cố của bài *Anh thợ ơi, qua giúp em*.\n\n**Bước 3. Thay, đừng vá.** Một chiếc ổ đã cháy xém, một sợi dây đã nứt không nên quấn băng dính rồi dùng tiếp. Giá một chiếc ổ mới rẻ hơn rất nhiều so với cái giá của việc tiếp tục dùng chiếc cũ.\n\n**Bước 4. Sửa cái gốc.** Bài *Mop First, Then Find the Tap* nhắc: thay ổ mới là chặn triệu chứng. Gốc thường là bếp thiếu ổ cắm trên tường, hoặc thói quen cắm ấm và nồi cơm vào chung một chỗ. Lắp thêm ổ hoặc đổi chỗ thiết bị mới là sửa tận gốc.\n\n## Chọn mua một chiếc ổ nối dài\n\nỞ Việt Nam, ổ cắm, phích cắm và bộ dây nguồn kéo dài dùng trong gia đình (đến 32A) thuộc phạm vi của Quy chuẩn kỹ thuật quốc gia QCVN 25:2025/BKHCN về thiết bị điện dùng cho lắp đặt điện trong gia đình, ban hành kèm Thông tư 01/2025/TT-BKHCN. Theo quy chuẩn này, hàng sản xuất trong nước và hàng nhập khẩu phải được công bố hợp quy và mang **dấu hợp quy CR** trước khi bán ra. Khi đứng trước kệ hàng, có năm câu hỏi đáng hỏi:\n\n1. **Có dấu CR, tên hãng, địa chỉ rõ ràng không?** Hàng không nhãn mác, giá rẻ bất thường ở chợ hay trên mạng là thứ nên tránh nhất.\n2. **Dòng định mức bao nhiêu (10A, 15A, 16A) và công suất tối đa bao nhiêu oát?** Chọn theo thứ định cắm vào, có dư.\n3. **Dây có đủ to không?** Ổ 10A thường dùng lõi 0,75 mm² trở lên; dây càng dài, càng nên chọn lõi to hơn.\n4. **Có cầu chì hoặc nút bảo vệ quá tải, có công tắc riêng không?** Công tắc giúp tắt cả ổ mà không phải rút từng phích.\n5. **Có chân tiếp địa không?** Với máy tính, máy giặt và các thiết bị có vỏ kim loại, chọn ổ ba chấu, và đừng bẻ chân tiếp địa của phích cho vừa ổ hai lỗ.\n\n## Một con số để thấy chuyện này không nhỏ\n\nỞ Mỹ, ESFI ước tính mỗi năm khoảng 3.300 vụ cháy nhà bắt nguồn từ dây nối dài, làm khoảng 50 người chết và 270 người bị thương. Ở ta không có con số tách riêng cho ổ nối dài, nhưng số liệu của Cục Cảnh sát phòng cháy, chữa cháy mà Bộ Công Thương dẫn cho thấy riêng năm tháng đầu năm 2025 cả nước có 1.497 vụ cháy, trong đó cháy nhà ở là 539 vụ, khoảng 36%. Bài đầu tuần đã nêu: sự cố điện là nguyên nhân hàng đầu của các vụ cháy ấy. Và trong chuỗi sự cố điện của một ngôi nhà, chiếc ổ nối dài ở góc bếp là mắt xích mình kiểm soát được hoàn toàn.\n\n## Tóm lại\n\nỔ cắm nóng lên vì dòng điện chen qua chỗ tiếp xúc kém, và nhiệt tăng theo bình phương dòng điện. Một chiếc ổ 10A chịu khoảng 2.200W, và aptomat trong tủ điện không gác cho nó. Vì vậy: thiết bị làm nóng cắm thẳng vào tường, không nối ổ vào ổ, kéo hết dây rulo, không che dây, không dùng ổ nối dài thay đường dây cố định, và coi mỗi vết nâu, mùi khét, phích lỏng là một lời báo động, không phải một chuyện vặt.",
+ "sources": [
+  {
+   "title": "ESFI: Reaching to Safety – Use Extension Cords Properly",
+   "url": "https://www.esfi.org/reaching-to-safety-use-extension-cords-properly"
+  },
+  {
+   "title": "UC Berkeley EH&S: Stop the Chain – The Dangers of Daisy Chaining",
+   "url": "https://ehs.berkeley.edu/news/stop-chain-dangers-daisy-chaining"
+  },
+  {
+   "title": "Brennenstuhl: Why you should always unwind a cable reel completely",
+   "url": "https://www.brennenstuhl.com/en-HR/selection-of-themes/safety/why-you-should-always-unwind-a-cable-reel-completely-and-untangle-an-extension-cable-completely"
+  },
+  {
+   "title": "Thư viện Pháp luật: QCVN 25:2025/BKHCN Thiết bị điện dùng cho lắp đặt điện trong gia đình",
+   "url": "https://thuvienphapluat.vn/TCVN/Dien-dien-tu/QCVN-25-2025-BKHCN-Thiet-bi-dien-dung-cho-lap-dat-dien-trong-gia-dinh-921616.aspx"
+  },
+  {
+   "title": "Luật sư Việt Nam: Quy chuẩn kỹ thuật quốc gia về thiết bị điện dùng cho lắp đặt điện trong gia đình",
+   "url": "https://lsvn.vn/quy-chuan-ky-thuat-quoc-gia-ve-thiet-bi-dien-dung-cho-lap-dat-dien-trong-gia-dinh-a154889.html"
+  },
+  {
+   "title": "Meta.vn: Ổ cắm kéo dài xách tay LiOA XTD10-2-10A (thông số)",
+   "url": "https://meta.vn/o-cam-keo-dai-xach-tay-lioa-xtd10-2-10a-cuon-day-kin-p78731"
+  },
+  {
+   "title": "VOH: 6 tình huống tuyệt đối không nên dùng ổ cắm nối dài trong gia đình",
+   "url": "https://voh.com.vn/doi-song/6-tinh-huong-tuyet-doi-khong-nen-dung-o-cam-noi-dai-trong-gia-dinh-605094.html"
+  },
+  {
+   "title": "Báo Lào Cai: 5 trường hợp tuyệt đối không dùng ổ cắm nối",
+   "url": "https://baolaocai.vn/5-truong-hop-tuyet-doi-khong-dung-o-cam-noi-post881719.html"
+  },
+  {
+   "title": "Cổng TTĐT Hà Tĩnh: Khuyến cáo biện pháp bảo đảm an toàn PCCC khi sử dụng điện",
+   "url": "https://hatinh.gov.vn/vi/page/du-lich/bai-viet/khuyen-cao-bien-phap-bao-dam-an-toan-phong-chay-chua-chay-khi-su-dung-dien"
+  },
+  {
+   "title": "Bộ Công Thương: Lấy ý kiến về đề xuất 14 giải pháp ngăn cháy nhà dân do chập điện",
+   "url": "https://moit.gov.vn/tin-tuc/bo-cong-thuong-lay-y-kien-ve-de-xuat-14-giai-phap-ngan-chay-nha-dan-do-chap-dien.html"
+  }
+ ],
+ "unsure": [
+  "Thông tư 01/2025/TT-BKHCN có hiệu lực từ 1/4/2025, nhưng chưa xác minh được lộ trình chuyển tiếp: từ thời điểm nào thì mọi ổ cắm, ổ nối dài bày bán bắt buộc phải có dấu CR theo QCVN 25:2025/BKHCN.",
+  "Khoảng công suất của các nhóm thiết bị (ấm siêu tốc, nồi cơm, lò vi sóng...) là mức thường gặp để hình dung, không lấy từ một nguồn đo cụ thể; con số đúng là con số trên nhãn từng thiết bị.",
+  "Cỡ aptomat 16A, 20A và dây 2,5 mm² cho mạch ổ cắm là cách bố trí phổ biến, không phải quy định cho mọi ngôi nhà.",
+  "Con số 3.300 vụ cháy mỗi năm là ước tính của ESFI cho nước Mỹ, không áp dụng trực tiếp cho Việt Nam."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-07-1",
+   "why": "Bài này đi tiếp ý 'dây nóng lên khi có dòng điện' và 'aptomat gác cho dây' sang sợi dây mảnh của chiếc ổ nối dài, thứ aptomat không gác tới."
+  },
+  {
+   "id": "2026-12-12-4",
+   "why": "Chiếc ổ nối dài cắm thêm là chỗ mạch điện không còn biên an toàn, đúng kiểu biên an toàn bị tiêu đi lặng lẽ."
+  },
+  {
+   "id": "2026-12-07-4",
+   "why": "Tìm xem nóng ở phích, ở một lỗ, ở cả ổ hay ở ổ âm tường là một phép chia đôi nghi phạm."
+  }
+ ],
+ "check": [
+  {
+   "q": "Vì sao một vết nâu nhỏ quanh lỗ cắm là dấu hiệu nghiêm trọng, dù ổ vẫn dùng được?",
+   "a": "Nó cho thấy chỗ tiếp xúc từng quá nóng. Tiếp xúc lỏng làm nóng, nóng làm nhựa mềm và lá đồng mất đàn hồi, lá đồng càng lỏng thì càng nóng: một vòng xoáy dẫn tới chảy nhựa và bén lửa, nên phải thay cả chiếc ổ."
+  },
+  {
+   "q": "Nhà có aptomat 20A cho mạch ổ cắm bếp. Cắm ấm 1.800W và nồi cơm 700W chung một ổ nối dài 10A thì có gì không ổn, và vì sao aptomat không báo?",
+   "a": "Tổng 2.500W vượt mức khoảng 2.200W (220V × 10A) của chiếc ổ, nên ổ và dây mảnh của nó quá tải. Aptomat 20A được chọn theo dây trong tường, với nó dòng khoảng 11A vẫn bình thường nên không nhảy."
+  },
+  {
+   "q": "Nêu ba trong sáu cách dùng làm ổ nối dài nóng lên và cách làm đúng tương ứng.",
+   "a": "Ví dụ: cắm thiết bị làm nóng (nên cắm thẳng vào ổ tường); nối ổ vào ổ (cắm thẳng vào tường); dùng rulo không kéo hết dây (kéo hết dây khi tải lớn); đè dây dưới thảm (để dây thoáng); dùng thay đường dây cố định (lắp thêm ổ); dùng chỗ ẩm (dùng loại cho ngoài trời, tránh nước)."
+  }
+ ],
+ "try": "Tuần này đi một vòng nhà, lật từng chiếc ổ nối dài lên đọc dòng định mức (10A hay 16A) và xem có dấu CR không, rồi cộng công suất những gì đang cắm vào nó. Sau khi nấu cơm hay đun nước, thử sờ phích cắm xem có ấm không."
+}
