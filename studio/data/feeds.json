@@ -2,6 +2,16 @@
  "items": [
   {
    "src": "aeon",
+   "title": "The afterlife of certainty",
+   "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+   "date": "2026-12-17T11:00:00Z",
+   "author": "Henrick Karoliszyn",
+   "desc": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why?",
+   "title_vi": "Sự chắc chắn ở kiếp sau",
+   "desc_vi": "Năm 1997, 39 thành viên của Heaven's Gate đã tự sát để lên tàu vũ trụ. Hai cựu thành viên vẫn tin rằng họ đã làm được. Tại sao?"
+  },
+  {
+   "src": "aeon",
    "title": "Structural limits",
    "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
    "date": "2026-12-15T11:00:00Z",
@@ -69,16 +79,6 @@
    "desc": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed",
    "title_vi": "Khi tôi biến mất",
    "desc_vi": "Một cơn động kinh làm tan biến ý thức về bản thân của tôi, nhưng nhận thức vẫn còn. Nhiều năm sau, một triết gia đã giúp tôi hiểu được điều tôi đã thoáng thấy"
-  },
-  {
-   "src": "aeon",
-   "title": "Should women be kings?",
-   "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-   "date": "2026-12-03T11:00:00Z",
-   "author": "Zachary H Garfield",
-   "desc": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises",
-   "title_vi": "Phụ nữ có nên làm vua?",
-   "desc_vi": "Ngai vàng được xây dựng cho những người cai trị bằng vũ lực. Nhưng phụ nữ đã lãnh đạo theo cách khác - và giờ chúng ta cần họ để giải quyết những cuộc khủng hoảng ngày nay"
   },
   {
    "src": "pdr",
@@ -282,6 +282,16 @@
   },
   {
    "src": "row",
+   "title": "This is how smaller nations can check the AI superpowers",
+   "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "date": "2026-12-17T11:00:00Z",
+   "author": "Vivian Leung",
+   "desc": "An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. and Chinese companies.",
+   "title_vi": "Đây là cách các quốc gia nhỏ hơn có thể kiểm tra siêu cường AI",
+   "desc_vi": "Một tổ chức quốc tế độc lập có thể giúp các chính phủ ở Châu Á, Châu Phi và Châu Mỹ Latinh xác minh các hệ thống AI mà họ mua từ các công ty Hoa Kỳ và Trung Quốc."
+  },
+  {
+   "src": "row",
    "title": "Apple’s iPhone makers are fighting over talent in India",
    "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
    "date": "2026-12-14T11:00:00Z",
@@ -351,14 +361,12 @@
    "desc_vi": "Không có biện pháp bảo vệ cục bộ, các chatbot gây nghiện đang thử nghiệm các giá trị chung và lôi kéo trẻ em vào tình yêu nhân tạo."
   },
   {
-   "src": "row",
-   "title": "The catch in IBM’s offer to relocate its U.S.-based immigrant workers",
-   "url": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "date": "2026-11-23T11:00:00Z",
-   "author": "Ananya Bhattacharya",
-   "desc": "Ending U.S. visa sponsorship and shifting roles abroad helps the company retain talent, but leaves employees paying a steep financial and personal price.",
-   "title_vi": "Điểm hấp dẫn trong đề nghị của IBM về tái định cư những người lao động nhập cư có trụ sở tại Hoa Kỳ",
-   "desc_vi": "Việc chấm dứt tài trợ visa của Hoa Kỳ và chuyển vai trò ra nước ngoài giúp công ty giữ chân nhân tài nhưng khiến nhân viên phải trả giá đắt về tài chính và cá nhân."
+   "src": "luatkhoa",
+   "title": "Bức xúc vì luật đã thông qua vẫn sửa tiếp, Chủ tịch Quốc hội đề nghị không tái diễn",
+   "url": "https://luatkhoa.com/2026/12/buc-xuc-vi-luat-da-thong-qua-van-sua-tiep-chu-tich-quoc-hoi-de-nghi-khong-tai-dien/",
+   "date": "2026-12-17T09:23:42Z",
+   "author": "Hoàng Long",
+   "desc": "Chủ tịch Quốc hội Trần Thanh Mẫn cho biết có cơ quan soạn thảo vẫn đề nghị sửa văn bản sau khi Quốc hội đã biểu quyết. Dù luật vốn không cho phép sửa luật, nghị quyết sau khi đã thông qua, ông Mẫn vẫn yêu cầu từ năm 2027 không được phép tái diễn tình trạng…"
   },
   {
    "src": "luatkhoa",
@@ -415,15 +423,7 @@
    "date": "2026-12-10T10:11:03Z",
    "author": "Hoàng Long",
    "desc": "Ông Tô Lâm là đại diện đầu tiên của Việt Nam trong lịch sử, và cũng là đại diện duy nhất ở Đông Nam Á lọt vào danh sách này trong năm nay. \n The post Tổ chức quốc tế đưa Tô Lâm vào danh sách bình chọn “bạo chúa của năm” appeared first on Luật Khoa tạp chí ."
-  },
-  {
-   "src": "luatkhoa",
-   "title": "Phân bổ ngân sách cho Bộ Công an năm 2027 gấp 22 lần Bộ Giáo dục, 32 lần Bộ Y tế",
-   "url": "https://luatkhoa.com/2026/12/phan-bo-ngan-sach-cho-bo-cong-an-nam-2027-gap-22-lan-bo-giao-duc-32-lan-bo-y-te/",
-   "date": "2026-12-09T10:22:53Z",
-   "author": "Thu Việt",
-   "desc": "Gần 247,9 nghìn tỷ đồng là tổng chi ngân sách dự toán cho Bộ Công an trong năm 2027. Con số này gấp 22 lần tổng chi cho Bộ Giáo dục, gần 32 lần cho Bộ Y tế, 64 lần tổng chi cho Bộ Tư pháp và 130 lần khoản chi cho Văn phòng Quốc hội. \n The post Phân bổ ngân…"
   }
  ],
- "updated": "2026-12-17T09:19:13Z"
+ "updated": "2026-12-17T13:00:35Z"
 }
