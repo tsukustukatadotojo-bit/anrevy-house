@@ -535,6 +535,7 @@ FEEDS = [
     ('tiasang', ['https://tiasang.com.vn/rss', 'https://tiasang.com.vn/feed', 'https://tiasang.com.vn/rss.xml', 'https://tiasang.com.vn/rss/trang-chu.rss']),
     ('conv', ['https://theconversation.com/global/articles.atom']),
     ('row', ['https://restofworld.org/feed/latest']),
+    ('luatkhoa', ['https://luatkhoa.com/category/thoi-su/feed/']),   # Luật Khoa tạp chí · Thời sự (tiếng Việt)
 ]
 FEED_KEEP = 8
 
@@ -609,7 +610,7 @@ def feeds():
     if not items: return
     # tiêu đề + giới thiệu tiếng Việt cho bài tiếng Anh (Google Translate miễn phí, không dùng Claude); bài đã dịch thì dùng lại
     for x in items:
-        if x['src'] == 'tiasang': continue
+        if x['src'] in ('tiasang', 'luatkhoa'): continue           # nguồn tiếng Việt, khỏi dịch
         o = old.get(x['url']) or {}
         for k in ('title', 'desc'):
             if not x.get(k): continue
