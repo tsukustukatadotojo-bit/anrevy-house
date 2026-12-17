@@ -12,9 +12,9 @@ Chạy theo lịch và mỗi lần có commit mới: Letterboxd (RSS + phim đã
 
 Chạy thử: python3 studio_sync.py --dry
 """
-import html, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import html, json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 LB_USER = 'haanvie'
@@ -525,6 +525,216 @@ def charts():
     if old.get('charts') == out: print('Bảng xếp hạng không đổi'); return
     save(CHARTS_OUT, {'charts': out, 'updated': now_iso()})
 
+
+# ---------------------------------------------------------------- Hôm nay · ✦ tạp chí & ◎ góc nhìn → studio/data/feeds.json
+# Chỉ lấy tiêu đề, tác giả, ngày, vài dòng giới thiệu từ RSS (không chép bài); Studio mở bài ở chế độ đọc khi bấm vào.
+FEEDS_OUT = 'studio/data/feeds.json'
+FEEDS = [
+    ('aeon', ['https://aeon.co/feed.rss']),
+    ('pdr', ['https://publicdomainreview.org/rss.xml', 'https://publicdomainreview.org/feed']),
+    ('tiasang', ['https://tiasang.com.vn/rss', 'https://tiasang.com.vn/feed', 'https://tiasang.com.vn/rss.xml', 'https://tiasang.com.vn/rss/trang-chu.rss']),
+    ('conv', ['https://theconversation.com/global/articles.atom']),
+    ('row', ['https://restofworld.org/feed/latest']),
+]
+FEED_KEEP = 8
+
+def atom_items(raw):
+    try: root = ET.fromstring(raw)
+    except Exception: return []
+    out = []
+    for e in root:
+        if local(e.tag) != 'entry': continue
+        f = {}
+        for c in e:
+            t = local(c.tag)
+            if t == 'link' and c.get('href') and c.get('rel', 'alternate') == 'alternate': f['link'] = c.get('href')
+            elif t == 'author':
+                n = next((x.text for x in c if local(x.tag) == 'name'), '')
+                if n: f.setdefault('creator', n.strip())
+            elif t in ('title', 'summary', 'published', 'updated'): f.setdefault(t, (c.text or '').strip())
+        out.append(f)
+    return out
+
+def tiasang_home():
+    """Tia Sáng không có RSS chắc chắn: đọc trang chủ, lấy các liên kết bài viết (đường dẫn có mã số)."""
+    raw = fetch('https://tiasang.com.vn/', 'text/html,*/*', tries=2)
+    if not raw: return []
+    t = raw.decode('utf-8', 'ignore'); seen, out = set(), []
+    for href, inner in re.findall(r'<a[^>]+href="((?:https://tiasang\.com\.vn)?/[^"#?]+-\d{3,}/?)"[^>]*>(.*?)</a>', t, re.S):
+        title = plain(inner)
+        if len(title) < 25 or len(title) > 220: continue
+        url = href if href.startswith('http') else 'https://tiasang.com.vn' + href
+        if url in seen: continue
+        seen.add(url); out.append({'link': url, 'title': title})
+        if len(out) >= FEED_KEEP: break
+    return out
+
+def feeds():
+    old = {x['url']: x for x in ((load(FEEDS_OUT) or {}).get('items') or []) if x.get('url')}
+    now, items = now_iso(), []
+    for src, urls in FEEDS:
+        got = []
+        for u in urls:
+            raw = fetch(u, tries=2)
+            if not raw: continue
+            head = raw[:600].decode('utf-8', 'ignore')
+            if '<feed' in head:
+                for f in atom_items(raw):
+                    got.append({'link': f.get('link', ''), 'title': f.get('title', ''), 'creator': f.get('creator', ''), 'date': f.get('published') or f.get('updated') or '', 'desc': f.get('summary', '')})
+            elif '<rss' in head or '<channel' in head:
+                for it in rss_items(raw):
+                    f, cats, img = fields(it)
+                    got.append({'link': f.get('link', ''), 'title': f.get('title', ''), 'creator': f.get('creator', ''), 'date': f.get('pubDate', ''), 'desc': f.get('description', '')})
+            if got: break
+        if not got and src == 'tiasang': got = tiasang_home()
+        n = 0
+        for g in got:
+            url, title = (g.get('link') or '').strip(), plain(g.get('title') or '')
+            if not url.startswith('http') or not title: continue
+            if src == 'aeon' and '/videos/' in url: continue          # video không đọc được
+            d = g.get('date') or ''
+            d = iso(d) if d and not re.match(r'\d{4}-\d{2}-\d{2}T', d) else d
+            if d and re.match(r'\d{4}-\d{2}-\d{2}T', d):
+                try: d = datetime.fromisoformat(d.replace('Z', '+00:00')).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+                except Exception: d = ''
+            d = d or (old.get(url) or {}).get('date') or now         # không có ngày: lấy lúc thấy lần đầu
+            desc = plain(g.get('desc') or '')
+            if len(desc) > 260: desc = desc[:260].rsplit(' ', 1)[0] + '…'
+            items.append({'src': src, 'title': title[:220], 'url': url, 'date': d, 'author': plain(g.get('creator') or '')[:80], 'desc': desc})
+            n += 1
+            if n >= FEED_KEEP: break
+        print(f'feed {src}: {n} bài')
+        if not n: items += [x for x in old.values() if x.get('src') == src]   # nguồn lỗi: giữ bài cũ
+        time.sleep(.5)
+    if not items: return
+    if [ (x['url'], x['title']) for x in ((load(FEEDS_OUT) or {}).get('items') or []) ] == [(x['url'], x['title']) for x in items]:
+        print('Tạp chí không đổi'); return
+    save(FEEDS_OUT, {'items': items, 'updated': now})
+
+# ---------------------------------------------------------------- Arts: 4 tác phẩm mỗi ngày → studio/data/arts/<ngày VN>.json
+# Hội hoạ, nhiếp ảnh, điêu khắc: Art Institute of Chicago / The Met (chỉ tác phẩm CC0 — phạm vi công cộng, có ảnh).
+# Kiến trúc: bài công trình mới nhất trên ArchDaily (thẻ chữ, không nhúng ảnh). Tác vụ buổi sáng (Claude) viết tóm tắt
+# tiếng Việt vào trường "vi" và có thể đổi tác phẩm cho đa dạng. Chỉ giữ 2 ngày gần nhất (không lưu lịch sử).
+ARTS_DIR = 'studio/data/arts'
+ARTS_FROM = 5          # giờ VN bắt đầu soạn bộ của ngày (Studio hiện từ 7:00)
+VN = timezone(timedelta(hours=7))
+AIC_TYPE = {'painting': 'Painting', 'photo': 'Photograph', 'sculpture': 'Sculpture', 'architecture': 'Architectural Drawing'}
+AIC_FIELDS = ['id', 'title', 'artist_title', 'artist_display', 'date_display', 'medium_display', 'place_of_origin', 'image_id',
+              'short_description', 'description', 'style_title', 'is_public_domain', 'artwork_type_title']
+MET_Q = {
+    'painting': [(11, 'portrait'), (11, 'landscape'), (11, 'woman'), (11, 'river'), (6, 'painting'), (6, 'landscape'), (1, 'painting'), (11, 'flowers')],
+    'photo': [(19, 'portrait'), (19, 'street'), (19, 'landscape'), (19, 'city'), (19, 'woman'), (19, 'architecture')],
+    'sculpture': [(13, 'marble'), (13, 'bronze'), (6, 'bronze'), (6, 'buddha'), (10, 'statue'), (12, 'bronze'), (5, 'figure'), (17, 'statue')],
+}
+
+def get_json(url, data=None):
+    try:
+        req = urllib.request.Request(url, data=json.dumps(data).encode() if data is not None else None,
+                                     headers={'User-Agent': UA, 'Accept': 'application/json', **({'Content-Type': 'application/json'} if data is not None else {})})
+        return json.loads(urllib.request.urlopen(req, timeout=30).read())
+    except Exception as e:
+        print('lỗi tải', url[:120], repr(e)[:160]); return None
+
+def aic_pick(kind, rnd, avoid):
+    def q(boost, page, limit):
+        must = [{'term': {'is_public_domain': True}}, {'match': {'artwork_type_title': AIC_TYPE[kind]}}, {'exists': {'field': 'image_id'}}]
+        if boost: must.append({'term': {'is_boosted': True}})
+        return get_json('https://api.artic.edu/api/v1/artworks/search', {'query': {'bool': {'must': must}}, 'fields': AIC_FIELDS, 'limit': limit, 'page': page})
+    for boost in (True, False):
+        r = q(boost, 1, 1)
+        total = min(((r or {}).get('pagination') or {}).get('total', 0), 9000)
+        if total < 5: continue
+        r = q(boost, rnd.randint(1, max(1, total // 50)), 50)
+        cands = [a for a in (r or {}).get('data', []) if a.get('image_id') and a.get('is_public_domain') and f"aic-{a['id']}" not in avoid
+                 and AIC_TYPE[kind].lower() in (a.get('artwork_type_title') or '').lower()]
+        if not cands: continue
+        a = rnd.choice(cands); iid = a['image_id']
+        return {'id': f"aic-{a['id']}", 'kind': kind, 'src': 'aic', 'title': a.get('title') or '', 'maker': a.get('artist_title') or (a.get('artist_display') or '').split('\n')[0],
+                'maker_full': a.get('artist_display') or '', 'year': a.get('date_display') or '', 'place': 'Art Institute of Chicago, Hoa Kỳ',
+                'origin': a.get('place_of_origin') or '', 'medium': a.get('medium_display') or '', 'style': a.get('style_title') or '',
+                'img': f'https://www.artic.edu/iiif/2/{iid}/full/843,/0/default.jpg', 'full': f'https://www.artic.edu/iiif/2/{iid}/full/1686,/0/default.jpg',
+                'url': f"https://www.artic.edu/artworks/{a['id']}", 'rights': 'CC0 · phạm vi công cộng — Art Institute of Chicago',
+                'en': plain(a.get('short_description') or a.get('description') or '', 700)}
+    return None
+
+def met_pick(kind, rnd, avoid):
+    qs = MET_Q.get(kind) or []
+    rnd.shuffle(qs)
+    for dep, term in qs[:4]:
+        r = get_json('https://collectionapi.metmuseum.org/public/collection/v1/search?' + urllib.parse.urlencode({'isHighlight': 'true', 'hasImages': 'true', 'departmentId': dep, 'q': term}))
+        ids = [i for i in ((r or {}).get('objectIDs') or []) if f'met-{i}' not in avoid]
+        rnd.shuffle(ids)
+        for oid in ids[:6]:
+            o = get_json(f'https://collectionapi.metmuseum.org/public/collection/v1/objects/{oid}')
+            if not o or not o.get('isPublicDomain') or not o.get('primaryImage'): continue
+            cls = ' '.join([o.get('classification') or '', o.get('objectName') or '', o.get('department') or '']).lower()
+            if kind == 'painting' and 'painting' not in cls: continue
+            if kind == 'photo' and 'photograph' not in cls: continue
+            if kind == 'sculpture' and not re.search(r'sculpture|statue|figure|bust|head|relief|statuette', cls): continue
+            gal = o.get('GalleryNumber') or ''
+            return {'id': f'met-{oid}', 'kind': kind, 'src': 'met', 'title': o.get('title') or '', 'maker': o.get('artistDisplayName') or o.get('culture') or '',
+                    'maker_full': ', '.join(x for x in [o.get('artistDisplayName'), o.get('artistDisplayBio')] if x), 'year': o.get('objectDate') or '',
+                    'place': 'The Metropolitan Museum of Art, New York' + (f' · phòng {gal}' if gal else ''),
+                    'origin': ', '.join(x for x in [o.get('culture'), o.get('country')] if x), 'medium': o.get('medium') or '', 'style': o.get('period') or '',
+                    'img': o.get('primaryImageSmall') or o.get('primaryImage'), 'full': o.get('primaryImage'), 'url': o.get('objectURL') or '',
+                    'rights': 'CC0 · Open Access, phạm vi công cộng — The Metropolitan Museum of Art', 'en': ''}
+    return None
+
+ARCHDAILY_FEEDS = ['https://feeds.feedburner.com/Archdaily', 'https://www.archdaily.com/feed', 'https://www.archdaily.com/rss']
+
+def archdaily_pick(avoid):
+    for u in ARCHDAILY_FEEDS:
+        raw = fetch(u, tries=2)
+        if not raw: continue
+        for it in rss_items(raw):
+            f, cats, img = fields(it)
+            title, link = plain(f.get('title', '')), (f.get('link') or '').strip()
+            if ' / ' not in title or not link.startswith('http'): continue      # chỉ bài công trình ("Tên / Đơn vị thiết kế")
+            aid = 'ad-' + (re.search(r'archdaily\.com/(\d+)', link) or re.search(r'(\d+)', link) or [None, link])[1]
+            if aid in avoid: continue
+            name, firm = [x.strip() for x in title.split(' / ', 1)]
+            posted = ''
+            try: posted = parsedate_to_datetime(f.get('pubDate', '')).astimezone(VN).strftime('%Y-%m-%d')
+            except Exception: pass
+            year, place = '', ''
+            page = fetch(link, 'text/html,*/*', tries=1)
+            if page:
+                t = page.decode('utf-8', 'ignore')
+                m = re.search(r'>\s*(?:Year|Completion Year)\s*<(?:(?!</li>).){0,400}?((?:19|20)\d{2})', t, re.S)
+                if m: year = m.group(1)
+                m = re.search(r'>\s*(?:Location|City)\s*<(?:(?!</li>).){0,400}?>\s*([^<>]{3,80}?)\s*<', t, re.S)
+                if m: place = html.unescape(m.group(1)).strip()
+            return {'id': aid, 'kind': 'architecture', 'src': 'archdaily', 'title': name, 'maker': firm, 'year': year, 'posted': posted, 'place': place,
+                    'img': '', 'url': link, 'gallery': link, 'rights': 'Ảnh thuộc ArchDaily và các nhiếp ảnh gia — chưa rõ quyền nhúng, xem bộ ảnh tại nguồn',
+                    'en': plain(f.get('description', ''), 500)}
+    return None
+
+def arts():
+    now = datetime.now(VN)
+    if now.hour < ARTS_FROM and '--arts' not in sys.argv: return
+    day = now.strftime('%Y-%m-%d'); prev = (now - timedelta(days=1)).strftime('%Y-%m-%d')
+    path = f'{ARTS_DIR}/{day}.json'
+    if not os.path.exists(path):
+        old = load(f'{ARTS_DIR}/{prev}.json') or {}
+        avoid = {x.get('id') for x in old.get('items') or []}
+        n = (now.date() - datetime(2026, 1, 1).date()).days
+        items = []
+        for k, kind in enumerate(['painting', 'photo', 'sculpture']):
+            rnd = random.Random(f'{day}-{kind}')
+            first, second = (aic_pick, met_pick) if (n + k) % 2 == 0 else (met_pick, aic_pick)
+            it = first(kind, rnd, avoid) or second(kind, rnd, avoid)
+            if it: items.append(it); avoid.add(it['id'])
+            print('arts', kind, (it or {}).get('id'), (it or {}).get('title', '')[:60])
+        it = archdaily_pick(avoid) or aic_pick('architecture', random.Random(f'{day}-arch'), avoid)
+        print('arts architecture', (it or {}).get('id'), (it or {}).get('title', '')[:60])
+        if it: items.append(it)
+        if len(items) >= 3: save(path, {'date': day, 'made': now.strftime('%Y-%m-%dT%H:%M:%S+07:00'), 'by': 'studio-sync', 'items': items})
+    # không lưu lịch sử: chỉ giữ hôm nay và hôm qua
+    if os.path.exists(path) and os.path.isdir(ARTS_DIR):
+        for fn in os.listdir(ARTS_DIR):
+            if fn.endswith('.json') and fn[:-5] not in (day, prev):
+                os.remove(f'{ARTS_DIR}/{fn}'); changed.append(f'{ARTS_DIR}/{fn}')
+
 # ---------------------------------------------------------------- git
 def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
 
@@ -557,8 +767,13 @@ def main():
         except Exception as e: print('Bảng xếp hạng lỗi', repr(e)[:300])
         try: release_sync()
         except Exception as e: print('Album phát hành lỗi', repr(e)[:300])
+        try: feeds()
+        except Exception as e: print('Tạp chí lỗi', repr(e)[:300])
+    try: arts()
+    except Exception as e: print('Arts lỗi', repr(e)[:300])
     if not changed: return
-    parts = (['Letterboxd'] if LB_OUT in changed else []) + (['nhạc mới'] if MUSIC_OUT in changed else []) + (['bảng xếp hạng'] if CHARTS_OUT in changed else []) + (['album phát hành'] if RELEASES_OUT in changed else [])
+    parts = (['Letterboxd'] if LB_OUT in changed else []) + (['nhạc mới'] if MUSIC_OUT in changed else []) + (['bảng xếp hạng'] if CHARTS_OUT in changed else []) + (['album phát hành'] if RELEASES_OUT in changed else []) \
+        + (['tạp chí'] if FEEDS_OUT in changed else []) + (['arts'] if any(c.startswith(ARTS_DIR) for c in changed) else [])
     msg = 'Studio: cập nhật ' + ' + '.join(parts)
     if os.environ.get('GITHUB_ACTIONS'): print(f'::notice title=studio-sync::{msg}')
     if not DRY: push(msg)
