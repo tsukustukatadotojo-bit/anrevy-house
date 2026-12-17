@@ -638,17 +638,20 @@ def get_json(url, data=None):
 
 ARTS_IMG = f'{ARTS_DIR}/img'
 ARTS_PX = 1600         # cạnh dài tối đa của ảnh lưu về kho
+BLOCKED = set()        # nguồn ảnh chặn máy chủ GitHub trong lần chạy này (artic.edu đang chặn bằng Cloudflare) — khỏi thử lại
 
 def localize(it):
     """Tải ảnh về kho (studio/data/arts/img/<id>.jpg) để Studio hiện ảnh cùng tên miền — nguồn (Cloudflare…) hay chặn ảnh nhúng."""
     src = it.get('full') or it.get('img') or ''
     if not src.startswith('http'): return bool(src)
+    host = urllib.parse.urlparse(src).netloc
+    if host in BLOCKED: return False
     raw = None
     for u in [src] + ([it['img']] if it.get('img', '').startswith('http') and it.get('img') != src else []):
         raw = fetch(u, 'image/jpeg,image/png,image/*;q=0.8,*/*;q=0.5', tries=2)
         if raw and len(raw) > 4000 and not raw[:200].lstrip().lower().startswith((b'<!doctype', b'<html')): break
         raw = None
-    if not raw: return False
+    if not raw: BLOCKED.add(host); return False
     try:
         from PIL import Image
         im = Image.open(io.BytesIO(raw)); im.load()
@@ -698,6 +701,7 @@ def cma_pick(kind, rnd, avoid):
     return None
 
 def aic_pick(kind, rnd, avoid):
+    if 'www.artic.edu' in BLOCKED: return None
     def q(boost, page, limit):
         must = [{'term': {'is_public_domain': True}}, {'match': {'artwork_type_title': AIC_TYPE[kind]}}, {'exists': {'field': 'image_id'}}]
         if boost: must.append({'term': {'is_boosted': True}})
@@ -788,7 +792,7 @@ def arts():
         items = []
         for k, kind in enumerate(['painting', 'photo', 'sculpture']):
             rnd = random.Random(f'{day}-{kind}')
-            order = [aic_pick, cma_pick] if (n + k) % 2 == 0 else [cma_pick, aic_pick]
+            order = [aic_pick, cma_pick] if (n + k) % 2 == 0 else [cma_pick, aic_pick]   # AIC chặn ảnh thì tự bỏ qua sau lần thử đầu
             it = None
             for pick in order + [met_pick]:
                 it = pick(kind, rnd, avoid)
