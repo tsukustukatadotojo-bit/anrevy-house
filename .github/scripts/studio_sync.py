@@ -598,7 +598,7 @@ def feeds():
                 try: d = datetime.fromisoformat(d.replace('Z', '+00:00')).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
                 except Exception: d = ''
             d = d or (old.get(url) or {}).get('date') or now         # không có ngày: lấy lúc thấy lần đầu
-            desc = plain(g.get('desc') or '')
+            desc = re.sub(r'\s*[-–—]\s*by\s.{0,120}?Read on Aeon\s*$', '', plain(g.get('desc') or ''))   # bỏ đuôi “- by … Read on Aeon”
             if len(desc) > 260: desc = desc[:260].rsplit(' ', 1)[0] + '…'
             items.append({'src': src, 'title': title[:220], 'url': url, 'date': d, 'author': plain(g.get('creator') or '')[:80], 'desc': desc})
             n += 1
