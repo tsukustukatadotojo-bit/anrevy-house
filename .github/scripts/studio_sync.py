@@ -607,7 +607,18 @@ def feeds():
         if not n: items += [x for x in old.values() if x.get('src') == src]   # nguồn lỗi: giữ bài cũ
         time.sleep(.5)
     if not items: return
-    if [ (x['url'], x['title']) for x in ((load(FEEDS_OUT) or {}).get('items') or []) ] == [(x['url'], x['title']) for x in items]:
+    # tiêu đề + giới thiệu tiếng Việt cho bài tiếng Anh (Google Translate miễn phí, không dùng Claude); bài đã dịch thì dùng lại
+    for x in items:
+        if x['src'] == 'tiasang': continue
+        o = old.get(x['url']) or {}
+        for k in ('title', 'desc'):
+            if not x.get(k): continue
+            if o.get(k) == x[k] and o.get(k + '_vi'): x[k + '_vi'] = o[k + '_vi']
+            else:
+                t = gtx(x[k], 'en')
+                if t: x[k + '_vi'] = t
+                time.sleep(.2)
+    if (load(FEEDS_OUT) or {}).get('items') == items:
         print('Tạp chí không đổi'); return
     save(FEEDS_OUT, {'items': items, 'updated': now})
 
@@ -671,15 +682,22 @@ def localize(it):
     print('  ảnh', name, len(data) // 1024, 'KB')
     return True
 
-CMA_TYPE = {'painting': 'Painting', 'photo': 'Photograph', 'sculpture': 'Sculpture'}
+CMA_TYPE = {'painting': 'Painting', 'photo': 'Photograph', 'sculpture': 'Sculpture', 'print': 'Print'}
+CMA_DEPT = {
+    'west': ['European Painting and Sculpture', 'American Painting and Sculpture', 'Modern European Painting and Sculpture'],
+    'asia': ['Chinese Art', 'Japanese Art', 'Korean Art', 'Indian and Southeast Asian Art', 'Islamic Art'],
+}
 
-def cma_pick(kind, rnd, avoid):
-    """Cleveland Museum of Art Open Access (CC0) — dự phòng khi The Met / AIC không tải được."""
+def cma_pick(kind, rnd, avoid, region=None):
+    """Cleveland Museum of Art Open Access (CC0, ảnh tải được). region: 'west' / 'asia' cho hai bức hội hoạ."""
     if kind not in CMA_TYPE: return None
     base = 'https://openaccess-api.clevelandart.org/api/artworks/?'
-    for hl in (True, False):
+    depts = list(CMA_DEPT.get(region) or []); rnd.shuffle(depts)
+    tries = [(d, True) for d in depts[:2]] + [(d, False) for d in depts[:2]] + [(None, True), (None, False)]
+    for dept, hl in tries:
         q = {'cc0': 1, 'has_image': 1, 'type': CMA_TYPE[kind], 'limit': 1}
         if hl: q['highlight'] = 1
+        if dept: q['department'] = dept
         r = get_json(base + urllib.parse.urlencode(q))
         total = min((((r or {}).get('info') or {}).get('total') or 0), 5000)
         if total < 3: continue
@@ -687,6 +705,7 @@ def cma_pick(kind, rnd, avoid):
         r = get_json(base + urllib.parse.urlencode(q))
         cands = [a for a in (r or {}).get('data') or [] if f"cma-{a.get('id')}" not in avoid and ((a.get('images') or {}).get('web') or {}).get('url')]
         rnd.shuffle(cands)
+        cands.sort(key=lambda a: 0 if (a.get('wall_description') or a.get('description')) else 1)   # ưu tiên mục có lời giới thiệu
         for a in cands[:4]:
             cr = a.get('creators') or []
             maker = (cr[0].get('description') or '').split(' (')[0] if cr else ', '.join(a.get('culture') or [])
@@ -694,11 +713,37 @@ def cma_pick(kind, rnd, avoid):
             it = {'id': f"cma-{a['id']}", 'kind': kind, 'src': 'cma', 'title': a.get('title') or '', 'maker': maker,
                   'maker_full': '; '.join(c.get('description') or '' for c in cr), 'year': a.get('creation_date') or '',
                   'place': 'Cleveland Museum of Art, Hoa Kỳ', 'origin': ', '.join(a.get('culture') or []), 'medium': a.get('technique') or '',
-                  'style': '', 'img': (im.get('web') or {}).get('url'), 'full': (im.get('print') or im.get('web') or {}).get('url'),
+                  'style': a.get('department') or '', 'img': (im.get('web') or {}).get('url'), 'full': (im.get('print') or im.get('web') or {}).get('url'),
                   'url': a.get('url') or '', 'rights': 'CC0 · Open Access — Cleveland Museum of Art',
-                  'en': plain(a.get('wall_description') or a.get('description') or '', 700)}
+                  'en': plain(a.get('wall_description') or a.get('description') or '', 900)}
             if localize(it): return it
     return None
+
+# ---- dịch máy miễn phí (Google Translate, không dùng Claude) cho mặt sau thẻ
+def gtx(text, sl='auto'):
+    text = (text or '').strip()
+    if not text: return ''
+    try:
+        url = 'https://translate.googleapis.com/translate_a/single?' + urllib.parse.urlencode({'client': 'gtx', 'sl': sl, 'tl': 'vi', 'dt': 't', 'q': text[:4500]})
+        j = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=30).read())
+        return ''.join(x[0] for x in (j[0] or []) if x and x[0]).strip()
+    except Exception as e:
+        print('dịch lỗi', repr(e)[:120]); return ''
+
+def vi_fill(it):
+    """Điền phần tiếng Việt còn thiếu: vi (tóm tắt), title_vi, medium/style/origin dịch. Trả về True nếu có đổi."""
+    if it.get('tr'): return False
+    if it.get('en') and not it.get('vi'): it['vi'] = gtx(it['en'])
+    if it.get('title') and not it.get('title_vi'):
+        t = gtx(it['title'])
+        if t and t.lower() != it['title'].lower(): it['title_vi'] = t
+    for k in ('medium', 'style', 'origin'):
+        if it.get(k) and not it.get(k + '_en'):
+            t = gtx(it[k])
+            if t: it[k + '_en'] = it[k]; it[k] = t
+    it['tr'] = 'google'
+    time.sleep(.3)
+    return True
 
 def aic_pick(kind, rnd, avoid):
     if 'www.artic.edu' in BLOCKED: return None
@@ -751,7 +796,7 @@ def met_pick(kind, rnd, avoid):
             if localize(it): return it
     return None
 
-ARCHDAILY_FEEDS = ['https://feeds.feedburner.com/Archdaily', 'https://www.archdaily.com/feed', 'https://www.archdaily.com/rss']
+ARCHDAILY_FEEDS = ['https://www.archdaily.com/feed', 'https://feeds.feedburner.com/Archdaily', 'https://www.archdaily.com/rss']
 
 def archdaily_pick(avoid):
     for u in ARCHDAILY_FEEDS:
@@ -767,68 +812,84 @@ def archdaily_pick(avoid):
             posted = ''
             try: posted = parsedate_to_datetime(f.get('pubDate', '')).astimezone(VN).strftime('%Y-%m-%d')
             except Exception: pass
-            year, place = '', ''
-            page = fetch(link, 'text/html,*/*', tries=1)
-            if page:
-                t = page.decode('utf-8', 'ignore')
-                m = re.search(r'>\s*(?:Year|Completion Year)\s*<(?:(?!</li>).){0,400}?((?:19|20)\d{2})', t, re.S)
-                if m: year = m.group(1)
-                m = re.search(r'>\s*(?:Location|City)\s*<(?:(?!</li>).){0,400}?>\s*([^<>]{3,80}?)\s*<', t, re.S)
-                if m: place = html.unescape(m.group(1)).strip()
+            year, place = archdaily_meta(link)
             return {'id': aid, 'kind': 'architecture', 'src': 'archdaily', 'title': name, 'maker': firm, 'year': year, 'posted': posted, 'place': place,
                     'img': '', 'url': link, 'gallery': link, 'rights': 'Ảnh thuộc ArchDaily và các nhiếp ảnh gia — chưa rõ quyền nhúng, xem bộ ảnh tại nguồn',
-                    'en': plain(f.get('description', ''), 500)}
+                    'en': plain(f.get('description', ''), 500), 'meta': 1}
+    return None
+
+def archdaily_meta(link):
+    """Năm hoàn thành + địa điểm (thành phố, quốc gia) từ trang công trình ArchDaily."""
+    year, place = '', ''
+    page = fetch(link, 'text/html,*/*', tries=1)
+    if page:
+                t = page.decode('utf-8', 'ignore')
+                m = re.search(r'/search/projects/year/((?:19|20)\d{2})', t) or re.search(r'>\s*(?:Year|Completion Year)\s*:?\s*<(?:(?!</li>).){0,400}?((?:19|20)\d{2})', t, re.S)
+                if m: year = m.group(1)
+                m = re.search(r'>\s*([^<>•]{2,60}?),\s*<a[^>]+/search/projects/country/[^"]+"[^>]*>\s*([^<]{2,40})</a>', t)
+                if m: place = html.unescape(m.group(1).strip() + ', ' + m.group(2).strip())
+                else:
+                    m = re.search(r'<a[^>]+/search/projects/country/[^"]+"[^>]*>\s*([^<]{2,40})</a>', t)
+                    if m: place = html.unescape(m.group(1).strip())
+    return year, place
+
+ARTS_SLOTS = [('painting', 'west'), ('painting', 'asia'), ('photo', None), ('sculpture', None), ('print', None), ('architecture', None)]
+
+def art_pick(kind, region, rnd, avoid):
+    if kind == 'architecture':
+        return archdaily_pick(avoid) or aic_pick('architecture', rnd, avoid)
+    for pick in (lambda: cma_pick(kind, rnd, avoid, region), lambda: aic_pick(kind, rnd, avoid) if kind in AIC_TYPE else None, lambda: met_pick(kind, rnd, avoid)):
+        it = pick()
+        if it: return it
     return None
 
 def arts():
+    """6 tác phẩm mỗi ngày: 2 hội hoạ (phương Tây / châu Á – Hồi giáo), nhiếp ảnh, điêu khắc, đồ hoạ (tranh in, khắc gỗ…), kiến trúc.
+    Hoàn toàn tự động (không dùng Claude): Cleveland Museum of Art (CC0), ArchDaily; phần tiếng Việt dịch bằng Google Translate."""
     now = datetime.now(VN)
     if now.hour < ARTS_FROM and '--arts' not in sys.argv: return
     day = now.strftime('%Y-%m-%d'); prev = (now - timedelta(days=1)).strftime('%Y-%m-%d')
     path = f'{ARTS_DIR}/{day}.json'
-    if not os.path.exists(path):
-        old = load(f'{ARTS_DIR}/{prev}.json') or {}
-        avoid = {x.get('id') for x in old.get('items') or []}
-        n = (now.date() - datetime(2026, 1, 1).date()).days
-        items = []
-        for k, kind in enumerate(['painting', 'photo', 'sculpture']):
-            rnd = random.Random(f'{day}-{kind}')
-            order = [aic_pick, cma_pick] if (n + k) % 2 == 0 else [cma_pick, aic_pick]   # AIC chặn ảnh thì tự bỏ qua sau lần thử đầu
-            it = None
-            for pick in order + [met_pick]:
-                it = pick(kind, rnd, avoid)
-                if it: break
-            if it: items.append(it); avoid.add(it['id'])
-            print('arts', kind, (it or {}).get('id'), (it or {}).get('title', '')[:60])
-        it = archdaily_pick(avoid) or aic_pick('architecture', random.Random(f'{day}-arch'), avoid)
-        print('arts architecture', (it or {}).get('id'), (it or {}).get('title', '')[:60])
-        if it: items.append(it)
-        if len(items) >= 3: save(path, {'date': day, 'made': now.strftime('%Y-%m-%dT%H:%M:%S+07:00'), 'by': 'studio-sync', 'items': items})
-    # ảnh còn là đường dẫn ngoài (bộ cũ, hoặc tác vụ buổi sáng vừa đổi tác phẩm): tải về kho; không tải được thì chọn tác phẩm khác cùng loại
-    for p in (path, f'{ARTS_DIR}/{prev}.json'):
-        d = load(p)
-        if not d or not d.get('items'): continue
-        dirty, avoid = False, {x.get('id') for x in d['items']}
-        for i, it in enumerate(d['items']):
-            if not (it.get('img') or '').startswith('http'): continue
-            if localize(it): dirty = True; continue
-            if p != path or it.get('kind') not in CMA_TYPE: continue
-            rnd = random.Random(f"{day}-{it['kind']}-redo")
-            new = cma_pick(it['kind'], rnd, avoid) or aic_pick(it['kind'], rnd, avoid)
-            if new: print('arts đổi', it.get('id'), '→', new['id']); d['items'][i] = new; avoid.add(new['id']); dirty = True
-        if dirty: save(p, d)
+    d = load(path) or {'date': day, 'made': now.strftime('%Y-%m-%dT%H:%M:%S+07:00'), 'by': 'studio-sync', 'items': []}
+    old = load(f'{ARTS_DIR}/{prev}.json') or {}
+    avoid = {x.get('id') for x in (old.get('items') or []) + d['items']}
+    dirty = False
+    # ảnh còn là đường dẫn ngoài: tải về kho; không tải được thì bỏ mục đó để chọn lại
+    keep = []
+    for it in d['items']:
+        if (it.get('img') or '').startswith('http') and not localize(it):
+            print('arts bỏ', it.get('id'), '(không tải được ảnh)'); dirty = True; continue
+        keep.append(it)
+    d['items'] = keep
+    # bổ sung cho đủ 6 ô
+    have = [it.get('kind') for it in d['items']]
+    for n, (kind, region) in enumerate(ARTS_SLOTS):
+        need = sum(1 for k, _ in ARTS_SLOTS[:n + 1] if k == kind)
+        if have.count(kind) >= need: continue
+        it = art_pick(kind, region, random.Random(f'{day}-{kind}-{region}-{len(d["items"])}'), avoid)
+        print('arts', kind, region or '', (it or {}).get('id'), (it or {}).get('title', '')[:60])
+        if it: d['items'].append(it); have.append(kind); avoid.add(it['id']); dirty = True
+    order = {k: i for i, (k, _) in enumerate(ARTS_SLOTS)}
+    d['items'].sort(key=lambda x: order.get(x.get('kind'), 9))
+    for it in d['items']:
+        if it.get('src') == 'archdaily' and not it.get('meta'):
+            it['year'], it['place'] = archdaily_meta(it.get('url', '')); it['meta'] = 1; dirty = True
+        if vi_fill(it): dirty = True
+    if dirty and len(d['items']) >= 3:
+        d['made'] = now.strftime('%Y-%m-%dT%H:%M:%S+07:00'); save(path, d)
     # không lưu lịch sử: chỉ giữ hôm nay và hôm qua (cả ảnh)
     if os.path.exists(path) and os.path.isdir(ARTS_DIR):
-        keep = set()
+        keepimg = set()
         for fn in os.listdir(ARTS_DIR):
             if not fn.endswith('.json'): continue
             if fn[:-5] not in (day, prev):
                 os.remove(f'{ARTS_DIR}/{fn}'); changed.append(f'{ARTS_DIR}/{fn}'); continue
-            keep |= {x.get('img', '')[4:] for x in (load(f'{ARTS_DIR}/{fn}') or {}).get('items') or [] if (x.get('img') or '').startswith('img/')}
+            keepimg |= {x.get('img', '')[4:] for x in (load(f'{ARTS_DIR}/{fn}') or {}).get('items') or [] if (x.get('img') or '').startswith('img/')}
         if os.path.isdir(ARTS_IMG):
             for fn in os.listdir(ARTS_IMG):
-                if fn not in keep: os.remove(f'{ARTS_IMG}/{fn}'); changed.append(f'{ARTS_IMG}/{fn}')
+                if fn not in keepimg: os.remove(f'{ARTS_IMG}/{fn}'); changed.append(f'{ARTS_IMG}/{fn}')
 
-# ---------------------------------------------------------------- git
+
 def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
 
 def push(msg):
