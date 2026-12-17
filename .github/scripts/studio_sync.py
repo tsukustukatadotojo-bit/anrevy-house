@@ -12,7 +12,7 @@ Chạy theo lịch và mỗi lần có commit mới: Letterboxd (RSS + phim đã
 
 Chạy thử: python3 studio_sync.py --dry
 """
-import html, json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
+import html, io, json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -635,6 +635,68 @@ def get_json(url, data=None):
     except Exception as e:
         print('lỗi tải', url[:120], repr(e)[:160]); return None
 
+
+ARTS_IMG = f'{ARTS_DIR}/img'
+ARTS_PX = 1600         # cạnh dài tối đa của ảnh lưu về kho
+
+def localize(it):
+    """Tải ảnh về kho (studio/data/arts/img/<id>.jpg) để Studio hiện ảnh cùng tên miền — nguồn (Cloudflare…) hay chặn ảnh nhúng."""
+    src = it.get('full') or it.get('img') or ''
+    if not src.startswith('http'): return bool(src)
+    raw = None
+    for u in [src] + ([it['img']] if it.get('img', '').startswith('http') and it.get('img') != src else []):
+        raw = fetch(u, 'image/jpeg,image/png,image/*;q=0.8,*/*;q=0.5', tries=2)
+        if raw and len(raw) > 4000 and not raw[:200].lstrip().lower().startswith((b'<!doctype', b'<html')): break
+        raw = None
+    if not raw: return False
+    try:
+        from PIL import Image
+        im = Image.open(io.BytesIO(raw)); im.load()
+        if im.mode not in ('RGB', 'L'): im = im.convert('RGB')
+        im.thumbnail((ARTS_PX, ARTS_PX))
+        buf = io.BytesIO(); im.save(buf, 'JPEG', quality=84, optimize=True, progressive=True); data = buf.getvalue()
+    except ImportError:
+        if raw[:3] != b'\xff\xd8\xff': return False
+        data = raw
+    except Exception as e:
+        print('ảnh lỗi', src[:100], repr(e)[:120]); return False
+    name = re.sub(r'[^a-z0-9]+', '-', (it.get('id') or 'art').lower()).strip('-') + '.jpg'
+    os.makedirs(ARTS_IMG, exist_ok=True)
+    with open(f'{ARTS_IMG}/{name}', 'wb') as fh: fh.write(data)
+    changed.append(f'{ARTS_IMG}/{name}')
+    it['img_src'] = src; it['img'] = it['full'] = f'img/{name}'
+    print('  ảnh', name, len(data) // 1024, 'KB')
+    return True
+
+CMA_TYPE = {'painting': 'Painting', 'photo': 'Photograph', 'sculpture': 'Sculpture'}
+
+def cma_pick(kind, rnd, avoid):
+    """Cleveland Museum of Art Open Access (CC0) — dự phòng khi The Met / AIC không tải được."""
+    if kind not in CMA_TYPE: return None
+    base = 'https://openaccess-api.clevelandart.org/api/artworks/?'
+    for hl in (True, False):
+        q = {'cc0': 1, 'has_image': 1, 'type': CMA_TYPE[kind], 'limit': 1}
+        if hl: q['highlight'] = 1
+        r = get_json(base + urllib.parse.urlencode(q))
+        total = min((((r or {}).get('info') or {}).get('total') or 0), 5000)
+        if total < 3: continue
+        q.update(limit=40, skip=rnd.randint(0, max(0, total - 40)))
+        r = get_json(base + urllib.parse.urlencode(q))
+        cands = [a for a in (r or {}).get('data') or [] if f"cma-{a.get('id')}" not in avoid and ((a.get('images') or {}).get('web') or {}).get('url')]
+        rnd.shuffle(cands)
+        for a in cands[:4]:
+            cr = a.get('creators') or []
+            maker = (cr[0].get('description') or '').split(' (')[0] if cr else ', '.join(a.get('culture') or [])
+            im = a.get('images') or {}
+            it = {'id': f"cma-{a['id']}", 'kind': kind, 'src': 'cma', 'title': a.get('title') or '', 'maker': maker,
+                  'maker_full': '; '.join(c.get('description') or '' for c in cr), 'year': a.get('creation_date') or '',
+                  'place': 'Cleveland Museum of Art, Hoa Kỳ', 'origin': ', '.join(a.get('culture') or []), 'medium': a.get('technique') or '',
+                  'style': '', 'img': (im.get('web') or {}).get('url'), 'full': (im.get('print') or im.get('web') or {}).get('url'),
+                  'url': a.get('url') or '', 'rights': 'CC0 · Open Access — Cleveland Museum of Art',
+                  'en': plain(a.get('wall_description') or a.get('description') or '', 700)}
+            if localize(it): return it
+    return None
+
 def aic_pick(kind, rnd, avoid):
     def q(boost, page, limit):
         must = [{'term': {'is_public_domain': True}}, {'match': {'artwork_type_title': AIC_TYPE[kind]}}, {'exists': {'field': 'image_id'}}]
@@ -648,13 +710,16 @@ def aic_pick(kind, rnd, avoid):
         cands = [a for a in (r or {}).get('data', []) if a.get('image_id') and a.get('is_public_domain') and f"aic-{a['id']}" not in avoid
                  and AIC_TYPE[kind].lower() in (a.get('artwork_type_title') or '').lower()]
         if not cands: continue
-        a = rnd.choice(cands); iid = a['image_id']
-        return {'id': f"aic-{a['id']}", 'kind': kind, 'src': 'aic', 'title': a.get('title') or '', 'maker': a.get('artist_title') or (a.get('artist_display') or '').split('\n')[0],
+        rnd.shuffle(cands)
+        for a in cands[:4]:
+            iid = a['image_id']
+            it = {'id': f"aic-{a['id']}", 'kind': kind, 'src': 'aic', 'title': a.get('title') or '', 'maker': a.get('artist_title') or (a.get('artist_display') or '').split('\n')[0],
                 'maker_full': a.get('artist_display') or '', 'year': a.get('date_display') or '', 'place': 'Art Institute of Chicago, Hoa Kỳ',
                 'origin': a.get('place_of_origin') or '', 'medium': a.get('medium_display') or '', 'style': a.get('style_title') or '',
                 'img': f'https://www.artic.edu/iiif/2/{iid}/full/843,/0/default.jpg', 'full': f'https://www.artic.edu/iiif/2/{iid}/full/1686,/0/default.jpg',
                 'url': f"https://www.artic.edu/artworks/{a['id']}", 'rights': 'CC0 · phạm vi công cộng — Art Institute of Chicago',
                 'en': plain(a.get('short_description') or a.get('description') or '', 700)}
+            if localize(it): return it
     return None
 
 def met_pick(kind, rnd, avoid):
@@ -672,12 +737,14 @@ def met_pick(kind, rnd, avoid):
             if kind == 'photo' and 'photograph' not in cls: continue
             if kind == 'sculpture' and not re.search(r'sculpture|statue|figure|bust|head|relief|statuette', cls): continue
             gal = o.get('GalleryNumber') or ''
-            return {'id': f'met-{oid}', 'kind': kind, 'src': 'met', 'title': o.get('title') or '', 'maker': o.get('artistDisplayName') or o.get('culture') or '',
+            it_met = {'id': f'met-{oid}', 'kind': kind, 'src': 'met', 'title': o.get('title') or '', 'maker': o.get('artistDisplayName') or o.get('culture') or '',
                     'maker_full': ', '.join(x for x in [o.get('artistDisplayName'), o.get('artistDisplayBio')] if x), 'year': o.get('objectDate') or '',
                     'place': 'The Metropolitan Museum of Art, New York' + (f' · phòng {gal}' if gal else ''),
                     'origin': ', '.join(x for x in [o.get('culture'), o.get('country')] if x), 'medium': o.get('medium') or '', 'style': o.get('period') or '',
                     'img': o.get('primaryImageSmall') or o.get('primaryImage'), 'full': o.get('primaryImage'), 'url': o.get('objectURL') or '',
                     'rights': 'CC0 · Open Access, phạm vi công cộng — The Metropolitan Museum of Art', 'en': ''}
+            it = dict(it_met)
+            if localize(it): return it
     return None
 
 ARCHDAILY_FEEDS = ['https://feeds.feedburner.com/Archdaily', 'https://www.archdaily.com/feed', 'https://www.archdaily.com/rss']
@@ -721,19 +788,41 @@ def arts():
         items = []
         for k, kind in enumerate(['painting', 'photo', 'sculpture']):
             rnd = random.Random(f'{day}-{kind}')
-            first, second = (aic_pick, met_pick) if (n + k) % 2 == 0 else (met_pick, aic_pick)
-            it = first(kind, rnd, avoid) or second(kind, rnd, avoid)
+            order = [aic_pick, cma_pick] if (n + k) % 2 == 0 else [cma_pick, aic_pick]
+            it = None
+            for pick in order + [met_pick]:
+                it = pick(kind, rnd, avoid)
+                if it: break
             if it: items.append(it); avoid.add(it['id'])
             print('arts', kind, (it or {}).get('id'), (it or {}).get('title', '')[:60])
         it = archdaily_pick(avoid) or aic_pick('architecture', random.Random(f'{day}-arch'), avoid)
         print('arts architecture', (it or {}).get('id'), (it or {}).get('title', '')[:60])
         if it: items.append(it)
         if len(items) >= 3: save(path, {'date': day, 'made': now.strftime('%Y-%m-%dT%H:%M:%S+07:00'), 'by': 'studio-sync', 'items': items})
-    # không lưu lịch sử: chỉ giữ hôm nay và hôm qua
+    # ảnh còn là đường dẫn ngoài (bộ cũ, hoặc tác vụ buổi sáng vừa đổi tác phẩm): tải về kho; không tải được thì chọn tác phẩm khác cùng loại
+    for p in (path, f'{ARTS_DIR}/{prev}.json'):
+        d = load(p)
+        if not d or not d.get('items'): continue
+        dirty, avoid = False, {x.get('id') for x in d['items']}
+        for i, it in enumerate(d['items']):
+            if not (it.get('img') or '').startswith('http'): continue
+            if localize(it): dirty = True; continue
+            if p != path or it.get('kind') not in CMA_TYPE: continue
+            rnd = random.Random(f"{day}-{it['kind']}-redo")
+            new = cma_pick(it['kind'], rnd, avoid) or aic_pick(it['kind'], rnd, avoid)
+            if new: print('arts đổi', it.get('id'), '→', new['id']); d['items'][i] = new; avoid.add(new['id']); dirty = True
+        if dirty: save(p, d)
+    # không lưu lịch sử: chỉ giữ hôm nay và hôm qua (cả ảnh)
     if os.path.exists(path) and os.path.isdir(ARTS_DIR):
+        keep = set()
         for fn in os.listdir(ARTS_DIR):
-            if fn.endswith('.json') and fn[:-5] not in (day, prev):
-                os.remove(f'{ARTS_DIR}/{fn}'); changed.append(f'{ARTS_DIR}/{fn}')
+            if not fn.endswith('.json'): continue
+            if fn[:-5] not in (day, prev):
+                os.remove(f'{ARTS_DIR}/{fn}'); changed.append(f'{ARTS_DIR}/{fn}'); continue
+            keep |= {x.get('img', '')[4:] for x in (load(f'{ARTS_DIR}/{fn}') or {}).get('items') or [] if (x.get('img') or '').startswith('img/')}
+        if os.path.isdir(ARTS_IMG):
+            for fn in os.listdir(ARTS_IMG):
+                if fn not in keep: os.remove(f'{ARTS_IMG}/{fn}'); changed.append(f'{ARTS_IMG}/{fn}')
 
 # ---------------------------------------------------------------- git
 def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
