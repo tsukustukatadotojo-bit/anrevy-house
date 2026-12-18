@@ -1,0 +1,23 @@
+# Studio · ◷ Event: sự kiện Hà Nội trong những ngày về Phúc Yên. Chỉ tải khi có chuyến về trong 14 ngày tới.
+name: events-sync
+on:
+  schedule:
+    - cron: '23 23,5,11 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: events-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Cài thư viện
+        run: python3 -m pip install --quiet --disable-pip-version-check paho-mqtt==2.1.0
+      - name: Cập nhật sự kiện
+        run: python3 .github/scripts/events_sync.py

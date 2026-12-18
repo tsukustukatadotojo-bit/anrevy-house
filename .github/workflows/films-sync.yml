@@ -1,0 +1,25 @@
+# Studio · Letterboxd → ✧ Đề xuất: 12 khung hình phim mới mỗi sáng (≈ 5:47 giờ VN). Không dùng AI.
+name: films-sync
+on:
+  schedule:
+    - cron: '47 22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: films-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Cài Pillow
+        run: python3 -m pip install --quiet --disable-pip-version-check pillow
+      - name: Chọn phim đề xuất
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: python3 .github/scripts/films_suggest.py
