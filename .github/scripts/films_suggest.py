@@ -21,20 +21,9 @@ UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 DRY = '--dry' in sys.argv
 FORCE = '--force' in sys.argv or os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch'
 
-# nguồn phim: danh sách kinh điển + phim đang được xem nhiều + phim điểm cao (mỗi ngày bốc ngẫu nhiên vài trang)
-SOURCES = [
-    ('https://letterboxd.com/dave/list/official-top-250-narrative-feature-films/page/{p}/', 3),
-    ('https://letterboxd.com/films/ajax/popular/this/week/page/{p}/', 3),
-    ('https://letterboxd.com/films/ajax/popular/this/year/page/{p}/', 5),
-    ('https://letterboxd.com/films/ajax/by/rating/page/{p}/', 12),
-    ('https://letterboxd.com/films/ajax/popular/this/year/language/korean/page/{p}/', 2),
-    ('https://letterboxd.com/films/ajax/popular/this/year/language/french/page/{p}/', 2),
-    ('https://letterboxd.com/films/ajax/popular/this/year/language/japanese/page/{p}/', 2),
-    ('https://letterboxd.com/films/ajax/popular/this/year/language/chinese/page/{p}/', 2),
-    ('https://letterboxd.com/films/ajax/by/rating/decade/1970s/page/{p}/', 4),
-    ('https://letterboxd.com/films/ajax/by/rating/decade/1990s/page/{p}/', 4),
-    ('https://letterboxd.com/films/ajax/by/rating/decade/2010s/page/{p}/', 4),
-]
+# nguồn phim: trang Letterboxd của các phim Vy chấm cao / thích / có trong watchlist — mỗi trang phim có mục
+# "phim liên quan"; lấy những phim liên quan chưa xem, chưa có trong watchlist (trang danh sách chung bị Cloudflare chặn).
+SEEDS = 16
 changed = []
 
 
@@ -175,15 +164,20 @@ def main():
     hist = load(HIST, {'items': []}) or {'items': []}
     skip |= {h['s'] for h in hist.get('items', [])}
     rnd = random.Random(today)
-    srcs = SOURCES[:]; rnd.shuffle(srcs)
+    seen_items = ((lb.get('films') or {}).get('items') or [])
+    good = [x['s'] for x in seen_items if (x.get('r') or 0) >= 4 or x.get('l')]
+    rest = [x['s'] for x in seen_items if x['s'] not in good]
+    wl = [x.get('s') for x in ((lb.get('watchlist') or {}).get('items') or []) if x.get('s')]
+    seeds = rnd.sample(good, min(9, len(good))) + rnd.sample(wl, min(5, len(wl))) + rnd.sample(rest, min(2, len(rest)))
     pool = []
-    for tpl, maxp in srcs:
-        b = fetch(tpl.format(p=rnd.randint(1, maxp)))
-        if not b: continue
-        got = [s for s in slugs_from(b) if s not in skip and s not in pool]
-        rnd.shuffle(got); pool += got[:6]
+    for sd in seeds[:SEEDS]:
+        b = fetch(f'https://letterboxd.com/film/{sd}/')
         time.sleep(.6)
-        if len(pool) >= N * 3: break
+        if not b: continue
+        got = [x for x in slugs_from(b) if x != sd and x not in skip and x not in pool]
+        rnd.shuffle(got); pool += got[:3]
+        if len(pool) >= N * 2: break
+    rnd.shuffle(pool)
     print('ứng viên', len(pool))
     items = []
     for s in pool:
