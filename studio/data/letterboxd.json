@@ -4,6 +4,19 @@
  "profile": "https://letterboxd.com/haanvie/",
  "items": [
   {
+   "title": "Shutter Island",
+   "year": "2010",
+   "rating": 4.0,
+   "liked": false,
+   "rewatch": false,
+   "watched": "",
+   "published": "2026-12-20T08:11:56Z",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/4/0/9/45409-shutter-island-0-600-0-900-crop.jpg?v=85dd4c38e3",
+   "review": "Tôi xem bộ phim tại thời điểm tôi bị chẩn đoán rối loạn tâm lý, bị ký ức giả và rối loạn nội tiết.\nTôi xem bộ phim khi tôi đang cố gắng nhận thức lại, cố gắng tìm các mảnh ghép sai lệch trong ký ức giả của mình, tôi uống thuốc được 5 ngày và đang cố gắng tích cực nhất để thoát khỏi brain fog.\nTôi biết tình trạng ký ức giả khiến bản thân mông lung, bối rối và tự chỉ trích mình. Tôi biết trạng thái mất trí nhớ ngắn hạn khiến mình bất lực và kiệt quệ như thế nào.\nBut at least, Im not completely losing my memories like Teddy in Shutter Island or Lenny in Memento 👍 cùng lắm chỉ giống Susanna trong Girl, Interupt một tí.",
+   "link": "https://letterboxd.com/haanvie/film/shutter-island/",
+   "tmdb": "11324"
+  },
+  {
    "title": "Salò, or the 120 Days of Sodom",
    "year": "1975",
    "rating": null,
@@ -833,16 +846,48 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 531,
+  "total": 534,
   "items": [
+   {
+    "t": "The Skin I Live In",
+    "y": "2011",
+    "s": "the-skin-i-live-in",
+    "f": "3519",
+    "k": "dc58662a",
+    "pc": 1
+   },
+   {
+    "t": "Twin Peaks: The Return",
+    "y": "2017",
+    "s": "twin-peaks-the-return",
+    "f": "424054",
+    "k": "296834e2",
+    "pc": 1
+   },
+   {
+    "t": "Robot Carnival",
+    "y": "1987",
+    "s": "robot-carnival",
+    "f": "29783",
+    "k": "80544006",
+    "pc": 1
+   },
+   {
+    "t": "The Fallen Bridge",
+    "y": "2022",
+    "s": "the-fallen-bridge",
+    "f": "877346",
+    "k": "477fbd8c",
+    "pc": 1
+   },
    {
     "t": "Close",
     "y": "2022",
     "s": "close-2022",
     "f": "812015",
     "k": "314e068b",
-    "p": "https://m.media-amazon.com/images/M/MV5BMzg4NmE0NzctMjBkMC00YjQyLWFjZDktNDBkMjU5ZGFlZDU3XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BMzg4NmE0NzctMjBkMC00YjQyLWFjZDktNDBkMjU5ZGFlZDU3XkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "Nostalgia",
@@ -850,8 +895,8 @@
     "s": "nostalgia-1983",
     "f": "51065",
     "k": "d425da1b",
-    "p": "https://m.media-amazon.com/images/M/MV5BMWFjMGFhYzEtODZkZS00MDRjLWE2NGEtMWRhODcwMzNiN2I1XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BMWFjMGFhYzEtODZkZS00MDRjLWE2NGEtMWRhODcwMzNiN2I1XkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "The Outsiders",
@@ -5198,17 +5243,8 @@
     "f": "51846",
     "k": "a65bf208",
     "pc": 1
-   },
-   {
-    "t": "Inception",
-    "y": "2010",
-    "s": "inception",
-    "f": "34722",
-    "k": "4857cdfc",
-    "pc": 1,
-    "p": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX150_.jpg"
    }
   ]
  },
- "updated": "2026-12-20T08:08:18Z"
+ "updated": "2026-12-20T14:33:48Z"
 }
