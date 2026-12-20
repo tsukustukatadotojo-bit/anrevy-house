@@ -833,8 +833,26 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 530,
+  "total": 531,
   "items": [
+   {
+    "t": "Close",
+    "y": "2022",
+    "s": "close-2022",
+    "f": "812015",
+    "k": "314e068b",
+    "p": "https://m.media-amazon.com/images/M/MV5BMzg4NmE0NzctMjBkMC00YjQyLWFjZDktNDBkMjU5ZGFlZDU3XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
+   {
+    "t": "Nostalgia",
+    "y": "1983",
+    "s": "nostalgia-1983",
+    "f": "51065",
+    "k": "d425da1b",
+    "p": "https://m.media-amazon.com/images/M/MV5BMWFjMGFhYzEtODZkZS00MDRjLWE2NGEtMWRhODcwMzNiN2I1XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
    {
     "t": "The Outsiders",
     "y": "1983",
@@ -3625,14 +3643,6 @@
     "pc": 1
    },
    {
-    "t": "Shutter Island",
-    "y": "2010",
-    "s": "shutter-island",
-    "f": "45409",
-    "k": "f675c9b9",
-    "pc": 1
-   },
-   {
     "t": "The Founder",
     "y": "2016",
     "s": "the-founder",
@@ -5200,5 +5210,5 @@
    }
   ]
  },
- "updated": "2026-12-19T10:49:04Z"
+ "updated": "2026-12-20T08:08:18Z"
 }
