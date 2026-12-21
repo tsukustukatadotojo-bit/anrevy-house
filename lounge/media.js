@@ -493,7 +493,7 @@
   /* ======================= KỶ VẬT (phòng Du hành) ======================= */
   // bấm đồ vật trên bàn → ảnh phóng to; bấm đúp vào ảnh để lật mặt sau đọc ghi chú
   const KEEP = {
-    letter: { t: 'Lá thư mới tới', src: 'img/trip/letter.jpg', w: 1600, h: 721, note: 'Đó là lúc câu chuyện vài tháng kết thúc.' },
+    letter: { t: 'Lá thư mới tới', src: 'img/trip/thu-goc.png', w: 706, h: 1568, note: 'Đó là lúc câu chuyện vài tháng kết thúc.' },
     frame: { t: 'Khung ảnh viền đen', src: 'img/trip/portrait.jpg', w: 1058, h: 1400, note: 'Đứa trẻ khát vọng ấy, sẽ thực hiện ước mơ thay tôi.', framed: true },
     sketch: { t: 'Tờ giấy A4', src: 'img/trip/sketch.jpg', w: 1078, h: 1066, note: "Làn da sẽ thổn thức, thoi thóp một tiếng 'tủi' rồi lụi tàn." },
     skates: { t: 'Đôi giày patin', src: 'img/trip/skates.jpg', w: 1260, h: 1083, note: 'Người chữa lành những vết thương tưởng đã khoét sâu vào xương tủy, cho em tiền tài, danh vọng, sự nuông chiều. Đến trọn vẹn và để em đi.' }
