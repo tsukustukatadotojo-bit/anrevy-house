@@ -1,11 +1,11 @@
 {
- "_ghi_chu": "Tất cả link của Game Room (8 phòng). Mỗi link: name (tên), desc (mô tả ngắn), url, room (mã phòng: orrery, cavern, atlas, labyrinth, van, pinball, petri, spider). Muốn chuyển link sang phòng khác chỉ cần đổi room; thêm link mới thì thêm một dòng, phòng tự xếp đồ vật cho link đó. Phòng van (gộp Film Editing Bench + Cassette Wall): link YouTube tự vào thư viện tivi; link radio có luồng phát (plaza.one, nightride.fm, rekt.network, somafm.com) tự lên radio; các link còn lại tự cất lên kệ băng đĩa. Để trống name thì trang tự lấy tên video.",
+ "_ghi_chu": "Tất cả link của Game Room (8 phòng). Mỗi link: name (tên), desc (mô tả ngắn), url, room (mã phòng: orrery, cavern, atlas, labyrinth, van, pinball, petri, spider). Muốn chuyển link sang phòng khác chỉ cần đổi room; thêm link mới thì thêm một dòng, phòng tự xếp đồ vật cho link đó. Phòng van — Music Vans (gộp Film Editing Bench + Cassette Wall): link YouTube tự vào thư viện tivi; link radio có luồng phát (plaza.one, nightride.fm, rekt.network, somafm.com) tự lên radio; các link còn lại tự cất lên kệ băng đĩa. Để trống name thì trang tự lấy tên video.",
  "rooms": {
   "orrery": "The Orrery",
   "cavern": "Cavern Archive",
   "atlas": "The Cartographer's Atlas",
   "labyrinth": "The Labyrinth",
-  "van": "Van · Đêm mưa",
+  "van": "Music Vans",
   "pinball": "The Pinball Arcade",
   "petri": "The Petri Dish",
   "spider": "Spider"

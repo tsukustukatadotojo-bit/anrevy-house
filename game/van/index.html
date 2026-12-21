@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Van · Đêm mưa · Phòng game</title>
-<meta name="theme-color" content="#1a1016">
+<title>Music Vans · Phòng game</title>
+<meta name="theme-color" content="#14110f">
 <link rel="icon" href="../../icons/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Kalam:wght@700&family=VT323&display=swap&subset=vietnamese" rel="stylesheet">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <style>
-  :root{--bg:#1a1016;--ink:#fff3e8;--dim:rgba(255,236,220,.62);--acc:#f0a07c;--acc2:#7fd8ff;--pan:rgba(38,26,36,.9);--pan2:rgba(58,40,54,.92);--line:rgba(255,220,200,.14);--r:18px}
+  :root{--bg:#14110f;--ink:#fff3e8;--dim:rgba(255,236,220,.62);--acc:#d9b88f;--acc2:#f3e6d2;--pan:rgba(30,25,22,.88);--pan2:rgba(46,38,33,.94);--line:rgba(255,220,200,.14);--r:18px}
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:500 15px/1.4 'Quicksand',system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;user-select:none}
   button,input,select{font:inherit;color:inherit}
@@ -21,12 +21,12 @@
   #c{position:fixed;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}
 
   /* ===== màn chờ lên xe ===== */
-  .intro{position:fixed;inset:0;z-index:60;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 40%,rgba(42,28,40,.55),rgba(26,16,22,.9) 70%);transition:opacity 1s,visibility 1s}
+  .intro{position:fixed;inset:0;z-index:60;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 40%,rgba(40,32,26,.5),rgba(20,17,15,.92) 70%);transition:opacity 1s,visibility 1s}
   .intro.off{opacity:0;visibility:hidden}
-  .intro .ic{width:76px;height:76px;margin:0 auto 14px;border-radius:20px;background:#2a1c26;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .intro .ic{width:76px;height:76px;margin:0 auto 14px;border-radius:20px;background:#2a221d;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
   .intro h1{font:700 clamp(38px,6vw,64px)/1.05 'Quicksand';letter-spacing:.01em}
   .intro p{max-width:420px;margin:14px auto 22px;color:var(--ink);opacity:.9;font-size:17px}
-  .intro .go{padding:14px 34px;border-radius:999px;background:var(--acc);color:#2a1418;font-weight:700;font-size:17px;box-shadow:0 8px 24px rgba(240,160,124,.35);transition:transform .2s,opacity .3s}
+  .intro .go{padding:14px 34px;border-radius:999px;background:var(--acc);color:#1e1712;font-weight:700;font-size:17px;box-shadow:0 8px 24px rgba(217,184,143,.3);transition:transform .2s,opacity .3s}
   .intro .go:disabled{opacity:.6;cursor:wait}
   .intro .go:not(:disabled):hover{transform:translateY(-2px)}
   .intro small{display:block;margin-top:14px;color:var(--dim);font-size:13px}
@@ -36,12 +36,12 @@
   .top{position:fixed;z-index:30;top:0;left:0;right:0;display:flex;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top,0px)) 14px 0;pointer-events:none}
   .top>*{pointer-events:auto}
   .back{padding:8px 14px;border-radius:999px;background:var(--pan);border:1px solid var(--line);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.04em}
-  .back:hover{background:var(--acc);color:#2a1418}
+  .back:hover{background:var(--acc);color:#1e1712}
   .where{flex:1;text-align:center;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);text-shadow:0 1px 8px #000}
   .np{display:flex;align-items:center;gap:6px;max-width:min(340px,48vw);padding:5px 6px 5px 12px;border-radius:999px;background:var(--pan);border:1px solid var(--line);font-size:13px}
   .np b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600}
   .np button{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.08);flex:none}
-  .np button:hover{background:var(--acc);color:#2a1418}
+  .np button:hover{background:var(--acc);color:#1e1712}
   .eq{display:inline-flex;gap:2px;align-items:flex-end;height:14px;flex:none}
   .eq i{width:3px;background:var(--acc2);animation:eq .9s ease-in-out infinite alternate}
   .eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.45s}
@@ -57,7 +57,7 @@
   .dock button{flex:none;display:flex;flex-direction:column;align-items:center;gap:1px;min-width:58px;padding:7px 8px 5px;border-radius:15px;font-size:11px;font-weight:600;color:var(--dim)}
   .dock button span{font-size:20px;line-height:1.1}
   .dock button:hover,.dock button.on{background:rgba(255,255,255,.08);color:var(--ink)}
-  .dock button.hot{background:var(--acc);color:#2a1418}
+  .dock button.hot{background:var(--acc);color:#1e1712}
   .dock .sep{width:1px;margin:6px 2px;background:var(--line);flex:none}
   .tip{position:fixed;z-index:40;padding:5px 10px;border-radius:10px;background:var(--pan2);border:1px solid var(--line);font-size:12.5px;font-weight:600;pointer-events:none;transform:translate(14px,14px);white-space:nowrap}
   .toast{position:fixed;z-index:70;left:50%;bottom:96px;transform:translate(-50%,20px);padding:10px 16px;border-radius:14px;background:var(--pan2);border:1px solid var(--line);box-shadow:0 10px 26px rgba(0,0,0,.5);opacity:0;transition:.35s;pointer-events:none;max-width:90vw;text-align:center}
@@ -69,12 +69,12 @@
   .sheet header{display:flex;align-items:center;gap:8px;padding:14px 14px 8px}
   .sheet h2{flex:1;font-size:18px;font-weight:700}
   .x{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);font-size:15px;flex:none}
-  .x:hover{background:var(--acc);color:#2a1418}
+  .x:hover{background:var(--acc);color:#1e1712}
   .row{display:flex;align-items:center;gap:10px;padding:0 14px 8px}
   .vol{flex:1;accent-color:var(--acc)}
   .tabs{display:flex;gap:6px;padding:4px 14px 10px;overflow-x:auto;scrollbar-width:thin;flex:none}
   .tabs button{flex:none;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.07);font-size:13px;font-weight:600;white-space:nowrap}
-  .tabs button.on{background:var(--acc);color:#2a1418}
+  .tabs button.on{background:var(--acc);color:#1e1712}
   .search{margin:0 14px 8px;display:flex;gap:6px}
   .search input{flex:1;min-width:0;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.25);outline:none}
   .search input:focus{border-color:var(--acc)}
@@ -82,7 +82,7 @@
   .list{flex:1;overflow-y:auto;padding:0 8px 10px;scrollbar-width:thin}
   .st{display:flex;align-items:center;gap:10px;width:100%;padding:9px 10px;border-radius:12px;text-align:left;margin-bottom:3px;background:rgba(255,255,255,.035)}
   .st:hover{background:rgba(255,255,255,.09)}
-  .st.on{background:rgba(240,160,124,.92);color:#2a1418}
+  .st.on{background:rgba(217,184,143,.95);color:#1e1712}
   .st.bad{opacity:.4}
   .st .fav{flex:none;width:28px;height:28px;border-radius:50%;font-size:15px;opacity:.55}
   .st .fav.y{opacity:1;color:#ff7aa8}
@@ -94,7 +94,7 @@
   .empty{padding:24px 12px;text-align:center;color:var(--dim)}
   .add{display:grid;gap:8px;padding:6px 14px 14px}
   .add input{padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.25);outline:none}
-  .btn{padding:10px 14px;border-radius:12px;background:var(--acc);color:#2a1418;font-weight:700}
+  .btn{padding:10px 14px;border-radius:12px;background:var(--acc);color:#1e1712;font-weight:700}
   .btn.alt{background:rgba(255,255,255,.1);color:var(--ink)}
   .note{font-size:12.5px;color:var(--dim);padding:0 14px 10px}
   /* kệ */
@@ -124,12 +124,12 @@
   .tvw{transition:transform 1.15s cubic-bezier(.25,1.3,.45,1),width .45s ease}
   .tvw .cab{position:absolute;bottom:100%;width:4px;height:100vh;background:linear-gradient(90deg,#111,#555,#111)}
   .tvw .cab.a{left:18%}.tvw .cab.b{right:18%}
-  .bez{position:relative;padding:10px;border-radius:20px;background:linear-gradient(180deg,#2c2226,#171215);box-shadow:0 30px 80px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.12),0 0 0 2px #c28a55}
+  .bez{position:relative;padding:10px;border-radius:20px;background:linear-gradient(180deg,#2c2226,#171215);box-shadow:0 30px 80px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.12),0 0 0 2px #c9a46a}
   .scr{position:relative;aspect-ratio:21/9;border-radius:12px;overflow:hidden;background:#05040a}
   .r169 .scr{aspect-ratio:16/9}
   .scr .yt{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
   .scr .yt iframe,.scr .yt>div{width:100%;height:100%;border:0;display:block}
-  .scr .idle{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;text-align:center;padding:20px;background:radial-gradient(ellipse at 50% 60%,#2a1a30,#07050c 70%)}
+  .scr .idle{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;text-align:center;padding:20px;background:radial-gradient(ellipse at 50% 60%,#2a221d,#080706 70%)}
   .scr .idle h3{font-size:clamp(20px,3vw,34px);font-weight:700}
   .scr .idle p{color:var(--dim);max-width:520px}
   .scr .paste{display:flex;gap:8px;width:min(620px,90%)}
@@ -144,10 +144,10 @@
   .bar .pin input:focus{border-color:var(--acc)}
   .ib{height:36px;min-width:36px;padding:0 10px;border-radius:11px;background:rgba(255,255,255,.07);font-weight:700;font-size:13px;white-space:nowrap}
   .ib:hover{background:rgba(255,255,255,.16)}
-  .ib.on{background:var(--acc);color:#2a1418}
-  .ib.pri{background:var(--acc);color:#2a1418}
+  .ib.on{background:var(--acc);color:#1e1712}
+  .ib.pri{background:var(--acc);color:#1e1712}
   .bar select{height:36px;border-radius:11px;background:rgba(255,255,255,.07);border:0;padding:0 6px;font-weight:700;font-size:13px}
-  .bar select option{background:#2a1c26}
+  .bar select option{background:#2a221d}
   .bar .t{font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--dim);padding:0 4px;min-width:84px;text-align:center}
   .lib{margin-top:8px;border-radius:16px;background:var(--pan);border:1px solid var(--line);overflow:hidden;max-height:0;transition:max-height .45s ease}
   .lib.on{max-height:240px}
@@ -163,7 +163,7 @@
   .vc .mini{position:absolute;left:6px;top:6px;display:flex;gap:4px;opacity:0;transition:.2s}
   .vc:hover .mini{opacity:1}
   .vc .mini span{width:26px;height:26px;border-radius:8px;background:rgba(0,0,0,.75);display:grid;place-items:center;font-size:13px}
-  .vc .mini span:hover{background:var(--acc);color:#2a1418}
+  .vc .mini span:hover{background:var(--acc);color:#1e1712}
   /* thu nhỏ: tivi góc màn hình, vẫn đi lại trong xe được */
   .tvw.minim{--w:min(380px,60vw);left:auto;right:14px;top:auto;bottom:96px;transform:none;transition:none}
   .tvw.minim .cab,.tvw.minim .bar,.tvw.minim .lib{display:none}
@@ -193,8 +193,8 @@
 <div class="intro" id="intro">
   <div class="rainfx"></div>
   <div style="position:relative">
-    <div class="ic"><svg width="48" height="40" viewBox="0 0 48 40"><g stroke="#7fd8ff" stroke-width="2.4" stroke-linecap="round"><path d="M12 2l-2 5M20 2l-2 5M28 2l-2 5M36 2l-2 5"/></g><rect x="4" y="12" width="40" height="20" rx="7" fill="#fbe3c8"/><rect x="9" y="16" width="8" height="6" rx="2" fill="#f0a24a"/><rect x="20" y="16" width="8" height="6" rx="2" fill="#f0a24a"/><path d="M33 16h5l3 6h-8z" fill="#7fd8ff"/><rect x="4" y="25" width="40" height="3" fill="#e0725a"/><circle cx="14" cy="33" r="4" fill="#3a2a2e"/><circle cx="34" cy="33" r="4" fill="#3a2a2e"/></svg></div>
-    <h1>Van · Đêm mưa</h1>
+    <div class="ic"><svg width="48" height="40" viewBox="0 0 48 40"><g stroke="#7fb6ff" stroke-width="2.4" stroke-linecap="round"><path d="M12 2l-2 5M20 2l-2 5M28 2l-2 5M36 2l-2 5"/></g><rect x="4" y="12" width="40" height="20" rx="7" fill="#f6f2ec"/><rect x="9" y="16" width="8" height="6" rx="2" fill="#c49464"/><rect x="20" y="16" width="8" height="6" rx="2" fill="#c49464"/><path d="M33 16h5l3 6h-8z" fill="#7fb6ff"/><rect x="4" y="25" width="40" height="3" fill="#5b3a22"/><circle cx="14" cy="33" r="4" fill="#3a2a2e"/><circle cx="34" cy="33" r="4" fill="#3a2a2e"/></svg></div>
+    <h1>Music Vans</h1>
     <p>Ngoài kia mưa như trút. Trong xe thì ấm, chăn đã trải sẵn, tivi gập trên trần, radio bắt được sóng khắp thế giới — và chẳng có nơi nào bạn phải tới.</p>
     <button class="go" id="go" disabled>Đang sưởi ấm xe…</button>
     <small>Kéo để nhìn quanh · bấm vào đồ vật để dùng · ← → đổi chỗ ngồi</small>
