@@ -1,13 +1,12 @@
 {
- "_ghi_chu": "Tất cả link của Game Room (9 phòng). Mỗi link: name (tên), desc (mô tả ngắn), url, room (mã phòng: orrery, cavern, atlas, labyrinth, film, pinball, cassette, petri, spider). Muốn chuyển link sang phòng khác chỉ cần đổi room; thêm link mới thì thêm một dòng, phòng tự xếp đồ vật cho link đó. Phòng film: link YouTube bấm vào sẽ phát trên màn hình tivi; để trống name thì trang tự lấy tên video.",
+ "_ghi_chu": "Tất cả link của Game Room (8 phòng). Mỗi link: name (tên), desc (mô tả ngắn), url, room (mã phòng: orrery, cavern, atlas, labyrinth, van, pinball, petri, spider). Muốn chuyển link sang phòng khác chỉ cần đổi room; thêm link mới thì thêm một dòng, phòng tự xếp đồ vật cho link đó. Phòng van (gộp Film Editing Bench + Cassette Wall): link YouTube tự vào thư viện tivi; link radio có luồng phát (plaza.one, nightride.fm, rekt.network, somafm.com) tự lên radio; các link còn lại tự cất lên kệ băng đĩa. Để trống name thì trang tự lấy tên video.",
  "rooms": {
   "orrery": "The Orrery",
   "cavern": "Cavern Archive",
   "atlas": "The Cartographer's Atlas",
   "labyrinth": "The Labyrinth",
-  "film": "Film Editing Bench",
+  "van": "Van · Đêm mưa",
   "pinball": "The Pinball Arcade",
-  "cassette": "The Cassette Wall",
   "petri": "The Petri Dish",
   "spider": "Spider"
  },
@@ -526,7 +525,7 @@
    "name": "Noisli",
    "desc": "Trộn tiếng mưa, gió, lửa để tập trung",
    "url": "https://www.noisli.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "WindowSwap",
@@ -550,43 +549,43 @@
    "name": "A Soft Murmur",
    "desc": "Tiếng mưa rì rào giúp dễ ngủ",
    "url": "https://asoftmurmur.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Ambient Mixer",
    "desc": "Trộn âm thanh thư viện cổ, lâu đài, mưa đêm",
    "url": "https://www.ambient-mixer.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Blob Opera",
    "desc": "Kéo 4 cục bông hát opera",
    "url": "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Chrome Music Lab",
    "desc": "Làm nhạc bằng những thí nghiệm vui",
    "url": "https://musiclab.chromeexperiments.com/Experiments",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Incredibox",
    "desc": "Kéo thả biểu tượng để làm ban nhạc beatbox",
    "url": "https://www.incredibox.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Rainy Mood",
    "desc": "Tiếng mưa đêm để thư giãn",
    "url": "https://rainymood.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Touch Pianist",
    "desc": "Gõ phím nào cũng thành bản nhạc cổ điển",
    "url": "https://touchpianist.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Infinite Flowers",
@@ -808,13 +807,13 @@
    "name": "Patatap",
    "desc": "Bấm phím ra âm thanh và hình khối",
    "url": "https://patatap.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Typatone",
    "desc": "Gõ chữ thành giai điệu",
    "url": "https://typatone.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Falling Falling",
@@ -952,169 +951,169 @@
    "name": "The Godfather Part II",
    "desc": "Cảnh bữa tiệc · xem trên YouTube",
    "url": "https://www.youtube.com/watch?v=HwwOYDqOvNA",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "Pulp Fiction",
    "desc": "Cảnh nhảy twist · xem trên YouTube",
    "url": "https://www.youtube.com/watch?v=WSLMN6g_Od4",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "Xuân Hạ Thu Đông",
    "desc": "Tập 1 · xem trên YouTube",
    "url": "https://www.youtube.com/watch?v=inkJ39DQBt8",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "Akira (1988)",
    "desc": "Hình ảnh & không khí Neo-Tokyo · xem trên YouTube",
    "url": "https://www.youtube.com/watch?v=QPrcFnPyyyA",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "La La Land",
    "desc": "Cảnh kết (epilogue) · xem trên YouTube",
    "url": "https://www.youtube.com/watch?v=8ZbXTzVTXv4",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "964 Pinocchio",
    "desc": "Cảnh chạy trốn · xem trên YouTube",
    "url": "https://www.youtube.com/watch?v=MXFlwm0347M",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "Nightwave Plaza",
    "desc": "Radio vaporwave phát cả ngày",
    "url": "https://plaza.one/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Poolsuite FM",
    "desc": "Radio mùa hè giao diện máy tính cổ",
    "url": "https://poolsuite.net/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "lofi.cafe",
    "desc": "Nghe lofi chill trong quán cà phê ảo",
    "url": "https://www.lofi.cafe/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Lofi Player",
    "desc": "Căn phòng lofi ấm cúng, AI tự chơi nhạc",
    "url": "https://magenta.github.io/lofi-player/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Drive & Listen",
    "desc": "Lái xe dạo phố và nghe radio địa phương",
    "url": "https://driveandlisten.app/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Every Noise",
    "desc": "Mọi thể loại nhạc trên một tấm bản đồ",
    "url": "https://www.everynoise.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Radiooooo",
    "desc": "Cỗ máy thời gian âm nhạc",
    "url": "https://radiooooo.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Radiooooo app",
    "desc": "Chọn đất nước và thập niên để nghe",
    "url": "https://app.radiooooo.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Radio Garden",
    "desc": "Xoay quả địa cầu, nghe radio khắp thế giới",
    "url": "https://radio.garden/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "SomaFM",
    "desc": "Hơn 30 kênh radio do người nghe ủng hộ, không quảng cáo",
    "url": "https://somafm.com/player24/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Rekt Network",
    "desc": "Radio synthwave & cyberpunk 24/7",
    "url": "https://rekt.network/eq",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Music for Programming",
    "desc": "Những bản mix dài để tập trung",
    "url": "https://musicforprogramming.net/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "The Nostalgia Machine",
    "desc": "Chọn một năm, nghe các bài hit năm đó",
    "url": "http://thenostalgiamachine.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "I Miss My Cafe",
    "desc": "Trộn âm thanh của một quán cà phê ấm cúng",
    "url": "https://imissmycafe.com/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "myNoise",
    "desc": "Tự chỉnh âm thanh nền bằng thanh trượt",
    "url": "https://mynoise.net/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "LifeAt",
    "desc": "Góc làm việc ảo với khung cảnh êm dịu",
    "url": "https://lifeat.io/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Museum of Lost Sounds",
    "desc": "Âm thanh của những đồ vật đang dần biến mất",
    "url": "https://bigsoundbank.com/museumofsounds/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Nightride FM",
    "desc": "Radio synthwave phát 24/7",
    "url": "https://nightride.fm/",
-   "room": "cassette"
+   "room": "van"
   },
   {
    "name": "Retro TV",
    "desc": "Kênh phim và chương trình truyền hình cổ điển, xem trực tuyến",
    "url": "https://www.getafteritmedia.com/retrotv",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "",
    "desc": "",
    "url": "https://youtu.be/MBbPUqijj1w",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "",
    "desc": "",
    "url": "https://youtu.be/FYkfCAsy4q8",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "",
    "desc": "",
    "url": "https://youtu.be/nbo97-vmq4M",
-   "room": "film"
+   "room": "van"
   },
   {
    "name": "Webzibition",
