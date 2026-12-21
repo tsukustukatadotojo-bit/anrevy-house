@@ -53,13 +53,15 @@
   const JAZZ = [
     { n: 'TSF Jazz · Paris', u: 'https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3' },
     { n: 'Jazz Radio · Lyon', u: 'https://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3' },
+    { n: 'Jazz Radio · Jazz & Classique', u: 'https://jazz-wr17.ice.infomaniak.ch/jazz-wr17-128.mp3' },
     { n: 'Radio Swiss Jazz', u: 'https://stream.srg-ssr.ch/m/rsj/mp3_128' },
-    { n: 'Jazz24 · Seattle', u: 'https://live.wostreaming.net/direct/ppm-jazz24aac-ibc1' },
-    { n: 'WBGO Jazz 88.3 · New York', u: 'https://wbgo.streamguys1.com/wbgo128' },
-    { n: 'ABC Jazz · Úc', u: 'https://live-radio01.mediahubaustralia.com/JAZW/mp3/' },
-    { n: 'SomaFM · Sonic Universe', u: 'https://ice2.somafm.com/sonicuniverse-128-mp3' },
-    { n: 'SomaFM · Secret Agent', u: 'https://ice2.somafm.com/secretagent-128-mp3' },
-    { n: 'SomaFM · Bossa Beyond', u: 'https://ice2.somafm.com/bossa-128-mp3' }
+    { n: 'FIP Jazz · Paris', u: 'https://icecast.radiofrance.fr/fipjazz-hifi.aac' },
+    { n: '181.FM · Fusion Jazz', u: 'https://listen.181fm.com/181-fusionjazz_128k.mp3' },
+    { n: 'SmoothJazz.com', u: 'https://smoothjazz.cdnstream1.com/2585_128.mp3' },
+    { n: 'Smooth Jazz Lounge', u: 'https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge' },
+    { n: 'Costa Del Mar · Smooth Jazz', u: 'https://radio4.cdm-radio.com:18024/stream-mp3-Smooth' },
+    { n: 'Instrumental Jazz', u: 'https://jfm1.hostingradio.ru:14536/ijstream.mp3' },
+    { n: 'Classic Vinyl HD', u: 'https://icecast.walmradio.com:8443/classic' }
   ];
   const COUNTRIES = [['VN', '🇻🇳 Việt Nam'], ['CN', '🇨🇳 中国'], ['TW', '🇹🇼 台灣'], ['HK', '🇭🇰 香港'], ['JP', '🇯🇵 日本'], ['KR', '🇰🇷 한국'], ['US', '🇺🇸 USA'], ['GB', '🇬🇧 UK'], ['AU', '🇦🇺 Australia'], ['CA', '🇨🇦 Canada'], ['IE', '🇮🇪 Ireland'], ['NZ', '🇳🇿 New Zealand'], ['RU', '🇷🇺 Россия'], ['IT', '🇮🇹 Italia'], ['FR', '🇫🇷 France'], ['DE', '🇩🇪 Deutschland'], ['MY', '🇲🇾 Malaysia']];
   // trang nghe radio/nhạc không nhúng phát được → kệ đĩa (bấm là mở trang)
