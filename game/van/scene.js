@@ -6,7 +6,7 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
-const W = 1.0, YW = 1.42, APEX = 2.0, ZR = 2.45, ZF = -2.15, ZC = -3.35;
+const W = 1.15, YW = 1.42, APEX = 2.04, ZR = 2.9, ZF = -2.6, ZC = -3.9;
 const SAG = APEX - YW, R = (W * W + SAG * SAG) / (2 * SAG), CY = APEX - R, A0 = Math.asin(W / R);
 const ceilY = x => CY + Math.sqrt(Math.max(0, R * R - x * x));
 const TAU = Math.PI * 2;
@@ -22,7 +22,7 @@ const emit = (ev, d) => (listeners[ev] || []).forEach(f => f(d));
 const hits = [];                 // mesh bấm được
 const glassMats = [];            // kính cửa sổ (shader mưa)
 const anim = [];                 // hàm chạy mỗi khung hình
-const S = { mood: 0, lamp: true, rain: 2, drive: false, wipe: 0, flash: 0, tvDown: 0, tvTarget: 0, curtain: 0, curtainT: 0, dim: 0, dimT: 0, tvPlaying: false, radioOn: false, wipers: 0 };
+const S = { theme: 0, speed: 0, dist: 0, mood: 0, lamp: true, rain: 2, drive: false, wipe: 0, flash: 0, tvDown: 0, tvTarget: 0, curtain: 0, curtainT: 0, dim: 0, dimT: 0, tvPlaying: false, radioOn: false, wipers: 0 };
 
 /* ======================= TEXTURE VẼ BẰNG CANVAS ======================= */
 function cnv(w, h){ const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; }
@@ -90,37 +90,13 @@ function mats(){
 
 /* ======================= SHADER KÍNH CỬA SỔ: phố đêm + giọt mưa chảy ======================= */
 const GLASS_VS = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`;
-const GLASS_FS = `
+// ---- phần chung: hàm ngẫu nhiên, giọt mưa trên kính, bông tuyết, bầu trời theo cảnh ----
+// uTheme: 0 phố đêm mưa · 1 biển hoàng hôn · 2 rừng sương · 3 phố tuyết
+const FX_COMMON = `
 precision highp float;
 varying vec2 vUv;
-uniform float uTime, uAspect, uSeed, uOff, uRain, uWipe, uFlash, uDim, uCity;
+uniform float uTime, uAspect, uSeed, uOff, uRain, uWipe, uTheme, uSpeed;
 float h21(vec2 p){ p = fract(p*vec2(123.34,456.21)); p += dot(p,p+45.32); return fract(p.x*p.y); }
-vec3 city(vec2 uv, float blur){
-  vec3 col = mix(vec3(.035,.03,.075), vec3(.14,.07,.17), smoothstep(.1,1.,uv.y));
-  float x = uv.x*uAspect*2.2 + uOff*.25 + uSeed*13.;
-  float id = floor(x);
-  float b = h21(vec2(id, uSeed)) * .42 + .22;
-  float bld = smoothstep(b+.006*(1.+blur*4.), b, uv.y);
-  col = mix(col, vec3(.02,.02,.045), bld*.92);
-  vec2 wg = vec2(fract(x)*6., uv.y*34.);
-  float win = step(.62, h21(floor(wg)+id*3.1+uSeed)) * bld * smoothstep(.15,.3,fract(wg.x)) * smoothstep(.2,.35,fract(wg.y));
-  col += win * mix(vec3(1.,.72,.38), vec3(.55,.8,1.), step(.8,h21(floor(wg)+5.))) * (.22 + .2*blur);
-  for (int L = 0; L < 3; L++){
-    float fl = float(L);
-    float sc = 2.6 + fl*2.2;
-    vec2 p = vec2(uv.x*uAspect, uv.y)*sc; p.x += uOff*(.35+fl*.35) + uSeed*7.;
-    vec2 cid = floor(p), f = fract(p) - .5;
-    float r = h21(cid + fl*17. + uSeed);
-    vec2 o = vec2(h21(cid+1.3), h21(cid+2.7)) - .5; o *= .55;
-    float s = (.14 + .16*h21(cid+9.1)) * (1. + blur*.9);
-    float d = length(f - o);
-    float a = smoothstep(s, s*(.55 - .45*blur*.9), d) * step(.5, r) * smoothstep(.95, .25, uv.y);
-    vec3 c = r > .9 ? vec3(1.,.28,.55) : r > .8 ? vec3(.25,.85,1.) : r > .72 ? vec3(1.,.25,.2) : r > .66 ? vec3(.6,1.,.5) : vec3(1.,.66,.3);
-    col += c * a * (.5 - fl*.1) * (.7 + .3*sin(uTime*(.5+r) + r*40.));
-  }
-  col += vec3(1.,.55,.25) * pow(1.-uv.y, 5.) * .28 * uCity;
-  return col;
-}
 vec2 DropLayer(vec2 uv, float t){
   vec2 UV = uv; uv.y += t*.75;
   vec2 a = vec2(6.,1.), grid = a*2.;
@@ -131,8 +107,7 @@ vec2 DropLayer(vec2 uv, float t){
   vec2 st = fract(uv*grid) - vec2(.5,0.);
   float x = n.x - .5;
   float y = UV.y*20.;
-  float wig = sin(y + sin(y));
-  x += wig*(.5-abs(x))*(n.z-.5); x *= .7;
+  x += sin(y + sin(y))*(.5-abs(x))*(n.z-.5); x *= .7;
   float ti = fract(t + n.z);
   y = (smoothstep(0.,.85,ti)*smoothstep(1.,.85,ti) - .5)*.9 + .5;
   vec2 p = vec2(x, y);
@@ -144,15 +119,13 @@ vec2 DropLayer(vec2 uv, float t){
   float trailFront = smoothstep(-.02, .02, st.y - y);
   trail *= trailFront*r*r;
   y = fract(UV.y*10.) + (st.y - .5);
-  float dd = length(st - vec2(x, y));
-  float droplets = smoothstep(.3, 0., dd);
+  float droplets = smoothstep(.3, 0., length(st - vec2(x, y)));
   return vec2(mainDrop + droplets*r*trailFront, trail);
 }
 float StaticDrops(vec2 uv, float t){
   uv *= 40.; vec2 id = floor(uv); uv = fract(uv) - .5;
   vec3 n = vec3(h21(id), h21(id+1.7), h21(id+4.3));
-  vec2 p = (n.xy - .5)*.7;
-  float d = length(uv - p);
+  float d = length(uv - (n.xy - .5)*.7);
   float fade = smoothstep(0.,.025,fract(t+n.z))*smoothstep(1.,.025,fract(t+n.z));
   return smoothstep(.3, 0., d)*fract(n.z*10.)*fade;
 }
@@ -160,39 +133,211 @@ vec2 Drops(vec2 uv, float t, float l0, float l1, float l2){
   float s = StaticDrops(uv, t)*l0;
   vec2 m1 = DropLayer(uv, t)*l1;
   vec2 m2 = DropLayer(uv*1.85, t)*l2;
-  float c = s + m1.x + m2.x;
-  c = smoothstep(.3, 1., c);
+  float c = smoothstep(.3, 1., s + m1.x + m2.x);
   return vec2(c, max(m1.y*l0, m2.y*l1));
+}
+float snow(vec2 uv, float t){
+  float a = 0.;
+  for (int L = 0; L < 3; L++){
+    float fl = float(L), sc = 9. + fl*7.;
+    vec2 p = vec2(uv.x*uAspect, uv.y)*sc; p.y += t*(1.1 + fl*.5); p.x += sin(t*.6 + fl*2. + p.y*.4)*.6 + uOff*(1.+fl);
+    vec2 id = floor(p), f = fract(p) - .5;
+    float r = h21(id + fl*11.);
+    vec2 o = vec2(h21(id+2.3), h21(id+5.1)) - .5;
+    a += smoothstep(.09 - fl*.02, 0., length(f - o*.6)) * step(.55, r) * (1. - fl*.25);
+  }
+  return a;
+}
+vec3 skyCol(float y){
+  if (uTheme < .5) return mix(vec3(.035,.03,.075), vec3(.14,.07,.17), smoothstep(.1,1.,y));
+  if (uTheme < 1.5) return mix(mix(vec3(1.,.62,.36), vec3(.96,.46,.5), smoothstep(.4,.62,y)), vec3(.3,.22,.48), smoothstep(.62,1.,y));
+  if (uTheme < 2.5) return mix(vec3(.62,.7,.7), vec3(.82,.86,.86), smoothstep(.3,1.,y));
+  return mix(vec3(.05,.07,.16), vec3(.12,.15,.28), y);
+}
+`;
+
+// ---- cửa sổ hông: cảnh trôi ngang (lái xe thì trôi nhanh, nhiều lớp xa gần) ----
+const SIDE_FS = FX_COMMON + `
+vec3 view(vec2 uv, float blur){
+  vec3 col = skyCol(uv.y);
+  float x = uv.x*uAspect*2.2 + uOff*.25 + uSeed*13.;
+  if (uTheme < .5 || uTheme > 2.5){
+    bool sn = uTheme > 2.5;
+    float id = floor(x);
+    float b = h21(vec2(id, uSeed)) * (sn ? .22 : .42) + (sn ? .18 : .22);
+    float bld = smoothstep(b+.006*(1.+blur*4.), b, uv.y);
+    col = mix(col, sn ? vec3(.06,.07,.12) : vec3(.02,.02,.045), bld*.92);
+    if (sn){ float roof = smoothstep(.02, 0., abs(uv.y - b + .01)) * step(uv.y, b + .012); col = mix(col, vec3(.85,.9,1.), roof*.8); }
+    vec2 wg = vec2(fract(x)*6., uv.y*34.);
+    float win = step(sn ? .7 : .62, h21(floor(wg)+id*3.1+uSeed)) * bld * smoothstep(.15,.3,fract(wg.x)) * smoothstep(.2,.35,fract(wg.y));
+    col += win * mix(vec3(1.,.72,.38), vec3(.55,.8,1.), step(.8,h21(floor(wg)+5.))) * (.22 + .2*blur);
+    for (int L = 0; L < 2; L++){
+      float fl = float(L), sc = 2.6 + fl*2.6;
+      vec2 p = vec2(uv.x*uAspect, uv.y)*sc; p.x += uOff*(.35+fl*.5) + uSeed*7.;
+      vec2 cid = floor(p), f = fract(p) - .5;
+      float r = h21(cid + fl*17. + uSeed);
+      vec2 o = vec2(h21(cid+1.3), h21(cid+2.7)) - .5;
+      float s = (.14 + .16*h21(cid+9.1)) * (1. + blur*.9);
+      float a = smoothstep(s, s*(.55 - .4*blur), length(f - o*.55)) * step(.5, r) * smoothstep(.95, .25, uv.y);
+      vec3 c = sn ? vec3(1.,.78,.5) : (r > .9 ? vec3(1.,.28,.55) : r > .8 ? vec3(.25,.85,1.) : r > .72 ? vec3(1.,.25,.2) : vec3(1.,.66,.3));
+      col += c * a * (.5 - fl*.12);
+    }
+    col = sn ? mix(col, vec3(.8,.85,.95), smoothstep(.16,.1,uv.y)*.85) : col + vec3(1.,.55,.25) * pow(1.-uv.y, 5.) * .28;
+  } else if (uTheme < 1.5){
+    float hz = .4;
+    float d = length(vec2((uv.x-.5)*uAspect*.5, uv.y-.5));
+    col += vec3(1.,.86,.6) * smoothstep(.07+blur*.04, .05, d) + vec3(1.,.55,.35) * exp(-d*7.) * .45;
+    if (uv.y < hz){
+      col = mix(vec3(.12,.08,.2), vec3(.62,.36,.38), pow(uv.y/hz, 1.4));
+      float w = sin(uv.y*260. - uTime*2.2 + sin(x*2.)*2.5 + uOff*3.);
+      col += vec3(1.,.72,.45) * smoothstep(.93, 1., w) * smoothstep(.55, 0., abs((uv.x-.5)*uAspect*.5)) * (.35 + uv.y);
+    }
+    float px = x*.45; float tid = floor(px), tf = fract(px);
+    float palm = step(.55, h21(vec2(tid, 4.)));
+    float trunk = smoothstep(.025, .01, abs(tf - .5 - (uv.y-.2)*.12)) * step(uv.y, .78);
+    float crown = smoothstep(.16, .12, length(vec2((tf-.5-.07)*1.6, (uv.y-.78)*3.)));
+    col = mix(col, vec3(.06,.03,.07), max(trunk, crown) * palm * .95);
+  } else {
+    for (int L = 0; L < 3; L++){
+      float fl = float(L), sc = .9 + fl*1.1;
+      float xx = x*sc + fl*3.7 + uOff*(.15 + fl*.4);
+      float id = floor(xx), f = fract(xx) - .5;
+      float top = .38 + .32*h21(vec2(id, fl)) - fl*.07;
+      float pine = step(uv.y, top - abs(f)*(.9 + .5*h21(vec2(id, fl+2.))) + .03*sin(uv.y*90.)) * step(abs(f), .42);
+      vec3 c = mix(vec3(.08,.16,.14), vec3(.5,.58,.58), (2.-fl)/2.*.75);
+      col = mix(col, c, pine);
+    }
+    col = mix(col, vec3(.8,.84,.84), smoothstep(.45,.05,uv.y)*.25);
+  }
+  return col;
 }
 void main(){
   vec2 uv = vUv;
   float t = uTime*.2 + uSeed*3.;
   vec2 auv = vec2(uv.x*uAspect, uv.y) * .55;
-  float rain = uRain * (1. - uWipe);
-  float l0 = smoothstep(-.5, 1., rain)*2.;
-  float l1 = smoothstep(.25, .75, rain);
-  float l2 = smoothstep(0., .5, rain);
-  vec2 c = Drops(auv, t, l0, l1, l2);
-  vec2 e = vec2(.0015, 0.);
-  float cx = Drops(auv + e, t, l0, l1, l2).x;
-  float cy = Drops(auv + e.yx, t, l0, l1, l2).x;
-  vec2 n = vec2(cx - c.x, cy - c.x);
-  float fog = clamp(uRain*.9, 0., 1.) * (1. - uWipe*.9);
-  float blur = mix(fog, .05, smoothstep(.1, .2, c.x + c.y));
-  vec3 col = city(uv + n*.6, blur);
-  col = mix(col, vec3(.2,.17,.22), fog*.22*(1.-smoothstep(.1,.2,c.x+c.y)));
-  col += vec3(.75,.8,1.) * uFlash * (.6 + .4*uv.y);
-  col *= 1. - uDim*.55;
+  float rain = uTheme > 2.5 ? 0. : uRain * (1. - uWipe);
+  vec2 c = Drops(auv, t, smoothstep(-.5, 1., rain)*2., smoothstep(.25, .75, rain), smoothstep(0., .5, rain));
+  vec2 n = vec2(dFdx(c.x), dFdy(c.x)) * 3.;
+  float fog = clamp(uRain*.9, 0., 1.) * (1. - uWipe*.9) * (uTheme > 2.5 ? .4 : 1.);
+  float wet = smoothstep(.1, .2, c.x + c.y);
+  float blur = mix(fog, .05, wet);
+  vec3 col = view(uv + n, blur);
+  col = mix(col, vec3(.2,.17,.22), fog*.2*(1.-wet));
+  if (uTheme > 2.5) col += vec3(.95,.97,1.) * snow(uv, uTime*.25) * .9;
+  gl_FragColor = vec4(col, 1.);
+}`;
+
+// ---- kính lái: nhìn thẳng ra đường, xe chạy thì đèn đường, nhà, vạch kẻ lao về phía mình ----
+const ROAD_FS = FX_COMMON + `
+vec3 view(vec2 uv, float blur){
+  float hz = .46, K = .32;
+  vec3 col = skyCol(uv.y);
+  float ax = (uv.x - .5) * uAspect;
+  float sp = uOff;                           // quãng đường đã đi
+  float sn = uTheme > 2.5 ? 1. : 0.;
+  if (uTheme > .5 && uTheme < 1.5){          // mặt trời lặn cuối đường
+    float d = length(vec2(ax*.9 + .25, uv.y - hz - .07));
+    col += vec3(1.,.85,.6) * smoothstep(.06+blur*.03, .045, d) + vec3(1.,.5,.35) * exp(-d*6.) * .5;
+  }
+  if (uv.y >= hz){
+    float h = uv.y - hz, side = sign(ax), aa = abs(ax);
+    bool sea = uTheme > .5 && uTheme < 1.5 && ax < 0.;
+    if (sea){
+      if (h < .05){ col = mix(vec3(.55,.32,.36), vec3(.75,.45,.4), h/.05); col += vec3(1.,.7,.45)*smoothstep(.9,1.,sin(h*900. - uTime*2.))*.4; }
+    } else if (aa > .02){
+      float X = 3.4;                           // nhà / cây đứng cách tâm đường 3.4 đơn vị
+      float z = X*K/aa;                         // độ xa của điểm ảnh này trên dãy nhà
+      if (z < 1.4){ /* quá gần: vỉa hè trống */ } else {
+      float id = floor(z*.35 + sp*.35 + (side > 0. ? 17. : 0.));
+      float H = (uTheme > 1.5 && uTheme < 2.5) ? 4. + 4.*h21(vec2(id, 3.)) : (sn > .5 ? 2.4 + 1.6*h21(vec2(id, 3.)) : 3.5 + 9.*h21(vec2(id, 3.)));
+      if (uTheme > .5 && uTheme < 1.5) H = 2.5 + 4.*step(.6, h21(vec2(id, 9.)));
+      float top = H*K/z;
+      float wy = h*z/K;                         // độ cao thật trên mặt tiền
+      float fr = fract(z*.35 + sp*.35);
+      if (uTheme > 1.5 && uTheme < 2.5){        // rừng thông: hình tam giác
+        float pine = step(wy, H - abs(fr-.5)*H*1.6);
+        col = mix(col, mix(vec3(.07,.14,.12), vec3(.48,.56,.56), smoothstep(1., 9., z)*.8), pine);
+      } else if (h < top){
+        col = sn > .5 ? vec3(.07,.08,.13) : vec3(.025,.022,.045);
+        float lit = step(sn > .5 ? .65 : .55, h21(vec2(floor(fr*9.)+id*7., floor(wy*1.3)))) * step(.3, fract(fr*9.)) * step(.35, fract(wy*1.3)) * step(.4, wy);
+        col += lit * mix(vec3(1.,.7,.38), vec3(.55,.8,1.), step(.82, h21(vec2(id, floor(wy*1.3))))) * (.6/(1. + z*.06)) * (1. - blur*.4);
+        col += vec3(1.,.3,.55) * step(.93, h21(vec2(id, 5.))) * smoothstep(.15, 0., abs(wy - 1.6)) * step(abs(fract(fr*2.)-.5), .3) * .5 * (1. - sn);   // biển hiệu neon
+        if (sn > .5) col = mix(col, vec3(.85,.9,1.), smoothstep(.02, 0., top - h) * .8);
+      }
+      }
+      col = mix(col, skyCol(uv.y), smoothstep(8., 40., z) * .85);
+    }
+    // đèn đường hai bên: đi qua từng cột
+    if (!(uTheme > 1.5 && uTheme < 2.5)){
+      for (int k = 0; k < 7; k++){
+        float zk = float(k)*3. + 1.5 - fract(sp/3.)*3.;
+        for (int s = 0; s < 2; s++){
+          float sx = s == 0 ? -2.2 : 2.2;
+          if (sea && sx < 0.) continue;
+          vec2 lp = vec2(sx*K/zk, hz + 3.2*K/zk);
+          float d = length(vec2(ax - lp.x, uv.y - lp.y));
+          float rr = (.012 + blur*.02) * (1.2/zk + .3);
+          col += vec3(1.,.72,.4) * (smoothstep(rr, rr*.3, d)*.9 + exp(-d/(rr*3.))*.25) * smoothstep(.1, 1.2, zk);
+        }
+      }
+    }
+    // xe phía trước: đèn hậu đỏ
+    for (int k = 0; k < 3; k++){
+      float zc = 3. + float(k)*4.5 + 2.*sin(uTime*.2 + float(k)*2.);
+      float lane = (float(k) - 1.) * .9;
+      for (int s = 0; s < 2; s++){
+        vec2 lp = vec2((lane + (s == 0 ? -.2 : .2))*K/zc, hz + .3*K/zc);
+        float d = length(vec2(ax - lp.x, uv.y - lp.y)), rr = (.008 + blur*.016) * (1.5/zc + .3);
+        col += vec3(1.,.12,.1) * (smoothstep(rr, rr*.3, d) + exp(-d/(rr*4.))*.3) * .9;
+      }
+    }
+  } else {
+    float d = hz - uv.y;
+    float z = .28*K/max(d, .0015);           // độ xa của mặt đường
+    float X = ax*z/K;                          // vị trí ngang trên mặt đường
+    vec3 road = sn > .5 ? vec3(.16,.17,.2) : vec3(.035,.035,.045);
+    float dash = step(abs(X), .05) * step(.5, fract(z*.25 + sp*.25));
+    float edge = smoothstep(.06, .03, abs(abs(X) - 1.85));
+    road += vec3(.9,.85,.7) * (dash + edge*.7) * (1.1/(1. + z*.15));
+    if (abs(X) > 1.95) road = sn > .5 ? vec3(.8,.84,.92) : ((uTheme > .5 && uTheme < 1.5 && X < 0.) ? vec3(.85,.62,.5) : vec3(.07,.065,.07));
+    if (uTheme > .5 && uTheme < 1.5 && X < -2.6) road = mix(vec3(.3,.2,.3), vec3(.7,.45,.42), smoothstep(30., 2., z));
+    // mặt đường ướt phản chiếu đèn
+    float refl = (1. - sn) * (uTheme > 1.5 && uTheme < 2.5 ? .3 : 1.);
+    for (int k = 0; k < 5; k++){
+      float zk = float(k)*3. + 1.5 - fract(sp/3.)*3.;
+      for (int s = 0; s < 2; s++){
+        float lx = (s == 0 ? -2.2 : 2.2)*K/zk;
+        road += vec3(1.,.66,.35) * exp(-abs(ax - lx)*70.) * exp(-abs(uv.y - (hz - 2.*K/zk))*9.) * .35 * refl;
+      }
+    }
+    road = mix(road, skyCol(.5)*.5, smoothstep(6., 40., z));
+    col = road;
+  }
+  return col;
+}
+void main(){
+  vec2 uv = vUv;
+  float t = uTime*.2 + 11.;
+  vec2 auv = vec2(uv.x*uAspect, uv.y) * .55;
+  float rain = uTheme > 2.5 ? 0. : uRain * (1. - uWipe);
+  vec2 c = Drops(auv, t, smoothstep(-.5, 1., rain)*2., smoothstep(.25, .75, rain), smoothstep(0., .5, rain));
+  vec2 n = vec2(dFdx(c.x), dFdy(c.x)) * 3.;
+  float fog = clamp(uRain*.8, 0., 1.) * (1. - uWipe*.95) * (uTheme > 2.5 ? .35 : 1.);
+  float wet = smoothstep(.1, .2, c.x + c.y);
+  float blur = mix(fog, .05, wet);
+  vec3 col = view(uv + n, blur);
+  col = mix(col, vec3(.2,.17,.22), fog*.18*(1.-wet));
+  if (uTheme > 2.5) col += vec3(.95,.97,1.) * snow(uv, uTime*.25) * .8;
   gl_FragColor = vec4(col, 1.);
 }`;
 // Mưa + phố đêm chỉ được vẽ vào 2 texture nhỏ (cửa hông + kính lái) ~30 lần/giây; các ô kính chỉ "dán" texture đó lên
 // với vị trí khác nhau → nhẹ hơn rất nhiều so với tính shader mưa trên từng ô kính mỗi khung hình.
 const RAIN = { side: null, front: null, cam: new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1) };
-function rainLayer(w, h, aspect, seed){
+function rainLayer(w, h, aspect, seed, fs){
   const rt = new THREE.WebGLRenderTarget(w, h, { depthBuffer: false });
   rt.texture.wrapS = THREE.RepeatWrapping; rt.texture.colorSpace = THREE.NoColorSpace;
-  const mat = new THREE.ShaderMaterial({ vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }', fragmentShader: GLASS_FS,
-    uniforms: { uTime: { value: 0 }, uAspect: { value: aspect }, uSeed: { value: seed }, uOff: { value: 0 }, uRain: { value: .75 }, uWipe: { value: 0 }, uFlash: { value: 0 }, uDim: { value: 0 }, uCity: { value: 1 } } });
+  const mat = new THREE.ShaderMaterial({ vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }', fragmentShader: fs,
+    uniforms: { uTime: { value: 0 }, uAspect: { value: aspect }, uSeed: { value: seed }, uOff: { value: 0 }, uRain: { value: .75 }, uWipe: { value: 0 }, uTheme: { value: 0 }, uSpeed: { value: 0 } } });
   const sc = new THREE.Scene(); sc.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), mat));
   return { rt, mat, sc, aspect };
 }
@@ -222,12 +367,12 @@ let GLOW, SHADOW;
 function hit(obj, act, label, data){ obj.traverse(o => { if (o.isMesh){ o.userData.root = obj; if (o.material && !Array.isArray(o.material) && !o.material.isShaderMaterial && !o.userData.keepMat){ o.material = o.material.clone(); o.userData.em = o.material.emissive ? o.material.emissive.clone() : null; } } }); obj.userData.act = act; obj.userData.label = label; obj.userData.data = data; hits.push(obj); return obj; }
 
 /* ======================= DỰNG XE ======================= */
-const WIN = { L: [[2.0, 1.05], [.45, -1.0]], R: [[2.0, 1.05], [-.38, -1.62]], y0: .9, y1: 1.38 };
-const CABWIN = [-2.32, -3.05];
+const WIN = { L: [[2.45, 1.15], [.6, -1.3]], R: [[2.45, 1.15], [-.35, -2.05]], y0: .86, y1: 1.37 };   // cửa sổ to, thoáng
+const CABWIN = [-2.75, -3.6];
 function shell(){
   // sàn + thảm
   const fl = mesh(new THREE.PlaneGeometry(W * 2, ZR - ZC), M.floor, 0, 0, (ZR + ZC) / 2); fl.rotation.x = -Math.PI / 2;
-  const rug = mesh(new THREE.PlaneGeometry(.55, 1.6), M.rug, .05, .004, -.75); rug.rotation.x = -Math.PI / 2;
+  const rug = mesh(new THREE.PlaneGeometry(.62, 2.1), M.rug, .08, .004, -1.25); rug.rotation.x = -Math.PI / 2;
   // trần cong ốp gỗ
   const pts = [], N = 28; for (let k = 0; k <= N; k++){ const a = -A0 + (k / N) * 2 * A0; pts.push([R * Math.sin(a), CY + R * Math.cos(a), k / N]); }
   const pos = [], uv = [], idx = [], L = ZR - ZC;
@@ -256,29 +401,29 @@ function shell(){
   });
   // vách đuôi (sau giường) + vách ngăn cabin có cửa vòm
   mesh(onEnd(new THREE.ShapeGeometry(endShape(), 12), ZR), M.wall);
-  const part = new THREE.Shape(); part.moveTo(-W, 0); part.lineTo(-.45, 0); part.lineTo(-.45, 1.5); part.quadraticCurveTo(-.45, 1.76, -.2, 1.76); part.lineTo(.2, 1.76); part.quadraticCurveTo(.45, 1.76, .45, 1.5); part.lineTo(.45, 0); part.lineTo(W, 0); part.lineTo(W, YW);
+  const part = new THREE.Shape(); part.moveTo(-W, 0); part.lineTo(-.52, 0); part.lineTo(-.52, 1.5); part.quadraticCurveTo(-.52, 1.78, -.24, 1.78); part.lineTo(.24, 1.78); part.quadraticCurveTo(.52, 1.78, .52, 1.5); part.lineTo(.52, 0); part.lineTo(W, 0); part.lineTo(W, YW);
   for (let k = 1; k <= 24; k++){ const a = A0 - (k / 24) * 2 * A0; part.lineTo(R * Math.sin(a), CY + R * Math.cos(a)); } part.lineTo(-W, 0);
   mesh(onEnd(new THREE.ExtrudeGeometry(part, { depth: .06, bevelEnabled: false, curveSegments: 10 }), ZF, -1), M.oak);
-  const arch = new THREE.Shape(); arch.moveTo(-.5, 0); arch.lineTo(-.5, 1.5); arch.quadraticCurveTo(-.5, 1.81, -.2, 1.81); arch.lineTo(.2, 1.81); arch.quadraticCurveTo(.5, 1.81, .5, 1.5); arch.lineTo(.5, 0); arch.lineTo(.45, 0); arch.lineTo(.45, 1.5); arch.quadraticCurveTo(.45, 1.76, .2, 1.76); arch.lineTo(-.2, 1.76); arch.quadraticCurveTo(-.45, 1.76, -.45, 1.5); arch.lineTo(-.45, 0); arch.lineTo(-.5, 0);
+  const arch = new THREE.Shape(); arch.moveTo(-.58, 0); arch.lineTo(-.58, 1.5); arch.quadraticCurveTo(-.58, 1.84, -.24, 1.84); arch.lineTo(.24, 1.84); arch.quadraticCurveTo(.58, 1.84, .58, 1.5); arch.lineTo(.58, 0); arch.lineTo(.52, 0); arch.lineTo(.52, 1.5); arch.quadraticCurveTo(.52, 1.78, .24, 1.78); arch.lineTo(-.24, 1.78); arch.quadraticCurveTo(-.52, 1.78, -.52, 1.5); arch.lineTo(-.52, 0); arch.lineTo(-.58, 0);
   mesh(onEnd(new THREE.ExtrudeGeometry(arch, { depth: .1, bevelEnabled: false, curveSegments: 10 }), ZF + .03, -1), M.frame);
   // hai đèn tường đồng thau hai bên vòm
-  [-.68, .68].forEach(x => { cyl(.025, .025, .06, M.metal, x, 1.62, ZF + .03, 16).rotation.x = Math.PI / 2; const sh = mesh(new THREE.CylinderGeometry(.045, .065, .09, 24, 1, true), new THREE.MeshStandardMaterial({ color: '#fff6e8', emissive: '#ffd9a8', emissiveIntensity: 1.2, side: THREE.DoubleSide }), x, 1.68, ZF + .08);  });
+  [-.8, .8].forEach(x => { cyl(.025, .025, .06, M.metal, x, 1.62, ZF + .03, 16).rotation.x = Math.PI / 2; const sh = mesh(new THREE.CylinderGeometry(.045, .065, .09, 24, 1, true), new THREE.MeshStandardMaterial({ color: '#fff6e8', emissive: '#ffd9a8', emissiveIntensity: 1.2, side: THREE.DoubleSide }), x, 1.68, ZF + .08);  });
 }
 
 /* ---------- giường + mèo + len ---------- */
 let cat, catBody, zzz;
 function bed(){
-  box(W * 2, .5, ZR - .85, M.oak, 0, .25, (ZR + .85) / 2);
-  for (let k = 0; k < 3; k++){ box(.56, .3, .012, M.wood, -.62 + k * .62, .25, .85 - .006, .004); box(.14, .012, .014, M.metal, -.62 + k * .62, .3, .838); }
-  const matt = box(W * 2 - .04, .26, ZR - .87, M.linen, 0, .63, (ZR + .87) / 2, .07);
+  box(W * 2, .5, ZR - 1.0, M.oak, 0, .25, (ZR + 1.0) / 2);
+  for (let k = 0; k < 3; k++){ box(.56, .3, .012, M.wood, -.62 + k * .62, .25, .994, .004); box(.14, .012, .014, M.metal, -.62 + k * .62, .3, .988); }
+  const matt = box(W * 2 - .04, .26, ZR - 1.02, M.linen, 0, .63, (ZR + 1.02) / 2, .07);
   const pm = M.linen;
   const p1 = box(.56, .16, .32, pm, -.42, .85, ZR - .27, .07); p1.rotation.x = -.35;
   const p2 = box(.56, .16, .32, pm, .42, .85, ZR - .27, .07); p2.rotation.x = -.35;
   const p3 = box(.34, .28, .11, M.oat, .0, .9, ZR - .36, .05); p3.rotation.set(-.3, 0, .05);
   // chăn gấp
-  box(W * 2 - .02, .06, .42, M.camel, 0, .79, 1.12, .03);
+  box(W * 2 - .02, .06, .45, M.camel, 0, .79, 1.3, .03);
   // mèo cam nằm ngủ
-  cat = new THREE.Group(); cat.position.set(-.45, .8, 1.05); cat.rotation.y = .5; cat.scale.setScalar(.72); scene.add(cat);
+  cat = new THREE.Group(); cat.position.set(-.5, .8, 1.3); cat.rotation.y = .5; cat.scale.setScalar(.75); scene.add(cat);
   const fur = new THREE.MeshStandardMaterial({ color: '#d9894a', roughness: .9 });
   const white = new THREE.MeshStandardMaterial({ color: '#f6efe4', roughness: .9 });
   catBody = mesh(new THREE.SphereGeometry(1, 32, 20), fur, 0, .13, 0, cat); catBody.scale.set(.31, .15, .2); catBody.userData.dyn = true;
@@ -292,58 +437,58 @@ function bed(){
   hit(cat, 'cat', 'Vuốt mèo');
   zzz = new THREE.Sprite(new THREE.SpriteMaterial({ map: textSprite('z z z', '#ffe9c8'), transparent: true, opacity: 0, depthWrite: false })); zzz.scale.set(.25, .07, 1); zzz.position.set(.3, .45, .1); cat.add(zzz);
   anim.push(t => { const b = 1 + Math.sin(t * 1.6) * .035; catBody.scale.y = .15 * b; zzz.material.opacity = Math.max(0, zzz.material.opacity - .004); zzz.position.y = .45 + (1 - zzz.material.opacity) * .15; });
-  blob(-.45, 1.05, .7, .825, .3);
+  blob(-.5, 1.3, .7, .825, .3);
   // cuộn len
-  const yarn = mesh(new THREE.SphereGeometry(.08, 24, 16), new THREE.MeshStandardMaterial({ color: '#e6d9c4', roughness: 1 }), .38, .84, .95);
-  const yt = mesh(new THREE.TorusGeometry(.11, .005, 4, 30, 1.6), new THREE.MeshStandardMaterial({ color: '#d8c8b0' }), .35, .77, .85); yt.rotation.x = Math.PI / 2;
+  const yarn = mesh(new THREE.SphereGeometry(.08, 24, 16), new THREE.MeshStandardMaterial({ color: '#e6d9c4', roughness: 1 }), .62, .84, 1.12);
+  const yt = mesh(new THREE.TorusGeometry(.11, .005, 4, 30, 1.6), new THREE.MeshStandardMaterial({ color: '#d8c8b0' }), .59, .77, 1.02); yt.rotation.x = Math.PI / 2;
 }
 function textSprite(t, col, w = 256, h = 64, font = '600 40px Quicksand, sans-serif'){ const [c, g] = cnv(w, h); g.font = font; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, w / 2, h / 2); const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; return tx; }
 
 /* ---------- bàn + đèn thả + cốc ---------- */
 let lampLight, lampBulb, steam = [];
 function table(){
-  const top = box(.56, .045, .95, M.wood, -.67, .74, -.3, .015);
-  cyl(.025, .025, .72, M.metal, -.55, .37, -.3);
-  cyl(.17, .17, .015, M.metal, -.55, .008, -.3, 32);
+  const top = box(.6, .045, 1.05, M.wood, -.78, .74, -.35, .015);
+  cyl(.025, .025, .72, M.metal, -.62, .37, -.35);
+  cyl(.17, .17, .015, M.metal, -.62, .008, -.35, 32);
   // cốc + hơi
-  const mug = cyl(.04, .036, .09, new THREE.MeshStandardMaterial({ color: '#f7f4ef', roughness: .3 }), -.62, .81, -.08);
-  const h = mesh(new THREE.TorusGeometry(.025, .007, 8, 16), mug.material, -.578, .81, -.08); h.rotation.y = 0;
-  cyl(.034, .034, .005, new THREE.MeshStandardMaterial({ color: '#3a1d0e', roughness: .2 }), -.62, .85, -.08);
-  for (let k = 0; k < 4; k++){ const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW, color: '#ffffff', transparent: true, opacity: 0, depthWrite: false })); s.position.set(-.62, .9, -.08); scene.add(s); steam.push({ s, o: k / 4, x: -.62, z: -.08, y: .88 }); }
+  const mug = cyl(.04, .036, .09, new THREE.MeshStandardMaterial({ color: '#f7f4ef', roughness: .3 }), -.7, .81, -.12);
+  const h = mesh(new THREE.TorusGeometry(.025, .007, 8, 16), mug.material, -.658, .81, -.12); h.rotation.y = 0;
+  cyl(.034, .034, .005, new THREE.MeshStandardMaterial({ color: '#3a1d0e', roughness: .2 }), -.7, .85, -.12);
+  for (let k = 0; k < 4; k++){ const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW, color: '#ffffff', transparent: true, opacity: 0, depthWrite: false })); s.position.set(-.7, .9, -.12); scene.add(s); steam.push({ s, o: k / 4, x: -.7, z: -.12, y: .88 }); }
   // sách mở, xúc xắc
   const pg = new THREE.MeshStandardMaterial({ color: '#f8f4ec', roughness: .9 });
-  const b1 = box(.15, .012, .21, pg, -.79, .77, -.42); b1.rotation.z = .08;
-  const b2 = box(.15, .012, .21, pg, -.64, .77, -.42); b2.rotation.z = -.08;
-  box(.32, .01, .23, new THREE.MeshStandardMaterial({ color: '#5b3a22' }), -.715, .763, -.42);
+  const b1 = box(.15, .012, .21, pg, -.9, .77, -.5); b1.rotation.z = .08;
+  const b2 = box(.15, .012, .21, pg, -.75, .77, -.5); b2.rotation.z = -.08;
+  box(.32, .01, .23, new THREE.MeshStandardMaterial({ color: '#5b3a22' }), -.825, .763, -.5);
   const dm = new THREE.MeshStandardMaterial({ color: '#f4efe6', roughness: .4 });
-  const d1 = box(.035, .035, .035, dm, -.8, .785, -.64, .006); d1.rotation.y = .5; const d2 = box(.035, .035, .035, dm, -.74, .785, -.7, .006); d2.rotation.y = 1.1;
+  const d1 = box(.035, .035, .035, dm, -.9, .785, -.72, .006); d1.rotation.y = .5; const d2 = box(.035, .035, .035, dm, -.84, .785, -.78, .006); d2.rotation.y = 1.1;
   const dice = new THREE.Group(); scene.add(dice); dice.add(d1, d2); hit(dice, 'dice', 'Gieo xúc xắc');
   // đèn thả cầu
-  const cord = cyl(.004, .004, .42, M.black, -.66, ceilY(-.66) - .21, -.3, 6);
-  lampBulb = mesh(new THREE.SphereGeometry(.1, 28, 20), new THREE.MeshStandardMaterial({ color: '#fff3dd', emissive: '#ffd9a0', emissiveIntensity: 2.2, roughness: .3 }), -.66, ceilY(-.66) - .48, -.3);
+  const cord = cyl(.004, .004, .42, M.black, -.75, ceilY(-.75) - .21, -.35, 6);
+  lampBulb = mesh(new THREE.SphereGeometry(.1, 28, 20), new THREE.MeshStandardMaterial({ color: '#fff3dd', emissive: '#ffd9a0', emissiveIntensity: 2.2, roughness: .3 }), -.75, ceilY(-.75) - .48, -.35);
   lampLight = new THREE.PointLight('#ffd6a6', 2.2, 3.5, 1.4); lampLight.position.copy(lampBulb.position).add(new THREE.Vector3(0, -.12, 0)); scene.add(lampLight);
   hit(lampBulb, 'lamp', 'Bật / tắt đèn'); lampBulb.userData.keepGlow = true;
   lampHalo = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW, color: '#ffd6a6', transparent: true, opacity: .7, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); lampHalo.scale.setScalar(.75); lampHalo.position.copy(lampBulb.position); scene.add(lampHalo);
   // ghế đẩu
-  [[-.12, -.55], [-.12, -.05]].forEach(([x, z], k) => { cyl(.13, .13, .07, M.leather, x, .44, z, 24); cyl(.02, .02, .4, M.metal, x, .2, z, 8); cyl(.12, .12, .01, M.metal, x, .005, z, 16); blob(x, z, .5); });
-  blob(-.67, -.3, 1.0, .002, .45);
+  [[-.2, -.75], [-.2, -.2]].forEach(([x, z], k) => { cyl(.13, .13, .07, M.leather, x, .44, z, 24); cyl(.02, .02, .4, M.metal, x, .2, z, 8); cyl(.12, .12, .01, M.metal, x, .005, z, 16); blob(x, z, .5); });
+  blob(-.78, -.35, 1.1, .002, .45);
 }
 
 /* ---------- bếp bên phải ---------- */
 let kettle, steamK = [], whistle = 0;
 function kitchen(){
-  const z0 = -.35, z1 = -1.68, zc = (z0 + z1) / 2, len = z0 - z1, x = W - .29;
+  const z0 = -.4, z1 = -2.0, zc = (z0 + z1) / 2, len = z0 - z1, x = W - .29;
   const doors = new THREE.MeshStandardMaterial({ map: tex(doorsTex(), 1, 1), roughness: .6 });
   box(.56, .86, len, M.white, x, .43, zc);
   const fr = mesh(new THREE.PlaneGeometry(len, .78), doors, x - .285, .44, zc); fr.rotation.y = -Math.PI / 2;
   box(.62, .045, len + .04, M.wood, x - .02, .885, zc, .01);
   // bồn rửa + vòi
-  box(.34, .01, .38, new THREE.MeshStandardMaterial({ color: '#f2efe9', roughness: .2 }), x, .912, -1.1);
-  box(.28, .012, .32, new THREE.MeshStandardMaterial({ color: '#d8d3ca', roughness: .15 }), x, .915, -1.1);
-  const fc = new THREE.CatmullRomCurve3([new THREE.Vector3(x + .18, .91, -1.1), new THREE.Vector3(x + .18, 1.12, -1.1), new THREE.Vector3(x + .1, 1.17, -1.1), new THREE.Vector3(x + .02, 1.08, -1.1)]);
+  box(.34, .01, .38, new THREE.MeshStandardMaterial({ color: '#f2efe9', roughness: .2 }), x, .912, -1.25);
+  box(.28, .012, .32, new THREE.MeshStandardMaterial({ color: '#d8d3ca', roughness: .15 }), x, .915, -1.25);
+  const fc = new THREE.CatmullRomCurve3([new THREE.Vector3(x + .18, .91, -1.25), new THREE.Vector3(x + .18, 1.12, -1.25), new THREE.Vector3(x + .1, 1.17, -1.25), new THREE.Vector3(x + .02, 1.08, -1.25)]);
   const tap = mesh(new THREE.TubeGeometry(fc, 20, .011, 8), M.metal); hit(tap, 'tap', 'Mở vòi nước');
   // ấm đỏ
-  kettle = new THREE.Group(); kettle.position.set(x - .02, .91, -.62); scene.add(kettle);
+  kettle = new THREE.Group(); kettle.position.set(x - .02, .91, -.7); scene.add(kettle);
   const red = new THREE.MeshStandardMaterial({ color: '#c08a5a', roughness: .22, metalness: .95 });
   const body = mesh(new THREE.SphereGeometry(.1, 28, 20), red, 0, .08, 0, kettle); body.scale.set(1, .82, 1);
   mesh(new THREE.CylinderGeometry(.04, .05, .03, 20), red, 0, .155, 0, kettle);
@@ -354,9 +499,9 @@ function kitchen(){
   for (let k = 0; k < 6; k++){ const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW, transparent: true, opacity: 0, depthWrite: false })); scene.add(s); steamK.push({ s, o: k / 6 }); }
   // cặp lồng, thớt, lọ gia vị, chậu cây
   const jar = new THREE.MeshStandardMaterial({ color: '#f6f1e6', transparent: true, opacity: .75, roughness: .08 });
-  [0, 1, 2].forEach(k => { cyl(.03, .03, .1 - k * .015, jar, x + .14, .96 - k * .007, -1.5 + k * .07, 16); cyl(.031, .031, .014, M.wood, x + .14, 1.015 - k * .015, -1.5 + k * .07, 16); });
-  box(.2, .02, .28, M.wood, x - .1, .917, -1.45, .006);
-  plant(W - .09, WIN.y0 - .04, -1.52, 1.0); plant(-W + .09, WIN.y0 - .04, .3, .9);
+  [0, 1, 2].forEach(k => { cyl(.03, .03, .1 - k * .015, jar, x + .14, .96 - k * .007, -1.82 + k * .07, 16); cyl(.031, .031, .014, M.wood, x + .14, 1.015 - k * .015, -1.82 + k * .07, 16); });
+  box(.2, .02, .28, M.wood, x - .1, .917, -1.6, .006);
+  plant(W - .09, WIN.y0 - .04, -1.9, 1.0); plant(-W + .09, WIN.y0 - .04, .45, .9); plant(-W + .09, WIN.y0 - .04, -1.15, .8);
   // tay nắm đồng thau trên cánh tủ
   for (let k = 0; k < 3; k++) box(.012, .012, .1, M.metal, x - .29, .74, z0 - .2 - k * len / 3, .004);
   blob(x - .2, zc, 1.8, .002, .4);
@@ -386,13 +531,13 @@ function fairy(){
 let clockH, clockM, calTex, calDay = -1;
 function wallBits(){
   const [c] = cnv(256, 320); calTex = new THREE.CanvasTexture(c); calTex.colorSpace = THREE.SRGBColorSpace;
-  const cal = mesh(new THREE.PlaneGeometry(.3, .375), new THREE.MeshStandardMaterial({ map: calTex, roughness: .9 }), -W + .012, 1.18, .75); cal.rotation.y = Math.PI / 2;
+  const cal = mesh(new THREE.PlaneGeometry(.3, .375), new THREE.MeshStandardMaterial({ map: calTex, roughness: .9 }), -W + .012, 1.15, .88); cal.rotation.y = Math.PI / 2;
   drawCal(); hit(cal, 'calendar', 'Hôm nay');
   // đồng hồ trên vách ngăn
   const [cc, g] = cnv(256, 256); g.fillStyle = '#fbf8f3'; g.beginPath(); g.arc(128, 128, 124, 0, TAU); g.fill(); g.strokeStyle = '#c9a46a'; g.lineWidth = 8; g.stroke();
   g.fillStyle = '#3a2618'; for (let k = 0; k < 12; k++){ const a = k / 12 * TAU; g.save(); g.translate(128 + Math.sin(a) * 100, 128 - Math.cos(a) * 100); g.rotate(a); g.fillRect(-2, -10, 4, k % 3 ? 10 : 20); g.restore(); }
   const ct = new THREE.CanvasTexture(cc); ct.colorSpace = THREE.SRGBColorSpace;
-  const cx = .7, cy = 1.5, cz = ZF + .005;
+  const cx = .82, cy = 1.5, cz = ZF + .005;
   cyl(.13, .13, .03, M.metal, cx, cy, cz + .015, 32).rotation.x = Math.PI / 2;
   mesh(new THREE.CircleGeometry(.115, 32), new THREE.MeshStandardMaterial({ map: ct, roughness: .6 }), cx, cy, cz + .032);
   clockH = new THREE.Group(); clockH.position.set(cx, cy, cz + .036); scene.add(clockH); box(.008, .06, .004, M.black, 0, .03, 0, 0, clockH);
@@ -403,12 +548,12 @@ function wallBits(){
   pg.fillStyle = '#5b3a22'; pg.beginPath(); pg.ellipse(105, 215, 70, 46, -.3, 0, TAU); pg.fill();
   pg.strokeStyle = '#2a1c14'; pg.lineWidth = 3; pg.beginPath(); pg.moveTo(40, 280); pg.bezierCurveTo(100, 230, 160, 300, 220, 250); pg.stroke();
   const ptx = new THREE.CanvasTexture(pc); ptx.colorSpace = THREE.SRGBColorSpace;
-  box(.025, .5, .38, M.wood, W - .02, 1.12, .35);
-  const poster = mesh(new THREE.PlaneGeometry(.33, .44), new THREE.MeshStandardMaterial({ map: ptx, roughness: .8 }), W - .036, 1.12, .35); poster.rotation.y = -Math.PI / 2;
+  box(.025, .5, .38, M.wood, W - .02, 1.12, .4);
+  const poster = mesh(new THREE.PlaneGeometry(.33, .44), new THREE.MeshStandardMaterial({ map: ptx, roughness: .8 }), W - .036, 1.12, .4); poster.rotation.y = -Math.PI / 2;
   // kệ nhỏ trên vách ngăn bên trái: cây + đèn dầu
-  box(.34, .025, .13, M.wood, -.72, 1.3, ZF + .07);
-  plant(-.8, 1.315, ZF + .07, .85);
-  const lan = mesh(new THREE.CylinderGeometry(.025, .03, .09, 16), new THREE.MeshStandardMaterial({ color: '#fff3e0', emissive: '#ffc880', emissiveIntensity: 1.2, transparent: true, opacity: .92 }), -.63, 1.36, ZF + .07);
+  box(.36, .025, .13, M.wood, -.82, 1.3, ZF + .07);
+  plant(-.9, 1.315, ZF + .07, .85);
+  const lan = mesh(new THREE.CylinderGeometry(.025, .03, .09, 16), new THREE.MeshStandardMaterial({ color: '#fff3e0', emissive: '#ffc880', emissiveIntensity: 1.2, transparent: true, opacity: .92 }), -.72, 1.36, ZF + .07);
 }
 function drawCal(){
   const d = new Date(); if (d.getDate() === calDay) return; calDay = d.getDate();
@@ -472,7 +617,7 @@ function drawRadio(){
 /* ---------- tivi gập trên trần (kéo xuống) ---------- */
 let tv, tvTex, tvCtx, tvTitle = '', tvLight;
 function ceilingTV(){
-  tv = new THREE.Group(); tv.position.set(0, 1.84, -1.72); scene.add(tv);
+  tv = new THREE.Group(); tv.position.set(0, 1.86, -2.05); scene.add(tv);
   box(.16, .04, .1, M.black, 0, .02, 0);
   const body = new THREE.Group(); body.position.y = -.01; tv.add(body);
   box(1.04, .47, .04, new THREE.MeshStandardMaterial({ color: '#1c1714', roughness: .35, metalness: .2 }), 0, -.26, 0, .02, body);
@@ -480,7 +625,7 @@ function ceilingTV(){
   const [c, g] = cnv(1024, 440); tvCtx = g; tvTex = new THREE.CanvasTexture(c); tvTex.colorSpace = THREE.SRGBColorSpace;
   const scr = mesh(new THREE.PlaneGeometry(.98, .42), new THREE.MeshBasicMaterial({ map: tvTex, toneMapped: false }), 0, -.26, .021, body); scr.userData.keepMat = true;
   tv.userData.body = body; hit(tv, 'tv', 'Kéo tivi xuống');
-  tvLight = new THREE.PointLight('#9fc4ff', 0, 3.5, 1.6); tvLight.position.set(0, 1.5, -1.3); scene.add(tvLight);
+  tvLight = new THREE.PointLight('#9fc4ff', 0, 3.5, 1.6); tvLight.position.set(0, 1.55, -1.6); scene.add(tvLight);
 }
 function drawTV(t){
   const g = tvCtx, w = 1024, h = 440;
@@ -532,15 +677,15 @@ const shelfItems = []; let shelfGroup;
 function shelfBuild(){
   shelfGroup = new THREE.Group(); scene.add(shelfGroup);
   const zB = ZR - .005, depth = .2, zF = zB - depth;
-  box(1.78, .62, .02, M.wood, 0, 1.27, zB - .01, 0, shelfGroup);
-  box(1.1, .26, .02, M.wood, 0, 1.71, zB - .01, 0, shelfGroup);
-  [[.98, 1.8], [1.27, 1.8], [1.56, 1.72]].forEach(([y, w]) => box(w, .025, depth + .02, M.oak, 0, y, zB - depth / 2, .004, shelfGroup));
-  [-.89, .89].forEach(x => box(.025, .62, depth + .02, M.oak, x, 1.27, zB - depth / 2, .004, shelfGroup));
-  [1.125, 1.415].forEach(y => box(.02, .27, depth, M.oak, -.3, y, zB - depth / 2, 0, shelfGroup));
+  box(2.0, .62, .02, M.wood, 0, 1.27, zB - .01, 0, shelfGroup);
+  box(1.2, .28, .02, M.wood, 0, 1.72, zB - .01, 0, shelfGroup);
+  [[.98, 2.02], [1.27, 2.02], [1.56, 1.96]].forEach(([y, w]) => box(w, .025, depth + .02, M.oak, 0, y, zB - depth / 2, .004, shelfGroup));
+  [-1.0, 1.0].forEach(x => box(.025, .62, depth + .02, M.oak, x, 1.27, zB - depth / 2, .004, shelfGroup));
+  [1.125, 1.415].forEach(y => box(.02, .27, depth, M.oak, -.35, y, zB - depth / 2, 0, shelfGroup));
   // loa nhỏ + chậu cây trang trí trên tầng trên
-  box(.12, .17, .12, M.wood, .45, 1.66, zB - .09, .012, shelfGroup);
-  const cone = mesh(new THREE.CircleGeometry(.04, 24), M.black, .45, 1.68, zB - .151, shelfGroup); cone.rotation.y = Math.PI;
-  plant(-.6, 1.575, zB - .1, .9);
+  box(.12, .17, .12, M.wood, .52, 1.66, zB - .09, .012, shelfGroup);
+  const cone = mesh(new THREE.CircleGeometry(.04, 24), M.black, .52, 1.68, zB - .151, shelfGroup); cone.rotation.y = Math.PI;
+  plant(-.72, 1.575, zB - .1, .95);
 }
 const PAL = ['#f3eee6', '#5b3a22', '#c49464', '#2a2420', '#d9cbb5', '#8a5a34', '#e8e2d8', '#6b5a4a', '#b8a48a', '#3d342e'];
 function spineTex(name, kind, k){
@@ -556,8 +701,8 @@ export function setShelf(items){
   shelfItems.forEach(o => { (o.parent || shelfGroup).remove(o); const i = hits.indexOf(o); if (i >= 0) hits.splice(i, 1); }); shelfItems.length = 0;
   const zB = ZR - .025;
   // đĩa than (radio) dựng gáy ở ngăn trái tầng dưới; băng cassette xếp mặt trước trên 4 bậc; băng VHS ở tầng trên
-  const vinyl = { y: .995, x: -.87, max: -.32 }, vhs = { y: 1.575, x: -.48, max: .36 };
-  const tiers = [{ y: 1.285, z: zB - .1, x: -.86, max: .87 }, { y: 1.375, z: zB - .045, x: -.86, max: .87, riser: true }, { y: .995, z: zB - .1, x: -.27, max: .87 }, { y: 1.085, z: zB - .045, x: -.27, max: .87, riser: true }];
+  const vinyl = { y: .995, x: -.98, max: -.37 }, vhs = { y: 1.575, x: -.58, max: .44 };
+  const tiers = [{ y: 1.285, z: zB - .1, x: -.94, max: .94 }, { y: 1.375, z: zB - .045, x: -.94, max: .94, riser: true }, { y: .995, z: zB - .1, x: -.31, max: .96 }, { y: 1.085, z: zB - .045, x: -.31, max: .96, riser: true }];
   const order = { radio: ['vinyl', 'cas', 'vhs'], music: ['cas', 'vhs', 'vinyl'], tv: ['vhs', 'cas', 'vinyl'] };
   items.forEach((it, k) => {
     const kind = it.kind || 'music';
@@ -604,12 +749,12 @@ function sleeveArt(name, k){
 
 /* ======================= CAMERA + ĐIỀU KHIỂN ======================= */
 export const VIEWS = {
-  bed:     { label: 'Giường',  pos: [0, 1.2, 2.12],   look: [0, 1.06, -2] },
-  table:   { label: 'Bàn',     pos: [.25, 1.16, .6],  look: [-1.0, .82, -.55] },
-  kitchen: { label: 'Bếp',     pos: [-.2, 1.28, .25], look: [.9, .92, -1.05] },
-  tv:      { label: 'Tivi',    pos: [0, 1.18, .5],    look: [0, 1.58, -1.75] },
-  cab:     { label: 'Cabin',   pos: [0, 1.38, -2.2],  look: [0, .78, -3.35] },
-  shelf:   { label: 'Kệ băng đĩa', pos: [0, 1.28, 1.2], look: [0, 1.24, 2.45] }
+  bed:     { label: 'Giường',  pos: [0, 1.22, 2.45],  look: [0, 1.08, -2] },
+  table:   { label: 'Bàn',     pos: [.3, 1.18, .75],  look: [-1.1, .82, -.75] },
+  kitchen: { label: 'Bếp',     pos: [-.25, 1.3, .3],  look: [1.0, .92, -1.25] },
+  tv:      { label: 'Tivi',    pos: [0, 1.2, .2],     look: [0, 1.6, -2.2] },
+  cab:     { label: 'Ghế lái', pos: [-.42, 1.3, -3.14], look: [-.28, 1.1, -5] },
+  shelf:   { label: 'Kệ băng đĩa', pos: [0, 1.3, 1.45], look: [0, 1.24, 2.9] }
 };
 const cam = { pos: new THREE.Vector3(), yaw: 0, pitch: 0, tPos: new THREE.Vector3(), tYaw: 0, tPitch: 0, uYaw: 0, uPitch: 0, view: 'bed' };
 function dirOf(v){ const p = new THREE.Vector3(...v.pos), l = new THREE.Vector3(...v.look).sub(p).normalize(); return { p, yaw: Math.atan2(-l.x, -l.z), pitch: Math.asin(l.y) }; }
@@ -629,6 +774,7 @@ export function setLamp(on){ S.lamp = on; }
 export function cycleMood(){ S.mood = (S.mood + 1) % (MOODS.length + 1); return S.mood; }
 export function setMood(m){ S.mood = m; }
 export function setRain(level){ S.rain = level; }
+export function setTheme(k){ S.theme = k; }
 export function setDrive(on){ S.drive = on; }
 export function setCurtains(closed){ S.curtain = closed ? 1 : 0; }
 export function toggleCurtains(){ S.curtain = S.curtain ? 0 : 1; return S.curtain; }
@@ -642,20 +788,20 @@ export function on(ev, f){ (listeners[ev] = listeners[ev] || []).push(f); }
 
 /* ======================= KHỞI TẠO ======================= */
 export function init(canvas){
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: !WEAK, powerPreference: 'high-performance' });
-  PR.max = Math.min(devicePixelRatio || 1, WEAK ? 1 : 2); PR.min = WEAK ? .6 : .75; PR.cur = PR.max; renderer.setPixelRatio(PR.cur);
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });   // luôn khử răng cưa cho hình mịn
+  PR.max = Math.min(Math.max(devicePixelRatio || 1, 1), WEAK ? 1 : 2); PR.min = WEAK ? .9 : 1; PR.cur = PR.max; renderer.setPixelRatio(PR.cur);
   renderer.setSize(innerWidth, innerHeight, false);
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
   scene = new THREE.Scene(); scene.background = new THREE.Color('#141110');
   const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(new RoomEnvironment(), .04).texture; scene.environmentIntensity = .18;
-  camera = new THREE.PerspectiveCamera(innerWidth < innerHeight ? 80 : 62, innerWidth / innerHeight, .02, 60);
+  camera = new THREE.PerspectiveCamera(innerWidth < innerHeight ? 82 : 66, innerWidth / innerHeight, .02, 60);
   clock = new THREE.Clock();
   GLOW = glowDot(); SHADOW = shadowDot(); mats();
   scene.add(new THREE.HemisphereLight('#fff3e6', '#5a4030', .95));
   const key = new THREE.DirectionalLight('#ffe6cc', .55); key.position.set(.3, 2, 1.5); key.target.position.set(0, .6, -1); scene.add(key, key.target);
   const cool = new THREE.DirectionalLight('#8a96ff', .22); cool.position.set(-1, 1, 0); scene.add(cool);
-  RAIN.side = rainLayer(WEAK ? 384 : 768, WEAK ? 144 : 288, 8 / 3, 3.7);
-  RAIN.front = rainLayer(WEAK ? 384 : 768, WEAK ? 150 : 300, 2.56, 11.3);
+  RAIN.side = rainLayer(WEAK ? 512 : 900, WEAK ? 192 : 336, 8 / 3, 3.7, SIDE_FS);
+  RAIN.front = rainLayer(WEAK ? 640 : 1100, WEAK ? 250 : 430, 2.56, 11.3, ROAD_FS);
   flashLight = new THREE.AmbientLight('#c8d8ff', 0); scene.add(flashLight);
   shell(); bed(); table(); kitchen(); fairy(); wallBits(); cab(); ceilingTV(); curtainsBuild(); shelfBuild();
   const d = dirOf(VIEWS.bed); cam.pos.copy(d.p).add(new THREE.Vector3(0, .25, .25)); cam.yaw = d.yaw; cam.pitch = d.pitch - .2; setView('bed');
@@ -664,9 +810,10 @@ export function init(canvas){
   bake();
   renderer.compile(scene, camera);
   renderer.setAnimationLoop(frame);
+  if (location.hash === '#dbg') window.__van = { renderer, scene, PR, GPU, WEAK };
 }
 let flashLight; const PR = { max: 1, min: .75, cur: 1, acc: 0, n: 0, t0: 0 }; let lastDraw = 0;
-function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 80 : 62; camera.updateProjectionMatrix(); }
+function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 82 : 66; camera.updateProjectionMatrix(); }
 
 /* ---------- chuột / chạm: kéo để nhìn quanh, bấm vào đồ vật ---------- */
 const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(); let hov = null, down = null;
@@ -742,7 +889,7 @@ function frame(){
   const raw = clock.getDelta(), dt = Math.min(raw, .05), t = clock.elapsedTime; frameN++;
   // tự hạ độ phân giải nếu máy không theo kịp (trung bình > 24 ms/khung), tăng lại khi dư sức
   if (!watching && document.visibilityState === 'visible'){ PR.acc += raw; PR.n++; if (PR.acc > 1.5){ const avg = PR.acc / PR.n, slow = WEAK ? .045 : .024, fast = WEAK ? .036 : .0145; PR.acc = 0; PR.n = 0;
-    if (avg > slow && PR.cur > PR.min){ PR.cur = Math.max(PR.min, PR.cur - .15); renderer.setPixelRatio(PR.cur); }
+    if (avg > slow && PR.cur > PR.min){ PR.cur = Math.max(PR.min, PR.cur - .1); renderer.setPixelRatio(PR.cur); }
     else if (avg < fast && PR.cur < PR.max){ PR.cur = Math.min(PR.max, PR.cur + .1); renderer.setPixelRatio(PR.cur); } } }
   // camera
   const k = 1 - Math.pow(.0025, dt);
@@ -752,16 +899,17 @@ function frame(){
   camera.rotation.set(0, 0, 0); camera.rotation.order = 'YXZ'; camera.rotation.y = cam.yaw; camera.rotation.x = cam.pitch; camera.rotation.z = S.drive ? Math.sin(t * 1.3) * .006 : 0;
   // mưa, sấm, lái xe
   const rainV = [0, .35, .75, 1.15, 1.5][S.rain] ?? .75;
-  offset += dt * (S.drive ? 1.8 : .03);
+  S.speed += ((S.drive ? 1 : 0) - S.speed) * (1 - Math.pow(.35, dt));      // tăng / giảm tốc êm
+  offset += dt * (.03 + S.speed * 1.8); S.dist += dt * S.speed * 9;
   S.wipe = Math.max(0, S.wipe - dt * .12); S.flash = Math.max(0, S.flash - dt * 2.2);
   S.dim += (S.dimT - S.dim) * k * .6;
-  if (S.rain >= 4 && Math.random() < dt * .05) { S.flash = 1; emit('thunder'); }
+  if (S.rain >= 4 && (S.theme === 0 || S.theme === 2) && Math.random() < dt * .05) { S.flash = 1; emit('thunder'); }
   // gạt mưa kính lái
   if (S.drive || S.wipers > 0){ wiperT += dt * 2.6; const a = Math.abs(Math.sin(wiperT)); wiperL.rotation.z = 1.35 - a * 1.9; wiperR.rotation.z = 1.35 - a * 1.9; if (S.wipers > 0){ S.wipers -= dt * .5; if (S.wipers <= 0) wiperT = 0; } } else { wiperL.rotation.z += (1.35 - wiperL.rotation.z) * k; wiperR.rotation.z = wiperL.rotation.z; }
   const wsWipe = (S.drive || S.wipers > 0) ? .55 + .35 * Math.abs(Math.cos(wiperT)) : 0;
   glassMats.forEach(m => { m.uniforms.uFlash.value = S.flash; m.uniforms.uDim.value = S.dim; });
   if (frameN % (WEAK ? 3 : 2) === 0){
-    [[RAIN.side, offset, S.wipe], [RAIN.front, offset * .2, wsWipe]].forEach(([L, off, wp]) => { const u = L.mat.uniforms; u.uTime.value = t; u.uOff.value = off; u.uRain.value = rainV; u.uWipe.value = wp; renderer.setRenderTarget(L.rt); renderer.render(L.sc, RAIN.cam); });
+    [[RAIN.side, offset, S.wipe], [RAIN.front, S.dist, wsWipe]].forEach(([L, off, wp]) => { const u = L.mat.uniforms; u.uTime.value = t; u.uOff.value = off; u.uRain.value = rainV; u.uWipe.value = wp; u.uTheme.value = S.theme; u.uSpeed.value = S.speed; renderer.setRenderTarget(L.rt); renderer.render(L.sc, RAIN.cam); });
     renderer.setRenderTarget(null);
   }
   flashLight.intensity = S.flash * 2.2;

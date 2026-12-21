@@ -97,6 +97,14 @@
   .btn{padding:10px 14px;border-radius:12px;background:var(--acc);color:#1e1712;font-weight:700}
   .btn.alt{background:rgba(255,255,255,.1);color:var(--ink)}
   .note{font-size:12.5px;color:var(--dim);padding:0 14px 10px}
+  /* ở ghế lái: radio thành màn hình trên táp-lô, danh sách đài xếp như nút nhớ đài */
+  .sheet.dash{left:50%;right:auto;bottom:88px;transform:translateX(-50%);width:min(820px,calc(100vw - 20px));max-height:min(40vh,330px);border-radius:22px;background:linear-gradient(180deg,rgba(24,20,18,.94),rgba(12,10,9,.96));border:1px solid rgba(217,184,143,.35);box-shadow:0 -10px 40px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
+  .sheet.dash.on{transform:translateX(-50%)}
+  .sheet.dash header h2::after{content:' · táp-lô';font-weight:500;font-size:13px;color:var(--dim)}
+  .sheet.dash header{padding:8px 12px 4px}.sheet.dash .row{padding:0 12px 4px}.sheet.dash .tabs{padding:2px 12px 6px}
+  .sheet.dash #rNow{font:22px/1.2 'VT323',monospace;color:#ffd9a8;letter-spacing:.04em}
+  .sheet.dash .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px;align-content:start}
+  .sheet.dash .st{margin:0}
   /* kệ */
   #shelfSheet{width:min(560px,calc(100vw - 28px))}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:0 12px 12px;overflow-y:auto}
@@ -215,6 +223,7 @@
   <button data-a="radio"><span>📻</span>Radio</button>
   <button data-a="shelf"><span>📼</span>Kệ đĩa</button>
   <i class="sep"></i>
+  <button data-a="theme"><span>🌆</span><em id="themeL" style="font-style:normal">Phố đêm</em></button>
   <button data-a="rain"><span>🌧</span><em id="rainL" style="font-style:normal">Mưa vừa</em></button>
   <button data-a="rainsnd"><span id="sndI">🔊</span>Tiếng mưa</button>
   <button data-a="lamp"><span>💡</span>Đèn bàn</button>
@@ -295,6 +304,6 @@
   </div>
 </div>
 
-<script type="module" src="app.js?v=261221103024"></script>
+<script type="module" src="app.js?v=261221105107"></script>
 </body>
 </html>

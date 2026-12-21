@@ -1,7 +1,7 @@
 /* VAN · phần điều khiển: tivi YouTube siêu rộng, radio toàn cầu, kệ băng đĩa, âm thanh mưa.
    Lưu trên máy (localStorage): đài yêu thích, đài tự thêm, link đã dán, vị trí đang xem dở, âm lượng, đĩa tự thêm. */
-import * as V from './scene.js?v=261221103024';
-import { STATIONS_VAN, COUNTRIES, SHELF_EXTRA, STREAM_MAP, MUSIC_WORDS, NOT_MUSIC } from './data.js?v=261221103024';
+import * as V from './scene.js?v=261221105107';
+import { STATIONS_VAN, COUNTRIES, SHELF_EXTRA, STREAM_MAP, MUSIC_WORDS, NOT_MUSIC } from './data.js?v=261221105107';
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = t => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -352,17 +352,21 @@ function shelfCard(i){
 
 /* ======================= DOCK, GÓC NHÌN, SỰ KIỆN CẢNH ======================= */
 const ORDER = ['bed', 'table', 'kitchen', 'tv', 'cab', 'shelf'];
-let rain = load('van-rain', 2), mood = load('van-mood', 0), lamp = load('van-lamp', true), curtainsClosed = false, drive = false;
+let theme = load('van-theme', 0), rain = load('van-rain', 2), mood = load('van-mood', 0), lamp = load('van-lamp', true), curtainsClosed = false, drive = false;
 const RAIN_L = ['Tạnh', 'Mưa phùn', 'Mưa vừa', 'Mưa to', 'Bão'];
+const THEME_L = ['Phố đêm', 'Biển chiều', 'Rừng sương', 'Phố tuyết'];
 function closeSheets(){ $$('.sheet,.card').forEach(s => s.classList.remove('on')); }
 function sheet(id){ const s = $(id), was = s.classList.contains('on'); closeSheets(); if (!was) s.classList.add('on'); }
 function stepView(d){ const i = ORDER.indexOf(V.currentView()); V.setView(ORDER[(i + d + ORDER.length) % ORDER.length]); }
 V.on('view', v => {
+  const rs = $('#radioSheet');
+  if (v === 'cab'){ if (!rs.classList.contains('on')){ closeSheets(); rs.classList.add('on'); rs.dataset.auto = '1'; } rs.classList.add('dash'); }
+  else { rs.classList.remove('dash'); if (rs.dataset.auto){ rs.classList.remove('on'); delete rs.dataset.auto; } }
   const i = ORDER.indexOf(v); $('#where').textContent = V.VIEWS[v].label;
   $('#navLl').textContent = V.VIEWS[ORDER[(i - 1 + ORDER.length) % ORDER.length]].label; $('#navRl').textContent = V.VIEWS[ORDER[(i + 1) % ORDER.length]].label;
 });
 function dockSync(){
-  $('#rainL').textContent = RAIN_L[rain]; $('#sndI').textContent = rainSound ? '🔊' : '🔇';
+  $('#rainL').textContent = theme === 3 ? 'Tuyết' : RAIN_L[rain]; $('#themeL').textContent = THEME_L[theme]; $('#sndI').textContent = rainSound ? '🔊' : '🔇';
   $('#dock [data-a="lamp"]').classList.toggle('on', lamp); $('#dock [data-a="drive"]').classList.toggle('hot', drive); $('#dock [data-a="curtain"]').classList.toggle('on', curtainsClosed);
   $('#dock [data-a="mood"]').classList.toggle('on', mood < 4);
 }
@@ -370,14 +374,15 @@ function act(a, data){
   audioStart();
   switch (a){
     case 'tv': if (tvOpen && !tvMini) closeTV(); else if (tvMini) miniTV(false); else { openTV(); if (!cur){ libOpen(); renderLib(); setTimeout(() => $('#pasteBig input') && $('#pasteBig input').focus(), 900); } } break;
-    case 'radio': sheet('#radioSheet'); if (V.currentView() !== 'cab' && !tvOpen) V.setView('cab'); break;
+    case 'radio': if (V.currentView() !== 'cab' && !tvOpen) V.setView('cab'); else sheet('#radioSheet'); break;
     case 'shelf': sheet('#shelfSheet'); break;
+    case 'theme': theme = (theme + 1) % 4; save('van-theme', theme); V.setTheme(theme); toast('🌆 Ngoài cửa xe: ' + ['Phố đêm mưa', 'Đường biển lúc hoàng hôn', 'Đường rừng sương sớm', 'Phố nhỏ đêm tuyết'][theme]); break;
     case 'rain': rain = (rain + 1) % 5; save('van-rain', rain); V.setRain(rain); applyRain(); toast('🌧 ' + RAIN_L[rain]); break;
     case 'rainsnd': rainSound = !rainSound; save('van-rainsnd', rainSound); applyRain(); break;
     case 'lamp': lamp = !lamp; save('van-lamp', lamp); V.setLamp(lamp); sfx('click'); break;
     case 'mood': mood = (mood + 1) % 5; save('van-mood', mood); V.setMood(mood); sfx('click'); toast('✨ ' + ['Vàng ấm', 'Hồng', 'Xanh băng', 'Nhiều màu', 'Tắt dây đèn'][mood]); break;
     case 'curtain': curtainsClosed = !!V.toggleCurtains(); sfx('squeak'); break;
-    case 'drive': case 'gear': drive = !drive; V.setDrive(drive); toast(drive ? '🚐 Xe đang lăn bánh trong đêm mưa…' : '🅿️ Đã đỗ xe'); sfx('click'); break;
+    case 'drive': case 'gear': drive = !drive; V.setDrive(drive); if (drive && V.currentView() !== 'cab') V.setView('cab'); toast(drive ? '🚐 Xe lăn bánh — nhìn qua kính lái để xem đường phố' : '🅿️ Đã đỗ xe'); sfx('click'); break;
     case 'cat': V.catPurr(); sfx('purr'); toast('🐈 grừ… grừ…', 1600); break;
     case 'kettle': V.kettleBoil(); sfx('whistle'); toast('🫖 Nước đang sôi…', 2000); break;
     case 'tap': sfx('water'); break;
@@ -390,7 +395,7 @@ function act(a, data){
   }
   dockSync();
 }
-V.on('act', e => { if (e.act === 'shelf') return shelfCard(e.data.idx); if (e.act === 'radio'){ sheet('#radioSheet'); return; } act(e.act, e.data); });
+V.on('act', e => { if (e.act === 'shelf') return shelfCard(e.data.idx); if (e.act === 'radio'){ if (V.currentView() !== 'cab') V.setView('cab'); else sheet('#radioSheet'); return; } act(e.act, e.data); });
 V.on('hover', h => { const t = $('#tip'); if (!h){ t.hidden = true; return; } t.hidden = false; t.textContent = h.label; t.style.left = h.x + 'px'; t.style.top = h.y + 'px'; });
 V.on('thunder', () => sfx('thunder'));
 
@@ -415,7 +420,7 @@ function keys(e){
 (async () => {
   try { await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2500))]); } catch (e) {}
   V.init($('#c'));
-  V.setRain(rain); V.setMood(mood); V.setLamp(lamp);
+  V.setRain(rain); V.setMood(mood); V.setLamp(lamp); V.setTheme(theme);
   $('#navL').onclick = () => stepView(-1); $('#navR').onclick = () => stepView(1);
   $('#dock').onclick = e => { const b = e.target.closest('button'); if (b) act(b.dataset.a); };
   $$('[data-close]').forEach(b => b.onclick = () => b.closest('.sheet,.card').classList.remove('on'));
