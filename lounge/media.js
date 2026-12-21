@@ -439,6 +439,9 @@
     }
     if (innerHeight < 560){ cin.lib = false; libUI(); }
   }
+  // chỉ gửi “tua / dừng / phát” cho mọi người khi chính người này vừa bấm vào màn chiếu (quảng cáo YouTube tự hết thì không kéo cả phòng theo)
+  const touched = () => Date.now() - (cin.touchT || 0) < 8000;
+  addEventListener('blur', () => { if (!cin.open) return; const f = $('#lmScreen iframe'); setTimeout(() => { if (f && document.activeElement === f){ cin.touchT = Date.now(); setTimeout(() => { if (document.activeElement === f) $('#lmCin').focus({ preventScroll: true }); }, 1500); } }, 0); });
   const pub = patch => { const st = ex(cKey()); if (!st) return; put(cKey(), Object.assign({}, st, patch, { by: K.me })); };
   const expPos = (st, now) => st.pz ? st.p : st.p + (now - st.t) / 1000;
   function onCinState(e){
@@ -449,9 +452,9 @@
     const cur = P.getCurrentTime ? P.getCurrentTime() || 0 : 0;
     if (e.data === 1){
       if (st.l && P.getPlaylistIndex){ const i = P.getPlaylistIndex(); if (i >= 0 && i !== (st.i || 0)){ pub({ i, p: cur, t: now, pz: false }); cin.loaded = keyOf(Object.assign({}, st, { i })); return; } }
-      if (st.pz || Math.abs(cur - expPos(st, now)) > 2.5) pub({ p: cur, t: now, pz: false });
+      if (touched() && (st.pz || Math.abs(cur - expPos(st, now)) > 2.5)) pub({ p: cur, t: now, pz: false });
     }
-    if (e.data === 2){ clearTimeout(cin.pzT); cin.pzT = setTimeout(() => { const s2 = ex(cKey()); if (cin.open && s2 && !s2.pz && Date.now() >= cin.apply && P.getPlayerState() === 2) pub({ p: P.getCurrentTime() || 0, t: Date.now(), pz: true }); }, 700); }
+    if (e.data === 2){ clearTimeout(cin.pzT); cin.pzT = setTimeout(() => { const s2 = ex(cKey()); if (cin.open && touched() && s2 && !s2.pz && Date.now() >= cin.apply && P.getPlayerState() === 2) pub({ p: P.getCurrentTime() || 0, t: Date.now(), pz: true }); }, 700); }
   }
   function onCinErr(e){
     const st = ex(cKey()), code = e && e.data, link = st && st.v ? `<a href="https://www.youtube.com/watch?v=${esc(st.v)}" target="_blank" rel="noopener">mở trên YouTube ↗</a>` : '';
@@ -501,5 +504,5 @@
     if (cin.open && !K.inside) closeCinema();
   }, 250);
 
-  window.LoungeMedia = { openCinema, closeCinema, openRadio, closeRadio, turntable, get state(){ return { cin: Object.assign({}, cin, { player: !!cin.player }), radio: { open: radio.open, room: radio.room, tab: radio.tab }, src: Object.fromEntries(Object.entries(SRC).map(([k, s]) => [k, { url: s.url, on: s.on, ok: s.ok, v: +s.v.toFixed(2), bad: [...s.bad] }])) }; } };
+  window.LoungeMedia = { openCinema, closeCinema, openRadio, closeRadio, turntable, get state(){ return { cin: Object.assign({}, cin, { player: !!cin.player, ps: cin.ready ? cin.player.getPlayerState() : null, cur: cin.ready ? cin.player.getCurrentTime() : null }), radio: { open: radio.open, room: radio.room, tab: radio.tab }, src: Object.fromEntries(Object.entries(SRC).map(([k, s]) => [k, { url: s.url, on: s.on, ok: s.ok, v: +s.v.toFixed(2), bad: [...s.bad] }])) }; } };
 })();
