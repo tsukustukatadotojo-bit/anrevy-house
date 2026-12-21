@@ -259,7 +259,7 @@ vec3 view(vec2 uv, float blur){
         col = mix(col, mix(vec3(.07,.14,.12), vec3(.48,.56,.56), smoothstep(1., 9., z)*.8), pine);
       } else if (h < top){
         col = sn > .5 ? vec3(.07,.08,.13) : vec3(.025,.022,.045);
-        float lit = step(sn > .5 ? .65 : .55, h21(vec2(floor(fr*9.)+id*7., floor(wy*1.3)))) * step(.3, fract(fr*9.)) * step(.35, fract(wy*1.3)) * step(.4, wy);
+        float lit = step(sn > .5 ? .65 : .55, h21(vec2(floor(fr*9.)+id*7., floor(wy*1.3)))) * smoothstep(.24, .34, fract(fr*9.)) * smoothstep(.97, .9, fract(fr*9.)) * smoothstep(.3, .4, fract(wy*1.3)) * smoothstep(.97, .9, fract(wy*1.3)) * step(.4, wy) * smoothstep(1.5, 3.2, z);
         col += lit * mix(vec3(1.,.7,.38), vec3(.55,.8,1.), step(.82, h21(vec2(id, floor(wy*1.3))))) * (.6/(1. + z*.06)) * (1. - blur*.4);
         col += vec3(1.,.3,.55) * step(.93, h21(vec2(id, 5.))) * smoothstep(.15, 0., abs(wy - 1.6)) * step(abs(fract(fr*2.)-.5), .3) * .5 * (1. - sn);   // biển hiệu neon
         if (sn > .5) col = mix(col, vec3(.85,.9,1.), smoothstep(.02, 0., top - h) * .8);
@@ -753,7 +753,7 @@ export const VIEWS = {
   table:   { label: 'Bàn',     pos: [.3, 1.18, .75],  look: [-1.1, .82, -.75] },
   kitchen: { label: 'Bếp',     pos: [-.25, 1.3, .3],  look: [1.0, .92, -1.25] },
   tv:      { label: 'Tivi',    pos: [0, 1.2, .2],     look: [0, 1.6, -2.2] },
-  cab:     { label: 'Ghế lái', pos: [-.42, 1.3, -3.14], look: [-.28, 1.1, -5] },
+  cab:     { label: 'Ghế lái', pos: [-.42, 1.3, -3.14], look: [-.28, 1.0, -5] },
   shelf:   { label: 'Kệ băng đĩa', pos: [0, 1.3, 1.45], look: [0, 1.24, 2.9] }
 };
 const cam = { pos: new THREE.Vector3(), yaw: 0, pitch: 0, tPos: new THREE.Vector3(), tYaw: 0, tPitch: 0, uYaw: 0, uPitch: 0, view: 'bed' };
@@ -762,7 +762,7 @@ export function setView(name){
   const v = VIEWS[name]; if (!v) return; cam.view = name; const d = dirOf(v);
   cam.tPos.copy(d.p);
   let dy = d.yaw - cam.yaw; while (dy > Math.PI) dy -= TAU; while (dy < -Math.PI) dy += TAU;
-  cam.tYaw = cam.yaw + dy; cam.tPitch = d.pitch; cam.uYaw = 0; cam.uPitch = 0;
+  cam.tYaw = cam.yaw + dy; cam.tPitch = d.pitch; cam.uYaw = 0; cam.uPitch = 0; lastInput = performance.now();
   emit('view', name);
 }
 export const currentView = () => cam.view;
@@ -800,8 +800,8 @@ export function init(canvas){
   scene.add(new THREE.HemisphereLight('#fff3e6', '#5a4030', .95));
   const key = new THREE.DirectionalLight('#ffe6cc', .55); key.position.set(.3, 2, 1.5); key.target.position.set(0, .6, -1); scene.add(key, key.target);
   const cool = new THREE.DirectionalLight('#8a96ff', .22); cool.position.set(-1, 1, 0); scene.add(cool);
-  RAIN.side = rainLayer(WEAK ? 512 : 900, WEAK ? 192 : 336, 8 / 3, 3.7, SIDE_FS);
-  RAIN.front = rainLayer(WEAK ? 640 : 1100, WEAK ? 250 : 430, 2.56, 11.3, ROAD_FS);
+  RAIN.side = rainLayer(WEAK ? 640 : 960, WEAK ? 240 : 360, 8 / 3, 3.7, SIDE_FS);
+  RAIN.front = rainLayer(WEAK ? 1024 : 1600, WEAK ? 400 : 625, 2.56, 11.3, ROAD_FS);
   flashLight = new THREE.AmbientLight('#c8d8ff', 0); scene.add(flashLight);
   shell(); bed(); table(); kitchen(); fairy(); wallBits(); cab(); ceilingTV(); curtainsBuild(); shelfBuild();
   const d = dirOf(VIEWS.bed); cam.pos.copy(d.p).add(new THREE.Vector3(0, .25, .25)); cam.yaw = d.yaw; cam.pitch = d.pitch - .2; setView('bed');
@@ -810,8 +810,8 @@ export function init(canvas){
   bake();
   renderer.compile(scene, camera);
   renderer.setAnimationLoop(frame);
-  if (location.hash === '#dbg') window.__van = { renderer, scene, PR, GPU, WEAK };
 }
+let lastInput = 0; const poke = () => { lastInput = performance.now(); };
 let flashLight; const PR = { max: 1, min: .75, cur: 1, acc: 0, n: 0, t0: 0 }; let lastDraw = 0;
 function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 82 : 66; camera.updateProjectionMatrix(); }
 
@@ -820,6 +820,7 @@ const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(); let hov = null, do
 function pick(x, y){ ndc.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1); ray.setFromCamera(ndc, camera); const r = ray.intersectObjects(hits, true)[0]; if (!r) return null; let o = r.object; while (o && !o.userData.act) o = o.userData.root && o.userData.root !== o ? o.userData.root : o.parent; return o && o.userData.act !== 'none' ? o : null; }
 function highlight(o, onOff){ if (!o) return; o.traverse(m => { if (m.isMesh && m.material && m.material.emissive && m.userData.em && !m.userData.keepGlow){ m.material.emissive.copy(m.userData.em); if (onOff) m.material.emissive.add(new THREE.Color(.16, .1, .06)); } }); if (o.userData.act === 'shelf' && o.userData.base){ o.position.z = o.userData.base.z - (onOff ? .04 : 0); } }
 function input(el){
+  ['pointerdown', 'pointermove', 'wheel', 'keydown'].forEach(ev => addEventListener(ev, poke, { passive: true }));
   el.addEventListener('pointerdown', e => { down = { x: e.clientX, y: e.clientY, yaw: cam.uYaw, pitch: cam.uPitch, moved: false, id: e.pointerId }; el.setPointerCapture(e.pointerId); });
   el.addEventListener('pointermove', e => {
     if (down && down.id === e.pointerId){
@@ -885,7 +886,9 @@ function bake(){
 function frame(){
   // đang xem tivi toàn khung: cảnh phía sau gần như bị che → chỉ vẽ ~12 khung/giây cho nhẹ máy
   if (watching && (skip = (skip + 1) % 5)) return;
-  const nowMs = performance.now(); if (WEAK && nowMs - lastDraw < 31) return; lastDraw = nowMs;
+  // máy yếu: 30 khung/giây khi đang kéo nhìn, đổi chỗ hay lái xe; đứng yên thì 15 khung/giây (mưa vẫn chảy, máy đỡ nóng)
+  const nowMs = performance.now(), busy = nowMs - lastInput < 2500 || S.speed > .02 || (S.tvDown > .02 && S.tvDown < .98);
+  if (WEAK && nowMs - lastDraw < (busy ? 31 : 64)) return; lastDraw = nowMs;
   const raw = clock.getDelta(), dt = Math.min(raw, .05), t = clock.elapsedTime; frameN++;
   // tự hạ độ phân giải nếu máy không theo kịp (trung bình > 24 ms/khung), tăng lại khi dư sức
   if (!watching && document.visibilityState === 'visible'){ PR.acc += raw; PR.n++; if (PR.acc > 1.5){ const avg = PR.acc / PR.n, slow = WEAK ? .045 : .024, fast = WEAK ? .036 : .0145; PR.acc = 0; PR.n = 0;
