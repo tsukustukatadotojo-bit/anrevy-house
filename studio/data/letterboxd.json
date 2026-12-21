@@ -846,8 +846,33 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 534,
+  "total": 537,
   "items": [
+   {
+    "t": "The Fly",
+    "y": "1986",
+    "s": "the-fly-1986",
+    "f": "47171",
+    "k": "427c67df",
+    "p": "https://m.media-amazon.com/images/M/MV5BOTBlNTliNTItY2VhNS00MjA5LTllYzItMmQyNGRjYTAyZWQxXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
+   {
+    "t": "Deep Sea",
+    "y": "2023",
+    "s": "deep-sea",
+    "f": "592636",
+    "k": "9862d42e",
+    "pc": 1
+   },
+   {
+    "t": "Wuthering Heights",
+    "y": "1939",
+    "s": "wuthering-heights",
+    "f": "49887",
+    "k": "a33d6b22",
+    "pc": 1
+   },
    {
     "t": "The Skin I Live In",
     "y": "2011",
@@ -5246,5 +5271,5 @@
    }
   ]
  },
- "updated": "2026-12-20T14:33:48Z"
+ "updated": "2026-12-21T09:39:11Z"
 }
