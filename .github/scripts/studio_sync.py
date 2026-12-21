@@ -755,7 +755,7 @@ def gtx(text, sl='auto'):
 
 def vi_fill(it):
     """Điền phần tiếng Việt còn thiếu: vi (tóm tắt), title_vi, medium/style/origin dịch. Trả về True nếu có đổi."""
-    if it.get('tr'): return False
+    if it.get('tr') and (it.get('vi') or not it.get('en')): return False      # đã dịch xong (lần trước bị chặn thì dịch lại)
     if it.get('en') and not it.get('vi'): it['vi'] = gtx(it['en'])
     if it.get('title') and not it.get('title_vi'):
         t = gtx(it['title'])
