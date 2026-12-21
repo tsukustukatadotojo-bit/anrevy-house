@@ -103,9 +103,11 @@
     rr, toast, claimSeat, approach, setExtras, toggleLock, openMap, note, sound, leaveTo,
     lockOn: room => lockOn(room), occupant: i => occupant(i), toggleMusic: () => toggleMusic(),
     publishFx: d => pub(T_FX, Object.assign({ from: me }, d)),
+    hear: (x, y) => hearFrom(x, y), duck: f => setDuck(f), get gestured(){ return gestured; }, get actx(){ return actx; },
     get extras(){ return extras; }, get self(){ return self; }, get inside(){ return inside; }, get clock(){ return clock; }, get soundOn(){ return soundOn; }, me
   };
   const MAP = window.LOUNGE_MAP(K);
+  window.__loungeK = K; K.MAP = MAP;
   const { W, H, T, FACE, ZONES, zoneAt, DOORS, GAPS, HW, VW, DW, OB, SEATS, HOTS, PROPS, DYN, BOUND, SPAWN, EXIT } = MAP;
   const LOCKABLE = new Set(ZONES.filter(z => z.lock).map(z => z.id));
   const LOCKDOORS = DOORS.filter(d => d.lock);
@@ -205,7 +207,7 @@
     if (LINKS.has(za + '|' + zb) && los(ax, ay - 20, bx, by - 20)) return f * .85;
     return 0;
   }
-  const hearFrom = (x, y) => self ? hearVol(self.x, self.y, self.zs, x, y, zoneAt(x, y)) : 0;
+  const hearFrom = (x, y) => { if (!self) return 0; const v = hearVol(self.x, self.y, self.zs, x, y, zoneAt(x, y)); return v > 0 || !MAP.leak ? v : MAP.leak(x, y, self.x, self.y, self.zs); };
 
   /* ----- khoá phòng ----- */
   function occupied(room){ if (self && inRoom(self.zs, room)) return true; for (const p of peers.values()) if (Date.now() - p.seen < 45000 && inRoom(p.zs, room)) return true; return false; }
@@ -600,11 +602,27 @@
   /* ----- âm thanh nhỏ (đàn, gõ cửa…) chỉ vang tới người ở gần ----- */
   function note(freq, x, y, at, kind){
     if (!actx || !self) return; const v = hearFrom(x, y); if (v <= 0) return;
-    const delay = Math.max(0, ((at || Date.now()) - Date.now()) / 1000); if (delay > 8) return;
+    const delay = Math.max(0, ((at || Date.now()) - Date.now()) / 1000); if (delay > 30) return;
+    if (kind === 'kick' || kind === 'snare' || kind === 'hat'){ drum(kind, actx.currentTime + delay, v); return; }
+    if (kind === 'cello' || kind === 'violin'){ bowed(freq, actx.currentTime + delay, v, kind === 'cello'); return; }
     const t0 = actx.currentTime + delay, g = actx.createGain(), o = actx.createOscillator(), o2 = actx.createOscillator(), g2 = actx.createGain(), dur = kind === 'harp' ? 1.8 : 1.2;
     o.type = kind === 'harp' ? 'triangle' : 'sine'; o.frequency.value = freq; o2.type = 'sine'; o2.frequency.value = freq * 2; g2.gain.value = kind === 'harp' ? .15 : .3;
     g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(.16 * v, t0 + .012); g.gain.exponentialRampToValueAtTime(.0008, t0 + dur);
     o.connect(g); o2.connect(g2); g2.connect(g); g.connect(actx.destination); o.start(t0); o2.start(t0); o.stop(t0 + dur + .05); o2.stop(t0 + dur + .05);
+  }
+  // đàn dây kéo (cello / violin): sóng răng cưa qua lọc thấp, rung nhẹ (vibrato), vào – ra mềm
+  function bowed(freq, t0, v, low){
+    const o = actx.createOscillator(), o2 = actx.createOscillator(), f = actx.createBiquadFilter(), g = actx.createGain(), lfo = actx.createOscillator(), lg = actx.createGain(), dur = low ? 1.5 : .95, at = low ? .12 : .07;
+    o.type = 'sawtooth'; o2.type = 'triangle'; o.frequency.value = freq; o2.frequency.value = freq * 1.003; f.type = 'lowpass'; f.frequency.value = low ? 900 : 2600; f.Q.value = .8;
+    lfo.frequency.value = low ? 4.6 : 5.8; lg.gain.value = freq * (low ? .006 : .008); lfo.connect(lg); lg.connect(o.frequency); lg.connect(o2.frequency);
+    g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime((low ? .13 : .08) * v, t0 + at); g.gain.setValueAtTime((low ? .12 : .07) * v, t0 + dur * .7); g.gain.exponentialRampToValueAtTime(.0008, t0 + dur);
+    o.connect(f); o2.connect(f); f.connect(g); g.connect(actx.destination); [o, o2, lfo].forEach(n => { n.start(t0); n.stop(t0 + dur + .05); });
+  }
+  function drum(kind, t0, v){
+    if (kind === 'kick'){ const o = actx.createOscillator(), g = actx.createGain(); o.frequency.setValueAtTime(140, t0); o.frequency.exponentialRampToValueAtTime(42, t0 + .16); g.gain.setValueAtTime(.55 * v, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + .32); o.connect(g); g.connect(actx.destination); o.start(t0); o.stop(t0 + .35); return; }
+    if (kind === 'snare'){ noise(t0, .16, .38 * v, 4200); const o = actx.createOscillator(), g = actx.createGain(); o.type = 'triangle'; o.frequency.value = 190; g.gain.setValueAtTime(.18 * v, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + .1); o.connect(g); g.connect(actx.destination); o.start(t0); o.stop(t0 + .12); return; }
+    const n = Math.floor(actx.sampleRate * .05), b = actx.createBuffer(1, n, actx.sampleRate), d = b.getChannelData(0); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3);
+    const sr = actx.createBufferSource(), f = actx.createBiquadFilter(), g = actx.createGain(); sr.buffer = b; f.type = 'highpass'; f.frequency.value = 7000; g.gain.value = .16 * v; sr.connect(f); f.connect(g); g.connect(actx.destination); sr.start(t0);
   }
   function noise(t0, dur, vol, freq){ const n = Math.floor(actx.sampleRate * dur), b = actx.createBuffer(1, n, actx.sampleRate), d = b.getChannelData(0); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 2); const s = actx.createBufferSource(); s.buffer = b; const f = actx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = freq; const g = actx.createGain(); g.gain.value = vol; s.connect(f); f.connect(g); g.connect(actx.destination); s.start(t0); }
   function sound(kind, x, y, force){
@@ -926,7 +944,7 @@
     const ppl = freshPeers(); if (self) ppl.push(self);
     for (const d of DOORS){
       let want = false;
-      const hx = d.v ? 150 : (d.a1 - d.a0) / 2 + 70, hy = d.v ? (d.a1 - d.a0) / 2 + 70 : 160;
+      const sh = MAP.doorShut && MAP.doorShut(d) ? .5 : 1, hx = (d.v ? 150 : (d.a1 - d.a0) / 2 + 70) * sh, hy = (d.v ? (d.a1 - d.a0) / 2 + 70 : 160) * sh;
       for (const p of ppl){ if (p.seat >= 0) continue; if (Math.abs(p.x - d.cx) < hx && Math.abs(p.y - d.cy) < hy){ if (d.lock && lockOn(d.owner) && !inRoom(p.zs, d.owner)) continue; want = true; break; } }
       d.o += ((want ? 1 : 0) - d.o) * Math.min(1, dt * 8);
     }
@@ -1038,7 +1056,9 @@
   /* ================= NHẠC (YouTube) ================= */
   const tv = $('#tv'), tvMsg = $('#tvMsg'), snd = $('#snd'), tvMin = $('#tvMin');
   let yt = null, ytReady = false, ytDead = false, soundOn = false, userMuted = false, gestured = false;
-  const vol = () => inside ? 30 : 60;
+  let duckF = 1;
+  const vol = () => Math.round((inside ? 30 : 60) * duckF);
+  function setDuck(f){ f = Math.max(0, Math.min(1, f)); if (Math.abs(f - duckF) < .02) return; duckF = f; if (ytReady && soundOn) yt.setVolume(vol()); }
   function sndUI(){ snd.textContent = soundOn ? 'on' : 'off'; snd.setAttribute('aria-pressed', soundOn); tv.classList.toggle('on', soundOn); }
   function noSignal(txt){ ytDead = true; soundOn = false; tv.classList.add('dead'); tvMsg.innerHTML = 'no signal<small>' + txt + '</small>'; sndUI(); }
   function soundUp(){ if (!ytReady || ytDead) return; yt.unMute(); yt.setVolume(vol()); yt.playVideo(); soundOn = true; sndUI(); }
