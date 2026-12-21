@@ -465,6 +465,8 @@
   /* ======= CÀI ĐẶT ======= */
   // ĐỔI NHẠC/VIDEO: dán mã video YouTube (phần sau "youtu.be/" hoặc "v=")
   const VIDEO_ID = 'hKKJyZYZQkk'; // Duvet — Bôa
+  // video dự phòng: nếu video chính bị YouTube chặn phát nhúng (tải xong nhưng không chạy), tự chuyển sang video kế tiếp
+  const VIDEO_FALLBACK = ['-f8M62qEETE'];
   const VOLUME = 70;
   /* ======================= */
 
@@ -661,7 +663,18 @@
     } catch (e) {}
   }
   // thử phát có tiếng ngay khi tải xong (trình duyệt cho phép nếu bạn từng bấm trên trang này); bị chặn thì phát tắt tiếng và chờ lần chạm đầu
-  let retries = 0;
+  let retries = 0, vidIdx = 0, wdT = 0;
+  const VIDS = [VIDEO_ID, ...VIDEO_FALLBACK];
+  function watchdog(){                       // 9 giây vẫn chưa chạy → video bị chặn ngầm, đổi video dự phòng
+    clearTimeout(wdT);
+    wdT = setTimeout(() => {
+      if (!ready || errored || !powered || screen.dataset.state === 'playing' || screen.dataset.state === 'paused') return;
+      if (++vidIdx >= VIDS.length) return fail('ＮＯ　ＳＩＧＮＡＬ', 'video không phát được trên trang khác');
+      player.loadVideoById(VIDS[vidIdx]);
+      if (!soundOn) player.mute();
+      watchdog();
+    }, 9000);
+  }
   function tryAutoSound(){
     if (!ready || errored || !powered || userMuted) return;
     player.unMute(); player.setVolume(VOLUME); player.playVideo();
@@ -704,6 +717,7 @@
             updateTitle();
             if (gestured && !userMuted) applySound();
             else tryAutoSound();
+            watchdog();
             ui();
           },
           onStateChange: e => {

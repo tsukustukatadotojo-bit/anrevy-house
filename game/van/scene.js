@@ -664,7 +664,6 @@ export function init(canvas){
   bake();
   renderer.compile(scene, camera);
   renderer.setAnimationLoop(frame);
-  if (location.hash === '#dbg') window.__van = { renderer, scene, camera, PR, RAIN, GPU, WEAK };
 }
 let flashLight; const PR = { max: 1, min: .75, cur: 1, acc: 0, n: 0, t0: 0 }; let lastDraw = 0;
 function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 80 : 62; camera.updateProjectionMatrix(); }
