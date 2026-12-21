@@ -281,7 +281,7 @@ function bed(){
   cat = new THREE.Group(); cat.position.set(-.45, .8, 1.05); cat.rotation.y = .5; cat.scale.setScalar(.72); scene.add(cat);
   const fur = new THREE.MeshStandardMaterial({ color: '#d9894a', roughness: .9 });
   const white = new THREE.MeshStandardMaterial({ color: '#f6efe4', roughness: .9 });
-  catBody = mesh(new THREE.SphereGeometry(1, 32, 20), fur, 0, .13, 0, cat); catBody.scale.set(.31, .15, .2);
+  catBody = mesh(new THREE.SphereGeometry(1, 32, 20), fur, 0, .13, 0, cat); catBody.scale.set(.31, .15, .2); catBody.userData.dyn = true;
   const furP = fur; const head = mesh(new THREE.SphereGeometry(.12, 28, 20), furP, .28, .14, .1, cat); head.scale.set(1, .9, 1);
   [-1, 1].forEach(s => { const e = mesh(new THREE.ConeGeometry(.045, .08, 4), furP, .3 + s * .0, .25, .1 + s * .07, cat); e.rotation.set(s * .35, 0, -.25); });
   [-1, 1].forEach(s => { const eye = mesh(new THREE.TorusGeometry(.018, .004, 6, 12, Math.PI), M.black, .38, .155, .1 + s * .045, cat); eye.rotation.set(0, Math.PI / 2, Math.PI); });
@@ -700,30 +700,42 @@ let watching = false, skip = 0;
 // Gộp mọi đồ vật đứng yên dùng chung một vật liệu thành một khối → giảm số lần vẽ (draw call) từ ~200 xuống vài chục.
 // Máy yếu: đổi vật liệu PBR sang Lambert (rẻ hơn nhiều, nhìn gần giống vì phòng chủ yếu là gỗ mờ và vải).
 function bake(){
-  const lam = new Map(), toLam = m => {
-    if (!WEAK || !m || !m.isMeshStandardMaterial) return m;
-    if (!lam.has(m)) lam.set(m, new THREE.MeshLambertMaterial({ color: m.color, map: m.map, emissive: m.emissive, emissiveIntensity: m.emissiveIntensity, side: m.side, transparent: m.transparent, opacity: m.opacity }));
-    return lam.get(m);
+  // 1) vật liệu giống hệt nhau dùng chung một bản (đồ vật bấm được giữ bản riêng để còn sáng lên khi rê chuột)
+  const shared = new Map();
+  const sig = (m, root) => [m.type, m.color && m.color.getHex(), m.map && m.map.uuid, m.emissive && m.emissive.getHex(), m.emissiveIntensity, m.roughness, m.metalness, m.side, m.transparent, m.opacity, root || ''].join('|');
+  const canon = (m, root) => {
+    if (!m || Array.isArray(m) || m.isShaderMaterial || !(m.isMeshStandardMaterial || m.isMeshBasicMaterial || m.isMeshLambertMaterial)) return m;
+    let out = m;
+    if (WEAK && m.isMeshStandardMaterial) out = new THREE.MeshLambertMaterial({ color: m.color, map: m.map, emissive: m.emissive, emissiveIntensity: m.emissiveIntensity, side: m.side, transparent: m.transparent, opacity: m.opacity });
+    const k = sig(out, root); if (!shared.has(k)) shared.set(k, out); return shared.get(k);
   };
-  scene.traverse(o => { if (o.isMesh && !o.isInstancedMesh) o.material = Array.isArray(o.material) ? o.material.map(toLam) : toLam(o.material); });
-  if (WEAK){ hits.forEach(h => h.traverse(m => { if (m.isMesh && m.material && m.material.emissive && !Array.isArray(m.material)) m.userData.em = m.material.emissive.clone(); })); scene.environment = null; }
-  const groups = new Map();
-  scene.children.slice().forEach(o => {
-    if (!o.isMesh || o.isInstancedMesh || o.userData.root || o.userData.dyn || o.userData.act || Array.isArray(o.material) || o.material.transparent || o.material.isShaderMaterial || !o.frustumCulled) return;
-    const k = o.material.uuid; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(o);
+  scene.traverse(o => {
+    if (!o.isMesh || o.isInstancedMesh || o.userData.keepMat || o.userData.keepGlow || Array.isArray(o.material)) return;
+    const root = o.userData.root && o.userData.root !== o ? o.userData.root.uuid : (o.userData.root === o ? o.uuid : '');
+    o.material = canon(o.material, root);
+    if (o.userData.root && o.material.emissive) o.userData.em = o.material.emissive.clone();
   });
-  groups.forEach(list => {
-    if (list.length < 2) return;
-    const geos = list.map(o => { o.updateMatrixWorld(); let g = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone(); g.applyMatrix4(o.matrixWorld);
-      Object.keys(g.attributes).forEach(a => { if (!['position', 'normal', 'uv'].includes(a)) g.deleteAttribute(a); });
-      if (!g.attributes.uv) g.setAttribute('uv', new THREE.Float32BufferAttribute(new Float32Array(g.attributes.position.count * 2), 2));
-      if (!g.attributes.normal) g.computeVertexNormals(); g.clearGroups(); return g; });
-    const merged = mergeGeometries(geos, false); if (!merged) return;
-    list.forEach(o => scene.remove(o)); geos.forEach(g => g.dispose());
-    scene.add(new THREE.Mesh(merged, list[0].material));
-  });
+  if (WEAK) scene.environment = null;
+  // 2) gộp các mảnh đứng yên có cùng vật liệu thành một khối (trong cả phòng và trong từng đồ vật bấm được)
+  const mergeIn = (parent, ok) => {
+    const groups = new Map();
+    parent.children.slice().forEach(o => { if (o.isMesh && !o.isInstancedMesh && ok(o) && !o.userData.dyn && !o.userData.keepMat && !o.userData.keepGlow && !Array.isArray(o.material) && !o.material.isShaderMaterial && o.frustumCulled && !o.children.length){ const k = o.material.uuid; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(o); } });
+    groups.forEach(list => {
+      if (list.length < 2) return;
+      const geos = list.map(o => { o.updateMatrix(); const g = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone(); g.applyMatrix4(o.matrix);
+        Object.keys(g.attributes).forEach(a => { if (!['position', 'normal', 'uv'].includes(a)) g.deleteAttribute(a); });
+        if (!g.attributes.uv) g.setAttribute('uv', new THREE.Float32BufferAttribute(new Float32Array(g.attributes.position.count * 2), 2));
+        if (!g.attributes.normal) g.computeVertexNormals(); g.clearGroups(); return g; });
+      const merged = mergeGeometries(geos, false); geos.forEach(g => g.dispose()); if (!merged) return;
+      list.forEach(o => parent.remove(o));
+      const m = new THREE.Mesh(merged, list[0].material); Object.assign(m.userData, { root: list[0].userData.root, em: list[0].userData.em }); parent.add(m);
+    });
+  };
+  mergeIn(scene, o => !o.userData.root);
+  hits.forEach(h => { if (h.isGroup || (h.children && h.children.length)) mergeIn(h, () => true); });
+  mergeIn(shelfGroup, o => !o.userData.root);
+  scene.children.forEach(g => { if (g.isGroup && g !== shelfGroup && !g.userData.act) mergeIn(g, o => !o.userData.root); });
 }
-export function setWatching(on){ watching = !!on; }
 function frame(){
   // đang xem tivi toàn khung: cảnh phía sau gần như bị che → chỉ vẽ ~12 khung/giây cho nhẹ máy
   if (watching && (skip = (skip + 1) % 5)) return;
@@ -779,7 +791,7 @@ function frame(){
   // hơi nước cốc + ấm
   steam.forEach(s => { const p = (t * .25 + s.o) % 1; s.s.position.set(s.x + Math.sin(t + s.o * 9) * .015, s.y + p * .22, s.z); s.s.scale.setScalar(.04 + p * .08); s.s.material.opacity = Math.sin(p * Math.PI) * .18; });
   if (whistle > 0) whistle = Math.max(0, whistle - dt * .12);
-  steamK.forEach(s => { const p = (t * .6 + s.o) % 1; s.s.position.set(kettle.position.x - .17 - p * .12, kettle.position.y + .14 + p * .3, kettle.position.z + Math.sin(t * 2 + s.o * 9) * .02); s.s.scale.setScalar(.04 + p * .14); s.s.material.opacity = Math.sin(p * Math.PI) * .45 * whistle; });
+  steamK.forEach(s => { const p = (t * .6 + s.o) % 1; s.s.position.set(kettle.position.x - .17 - p * .12, kettle.position.y + .14 + p * .3, kettle.position.z + Math.sin(t * 2 + s.o * 9) * .02); s.s.scale.setScalar(.04 + p * .14); s.s.material.opacity = Math.sin(p * Math.PI) * .45 * whistle; s.s.visible = whistle > .01; });
   kettle.rotation.z = whistle > .5 ? Math.sin(t * 40) * .02 : 0;
   // rèm
   S.curtainT += (S.curtain - S.curtainT) * (1 - Math.pow(.05, dt));
