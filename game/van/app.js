@@ -147,14 +147,15 @@ function openTV(){
   closeSheets(); tvOpen = true; tvMini = false; tvw.classList.remove('minim'); tvw.classList.add('on');
   $('#shade').classList.toggle('on', dimOn); V.setDim(dimOn); V.setTV(true, cur && playerReady && player.getPlayerState && player.getPlayerState() === 1); V.setView('tv'); applyRain(); sfx('squeak');
   setTimeout(sizeYT, 50); setTimeout(sizeYT, 1200);
+  clearTimeout(openTV.t); openTV.t = setTimeout(() => V.setWatching(tvOpen && !tvMini), 1400);
 }
 function closeTV(){
-  savePos(); tvOpen = false; tvMini = false; tvw.classList.remove('on', 'minim'); $('#shade').classList.remove('on'); V.setDim(false);
+  clearTimeout(openTV.t); V.setWatching(false); savePos(); tvOpen = false; tvMini = false; tvw.classList.remove('on', 'minim'); $('#shade').classList.remove('on'); V.setDim(false);
   if (playerReady) player.pauseVideo(); V.setTV(false, false); applyRain(); sfx('squeak');
   if (radio.wasPlaying){ radio.wasPlaying = false; radioPlay(radio.cur); }
   if (V.currentView() === 'tv') V.setView('bed');
 }
-function miniTV(on){ tvMini = on; tvw.classList.toggle('minim', on); $('#shade').classList.toggle('on', !on && dimOn); V.setDim(!on && dimOn); applyRain(); setTimeout(sizeYT, 60); if (on && V.currentView() === 'tv') V.setView('bed'); if (!on) V.setView('tv'); }
+function miniTV(on){ tvMini = on; clearTimeout(openTV.t); V.setWatching(false); if (!on) openTV.t = setTimeout(() => V.setWatching(tvOpen && !tvMini), 1400); tvw.classList.toggle('minim', on); $('#shade').classList.toggle('on', !on && dimOn); V.setDim(!on && dimOn); applyRain(); setTimeout(sizeYT, 60); if (on && V.currentView() === 'tv') V.setView('bed'); if (!on) V.setView('tv'); }
 function bindPaste(form, queueIt){
   if (!form) return;
   form.onsubmit = e => { e.preventDefault(); const inp = form.querySelector('input'), r = parseYT(inp.value); if (!r){ toast('Link chưa đúng — cần link YouTube (watch, youtu.be, shorts, live, playlist)'); return; } inp.value = ''; inp.blur(); playVideo({ ...r, fromPaste: true }); };
@@ -382,7 +383,7 @@ function act(a, data){
     case 'tap': sfx('water'); break;
     case 'dice': sfx('dice'); toast('🎲 ' + (1 + Math.floor(Math.random() * 6)) + ' và ' + (1 + Math.floor(Math.random() * 6)), 1800); break;
     case 'horn': sfx('horn'); break;
-    case 'window': V.wipeWindow(data && data.mat); sfx('squeak'); break;
+    case 'window': V.wipeWindow(); sfx('squeak'); break;
     case 'wipers': V.wipersOnce(); break;
     case 'calendar': toast('📅 Hôm nay ' + new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })); break;
     case 'shelf3d': break;

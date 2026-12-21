@@ -14,6 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Anrevy House">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
+<link rel="preconnect" href="https://www.youtube.com"><link rel="preconnect" href="https://www.google.com"><link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&amp;family=VT323&amp;display=swap" rel="stylesheet">
@@ -659,6 +660,18 @@
       if (d && d.title){ trackName.textContent = d.title; trackName.title = d.title; }
     } catch (e) {}
   }
+  // thử phát có tiếng ngay khi tải xong (trình duyệt cho phép nếu bạn từng bấm trên trang này); bị chặn thì phát tắt tiếng và chờ lần chạm đầu
+  let retries = 0;
+  function tryAutoSound(){
+    if (!ready || errored || !powered || userMuted) return;
+    player.unMute(); player.setVolume(VOLUME); player.playVideo();
+    setTimeout(() => {
+      if (!ready || errored) return;
+      const st = player.getPlayerState();
+      if (st === YT.PlayerState.PLAYING && !player.isMuted()){ soundOn = true; ui(); }
+      else { player.mute(); player.playVideo(); }
+    }, 900);
+  }
   function applySound(){
     if (!ready || errored || !powered) return;
     player.unMute();
@@ -684,13 +697,13 @@
         events: {
           onReady: e => {
             ready = true;
+            if (errored){ errored = false; screen.dataset.state = 'loading'; setLed('wait'); setMsg('ＬＯＡＤＩＮＧ…'); }
             const f = e.target.getIframe();
             f.setAttribute('tabindex', '-1');
             f.setAttribute('title', 'Video nhạc nền');
-            e.target.mute();
-            e.target.playVideo();
             updateTitle();
             if (gestured && !userMuted) applySound();
+            else tryAutoSound();
             ui();
           },
           onStateChange: e => {
@@ -712,7 +725,7 @@
             }
             ui();
           },
-          onError: () => fail('ＮＯ　ＳＩＧＮＡＬ', 'video này không cho phép nhúng')
+          onError: ev => { if (ev.data === 5 && retries++ < 2){ player.loadVideoById(VIDEO_ID); return; } fail('ＮＯ　ＳＩＧＮＡＬ', 'video này không cho phép nhúng'); }
         }
       });
     };
@@ -720,7 +733,8 @@
     tag.src = 'https://www.youtube.com/iframe_api';
     tag.onerror = () => fail('ＮＯ　ＳＩＧＮＡＬ', 'không tải được YouTube');
     document.head.appendChild(tag);
-    setTimeout(() => { if (!ready && !errored) fail('ＮＯ　ＳＩＧＮＡＬ', 'không tải được YouTube'); }, 15000);
+    // mạng chậm: không báo lỗi vĩnh viễn — vẫn chờ YouTube; khi sẵn sàng sẽ tự phát
+    setTimeout(() => { if (!ready && !errored) setMsg('ＬＯＡＤＩＮＧ…', 'mạng chậm, nhạc sẽ tự phát khi tải xong'); }, 12000);
   }
 
   // Trình duyệt chặn nhạc có tiếng khi chưa tương tác -> bật tiếng ở lần chạm/nhấn đầu tiên

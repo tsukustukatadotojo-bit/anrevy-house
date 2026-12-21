@@ -14,6 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Anrevy House">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
+<link rel="preconnect" href="https://www.youtube.com"><link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&amp;family=VT323&amp;display=swap" rel="stylesheet">
@@ -608,9 +609,14 @@
         events: {
           onReady: e => {
             ytReady = true;
+            if (ytDead){ ytDead = false; tvMsg.innerHTML = 'ＣＬＩＣＫ　ＯＲ　ＴＹＰＥ<br>ＦＯＲ　ＳＯＵＮＤ ♫'; }
             e.target.getIframe().setAttribute('title', 'Nhạc nền');
-            e.target.mute(); e.target.playVideo();
             if (gestured && !userMuted) soundUp();
+            else {
+              // thử phát có tiếng luôn (được phép nếu bạn vừa bấm ở trang trước); bị chặn thì phát tắt tiếng, chờ lần chạm đầu
+              e.target.unMute(); e.target.setVolume(80); e.target.playVideo();
+              setTimeout(() => { if (e.target.getPlayerState() === YT.PlayerState.PLAYING && !e.target.isMuted()){ soundOn = true; sndUI(); } else { e.target.mute(); e.target.playVideo(); } }, 900);
+            }
           },
           onStateChange: e => { if (e.data === YT.PlayerState.ENDED){ e.target.seekTo(0); e.target.playVideo(); } },
           onError: () => noSignal('video không cho phép nhúng')
@@ -621,7 +627,7 @@
     tag.src = 'https://www.youtube.com/iframe_api';
     tag.onerror = () => noSignal('không tải được YouTube');
     document.head.appendChild(tag);
-    setTimeout(() => { if (!ytReady && !ytDead) noSignal('không tải được YouTube'); }, 15000);
+    setTimeout(() => { if (!ytReady && !ytDead) tvMsg.innerHTML = 'ＬＯＡＤＩＮＧ…<br><small>mạng chậm, nhạc sẽ tự phát khi tải xong</small>'; }, 12000);
   }
 
   // trình duyệt chỉ cho phát tiếng sau lần bấm/gõ phím đầu tiên

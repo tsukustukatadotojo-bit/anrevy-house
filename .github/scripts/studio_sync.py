@@ -34,15 +34,19 @@ HEAVY = '--all' in sys.argv or os.environ.get('GITHUB_EVENT_NAME') == 'workflow_
 MAX_ITEMS = 40
 DRY = '--dry' in sys.argv
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
+BOT_UA = 'AnrevyHouseStudioBot/1.1 (https://github.com/tsukustukatadotojo-bit/anrevy-house; personal non-commercial site)'
+def ua_for(url): return BOT_UA if re.search(r'wiki(pedia|media|data)\.org', url) else UA
 changed = []
 
 def fetch(url, accept='application/rss+xml,application/xml,*/*', tries=3):
     for i in range(tries):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept, 'Accept-Language': 'en-US,en;q=0.9'}), timeout=30)
+            r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': ua_for(url), 'Accept': accept, 'Accept-Language': 'en-US,en;q=0.9'}), timeout=30)
             return r.read()
         except Exception as e:
-            print('lỗi tải', url, repr(e)[:200]); time.sleep(3 + i * 4)
+            print('lỗi tải', url, repr(e)[:200])
+            if '429' in repr(e) or '403' in repr(e): break        # bị chặn: thử lại cũng vô ích
+            time.sleep(3 + i * 4)
     return None
 
 def local(tag): return tag.rsplit('}', 1)[-1]
@@ -288,7 +292,7 @@ def small_img(img, blob=''):
 
 def pitchfork_page(link):
     raw = fetch(link, 'text/html,*/*', tries=2)
-    if not raw: return '', None
+    if not raw: return '', None, False
     b = raw.decode('utf-8', 'ignore')
     t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S)
     artist = ''
@@ -536,8 +540,17 @@ FEEDS = [
     ('conv', ['https://theconversation.com/global/articles.atom']),
     ('row', ['https://restofworld.org/feed/latest']),
     ('luatkhoa', ['https://luatkhoa.com/category/thoi-su/feed/']),   # Luật Khoa tạp chí · Thời sự (tiếng Việt)
+    # thêm nguồn đăng đều mỗi ngày để hai tab luôn có bài mới
+    ('noema', ['https://www.noemamag.com/feed/']),                     # ✦ tạp chí
+    ('nautilus', ['https://nautil.us/feed/']),                         # ✦ tạp chí
+    ('psyche', ['https://psyche.co/feed']),                            # ✦ tạp chí
+    ('diplomat', ['https://thediplomat.com/feed/']),                   # ◎ góc nhìn
+    ('bigthink', ['https://bigthink.com/feed/']),                      # ◎ góc nhìn
+    ('nckt', ['https://nghiencuuquocte.org/feed/']),                   # ◎ góc nhìn (tiếng Việt)
 ]
-FEED_KEEP = 8
+FEED_KEEP = 15          # tối đa số bài lấy mỗi nguồn mỗi lần đọc RSS
+FEED_DAYS = 30          # bài cũ hơn 30 ngày tự xoá khỏi feeds.json để dữ liệu web không nặng
+FEED_VI = ('tiasang', 'luatkhoa', 'nckt')
 
 def atom_items(raw):
     try: root = ET.fromstring(raw)
@@ -605,12 +618,18 @@ def feeds():
             n += 1
             if n >= FEED_KEEP: break
         print(f'feed {src}: {n} bài')
-        if not n: items += [x for x in old.values() if x.get('src') == src]   # nguồn lỗi: giữ bài cũ
         time.sleep(.5)
+    # cộng dồn: bài đã có giữ lại (kể cả khi RSS đã đẩy nó ra), bài mới thêm vào; quá FEED_DAYS ngày thì xoá
+    fresh = {x['url'] for x in items}
+    items += [x for x in old.values() if x['url'] not in fresh and x.get('src') in {s for s, _ in FEEDS}]
+    cut = (datetime.now(timezone.utc) - timedelta(days=FEED_DAYS)).strftime('%Y-%m-%dT%H:%M:%SZ')
+    gone = [x for x in items if (x.get('date') or now) < cut]
+    items = sorted([x for x in items if (x.get('date') or now) >= cut], key=lambda x: x.get('date') or '', reverse=True)
+    if gone: print('xoá', len(gone), 'bài quá', FEED_DAYS, 'ngày')
     if not items: return
     # tiêu đề + giới thiệu tiếng Việt cho bài tiếng Anh (Google Translate miễn phí, không dùng Claude); bài đã dịch thì dùng lại
     for x in items:
-        if x['src'] in ('tiasang', 'luatkhoa'): continue           # nguồn tiếng Việt, khỏi dịch
+        if x['src'] in FEED_VI: continue                           # nguồn tiếng Việt, khỏi dịch
         o = old.get(x['url']) or {}
         for k in ('title', 'desc'):
             if not x.get(k): continue
@@ -642,7 +661,7 @@ MET_Q = {
 def get_json(url, data=None):
     try:
         req = urllib.request.Request(url, data=json.dumps(data).encode() if data is not None else None,
-                                     headers={'User-Agent': UA, 'Accept': 'application/json', **({'Content-Type': 'application/json'} if data is not None else {})})
+                                     headers={'User-Agent': ua_for(url), 'Accept': 'application/json', **({'Content-Type': 'application/json'} if data is not None else {})})
         return json.loads(urllib.request.urlopen(req, timeout=30).read())
     except Exception as e:
         print('lỗi tải', url[:120], repr(e)[:160]); return None
@@ -836,7 +855,35 @@ def archdaily_meta(link):
 
 ARTS_SLOTS = [('painting', 'west'), ('painting', 'asia'), ('photo', None), ('sculpture', None), ('print', None), ('architecture', None)]
 
-def art_pick(kind, region, rnd, avoid):
+def potd_pick(day, avoid):
+    """Nhiếp ảnh: "Ảnh của ngày" trên Wikimedia Commons — ảnh chụp tuyển chọn, mỗi ngày một ảnh mới, giấy phép (CC…) ghi rõ."""
+    api = 'https://commons.wikimedia.org/w/api.php?'
+    name = cap = ''
+    r = get_json(api + urllib.parse.urlencode({'action': 'expandtemplates', 'format': 'json', 'prop': 'wikitext', 'text': f'{{{{Potd/{day}}}}}'}))
+    name = (((r or {}).get('expandtemplates') or {}).get('wikitext') or '').strip()
+    if not name or '{' in name or '\n' in name or len(name) > 240: return None
+    if f'potd-{day}' in avoid: return None
+    r = get_json(api + urllib.parse.urlencode({'action': 'expandtemplates', 'format': 'json', 'prop': 'wikitext', 'text': f'{{{{Potd/{day} (en)}}}}'}))
+    cap = plain(wiki_clean(((r or {}).get('expandtemplates') or {}).get('wikitext') or ''), 700)
+    r = get_json(api + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'titles': 'File:' + name, 'prop': 'imageinfo',
+                                               'iiprop': 'url|extmetadata|mime', 'iiurlwidth': ARTS_PX}))
+    pages = list((((r or {}).get('query') or {}).get('pages') or {}).values())
+    ii = ((pages[0] if pages else {}).get('imageinfo') or [{}])[0]
+    if not ii.get('thumburl') or ii.get('mime') not in ('image/jpeg', 'image/png', 'image/webp'): return None
+    md = {k: plain(wiki_clean((v or {}).get('value') or '')) for k, v in (ii.get('extmetadata') or {}).items()}
+    lic = md.get('LicenseShortName') or 'giấy phép xem tại nguồn'
+    artist = md.get('Artist') or ''
+    it = {'id': f'potd-{day}', 'kind': 'photo', 'src': 'commons', 'title': re.sub(r'\.(jpe?g|png|webp|tiff?)$', '', name, flags=re.I).replace('_', ' ')[:160],
+          'maker': artist[:120], 'year': (md.get('DateTimeOriginal') or '')[:40], 'place': 'Wikimedia Commons · Ảnh của ngày',
+          'img': ii['thumburl'], 'full': ii.get('url') or ii['thumburl'], 'url': ii.get('descriptionurl') or '',
+          'rights': f'{lic}' + (f' · {artist[:80]}' if artist else '') + ' — Wikimedia Commons (ghi nguồn khi dùng lại)',
+          'en': cap or plain(md.get('ImageDescription') or '', 700)}
+    return it if localize(it) else None
+
+def art_pick(kind, region, rnd, avoid, day=''):
+    if kind == 'photo' and day:
+        it = potd_pick(day, avoid)
+        if it: return it
     if kind == 'architecture':
         return archdaily_pick(avoid) or aic_pick('architecture', rnd, avoid)
     for pick in (lambda: cma_pick(kind, rnd, avoid, region), lambda: aic_pick(kind, rnd, avoid) if kind in AIC_TYPE else None, lambda: met_pick(kind, rnd, avoid)):
@@ -867,7 +914,7 @@ def arts():
     for n, (kind, region) in enumerate(ARTS_SLOTS):
         need = sum(1 for k, _ in ARTS_SLOTS[:n + 1] if k == kind)
         if have.count(kind) >= need: continue
-        it = art_pick(kind, region, random.Random(f'{day}-{kind}-{region}-{len(d["items"])}'), avoid)
+        it = art_pick(kind, region, random.Random(f'{day}-{kind}-{region}-{len(d["items"])}'), avoid, day)
         print('arts', kind, region or '', (it or {}).get('id'), (it or {}).get('title', '')[:60])
         if it: d['items'].append(it); have.append(kind); avoid.add(it['id']); dirty = True
     order = {k: i for i, (k, _) in enumerate(ARTS_SLOTS)}

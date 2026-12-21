@@ -22,7 +22,7 @@ const S = { mood: 0, lamp: true, rain: 2, drive: false, wipe: 0, flash: 0, tvDow
 
 /* ======================= TEXTURE VẼ BẰNG CANVAS ======================= */
 function cnv(w, h){ const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; }
-function tex(c, rx = 1, ry = 1, srgb = true){ const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }
+function tex(c, rx = 1, ry = 1, srgb = true){ const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 function wood(base = '#8a5530', planks = 6, w = 1024, h = 1024, seam = .28, grain = 1){
   // gỗ có vân rõ: mỗi tấm ván một sắc độ, vân chạy dọc theo chiều dài (trục x của ảnh), thỉnh thoảng có mắt gỗ
@@ -33,11 +33,11 @@ function wood(base = '#8a5530', planks = 6, w = 1024, h = 1024, seam = .28, grai
     g.fillStyle = '#' + cc.getHexString(); g.fillRect(0, y0, w, ph);
     // dải vân lớn (cathedral) + vân mảnh
     const knots = rnd() < .5 ? [[rnd() * w, y0 + ph * (.3 + rnd() * .4)]] : [];
-    for (let i = 0; i < 70 * grain; i++){
+    for (let i = 0; i < 46 * grain; i++){
       const yy = y0 + rnd() * ph, amp = 2 + rnd() * 7, fr = .002 + rnd() * .004, phs = rnd() * 9;
       const dark = rnd() < .65; g.strokeStyle = dark ? `rgba(40,20,6,${.05 + rnd() * .12})` : `rgba(255,235,205,${.04 + rnd() * .07})`;
       g.lineWidth = .6 + rnd() * (dark ? 2.2 : 1.2); g.beginPath();
-      for (let x = 0; x <= w; x += 12){
+      for (let x = 0; x <= w; x += 24){
         let y = yy + Math.sin(x * fr + phs) * amp + Math.sin(x * fr * 3.1 + phs) * amp * .25;
         knots.forEach(([kx, ky]) => { const dx = x - kx, d = Math.exp(-dx * dx / 2600); y += (y > ky ? 1 : -1) * d * 16 * Math.max(0, 1 - Math.abs(yy - ky) / (ph * .6)); });
         x ? g.lineTo(x, Math.max(y0, Math.min(y0 + ph, y))) : g.moveTo(x, y);
@@ -45,7 +45,7 @@ function wood(base = '#8a5530', planks = 6, w = 1024, h = 1024, seam = .28, grai
       g.stroke();
     }
     knots.forEach(([kx, ky]) => { for (let r = 12; r > 1; r -= 2.5){ g.strokeStyle = `rgba(45,22,8,${.25 - r * .012})`; g.lineWidth = 1.4; g.beginPath(); g.ellipse(kx, ky, r * 1.8, r * .7, 0, 0, TAU); g.stroke(); } });
-    for (let i = 0; i < w * ph / 90; i++){ g.fillStyle = `rgba(30,15,5,${rnd() * .05})`; g.fillRect(rnd() * w, y0 + rnd() * ph, 2 + rnd() * 10, 1); }
+    for (let i = 0; i < w * ph / 900; i++){ g.fillStyle = `rgba(30,15,5,${rnd() * .06})`; g.fillRect(rnd() * w, y0 + rnd() * ph, 4 + rnd() * 24, 1); }
     if (seam){ g.fillStyle = `rgba(25,12,4,${seam})`; g.fillRect(0, y0, w, 2); g.fillStyle = 'rgba(255,240,215,.08)'; g.fillRect(0, y0 + 2, w, 1); }
   }
   return c;
@@ -64,10 +64,10 @@ function mats(){
   M.wall = new P({ map: tex(fabric('#f5f1ea'), 6, 3), roughness: .92, side: D });                                   // trắng ngà, phẳng
   M.ceil = new P({ map: tex(wood('#c49464', 9, 1024, 1024, .22), 2.2, 1), roughness: .55, side: D });              // trần sồi sáng, vân rõ
   M.floor = new P({ map: tex(wood('#6b4428', 7, 1024, 1024, .35), 1, 2.2), roughness: .5 });                       // sàn óc chó
-  M.wood = new P({ map: tex(wood('#8a5a34', 3), 1, 1), roughness: .42 });                                          // óc chó (mặt bàn, mặt bếp)
-  M.woodDark = new P({ map: tex(wood('#5b3a22', 4), 1, 1), roughness: .48 });
-  M.oak = new P({ map: tex(wood('#c79a6a', 4, 1024, 1024, .18), 1, 1), roughness: .5 });                          // sồi sáng (kệ, vách)
-  M.frame = new P({ map: tex(wood('#9a6a40', 2, 512, 512, 0), 1, 1), roughness: .45 });                             // nẹp khung cửa
+  M.wood = new P({ map: tex(wood('#8a5a34', 3, 512, 512), 1, 1), roughness: .42 });                                          // óc chó (mặt bàn, mặt bếp)
+  M.woodDark = new P({ map: M.wood.map, color: '#8c7666', roughness: .48 });
+  M.oak = new P({ map: tex(wood('#c79a6a', 4, 512, 512, .18), 1, 1), roughness: .5 });                          // sồi sáng (kệ, vách)
+  M.frame = new P({ map: M.wood.map, color: '#e6d2bc', roughness: .45 });                             // nẹp khung cửa
   M.white = new P({ color: '#f7f4ef', roughness: .35 });                                                            // tủ trắng sơn mịn
   M.cream = new P({ color: '#efe8dc', roughness: .8 });
   M.metal = new P({ color: '#c9a46a', roughness: .28, metalness: .95 });                                            // đồng thau
@@ -181,8 +181,23 @@ void main(){
   col *= 1. - uDim*.55;
   gl_FragColor = vec4(col, 1.);
 }`;
-function glass(w, h, s){
-  const m = new THREE.ShaderMaterial({ vertexShader: GLASS_VS, fragmentShader: GLASS_FS, uniforms: { uTime: { value: 0 }, uAspect: { value: w / h }, uSeed: { value: s }, uOff: { value: 0 }, uRain: { value: .75 }, uWipe: { value: 0 }, uFlash: { value: 0 }, uDim: { value: 0 }, uCity: { value: 1 } } });
+// Mưa + phố đêm chỉ được vẽ vào 2 texture nhỏ (cửa hông + kính lái) ~30 lần/giây; các ô kính chỉ "dán" texture đó lên
+// với vị trí khác nhau → nhẹ hơn rất nhiều so với tính shader mưa trên từng ô kính mỗi khung hình.
+const RAIN = { side: null, front: null, cam: new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1) };
+function rainLayer(w, h, aspect, seed){
+  const rt = new THREE.WebGLRenderTarget(w, h, { depthBuffer: false });
+  rt.texture.wrapS = THREE.RepeatWrapping; rt.texture.colorSpace = THREE.NoColorSpace;
+  const mat = new THREE.ShaderMaterial({ vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }', fragmentShader: GLASS_FS,
+    uniforms: { uTime: { value: 0 }, uAspect: { value: aspect }, uSeed: { value: seed }, uOff: { value: 0 }, uRain: { value: .75 }, uWipe: { value: 0 }, uFlash: { value: 0 }, uDim: { value: 0 }, uCity: { value: 1 } } });
+  const sc = new THREE.Scene(); sc.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), mat));
+  return { rt, mat, sc, aspect };
+}
+const SAMPLE_FS = `varying vec2 vUv; uniform sampler2D uMap; uniform vec2 uScale, uOfs; uniform float uFlash, uDim;
+void main(){ vec3 c = texture2D(uMap, vUv * uScale + uOfs).rgb; c += vec3(.75,.8,1.) * uFlash * .5; c *= 1. - uDim * .5; gl_FragColor = vec4(c, 1.); }`;
+function glass(w, h, s, front){
+  const L = front ? RAIN.front : RAIN.side;
+  const m = new THREE.ShaderMaterial({ vertexShader: GLASS_VS, fragmentShader: SAMPLE_FS,
+    uniforms: { uMap: { value: L.rt.texture }, uScale: { value: new THREE.Vector2(Math.min(1, (w / h) / L.aspect), 1) }, uOfs: { value: new THREE.Vector2((s * .37) % 1, 0) }, uFlash: { value: 0 }, uDim: { value: 0 } } });
   m.toneMapped = false; glassMats.push(m); return m;
 }
 
@@ -243,7 +258,7 @@ function shell(){
   const arch = new THREE.Shape(); arch.moveTo(-.5, 0); arch.lineTo(-.5, 1.5); arch.quadraticCurveTo(-.5, 1.81, -.2, 1.81); arch.lineTo(.2, 1.81); arch.quadraticCurveTo(.5, 1.81, .5, 1.5); arch.lineTo(.5, 0); arch.lineTo(.45, 0); arch.lineTo(.45, 1.5); arch.quadraticCurveTo(.45, 1.76, .2, 1.76); arch.lineTo(-.2, 1.76); arch.quadraticCurveTo(-.45, 1.76, -.45, 1.5); arch.lineTo(-.45, 0); arch.lineTo(-.5, 0);
   mesh(onEnd(new THREE.ExtrudeGeometry(arch, { depth: .1, bevelEnabled: false, curveSegments: 10 }), ZF + .03, -1), M.frame);
   // hai đèn tường đồng thau hai bên vòm
-  [-.68, .68].forEach(x => { cyl(.025, .025, .06, M.metal, x, 1.62, ZF + .03, 16).rotation.x = Math.PI / 2; const sh = mesh(new THREE.CylinderGeometry(.045, .065, .09, 24, 1, true), new THREE.MeshStandardMaterial({ color: '#fff6e8', emissive: '#ffd9a8', emissiveIntensity: 1.2, side: THREE.DoubleSide }), x, 1.68, ZF + .08); const l = new THREE.PointLight('#ffd6a0', .5, 1.6, 1.8); l.position.set(x, 1.7, ZF + .15); scene.add(l); });
+  [-.68, .68].forEach(x => { cyl(.025, .025, .06, M.metal, x, 1.62, ZF + .03, 16).rotation.x = Math.PI / 2; const sh = mesh(new THREE.CylinderGeometry(.045, .065, .09, 24, 1, true), new THREE.MeshStandardMaterial({ color: '#fff6e8', emissive: '#ffd9a8', emissiveIntensity: 1.2, side: THREE.DoubleSide }), x, 1.68, ZF + .08);  });
 }
 
 /* ---------- giường + mèo + len ---------- */
@@ -302,7 +317,7 @@ function table(){
   // đèn thả cầu
   const cord = cyl(.004, .004, .42, M.black, -.66, ceilY(-.66) - .21, -.3, 6);
   lampBulb = mesh(new THREE.SphereGeometry(.1, 28, 20), new THREE.MeshStandardMaterial({ color: '#fff3dd', emissive: '#ffd9a0', emissiveIntensity: 2.2, roughness: .3 }), -.66, ceilY(-.66) - .48, -.3);
-  lampLight = new THREE.PointLight('#ffd6a6', 2.2, 4, 1.4); lampLight.position.copy(lampBulb.position).add(new THREE.Vector3(0, -.12, 0)); scene.add(lampLight);
+  lampLight = new THREE.PointLight('#ffd6a6', 2.2, 3.5, 1.4); lampLight.position.copy(lampBulb.position).add(new THREE.Vector3(0, -.12, 0)); scene.add(lampLight);
   hit(lampBulb, 'lamp', 'Bật / tắt đèn'); lampBulb.userData.keepGlow = true;
   lampHalo = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW, color: '#ffd6a6', transparent: true, opacity: .7, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); lampHalo.scale.setScalar(.75); lampHalo.position.copy(lampBulb.position); scene.add(lampHalo);
   // ghế đẩu
@@ -360,7 +375,7 @@ function fairy(){
   scene.add(halos);
   const wire = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts.filter((p, i) => i % 1 === 0)), new THREE.LineBasicMaterial({ color: '#2a1a10' })); // dây
   [-1, 1].forEach(s => { const ps = pts.filter(p => Math.abs(p.x - s * (W - .1)) < .01); scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(ps), new THREE.LineBasicMaterial({ color: '#8a6a4a' }))); });
-  [[0, 1.75, 1.3], [0, 1.75, -.5], [0, 1.7, -1.8]].forEach(p => { const l = new THREE.PointLight('#ffc27a', 1.1, 4, 1.5); l.position.set(...p); scene.add(l); stringLights.push(l); });
+  const sl = new THREE.PointLight('#ffd2a0', 1.5, 6, 1.2); sl.position.set(0, 1.78, .2); scene.add(sl); stringLights.push(sl);
 }
 
 /* ---------- lịch tường, đồng hồ ---------- */
@@ -409,7 +424,7 @@ function cab(){
   const dash = box(W * 2, .26, .55, M.wood, 0, .82, ZC + .3, .05);
   box(W * 2, .7, .12, M.black, 0, .35, ZC + .1);
   // kính lái (shader)
-  const gm = glass(W * 2 - .06, .78, 11.3), ws = mesh(new THREE.PlaneGeometry(W * 2 - .02, .8), gm, 0, 1.33, ZC - .02); ws.rotation.x = -.28; hit(ws, 'wipers', 'Gạt mưa', { mat: gm });
+  const gm = glass(W * 2 - .06, .78, 0, true), ws = mesh(new THREE.PlaneGeometry(W * 2 - .02, .8), gm, 0, 1.33, ZC - .02); ws.rotation.x = -.28; hit(ws, 'wipers', 'Gạt mưa', { mat: gm });
   box(W * 2, .06, .06, M.black, 0, 1.75, ZC + .05); box(W * 2, .05, .06, M.black, 0, .95, ZC + .16);
   // gạt mưa
   [-.4, .3].forEach((x, k) => { const p = new THREE.Group(); p.position.set(x, .97, ZC + .12); p.rotation.x = -.28; scene.add(p); box(.012, .62, .012, M.black, 0, .31, 0, 0, p); p.rotation.z = 1.35; k ? (wiperR = p) : (wiperL = p); });
@@ -434,7 +449,7 @@ function cab(){
   [-.19, .16].forEach(x => { const k = mesh(new THREE.CylinderGeometry(.022, .022, .02, 20), M.metal, x, .01, .04, radio); k.rotation.x = Math.PI / 2; });
   box(.24, .008, .01, M.black, -.03, -.045, .031, 0, radio);
   hit(radio, 'radio', 'Radio');
-  const rl = new THREE.PointLight('#ffd9a8', .35, 1.6, 2); rl.position.set(.05, .95, ZC + .75); scene.add(rl); radio.userData.light = rl;
+  
   // gương chiếu hậu + bùa treo
   box(.26, .07, .03, M.black, 0, 1.7, ZC + .2, .02);
   charm = new THREE.Group(); charm.position.set(0, 1.66, ZC + .2); scene.add(charm);
@@ -623,8 +638,8 @@ export function on(ev, f){ (listeners[ev] = listeners[ev] || []).push(f); }
 
 /* ======================= KHỞI TẠO ======================= */
 export function init(canvas){
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: !lowEnd, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, lowEnd ? 1.25 : 1.6));
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+  PR.max = Math.min(devicePixelRatio || 1, 2); PR.cur = lowEnd ? Math.min(PR.max, 1.25) : PR.max; renderer.setPixelRatio(PR.cur);
   renderer.setSize(innerWidth, innerHeight, false);
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
   scene = new THREE.Scene(); scene.background = new THREE.Color('#141110');
@@ -632,18 +647,20 @@ export function init(canvas){
   camera = new THREE.PerspectiveCamera(innerWidth < innerHeight ? 80 : 62, innerWidth / innerHeight, .02, 60);
   clock = new THREE.Clock();
   GLOW = glowDot(); SHADOW = shadowDot(); mats();
-  scene.add(new THREE.HemisphereLight('#fff3e6', '#4a3424', .7));
-  const cool = new THREE.PointLight('#7f8cff', .8, 3.5, 1.5); cool.position.set(-.8, 1.2, -.3); scene.add(cool);
-  const cool2 = new THREE.PointLight('#8a7fff', .7, 3.5, 1.5); cool2.position.set(.8, 1.2, 1.5); scene.add(cool2);
-  const kl = new THREE.PointLight('#ffd8a8', .9, 2.4, 1.6); kl.position.set(.7, 1.35, -1.0); scene.add(kl);
+  scene.add(new THREE.HemisphereLight('#fff3e6', '#5a4030', .95));
+  const key = new THREE.DirectionalLight('#ffe6cc', .55); key.position.set(.3, 2, 1.5); key.target.position.set(0, .6, -1); scene.add(key, key.target);
+  const cool = new THREE.DirectionalLight('#8a96ff', .22); cool.position.set(-1, 1, 0); scene.add(cool);
+  RAIN.side = rainLayer(lowEnd ? 512 : 768, lowEnd ? 192 : 288, 8 / 3, 3.7);
+  RAIN.front = rainLayer(lowEnd ? 512 : 768, lowEnd ? 200 : 300, 2.56, 11.3);
   flashLight = new THREE.AmbientLight('#c8d8ff', 0); scene.add(flashLight);
   shell(); bed(); table(); kitchen(); fairy(); wallBits(); cab(); ceilingTV(); curtainsBuild(); shelfBuild();
   const d = dirOf(VIEWS.bed); cam.pos.copy(d.p).add(new THREE.Vector3(0, .25, .25)); cam.yaw = d.yaw; cam.pitch = d.pitch - .2; setView('bed');
   input(canvas);
   addEventListener('resize', resize); resize();
+  renderer.compile(scene, camera);
   renderer.setAnimationLoop(frame);
 }
-let flashLight;
+let flashLight; const PR = { max: 1, cur: 1, acc: 0, n: 0 };
 function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 80 : 62; camera.updateProjectionMatrix(); }
 
 /* ---------- chuột / chạm: kéo để nhìn quanh, bấm vào đồ vật ---------- */
@@ -673,8 +690,16 @@ function input(el){
 /* ======================= MỖI KHUNG HÌNH ======================= */
 let lastRadio = 0, offset = 0, wiperT = 0, frameN = 0;
 const tmpC = new THREE.Color();
+let watching = false, skip = 0;
+export function setWatching(on){ watching = !!on; }
 function frame(){
-  const dt = Math.min(clock.getDelta(), .05), t = clock.elapsedTime; frameN++;
+  // đang xem tivi toàn khung: cảnh phía sau gần như bị che → chỉ vẽ ~12 khung/giây cho nhẹ máy
+  if (watching && (skip = (skip + 1) % 5)) return;
+  const raw = clock.getDelta(), dt = Math.min(raw, .05), t = clock.elapsedTime; frameN++;
+  // tự hạ độ phân giải nếu máy không theo kịp (trung bình > 24 ms/khung), tăng lại khi dư sức
+  if (!watching && document.visibilityState === 'visible'){ PR.acc += raw; if (++PR.n >= 90){ const avg = PR.acc / PR.n; PR.acc = 0; PR.n = 0;
+    if (avg > .024 && PR.cur > .75){ PR.cur = Math.max(.75, PR.cur - .25); renderer.setPixelRatio(PR.cur); }
+    else if (avg < .0145 && PR.cur < PR.max){ PR.cur = Math.min(PR.max, PR.cur + .25); renderer.setPixelRatio(PR.cur); } } }
   // camera
   const k = 1 - Math.pow(.0025, dt);
   cam.pos.lerp(cam.tPos, k * .9); cam.yaw += (cam.tYaw + cam.uYaw - cam.yaw) * k; cam.pitch += (cam.tPitch + cam.uPitch - cam.pitch) * k;
@@ -690,12 +715,15 @@ function frame(){
   // gạt mưa kính lái
   if (S.drive || S.wipers > 0){ wiperT += dt * 2.6; const a = Math.abs(Math.sin(wiperT)); wiperL.rotation.z = 1.35 - a * 1.9; wiperR.rotation.z = 1.35 - a * 1.9; if (S.wipers > 0){ S.wipers -= dt * .5; if (S.wipers <= 0) wiperT = 0; } } else { wiperL.rotation.z += (1.35 - wiperL.rotation.z) * k; wiperR.rotation.z = wiperL.rotation.z; }
   const wsWipe = (S.drive || S.wipers > 0) ? .55 + .35 * Math.abs(Math.cos(wiperT)) : 0;
-  glassMats.forEach((m, i) => { const u = m.uniforms; u.uTime.value = t; u.uOff.value = offset * (i === glassMats.length - 1 ? .2 : 1) * (i % 2 ? 1 : -1); u.uRain.value = rainV; u.uFlash.value = S.flash; u.uDim.value = S.dim * .5; u.uWipe.value = m.userData.wipe ? Math.max(m.userData.wipe, 0) : 0; if (m.userData.wipe) m.userData.wipe = Math.max(0, m.userData.wipe - dt * .1); });
-  const ws = glassMats[glassMats.length - 1]; if (ws) ws.uniforms.uWipe.value = Math.max(ws.uniforms.uWipe.value, wsWipe);
+  glassMats.forEach(m => { m.uniforms.uFlash.value = S.flash; m.uniforms.uDim.value = S.dim; });
+  if (frameN % 2 === 0 && !(watching && frameN % 6)){
+    [[RAIN.side, offset, S.wipe], [RAIN.front, offset * .2, wsWipe]].forEach(([L, off, wp]) => { const u = L.mat.uniforms; u.uTime.value = t; u.uOff.value = off; u.uRain.value = rainV; u.uWipe.value = wp; renderer.setRenderTarget(L.rt); renderer.render(L.sc, RAIN.cam); });
+    renderer.setRenderTarget(null);
+  }
   flashLight.intensity = S.flash * 2.2;
   // đèn
   const lampOn = S.lamp ? 1 : 0;
-  lampLight.intensity += ((lampOn ? 2.4 : 0) * (1 - S.dim * .85) - lampLight.intensity) * k;
+  lampLight.intensity += ((lampOn ? 2.2 : 0) * (1 - S.dim * .85) - lampLight.intensity) * k;
   lampBulb.material.emissiveIntensity = (lampOn ? 2.2 : .05) * (1 - S.dim * .7); lampHalo.material.opacity = lampOn ? .7 * (1 - S.dim * .6) : 0;
   const mood = S.mood, pal = mood < MOODS.length ? MOODS[mood] : null;
   if (frameN % 3 === 0){
@@ -706,7 +734,7 @@ function frame(){
     }
     bulbs.instanceColor.needsUpdate = true; halos.geometry.attributes.color.needsUpdate = true;
   }
-  stringLights.forEach(l => { const target = pal ? 1.1 * (1 - S.dim * .7) : 0; l.intensity += (target - l.intensity) * k; if (pal) l.color.set(pal[0]); });
+  stringLights.forEach(l => { const target = (pal ? 1.5 : .5) * (1 - S.dim * .7); l.intensity += (target - l.intensity) * k; if (pal) l.color.set(pal[0]); });
   // tivi
   S.tvDown += (S.tvTarget - S.tvDown) * (1 - Math.pow(.02, dt));
   tv.rotation.x = (1 - S.tvDown) * -Math.PI / 2 + S.tvDown * .12;
@@ -729,4 +757,4 @@ function frame(){
   anim.forEach(f => f(t, dt));
   renderer.render(scene, camera);
 }
-export function wipeWindow(mat){ if (mat) mat.userData.wipe = 1; }
+export function wipeWindow(){ S.wipe = 1; }
