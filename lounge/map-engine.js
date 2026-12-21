@@ -960,7 +960,8 @@
   let drawnPeople = [];
   PROPS.forEach(p => { p.zi = zoneAt((p.b[0] + p.b[2]) / 2, p.y - 6); });
   const polyPath = (g, P) => { g.moveTo(P[0][0], P[0][1]); for (let i = 1; i < P.length; i++) g.lineTo(P[i][0], P[i][1]); g.closePath(); };
-  function visTarget(i){ if (!self) return 1; const z = self.zs; if (i === z || (OUTDOOR.has(z) && OUTDOOR.has(i))) return 1; if (LINKS.has(z + '|' + i)) return .32; return 0; }
+  const SAMELIGHT = new Set(); (MAP.sameLight || []).forEach(([a, b]) => { const i = MAP.ZI[a], j = MAP.ZI[b]; if (i != null && j != null){ SAMELIGHT.add(i + '|' + j); SAMELIGHT.add(j + '|' + i); } });
+  function visTarget(i){ if (!self) return 1; const z = self.zs; if (i === z || (OUTDOOR.has(z) && OUTDOOR.has(i)) || SAMELIGHT.has(z + '|' + i)) return 1; if (LINKS.has(z + '|' + i)) return .32; return 0; }
   const zoneVis = zi => VIS[zi] == null ? 1 : VIS[zi];
   function drawFog(dt, vb){
     for (let i = 0; i < ZONES.length; i++) VIS[i] += (visTarget(i) - VIS[i]) * Math.min(1, dt * 7);
