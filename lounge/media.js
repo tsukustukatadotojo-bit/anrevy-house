@@ -490,6 +490,38 @@
     $('#lmCinWho').textContent = `👥 ${n} người trong phòng` + (st && (st.v || st.l) ? ` · ${st.pz ? '⏸ tạm dừng' : '▶ đang chiếu'}: ${st.n || 'YouTube'}` : ' · chưa chiếu phim nào');
   }
 
+  /* ======================= KỶ VẬT (phòng Du hành) ======================= */
+  // bấm đồ vật trên bàn → ảnh phóng to; bấm đúp vào ảnh để lật mặt sau đọc ghi chú
+  const KEEP = {
+    letter: { t: 'Lá thư mới tới', src: 'img/trip/letter.jpg', w: 1600, h: 721, note: 'Đó là lúc câu chuyện vài tháng kết thúc.' },
+    frame: { t: 'Khung ảnh viền đen', src: 'img/trip/portrait.jpg', w: 1058, h: 1400, note: 'Đứa trẻ khát vọng ấy, sẽ thực hiện ước mơ thay tôi.', framed: true },
+    sketch: { t: 'Tờ giấy A4', src: 'img/trip/sketch.jpg', w: 1078, h: 1066, note: "Làn da sẽ thổn thức, thoi thóp một tiếng 'tủi' rồi lụi tàn." },
+    skates: { t: 'Đôi giày patin', src: 'img/trip/skates.jpg', w: 1260, h: 1083, note: 'Người chữa lành những vết thương tưởng đã khoét sâu vào xương tủy, cho em tiền tài, danh vọng, sự nuông chiều. Đến trọn vẹn và để em đi.' }
+  };
+  document.body.insertAdjacentHTML('beforeend', `<div class="kp" id="lmKp" role="dialog" aria-modal="true" aria-label="Kỷ vật" tabindex="-1"><button class="cin-x kp-x" id="lmKpX" type="button" aria-label="Đóng">✕</button>
+    <div class="kp-card" id="lmKpCard"><div class="kp-in"><div class="kp-f" id="lmKpF"><img id="lmKpImg" alt="" draggable="false"></div><div class="kp-b"><p id="lmKpNote"></p></div></div></div>
+    <div class="kp-hint" id="lmKpHint">Bấm 2 lần vào ảnh để lật mặt sau</div></div>`);
+  const kp = { id: '', lastTap: 0 };
+  function openKeep(id){
+    const k = KEEP[id]; if (!k) return;
+    if (!document.querySelector('link[href*="Dancing+Script"]')){ const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap'; document.head.appendChild(l); }
+    if (cin.open) closeCinema(); if (radio.open) closeRadio();
+    kp.id = id; $('#lmKpImg').src = k.src; $('#lmKpImg').alt = k.t; $('#lmKpNote').textContent = k.note;
+    $('#lmKpF').classList.toggle('framed', !!k.framed); $('#lmKpCard').classList.remove('flip'); $('#lmKpHint').textContent = 'Bấm 2 lần vào ảnh để lật mặt sau';
+    $('#lmKp').classList.add('open'); kpFit(); setTimeout(() => $('#lmKp').focus({ preventScroll: true }), 30);
+    if (id === 'letter') try { localStorage.setItem('lounge-kp-letter', '1'); } catch (e) {}
+  }
+  function closeKeep(){ $('#lmKp').classList.remove('open'); kp.id = ''; const c = $('#room'); if (c) c.focus({ preventScroll: true }); }
+  function kpFit(){ if (!kp.id) return; const k = KEEP[kp.id], mw = innerWidth * .9, mh = innerHeight * .78, r = k.w / k.h; let h = mh, w = h * r; if (w > mw){ w = mw; h = w / r; } const c = $('#lmKpCard'); c.style.width = Math.round(w) + 'px'; c.style.height = Math.round(h) + 'px'; c.style.setProperty('--note', Math.max(15, Math.min(32, Math.sqrt(w * h) / 16)) + 'px'); }
+  addEventListener('resize', kpFit);
+  function kpFlip(){ const c = $('#lmKpCard'); c.classList.toggle('flip'); $('#lmKpHint').textContent = c.classList.contains('flip') ? 'Bấm 2 lần để lật lại mặt trước' : 'Bấm 2 lần vào ảnh để lật mặt sau'; }
+  // bấm đúp: chuột dùng dblclick; màn hình cảm ứng tự đếm hai lần chạm
+  $('#lmKpCard').addEventListener('dblclick', e => { e.preventDefault(); kpFlip(); });
+  $('#lmKpCard').addEventListener('pointerup', e => { if (e.pointerType !== 'touch') return; const n = Date.now(); if (n - kp.lastTap < 350){ kp.lastTap = 0; kpFlip(); } else kp.lastTap = n; });
+  $('#lmKp').addEventListener('click', e => { if (e.target.id === 'lmKp') closeKeep(); });
+  $('#lmKpX').addEventListener('click', closeKeep);
+  $('#lmKp').addEventListener('keydown', e => { if (e.key === 'Escape'){ e.preventDefault(); closeKeep(); } else if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); kpFlip(); } e.stopPropagation(); });
+
   /* ======================= VÒNG LẶP ======================= */
   let tickN = 0;
   setInterval(() => {
@@ -502,7 +534,8 @@
       if (K.self && ROOMZONE[radio.room] && zoneId() !== ROOMZONE[radio.room] && zoneId() !== '') closeRadio();   // đi ra khỏi phòng thì gập radio lại
     }
     if (cin.open && !K.inside) closeCinema();
+    if (kp.id && !K.inside) closeKeep();
   }, 250);
 
-  window.LoungeMedia = { openCinema, closeCinema, openRadio, closeRadio, turntable, get state(){ return { cin: Object.assign({}, cin, { player: !!cin.player, ps: cin.ready ? cin.player.getPlayerState() : null, cur: cin.ready ? cin.player.getCurrentTime() : null }), radio: { open: radio.open, room: radio.room, tab: radio.tab }, src: Object.fromEntries(Object.entries(SRC).map(([k, s]) => [k, { url: s.url, on: s.on, ok: s.ok, v: +s.v.toFixed(2), bad: [...s.bad] }])) }; } };
+  window.LoungeMedia = { openCinema, closeCinema, openRadio, closeRadio, turntable, openKeep, closeKeep, get state(){ return { cin: Object.assign({}, cin, { player: !!cin.player, ps: cin.ready ? cin.player.getPlayerState() : null, cur: cin.ready ? cin.player.getCurrentTime() : null }), radio: { open: radio.open, room: radio.room, tab: radio.tab }, src: Object.fromEntries(Object.entries(SRC).map(([k, s]) => [k, { url: s.url, on: s.on, ok: s.ok, v: +s.v.toFixed(2), bad: [...s.bad] }])) }; } };
 })();
