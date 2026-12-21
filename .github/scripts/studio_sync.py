@@ -533,7 +533,7 @@ def charts():
 # ---------------------------------------------------------------- Hôm nay · ✦ tạp chí & ◎ góc nhìn → studio/data/feeds.json
 # Chỉ lấy tiêu đề, tác giả, ngày, vài dòng giới thiệu từ RSS (không chép bài); Studio mở bài ở chế độ đọc khi bấm vào.
 FEEDS_OUT = 'studio/data/feeds.json'
-FEEDS = [
+MAG_FEEDS = [
     ('aeon', ['https://aeon.co/feed.rss']),
     ('pdr', ['https://publicdomainreview.org/rss.xml', 'https://publicdomainreview.org/feed']),
     ('tiasang', ['https://tiasang.com.vn/rss', 'https://tiasang.com.vn/feed', 'https://tiasang.com.vn/rss.xml', 'https://tiasang.com.vn/rss/trang-chu.rss']),
@@ -586,7 +586,7 @@ def tiasang_home():
 def feeds():
     old = {x['url']: x for x in ((load(FEEDS_OUT) or {}).get('items') or []) if x.get('url')}
     now, items = now_iso(), []
-    for src, urls in FEEDS:
+    for src, urls in MAG_FEEDS:
         got = []
         for u in urls:
             raw = fetch(u, tries=2)
@@ -621,23 +621,26 @@ def feeds():
         time.sleep(.5)
     # cộng dồn: bài đã có giữ lại (kể cả khi RSS đã đẩy nó ra), bài mới thêm vào; quá FEED_DAYS ngày thì xoá
     fresh = {x['url'] for x in items}
-    items += [x for x in old.values() if x['url'] not in fresh and x.get('src') in {s for s, _ in FEEDS}]
+    items += [x for x in old.values() if x['url'] not in fresh and x.get('src') in {s for s, _ in MAG_FEEDS}]
     cut = (datetime.now(timezone.utc) - timedelta(days=FEED_DAYS)).strftime('%Y-%m-%dT%H:%M:%SZ')
     gone = [x for x in items if (x.get('date') or now) < cut]
     items = sorted([x for x in items if (x.get('date') or now) >= cut], key=lambda x: x.get('date') or '', reverse=True)
     if gone: print('xoá', len(gone), 'bài quá', FEED_DAYS, 'ngày')
     if not items: return
     # tiêu đề + giới thiệu tiếng Việt cho bài tiếng Anh (Google Translate miễn phí, không dùng Claude); bài đã dịch thì dùng lại
+    budget = 30
     for x in items:
         if x['src'] in FEED_VI: continue                           # nguồn tiếng Việt, khỏi dịch
         o = old.get(x['url']) or {}
         for k in ('title', 'desc'):
             if not x.get(k): continue
             if o.get(k) == x[k] and o.get(k + '_vi'): x[k + '_vi'] = o[k + '_vi']
-            else:
+            elif budget > 0:
+                budget -= 1
                 t = gtx(x[k], 'en')
                 if t: x[k + '_vi'] = t
-                time.sleep(.2)
+                else: budget = 0                                   # bị chặn: để lần sau
+                time.sleep(.8)
     if (load(FEEDS_OUT) or {}).get('items') == items:
         print('Tạp chí không đổi'); return
     save(FEEDS_OUT, {'items': items, 'updated': now})
@@ -870,7 +873,7 @@ def potd_pick(day, avoid):
     pages = list((((r or {}).get('query') or {}).get('pages') or {}).values())
     ii = ((pages[0] if pages else {}).get('imageinfo') or [{}])[0]
     if not ii.get('thumburl') or ii.get('mime') not in ('image/jpeg', 'image/png', 'image/webp'): return None
-    md = {k: plain(wiki_clean((v or {}).get('value') or '')) for k, v in (ii.get('extmetadata') or {}).items()}
+    md = {k: plain(wiki_clean(str((v or {}).get('value') or ''))) for k, v in (ii.get('extmetadata') or {}).items()}
     lic = md.get('LicenseShortName') or 'giấy phép xem tại nguồn'
     artist = md.get('Artist') or ''
     it = {'id': f'potd-{day}', 'kind': 'photo', 'src': 'commons', 'title': re.sub(r'\.(jpe?g|png|webp|tiff?)$', '', name, flags=re.I).replace('_', ' ')[:160],
