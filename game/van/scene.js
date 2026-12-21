@@ -4,12 +4,16 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const W = 1.0, YW = 1.42, APEX = 2.0, ZR = 2.45, ZF = -2.15, ZC = -3.35;
 const SAG = APEX - YW, R = (W * W + SAG * SAG) / (2 * SAG), CY = APEX - R, A0 = Math.asin(W / R);
 const ceilY = x => CY + Math.sqrt(Math.max(0, R * R - x * x));
 const TAU = Math.PI * 2;
-const lowEnd = (navigator.hardwareConcurrency || 4) <= 4 || Math.min(innerWidth, innerHeight) < 600;
+// Card đồ hoạ yếu (Intel HD/UHD, điện thoại…): chế độ nhẹ — vật liệu đơn giản, không khử răng cưa, khoá 30 khung/giây
+const GPU = (() => { try { const g = document.createElement('canvas').getContext('webgl'), e = g && g.getExtension('WEBGL_debug_renderer_info'); return e ? String(g.getParameter(e.UNMASKED_RENDERER_WEBGL)) : ''; } catch (x) { return ''; } })();
+const WEAK = /Intel.*\b(U?HD) Graphics|Mali|Adreno \(TM\) [1-6]|PowerVR|SwiftShader|llvmpipe|Apple GPU/i.test(GPU) || (navigator.hardwareConcurrency || 4) <= 4 || Math.min(innerWidth, innerHeight) < 600;
+const lowEnd = WEAK;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let renderer, scene, camera, clock;
@@ -506,7 +510,7 @@ function curtainsBuild(){
     [[z0 - .1, 1], [z1 + .1, -1]].forEach(([anchor, dir]) => {
       const geo = new THREE.PlaneGeometry(1, .62, 28, 1), m = new THREE.Mesh(geo, M.curtain); m.frustumCulled = false; scene.add(m);
       const c = { m, geo, anchor, dir, x, half, s }; curtains.push(c); layCurtain(c, 0); hit(m, 'curtain', 'Kéo rèm');
-      const tie = mesh(new THREE.TorusGeometry(.03, .008, 6, 14), M.metal, x, WIN.y0 + .18, anchor + dir * .09); tie.rotation.y = Math.PI / 2; c.tie = tie;
+      const tie = mesh(new THREE.TorusGeometry(.03, .008, 6, 14), M.metal, x, WIN.y0 + .18, anchor + dir * .09); tie.rotation.y = Math.PI / 2; tie.userData.dyn = true; c.tie = tie;
     });
   });
 }
@@ -638,8 +642,8 @@ export function on(ev, f){ (listeners[ev] = listeners[ev] || []).push(f); }
 
 /* ======================= KHỞI TẠO ======================= */
 export function init(canvas){
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
-  PR.max = Math.min(devicePixelRatio || 1, 2); PR.cur = lowEnd ? Math.min(PR.max, 1.25) : PR.max; renderer.setPixelRatio(PR.cur);
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: !WEAK, powerPreference: 'high-performance' });
+  PR.max = Math.min(devicePixelRatio || 1, WEAK ? 1 : 2); PR.min = WEAK ? .6 : .75; PR.cur = PR.max; renderer.setPixelRatio(PR.cur);
   renderer.setSize(innerWidth, innerHeight, false);
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
   scene = new THREE.Scene(); scene.background = new THREE.Color('#141110');
@@ -650,17 +654,18 @@ export function init(canvas){
   scene.add(new THREE.HemisphereLight('#fff3e6', '#5a4030', .95));
   const key = new THREE.DirectionalLight('#ffe6cc', .55); key.position.set(.3, 2, 1.5); key.target.position.set(0, .6, -1); scene.add(key, key.target);
   const cool = new THREE.DirectionalLight('#8a96ff', .22); cool.position.set(-1, 1, 0); scene.add(cool);
-  RAIN.side = rainLayer(lowEnd ? 512 : 768, lowEnd ? 192 : 288, 8 / 3, 3.7);
-  RAIN.front = rainLayer(lowEnd ? 512 : 768, lowEnd ? 200 : 300, 2.56, 11.3);
+  RAIN.side = rainLayer(WEAK ? 384 : 768, WEAK ? 144 : 288, 8 / 3, 3.7);
+  RAIN.front = rainLayer(WEAK ? 384 : 768, WEAK ? 150 : 300, 2.56, 11.3);
   flashLight = new THREE.AmbientLight('#c8d8ff', 0); scene.add(flashLight);
   shell(); bed(); table(); kitchen(); fairy(); wallBits(); cab(); ceilingTV(); curtainsBuild(); shelfBuild();
   const d = dirOf(VIEWS.bed); cam.pos.copy(d.p).add(new THREE.Vector3(0, .25, .25)); cam.yaw = d.yaw; cam.pitch = d.pitch - .2; setView('bed');
   input(canvas);
   addEventListener('resize', resize); resize();
+  bake();
   renderer.compile(scene, camera);
   renderer.setAnimationLoop(frame);
 }
-let flashLight; const PR = { max: 1, cur: 1, acc: 0, n: 0 };
+let flashLight; const PR = { max: 1, min: .75, cur: 1, acc: 0, n: 0, t0: 0 }; let lastDraw = 0;
 function resize(){ const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 80 : 62; camera.updateProjectionMatrix(); }
 
 /* ---------- chuột / chạm: kéo để nhìn quanh, bấm vào đồ vật ---------- */
@@ -691,15 +696,42 @@ function input(el){
 let lastRadio = 0, offset = 0, wiperT = 0, frameN = 0;
 const tmpC = new THREE.Color();
 let watching = false, skip = 0;
+// Gộp mọi đồ vật đứng yên dùng chung một vật liệu thành một khối → giảm số lần vẽ (draw call) từ ~200 xuống vài chục.
+// Máy yếu: đổi vật liệu PBR sang Lambert (rẻ hơn nhiều, nhìn gần giống vì phòng chủ yếu là gỗ mờ và vải).
+function bake(){
+  const lam = new Map(), toLam = m => {
+    if (!WEAK || !m || !m.isMeshStandardMaterial) return m;
+    if (!lam.has(m)) lam.set(m, new THREE.MeshLambertMaterial({ color: m.color, map: m.map, emissive: m.emissive, emissiveIntensity: m.emissiveIntensity, side: m.side, transparent: m.transparent, opacity: m.opacity }));
+    return lam.get(m);
+  };
+  scene.traverse(o => { if (o.isMesh && !o.isInstancedMesh) o.material = Array.isArray(o.material) ? o.material.map(toLam) : toLam(o.material); });
+  if (WEAK){ hits.forEach(h => h.traverse(m => { if (m.isMesh && m.material && m.material.emissive && !Array.isArray(m.material)) m.userData.em = m.material.emissive.clone(); })); scene.environment = null; }
+  const groups = new Map();
+  scene.children.slice().forEach(o => {
+    if (!o.isMesh || o.isInstancedMesh || o.userData.root || o.userData.dyn || o.userData.act || Array.isArray(o.material) || o.material.transparent || o.material.isShaderMaterial || !o.frustumCulled) return;
+    const k = o.material.uuid; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(o);
+  });
+  groups.forEach(list => {
+    if (list.length < 2) return;
+    const geos = list.map(o => { o.updateMatrixWorld(); let g = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone(); g.applyMatrix4(o.matrixWorld);
+      Object.keys(g.attributes).forEach(a => { if (!['position', 'normal', 'uv'].includes(a)) g.deleteAttribute(a); });
+      if (!g.attributes.uv) g.setAttribute('uv', new THREE.Float32BufferAttribute(new Float32Array(g.attributes.position.count * 2), 2));
+      if (!g.attributes.normal) g.computeVertexNormals(); g.clearGroups(); return g; });
+    const merged = mergeGeometries(geos, false); if (!merged) return;
+    list.forEach(o => scene.remove(o)); geos.forEach(g => g.dispose());
+    scene.add(new THREE.Mesh(merged, list[0].material));
+  });
+}
 export function setWatching(on){ watching = !!on; }
 function frame(){
   // đang xem tivi toàn khung: cảnh phía sau gần như bị che → chỉ vẽ ~12 khung/giây cho nhẹ máy
   if (watching && (skip = (skip + 1) % 5)) return;
+  const nowMs = performance.now(); if (WEAK && nowMs - lastDraw < 31) return; lastDraw = nowMs;
   const raw = clock.getDelta(), dt = Math.min(raw, .05), t = clock.elapsedTime; frameN++;
   // tự hạ độ phân giải nếu máy không theo kịp (trung bình > 24 ms/khung), tăng lại khi dư sức
-  if (!watching && document.visibilityState === 'visible'){ PR.acc += raw; if (++PR.n >= 90){ const avg = PR.acc / PR.n; PR.acc = 0; PR.n = 0;
-    if (avg > .024 && PR.cur > .75){ PR.cur = Math.max(.75, PR.cur - .25); renderer.setPixelRatio(PR.cur); }
-    else if (avg < .0145 && PR.cur < PR.max){ PR.cur = Math.min(PR.max, PR.cur + .25); renderer.setPixelRatio(PR.cur); } } }
+  if (!watching && document.visibilityState === 'visible'){ PR.acc += raw; PR.n++; if (PR.acc > 1.5){ const avg = PR.acc / PR.n, slow = WEAK ? .045 : .024, fast = WEAK ? .036 : .0145; PR.acc = 0; PR.n = 0;
+    if (avg > slow && PR.cur > PR.min){ PR.cur = Math.max(PR.min, PR.cur - .15); renderer.setPixelRatio(PR.cur); }
+    else if (avg < fast && PR.cur < PR.max){ PR.cur = Math.min(PR.max, PR.cur + .1); renderer.setPixelRatio(PR.cur); } } }
   // camera
   const k = 1 - Math.pow(.0025, dt);
   cam.pos.lerp(cam.tPos, k * .9); cam.yaw += (cam.tYaw + cam.uYaw - cam.yaw) * k; cam.pitch += (cam.tPitch + cam.uPitch - cam.pitch) * k;
@@ -716,7 +748,7 @@ function frame(){
   if (S.drive || S.wipers > 0){ wiperT += dt * 2.6; const a = Math.abs(Math.sin(wiperT)); wiperL.rotation.z = 1.35 - a * 1.9; wiperR.rotation.z = 1.35 - a * 1.9; if (S.wipers > 0){ S.wipers -= dt * .5; if (S.wipers <= 0) wiperT = 0; } } else { wiperL.rotation.z += (1.35 - wiperL.rotation.z) * k; wiperR.rotation.z = wiperL.rotation.z; }
   const wsWipe = (S.drive || S.wipers > 0) ? .55 + .35 * Math.abs(Math.cos(wiperT)) : 0;
   glassMats.forEach(m => { m.uniforms.uFlash.value = S.flash; m.uniforms.uDim.value = S.dim; });
-  if (frameN % 2 === 0 && !(watching && frameN % 6)){
+  if (frameN % (WEAK ? 3 : 2) === 0){
     [[RAIN.side, offset, S.wipe], [RAIN.front, offset * .2, wsWipe]].forEach(([L, off, wp]) => { const u = L.mat.uniforms; u.uTime.value = t; u.uOff.value = off; u.uRain.value = rainV; u.uWipe.value = wp; renderer.setRenderTarget(L.rt); renderer.render(L.sc, RAIN.cam); });
     renderer.setRenderTarget(null);
   }
