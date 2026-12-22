@@ -1,658 +1,658 @@
 {
- "date": "2026-12-21",
- "made": "2026-12-21T08:35:20+07:00",
+ "date": "2026-12-22",
+ "made": "2026-12-22T10:33:42+07:00",
  "items": [
   {
-   "s": "hedwig-and-the-angry-inch",
-   "t": "Hedwig and the Angry Inch",
-   "y": "2001",
+   "s": "john-and-the-hole",
+   "t": "John and the Hole",
+   "y": "2021",
    "dir": [
-    "John Cameron Mitchell"
+    "Pascual Sisto"
    ],
    "dop": [
-    "Frankie DeMarco"
+    "Paul Ozgur"
    ],
-   "tag": "An anatomically incorrect rock odyssey",
-   "desc": "Raised a boy in East Berlin, Hedwig undergoes a personal transformation in order to emigrate to the U.S., where she reinvents herself as an 'internationally ignored' but divinely talented rock diva, inhabiting a 'beautiful gender of one'.",
-   "min": 95,
+   "tag": "",
+   "desc": "While exploring the neighboring woods, 13-year-old John discovers an unfinished bunker — a deep hole in the ground. Seemingly without provocation, he drugs his affluent parents and older sister and drags their unconscious bodies into the bunker, where he holds them captive. As they anxiously wait for John to free them from the hole, the boy returns home, where he can finally do what he wants.",
+   "min": 103,
    "genres": [
-    "music",
     "drama",
-    "comedy"
+    "thriller",
+    "horror"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 4.09,
-   "tmdb": "13403",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/2m/n9/yw/i0/66lp2bOU5hzBhXEH9yomV5aZPi2-1200-1200-675-675-crop-000000.jpg?v=fba7a2bcd0",
+   "avg": 2.36,
+   "tmdb": "682532",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/3w/t4/eh/sm/john%20and%20the%20hole-1200-1200-675-675-crop-000000.jpg?v=8ac5597299",
    "pal": [
     [
-     "#ab6a36",
-     0.273
+     "#48543b",
+     0.245
     ],
     [
-     "#421a0d",
-     0.216
+     "#2d3331",
+     0.238
     ],
     [
-     "#d6a472",
-     0.151
+     "#5b7050",
+     0.142
     ],
     [
-     "#d2c8b8",
-     0.14
+     "#859675",
+     0.131
     ],
     [
-     "#e6e8d0",
-     0.118
+     "#737f5c",
+     0.125
     ],
     [
-     "#be9e77",
-     0.102
+     "#9db08d",
+     0.119
     ]
    ],
-   "img": "films/img/hedwig-and-the-angry-inch.jpg",
+   "img": "films/img/john-and-the-hole.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "wuthering-heights",
-   "t": "Wuthering Heights",
-   "y": "1939",
+   "s": "monsieur-lazhar",
+   "t": "Monsieur Lazhar",
+   "y": "2011",
    "dir": [
-    "William Wyler"
+    "Philippe Falardeau"
    ],
    "dop": [
-    "Gregg Toland"
+    "Ronald Plante"
    ],
-   "tag": "I am torn with Desire… tortured by hate!",
-   "desc": "Young orphan Heathcliff is adopted by the wealthy Earnshaw family and moves into their estate, Wuthering Heights. Soon, the new resident falls for his compassionate foster sister, Cathy. The two share a remarkable bond that seems unbreakable until Cathy, feeling the pressure of social convention, suppresses her feelings and marries Edgar Linton, a man of means who befits her stature. Heathcliff vows to win her back.",
-   "min": 104,
+   "tag": "No matter where you go... there you are",
+   "desc": "During a harsh Montréal winter, an elementary-school class is left reeling after its teacher commits suicide. Bachir Lazhar, a charismatic Algerian immigrant, steps in as the substitute teacher for the classroom of traumatized children. All the while, he must keep his personal life tucked away: the fact that he is seeking political refuge in Québec – and that he, like the children, has suffered an appalling loss.",
+   "min": 94,
+   "genres": [
+    "drama",
+    "comedy"
+   ],
+   "country": [
+    "canada"
+   ],
+   "lang": "french",
+   "avg": 3.77,
+   "tmdb": "78480",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/y6/7c/kj/wj/monsieur-lazhar-1200-1200-675-675-crop-000000.jpg?v=ada2c0bdeb",
+   "pal": [
+    [
+     "#6b563d",
+     0.247
+    ],
+    [
+     "#402b0e",
+     0.224
+    ],
+    [
+     "#a59491",
+     0.15
+    ],
+    [
+     "#817266",
+     0.148
+    ],
+    [
+     "#947f75",
+     0.122
+    ],
+    [
+     "#c0b5b8",
+     0.109
+    ]
+   ],
+   "img": "films/img/monsieur-lazhar.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "speak-no-evil-2022",
+   "t": "Speak No Evil",
+   "y": "2022",
+   "dir": [
+    "Christian Tafdrup"
+   ],
+   "dop": [
+    "Erik Molberg Hansen"
+   ],
+   "tag": "",
+   "desc": "A Danish family visits a Dutch family they met on a holiday. What was supposed to be an idyllic weekend slowly starts unraveling as the Danes try to stay polite in the face of unpleasantness.",
+   "min": 98,
+   "genres": [
+    "horror",
+    "thriller",
+    "drama"
+   ],
+   "country": [
+    "denmark",
+    "netherlands"
+   ],
+   "lang": "danish",
+   "avg": 3.4,
+   "tmdb": "833339",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/pu/33/96/us/speak-1200-1200-675-675-crop-000000.jpg?v=1366602a8c",
+   "pal": [
+    [
+     "#070201",
+     0.193
+    ],
+    [
+     "#0f0502",
+     0.182
+    ],
+    [
+     "#3d1e0a",
+     0.182
+    ],
+    [
+     "#1c0b04",
+     0.168
+    ],
+    [
+     "#6a3a18",
+     0.166
+    ],
+    [
+     "#bb7a44",
+     0.109
+    ]
+   ],
+   "img": "films/img/speak-no-evil-2022.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "trainwreck-the-astroworld-tragedy",
+   "t": "Trainwreck: The Astroworld Tragedy",
+   "y": "2025",
+   "dir": [
+    "Yemi Bamiro"
+   ],
+   "dop": [],
+   "tag": "",
+   "desc": "Featuring exclusive interviews with survivors, paramedics and festival staff, this documentary examines the 2021 Astroworld tragedy and its aftermath.",
+   "min": 80,
+   "genres": [
+    "documentary"
+   ],
+   "country": [
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 3.2,
+   "tmdb": "1477453",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/5/4/3/6/7/tmdb/vxwsDKWhMuJOxqO6d3corhRVxis-1200-1200-675-675-crop-000000.jpg?v=409d6d4e32",
+   "pal": [
+    [
+     "#0a0308",
+     0.32
+    ],
+    [
+     "#230a0e",
+     0.146
+    ],
+    [
+     "#1c0307",
+     0.144
+    ],
+    [
+     "#ac5c35",
+     0.141
+    ],
+    [
+     "#652516",
+     0.128
+    ],
+    [
+     "#dfa886",
+     0.121
+    ]
+   ],
+   "img": "films/img/trainwreck-the-astroworld-tragedy.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "akira",
+   "t": "Akira",
+   "y": "1988",
+   "dir": [
+    "Katsuhiro Otomo"
+   ],
+   "dop": [
+    "Katsuji Misawa"
+   ],
+   "tag": "Neo-Tokyo is about to E.X.P.L.O.D.E.",
+   "desc": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
+   "min": 124,
+   "genres": [
+    "action",
+    "animation",
+    "science-fiction"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.27,
+   "tmdb": "149",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/a3/na/lc/i1/akira-1200-1200-675-675-crop-000000.jpg?v=0f65a387ac",
+   "pal": [
+    [
+     "#201e20",
+     0.203
+    ],
+    [
+     "#0d1013",
+     0.201
+    ],
+    [
+     "#7e4d28",
+     0.178
+    ],
+    [
+     "#171b1f",
+     0.168
+    ],
+    [
+     "#342d2b",
+     0.154
+    ],
+    [
+     "#b39863",
+     0.095
+    ]
+   ],
+   "img": "films/img/akira.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-animatrix",
+   "t": "The Animatrix",
+   "y": "2003",
+   "dir": [
+    "Yoshiaki Kawajiri",
+    "Mahiro Maeda"
+   ],
+   "dop": [],
+   "tag": "Free your mind.",
+   "desc": "Straight from the creators of the groundbreaking Matrix trilogy, this collection of short animated films from the world's leading anime directors fuses computer graphics and Japanese anime to provide the background of the Matrix universe and the conflict between man and machines. The shorts include Final Flight of the Osiris, The Second Renaissance, Kid's Story, Program, World Record, Beyond, A Detective Story and Ma",
+   "min": 102,
+   "genres": [
+    "animation",
+    "science-fiction"
+   ],
+   "country": [
+    "japan",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.75,
+   "tmdb": "55931",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/4r/l1/69/7e/the-animatrix-1200-1200-675-675-crop-000000.jpg?v=35b22dbd16",
+   "pal": [
+    [
+     "#0c1010",
+     0.239
+    ],
+    [
+     "#92aebb",
+     0.2
+    ],
+    [
+     "#59808b",
+     0.169
+    ],
+    [
+     "#3d4344",
+     0.149
+    ],
+    [
+     "#1b2d30",
+     0.144
+    ],
+    [
+     "#b9c9c6",
+     0.1
+    ]
+   ],
+   "img": "films/img/the-animatrix.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "still-life",
+   "t": "Still Life",
+   "y": "2006",
+   "dir": [
+    "Jia Zhangke"
+   ],
+   "dop": [
+    "Nelson Yu Lik-wai"
+   ],
+   "tag": "",
+   "desc": "A town in Fengjie county is gradually being demolished and flooded to make way for the Three Gorges Dam. A man and woman visit the town to locate their estranged spouses, and become witness to the societal changes.",
+   "min": 108,
    "genres": [
     "drama",
     "romance"
    ],
    "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.63,
-   "tmdb": "3084",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/xx/6y/4q/pq/wuthering%20heights-1200-1200-675-675-crop-000000.jpg?v=a5728ef271",
-   "pal": [
-    [
-     "#2b2b2b",
-     0.204
-    ],
-    [
-     "#464646",
-     0.17
-    ],
-    [
-     "#818181",
-     0.166
-    ],
-    [
-     "#a7a7a7",
-     0.166
-    ],
-    [
-     "#595959",
-     0.16
-    ],
-    [
-     "#bdbdbd",
-     0.133
-    ]
-   ],
-   "img": "films/img/wuthering-heights.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "grafted",
-   "t": "Grafted",
-   "y": "2024",
-   "dir": [
-    "Sasha Rainbow"
-   ],
-   "dop": [
-    "Tammy Williams"
-   ],
-   "tag": "Beauty is only skin deep.",
-   "desc": "When an awkward but brilliant Chinese student wins a scholarship into a prestigious New Zealand University, she finds a new way of achieving the popularity she craves one bloody body at a time.",
-   "min": 93,
-   "genres": [
-    "horror"
-   ],
-   "country": [
-    "new-zealand",
-    "uk"
-   ],
-   "lang": "english",
-   "avg": 2.98,
-   "tmdb": "1201262",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/8/5/9/2/0/tmdb/pyQu4KJ2XGbmL5yfmzPpWC3EoJH-1200-1200-675-675-crop-000000.jpg?v=3c697db470",
-   "pal": [
-    [
-     "#1f1713",
-     0.22
-    ],
-    [
-     "#63594e",
-     0.212
-    ],
-    [
-     "#683f35",
-     0.18
-    ],
-    [
-     "#6e655d",
-     0.179
-    ],
-    [
-     "#715a4c",
-     0.112
-    ],
-    [
-     "#847c78",
-     0.097
-    ]
-   ],
-   "img": "films/img/grafted.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "deep-sea",
-   "t": "Deep Sea",
-   "y": "2023",
-   "dir": [
-    "Tian Xiaopeng"
-   ],
-   "dop": [
-    "Cheng Mazhiyuan"
-   ],
-   "tag": "Dive into the fantastical underwater world.",
-   "desc": "Shenxiu has felt a deep sadness since her mother left. A storm plunges her into a dreamlike world of swirling colour. Led by the Hyjinx, and joined by inventive underwater chef Nanhe, she embarks on a quest to find solace in the Eye of the Deep Sea.",
-   "min": 112,
-   "genres": [
-    "animation",
-    "mystery",
-    "drama"
-   ],
-   "country": [
     "china"
    ],
    "lang": "chinese",
-   "avg": 3.61,
-   "tmdb": "667717",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/fk/v7/c8/k5/DeepSea-1200-1200-675-675-crop-000000.jpg?v=18adc3ca70",
+   "avg": 3.97,
+   "tmdb": "2346",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/yw/4z/vd/8c/still%20life-1200-1200-675-675-crop-000000.jpg?v=6193ca1b44",
    "pal": [
     [
-     "#322f4a",
-     0.266
+     "#8996a0",
+     0.265
     ],
     [
-     "#80474d",
-     0.199
+     "#5e6266",
+     0.193
     ],
     [
-     "#966b6b",
-     0.143
+     "#98abb7",
+     0.154
     ],
     [
-     "#e7996a",
-     0.138
+     "#b8c0c5",
+     0.151
     ],
     [
-     "#e17563",
-     0.136
+     "#abb2b7",
+     0.126
     ],
     [
-     "#f3c56d",
-     0.118
+     "#cad1d4",
+     0.11
     ]
    ],
-   "img": "films/img/deep-sea.jpg",
+   "img": "films/img/still-life.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "oceans-eight",
-   "t": "Ocean's Eight",
-   "y": "2018",
+   "s": "caught-by-the-tides",
+   "t": "Caught by the Tides",
+   "y": "2024",
    "dir": [
-    "Gary Ross"
+    "Jia Zhangke"
    ],
    "dop": [
-    "Eigil Bryld"
+    "Nelson Yu Lik-wai",
+    "Éric Gautier"
    ],
-   "tag": "Every con has its pros",
-   "desc": "Debbie Ocean, a criminal mastermind, gathers a crew of female thieves to pull off the heist of the century at New York's annual Met Gala.",
+   "tag": "A film over 20 years in the making.",
+   "desc": "Years after her boyfriend left her for the big city and promised to bring her there after he’s settled down, a Chinese woman sets out on a journey to be reunited with him.",
    "min": 111,
    "genres": [
-    "crime",
-    "action",
-    "comedy"
+    "drama"
+   ],
+   "country": [
+    "china",
+    "france"
+   ],
+   "lang": "chinese",
+   "avg": 3.68,
+   "tmdb": "1136837",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/om/uz/yy/1q/CaughtByTheTides-1200-1200-675-675-crop-000000.jpg?v=517248c07f",
+   "pal": [
+    [
+     "#02141d",
+     0.211
+    ],
+    [
+     "#6d6e69",
+     0.186
+    ],
+    [
+     "#b2b7b7",
+     0.169
+    ],
+    [
+     "#172a2c",
+     0.161
+    ],
+    [
+     "#031a21",
+     0.153
+    ],
+    [
+     "#d2d8da",
+     0.12
+    ]
+   ],
+   "img": "films/img/caught-by-the-tides.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "pinocchio-2022",
+   "t": "Pinocchio",
+   "y": "2022",
+   "dir": [
+    "Robert Zemeckis"
+   ],
+   "dop": [
+    "Don Burgess"
+   ],
+   "tag": "The beloved classic comes to life.",
+   "desc": "A wooden puppet embarks on a thrilling adventure to become a real boy.",
+   "min": 105,
+   "genres": [
+    "adventure",
+    "fantasy",
+    "family"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 3.42,
-   "tmdb": "402900",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/bp/fs/9s/2s/oceans-8-1200-1200-675-675-crop-000000.jpg?v=65ffd4b6cf",
+   "avg": 1.98,
+   "tmdb": "532639",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/cb/jf/w9/s3/hNou5JVGr5vj4ZRScLDuX6xMPjh-1200-1200-675-675-crop-000000.jpg?v=505b09f744",
    "pal": [
     [
-     "#0b0504",
-     0.216
-    ],
-    [
-     "#633d1e",
-     0.195
-    ],
-    [
-     "#231209",
-     0.17
-    ],
-    [
-     "#41200e",
-     0.157
-    ],
-    [
-     "#9c663e",
-     0.153
-    ],
-    [
-     "#e2b38d",
-     0.108
-    ]
-   ],
-   "img": "films/img/oceans-eight.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "in-my-skin",
-   "t": "In My Skin",
-   "y": "2002",
-   "dir": [
-    "Marina de Van"
-   ],
-   "dop": [
-    "Pierre Barougier"
-   ],
-   "tag": "Some truths cut deep.",
-   "desc": "After a disfiguring leg injury, a young woman develops an unsettling secret relationship with her own body in which pain is pleasure, mutilation is love and hungers of the flesh have a mind of their own.",
-   "min": 93,
-   "genres": [
-    "drama",
-    "horror"
-   ],
-   "country": [
-    "france"
-   ],
-   "lang": "french",
-   "avg": 3.52,
-   "tmdb": "1836",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/g5/zx/ia/vd/in%20my%20skin-1200-1200-675-675-crop-000000.jpg?v=c58064b968",
-   "pal": [
-    [
-     "#030107",
+     "#140608",
      0.25
     ],
     [
-     "#010105",
-     0.21
+     "#281410",
+     0.207
     ],
     [
-     "#c4ab8d",
-     0.189
+     "#4a2e21",
+     0.165
     ],
     [
-     "#010005",
-     0.145
+     "#311f1c",
+     0.16
     ],
     [
-     "#241416",
-     0.133
+     "#3d241a",
+     0.135
     ],
     [
-     "#000106",
-     0.073
+     "#7b5237",
+     0.083
     ]
    ],
-   "img": "films/img/in-my-skin.jpg",
+   "img": "films/img/pinocchio-2022.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "the-fly-1986",
-   "t": "The Fly",
-   "y": "1986",
+   "s": "a-whisker-away",
+   "t": "A Whisker Away",
+   "y": "2020",
    "dir": [
-    "David Cronenberg"
+    "Junichi Sato",
+    "Tomotaka Shibayama"
    ],
    "dop": [
-    "Mark Irwin"
+    "Shinya Matsui"
    ],
-   "tag": "Be afraid. Be very afraid.",
-   "desc": "When Seth Brundle makes a huge scientific and technological breakthrough in teleportation, he decides to test it on himself. Unbeknownst to him, a common housefly manages to get inside the device and the two become one.",
-   "min": 96,
+   "tag": "The magic that brought us closer.",
+   "desc": "A peculiar girl transforms into a cat to catch her crush's attention. But before she realizes it, the line between human and animal starts to blur.",
+   "min": 104,
    "genres": [
-    "science-fiction",
+    "romance",
+    "fantasy",
+    "drama"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 3.33,
+   "tmdb": "667520",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/wp/p6/sz/7a/a-whisker-away-1200-1200-675-675-crop-000000.jpg?v=6c10d81900",
+   "pal": [
+    [
+     "#79829f",
+     0.206
+    ],
+    [
+     "#9d8597",
+     0.19
+    ],
+    [
+     "#cac0b4",
+     0.175
+    ],
+    [
+     "#baa2a2",
+     0.171
+    ],
+    [
+     "#6b5b77",
+     0.142
+    ],
+    [
+     "#f0e0c1",
+     0.117
+    ]
+   ],
+   "img": "films/img/a-whisker-away.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "uzumaki",
+   "t": "Uzumaki",
+   "y": "2024",
+   "dir": [
+    "Hiroshi Nagahama",
+    "Yuji Moriyama"
+   ],
+   "dop": [],
+   "tag": "Spiral into horror.",
+   "desc": "Kirie tries to escape from her town Kurouzu-cho, where the residents get obsessed with spirals due to an unexplained curse.",
+   "min": 116,
+   "genres": [
+    "mystery",
+    "animation",
     "horror"
+   ],
+   "country": [
+    "japan",
+    "usa"
+   ],
+   "lang": "japanese",
+   "avg": 3.34,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/cz/42/3b/dd/iKfYhpMqcpJgXqciWZOIZRRJDF6-1200-1200-675-675-crop-000000.jpg?v=155466ec98",
+   "pal": [
+    [
+     "#0c0c0c",
+     0.21
+    ],
+    [
+     "#424242",
+     0.206
+    ],
+    [
+     "#222222",
+     0.165
+    ],
+    [
+     "#101010",
+     0.153
+    ],
+    [
+     "#70706f",
+     0.137
+    ],
+    [
+     "#e8e8e7",
+     0.128
+    ]
+   ],
+   "img": "films/img/uzumaki.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "4-little-girls",
+   "t": "4 Little Girls",
+   "y": "1997",
+   "dir": [
+    "Spike Lee"
+   ],
+   "dop": [
+    "Ellen Kuras"
+   ],
+   "tag": "On that Birmingham Sunday the blood ran like wine",
+   "desc": "On September 15, 1963, a bomb destroyed a black church in Birmingham, Alabama, killing four young girls who were there for Sunday school. It was a crime that shocked the nation--and a defining moment in the history of the civil-rights movement. Spike Lee re-examines the full story of the bombing, including a revealing interview with former Alabama Governor George Wallace.",
+   "min": 102,
+   "genres": [
+    "documentary",
+    "tv-movie"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
    "avg": 4.0,
-   "tmdb": "9426",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/hx/cr/qd/hx/the-fly-1200-1200-675-675-crop-000000.jpg?v=5b599b90db",
+   "tmdb": "26580",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/uk/gn/1r/28/73yBuG9gH1GWCooeXaFxUoNXziL-1200-1200-675-675-crop-000000.jpg?v=cd8d9abf46",
    "pal": [
     [
-     "#212227",
-     0.238
+     "#202020",
+     0.209
     ],
     [
-     "#050303",
-     0.233
+     "#bebebe",
+     0.171
     ],
     [
-     "#1a1111",
-     0.157
+     "#4e4e4e",
+     0.168
     ],
     [
-     "#363c48",
-     0.154
-    ],
-    [
-     "#100a0a",
-     0.12
-    ],
-    [
-     "#707f91",
-     0.099
-    ]
-   ],
-   "img": "films/img/the-fly-1986.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "snatch",
-   "t": "Snatch",
-   "y": "2000",
-   "dir": [
-    "Guy Ritchie"
-   ],
-   "dop": [
-    "Tim Maurice-Jones"
-   ],
-   "tag": "Stealin' stones and breakin' bones.",
-   "desc": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
-   "min": 103,
-   "genres": [
-    "comedy",
-    "crime"
-   ],
-   "country": [
-    "uk"
-   ],
-   "lang": "english",
-   "avg": 4.06,
-   "tmdb": "107",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/6t/20/ji/66/snatch-1200-1200-675-675-crop-000000.jpg?v=7c36d37511",
-   "pal": [
-    [
-     "#806459",
-     0.207
-    ],
-    [
-     "#2c232c",
-     0.189
-    ],
-    [
-     "#ffffff",
-     0.172
-    ],
-    [
-     "#185f93",
+     "#3b3b3b",
      0.165
     ],
     [
-     "#959599",
-     0.154
+     "#878787",
+     0.164
     ],
     [
-     "#ede6e1",
-     0.113
-    ]
-   ],
-   "img": "films/img/snatch.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "portrait-of-a-lady-on-fire",
-   "t": "Portrait of a Lady on Fire",
-   "y": "2019",
-   "dir": [
-    "Céline Sciamma"
-   ],
-   "dop": [
-    "Claire Mathon"
-   ],
-   "tag": "Don't regret. Remember.",
-   "desc": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
-   "min": 121,
-   "genres": [
-    "drama",
-    "romance"
-   ],
-   "country": [
-    "france"
-   ],
-   "lang": "french",
-   "avg": 4.43,
-   "tmdb": "531428",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/6s/c1/hx/il/portrait-of-lady-on-fire-1200-1200-675-675-crop-000000.jpg?v=9e65e80a13",
-   "pal": [
-    [
-     "#6aa9a3",
-     0.312
-    ],
-    [
-     "#482c1c",
-     0.241
-    ],
-    [
-     "#876a4a",
-     0.149
-    ],
-    [
-     "#c1cfb1",
+     "#e5e5e5",
      0.122
-    ],
-    [
-     "#3c7775",
-     0.106
-    ],
-    [
-     "#98b199",
-     0.07
     ]
    ],
-   "img": "films/img/portrait-of-a-lady-on-fire.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "spirited-away",
-   "t": "Spirited Away",
-   "y": "2001",
-   "dir": [
-    "Hayao Miyazaki"
-   ],
-   "dop": [
-    "Atsushi Okui"
-   ],
-   "tag": "",
-   "desc": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-   "min": 125,
-   "genres": [
-    "adventure",
-    "family",
-    "fantasy"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 4.43,
-   "tmdb": "129",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/s7/yb/jv/eq/spirited-away-1200-1200-675-675-crop-000000.jpg?v=d89d148596",
-   "pal": [
-    [
-     "#598b92",
-     0.253
-    ],
-    [
-     "#025482",
-     0.218
-    ],
-    [
-     "#a4bac5",
-     0.207
-    ],
-    [
-     "#114666",
-     0.163
-    ],
-    [
-     "#3e5354",
-     0.119
-    ],
-    [
-     "#69a89e",
-     0.04
-    ]
-   ],
-   "img": "films/img/spirited-away.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "nymphomaniac-volume-i",
-   "t": "Nymphomaniac: Vol. I",
-   "y": "2013",
-   "dir": [
-    "Lars von Trier"
-   ],
-   "dop": [
-    "Manuel Alberto Claro"
-   ],
-   "tag": "Forget about love.",
-   "desc": "A man named Seligman finds a fainted wounded woman in an alley and he brings her home. She tells him that her name is Joe and that she is nymphomaniac. Joe tells her life and sexual experiences with hundreds of men since she was a young teenager while Seligman tells about his hobbies, such as fly fishing, reading about Fibonacci numbers or listening to organ music.",
-   "min": 118,
-   "genres": [
-    "drama"
-   ],
-   "country": [
-    "germany",
-    "belgium"
-   ],
-   "lang": "english",
-   "avg": 3.5,
-   "tmdb": "258216",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/ya/v9/ee/vq/nympho-1200-1200-675-675-crop-000000.jpg?v=3849f37f0f",
-   "pal": [
-    [
-     "#2b1c0e",
-     0.202
-    ],
-    [
-     "#89643d",
-     0.192
-    ],
-    [
-     "#7f4f1d",
-     0.185
-    ],
-    [
-     "#4e2b0e",
-     0.174
-    ],
-    [
-     "#603a17",
-     0.149
-    ],
-    [
-     "#ba8f67",
-     0.098
-    ]
-   ],
-   "img": "films/img/nymphomaniac-volume-i.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "lovesong-2016",
-   "t": "Lovesong",
-   "y": "2016",
-   "dir": [
-    "So Yong Kim"
-   ],
-   "dop": [
-    "Kat Westergaard",
-    "Guy Godfree"
-   ],
-   "tag": "",
-   "desc": "Neglected by her husband, Sarah embarks on an impromptu road trip with her young daughter and her best friend, Mindy. Along the way, the dynamic between the two friends intensifies before circumstances force them apart. Years later, Sarah attempts to rebuild their intimate connection in the days before Mindy’s wedding.",
-   "min": 85,
-   "genres": [
-    "romance",
-    "drama"
-   ],
-   "country": [
-    "usa",
-    "canada"
-   ],
-   "lang": "english",
-   "avg": 3.37,
-   "tmdb": "371447",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/17/ig/fq/gd/lovesong-1200-1200-675-675-crop-000000.jpg?v=f42f398267",
-   "pal": [
-    [
-     "#1b0f09",
-     0.234
-    ],
-    [
-     "#5b2a20",
-     0.222
-    ],
-    [
-     "#854131",
-     0.166
-    ],
-    [
-     "#8f6144",
-     0.143
-    ],
-    [
-     "#693d2d",
-     0.134
-    ],
-    [
-     "#c0a682",
-     0.101
-    ]
-   ],
-   "img": "films/img/lovesong-2016.jpg",
+   "img": "films/img/4-little-girls.jpg",
    "w": 640,
    "h": 360
   }
