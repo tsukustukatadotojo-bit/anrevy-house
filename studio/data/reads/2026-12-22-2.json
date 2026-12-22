@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-22-2",
+ "date": "2026-12-22",
+ "title": "Hàng đợi chuyển vào trong dữ liệu: làm thủ tục bằng VNeID và Cổng Dịch vụ công thế nào, và khi nào vẫn phải đến tận nơi",
+ "topic": "dịch vụ công: VNeID và thủ tục trực tuyến",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 13,
+ "track": "B",
+ "role": "new",
+ "stage": 2,
+ "week": 1,
+ "unit": "Chặng 2/12 · Công sở & bộ máy nhà nước · Tuần 1/4: Bộ máy nhà nước nhìn từ trên xuống",
+ "summary": "Người dân không còn phải làm 'người đưa thư' giữa các cơ quan khi số định danh, tài khoản VNeID mức 2 và Cổng Dịch vụ công nối được với nhau. Bài giải thích hai mức tài khoản, hai cửa nộp hồ sơ, khác biệt giữa thủ tục toàn trình và một phần, các bước làm chung, ưu đãi phí theo Thông tư 117/2026 và những cái bẫy cần tránh.",
+ "body": "Mấy năm trước, muốn xin một phiếu lý lịch tư pháp, người ta xin nghỉ nửa buổi, mang chứng minh thư, sổ hộ khẩu, chụp ảnh, đến Sở Tư pháp xếp hàng, rồi hẹn ngày quay lại lấy. Bây giờ, nhiều người làm việc ấy trên điện thoại trong giờ nghỉ trưa: mở VNeID, khai vài dòng, trả phí, chờ kết quả.\n\nSự khác biệt đó không phải do người ta \"làm nhanh hơn\", mà do cách nhà nước biết về công dân đã đổi. Bài này trả lời ba câu hỏi: **vì sao bây giờ làm được thủ tục mà không phải xếp hàng, làm cụ thể thế nào, và khi nào vẫn phải đến tận nơi**.\n\n## Vì sao trước kia phải mang cả xấp giấy\n\nThủ tục hành chính, xét cho cùng, là việc cơ quan nhà nước **xác minh hai điều**: anh là ai, và điều anh khai có đúng không. Khi các cơ quan không chia sẻ dữ liệu với nhau, cách duy nhất để xác minh là bắt người dân mang giấy tờ đến: giấy khai sinh để chứng minh quan hệ cha con, sổ hộ khẩu để chứng minh nơi ở, bản sao công chứng để chứng minh bản gốc là thật.\n\nMỗi tờ giấy ấy thật ra là **một bản in của một cơ sở dữ liệu** mà cơ quan khác đang giữ. Người dân phải làm \"người đưa thư\" giữa các cơ quan.\n\nViệc không phải xếp hàng hôm nay dựa trên ba thứ được xây trong khoảng năm năm qua:\n\n1. **Một mã số duy nhất cho mỗi người**: số định danh cá nhân, cũng là số trên thẻ căn cước. Mọi cơ sở dữ liệu (dân cư, hộ tịch, bảo hiểm, thuế, đất đai) dần dùng chung một chìa khoá này.\n2. **Một cách chứng minh \"tôi là tôi\" trên mạng**: tài khoản định danh điện tử, chính là tài khoản VNeID.\n3. **Một cửa để nộp hồ sơ**: Cổng Dịch vụ công quốc gia (dichvucong.gov.vn) và chính ứng dụng VNeID.\n\nKhi ba thứ này nối được với nhau, cơ quan giải quyết thủ tục có thể **tự tra** thông tin thay vì đòi người dân nộp. Nghị định 224/2026/NĐ-CP (ngày 24/6/2026) hướng dẫn Luật Chuyển đổi số nêu thẳng nguyên tắc: tổ chức, cá nhân **chỉ cung cấp thông tin một lần** cho cơ quan nhà nước khi làm dịch vụ công trực tuyến; giấy tờ, thông tin cơ quan nhà nước đã có thì không bắt nộp lại.\n\n## VNeID mức 1 và mức 2: khác nhau ở đâu\n\nTheo Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, tài khoản định danh điện tử của công dân có hai mức:\n\n- **Mức 1**: xác thực bằng **một** yếu tố (ví dụ mật khẩu). Có thể tự đăng ký trên ứng dụng. Dùng được một số việc cơ bản.\n- **Mức 2**: xác thực bằng **hai** yếu tố khác nhau. Thông tin của người đăng ký được đối chiếu ảnh khuôn mặt và vân tay với Cơ sở dữ liệu căn cước khi cấp tài khoản.\n\nNói đơn giản: mức 2 là mức mà nhà nước \"tin\" đủ để cho làm thủ tục thay mặt chính mình. Hầu hết dịch vụ công đáng kể đều đòi mức 2.\n\n**Cách có mức 2**: đến công an xã, phường (không phụ thuộc nơi cư trú) hoặc cơ quan quản lý căn cước, mang thẻ căn cước còn hạn, điền phiếu đề nghị theo mẫu TK01, ghi rõ **số điện thoại chính chủ**. Cán bộ chụp ảnh, lấy vân tay để đối chiếu; kết quả báo qua ứng dụng, tin nhắn hoặc email. Nhiều người đã được kích hoạt mức 2 ngay khi làm thẻ căn cước. Trẻ dưới 14 tuổi đi cùng người đại diện; người giám hộ có thể đăng ký bằng số điện thoại chính chủ của mình.\n\n## Hai cửa: Cổng Dịch vụ công quốc gia và ứng dụng VNeID\n\nNgười dân thường gặp hai \"cửa\":\n\n- **Ứng dụng VNeID** trên điện thoại: mạnh nhất ở những việc thuộc ngành công an và các thủ tục liên thông. Theo tổng hợp của báo Luật sư Việt Nam (5/2026), trên VNeID có thể đăng ký thường trú, tạm trú, khai báo tạm vắng, **thông báo lưu trú**, xác nhận thông tin cư trú; đề nghị **cấp phiếu lý lịch tư pháp** và nộp phí trực tuyến; đề nghị **cấp hộ chiếu phổ thông**; cấp đổi, cấp lại thẻ căn cước, xác nhận số chứng minh nhân dân cũ; khai báo đăng ký xe lần đầu; và các thủ tục liên thông như **đăng ký khai sinh – thường trú – cấp thẻ bảo hiểm y tế cho trẻ dưới 6 tuổi**, **đăng ký khai tử – xoá thường trú – trợ cấp mai táng**.\n- **Cổng Dịch vụ công quốc gia** (dichvucong.gov.vn): là cửa chung cho thủ tục của các bộ, ngành và tỉnh. Đăng nhập bằng tài khoản VNeID. Theo Nghị định 224/2026, dịch vụ công được cung cấp tập trung từ trung ương đến địa phương trên Cổng và ứng dụng định danh quốc gia, với mã và tên dịch vụ được chuẩn hoá, biểu mẫu điện tử thống nhất.\n\nQuy mô không còn nhỏ: chỉ trong một tháng từ 30/6 đến 30/7/2026, Cổng tiếp nhận hơn 8,16 triệu hồ sơ; riêng từ 1/7 đến chiều 30/7/2026 có gần 2,9 triệu giao dịch thanh toán trực tuyến thành công, hơn 843 tỷ đồng.\n\n## \"Toàn trình\" và \"một phần\": vì sao có thủ tục vẫn phải đến\n\nKhông phải thủ tục nào cũng làm trọn trên mạng. Có hai loại:\n\n- **Toàn trình**: từ nộp hồ sơ, trả phí đến nhận kết quả đều qua mạng (kết quả bản điện tử, hoặc gửi bưu điện về nhà).\n- **Một phần**: nộp hồ sơ trực tuyến, nhưng có một bước phải có mặt, như chụp ảnh, lấy vân tay, kiểm tra xe, ký trước mặt cán bộ.\n\nNghị định 224/2026 yêu cầu bộ, cơ quan ngang bộ và Uỷ ban nhân dân tỉnh cung cấp thủ tục **toàn trình**; nếu chỉ cung cấp được một phần, phải **công khai lý do và căn cứ** trên Cổng. Các lý do được chấp nhận gồm: luật chuyên ngành bắt buộc có mặt trực tiếp, cần thẩm tra, xác minh tại hiện trường, hoặc sự cố kỹ thuật chưa khắc phục được. Ví dụ dễ hiểu: đăng ký xe vẫn cần đưa xe đến để kiểm tra số khung, số máy; đổi thẻ căn cước lần đầu cần thu vân tay, mống mắt.\n\nVì vậy, câu hỏi đúng không phải \"thủ tục này có online không\", mà là \"**bước nào** của thủ tục này còn phải có mặt, và vì sao\".\n\n## Làm thử một thủ tục: các bước chung\n\nDù là thủ tục gì, đường đi thường giống nhau:\n\n1. **Kiểm tra tài khoản**: VNeID đã ở mức 2, ứng dụng đã cập nhật bản mới, số điện thoại đăng ký vẫn đang dùng.\n2. **Tìm đúng thủ tục**: trên VNeID dùng ô tìm kiếm (\"lý lịch tư pháp\", \"lưu trú\", \"hộ chiếu\"); trên Cổng Dịch vụ công gõ tên thủ tục rồi **chọn đúng cơ quan giải quyết** (tỉnh, xã nào). Chọn sai nơi là lỗi hay gặp nhất.\n3. **Kiểm tra thông tin tự điền**: họ tên, ngày sinh, nơi cư trú được lấy từ Cơ sở dữ liệu dân cư. Nếu sai, phải sửa ở gốc (qua công an xã, phường) chứ không sửa được trong tờ khai.\n4. **Bổ sung phần còn thiếu**: khai các mục riêng của thủ tục, đính kèm ảnh chụp hoặc bản điện tử những giấy tờ mà cơ sở dữ liệu chưa có. Ảnh chụp phải rõ, đủ trang.\n5. **Trả phí, lệ phí trực tuyến** nếu có, qua ngân hàng hoặc ví điện tử liên kết.\n6. **Theo dõi trạng thái**: hồ sơ có mã; trạng thái hiện trên ứng dụng hoặc Cổng, kèm tin nhắn khi cần bổ sung.\n7. **Nhận kết quả**: bản điện tử trong kho dữ liệu cá nhân, hoặc bản giấy qua bưu điện, hoặc đến nhận trực tiếp tuỳ lựa chọn.\n\nMột ví dụ: Vy cần **phiếu lý lịch tư pháp** để bổ sung hồ sơ thi nâng ngạch. Vy mở VNeID, tìm \"Cấp phiếu lý lịch tư pháp\", kiểm tra thông tin tự điền, chọn loại phiếu và mục đích sử dụng, chọn nhận kết quả qua bưu điện, trả phí trên ứng dụng. Không cần mang sổ hộ khẩu (đã bỏ từ 2023), không cần bản sao công chứng thẻ căn cước.\n\n## Làm online còn được giảm, miễn phí\n\nNhà nước dùng giá để khuyến khích. Thông tư 117/2026/TT-BTC của Bộ Tài chính, áp dụng **từ 15/8/2026 đến hết 28/2/2027**, miễn hoặc giảm nhiều khoản phí, lệ phí cho công dân có VNeID mức 2, ví dụ:\n\n- Miễn lệ phí đăng ký cư trú, lệ phí cấp đổi, cấp lại thẻ căn cước, phí cung cấp thông tin lý lịch tư pháp.\n- Miễn lệ phí cấp hộ chiếu phổ thông trong nước; miễn lệ phí đổi, cấp lại giấy phép lái xe.\n- Lệ phí trước bạ nhà, đất nhận chuyển nhượng giảm 10%; ô tô đến 9 chỗ (từ lần thứ hai) giảm 50%; xe mô tô (từ lần thứ hai) giảm 100%; phải kê khai, nộp hồ sơ điện tử; mỗi loại tài sản chỉ được giảm một lần trong năm và không quá năm lần mức lương cơ sở.\n\nTừ 1/3/2027, các mức thu trở về theo thông tư gốc, trừ khi có văn bản mới. Vì các mức ưu đãi thay đổi theo đợt, trước khi làm một thủ tục tốn kém, nên xem mức phí hiện hành ngay trên trang thủ tục.\n\n## Những cái bẫy cần tránh\n\n- **Lừa đảo mạo danh**: kẻ gian gọi điện xưng công an, \"hướng dẫn kích hoạt\" hoặc \"cập nhật VNeID\" bằng đường link, mã QR hay một ứng dụng lạ. Nguyên tắc an toàn: chỉ tải VNeID từ kho ứng dụng chính thức, không đọc mã xác thực (OTP) hay mật khẩu cho ai, và khi được gọi điện yêu cầu làm gì trên VNeID thì gác máy, tự liên hệ công an xã, phường để hỏi lại.\n- **Trang giả**: địa chỉ chính thức là dichvucong.gov.vn; trang của tỉnh cũng có đuôi .gov.vn. Trang dịch vụ \"làm hộ giấy tờ nhanh\" có tên na ná thì không phải cổng nhà nước.\n- **Dữ liệu gốc sai**: nếu ngày sinh, quê quán trên VNeID sai so với giấy khai sinh, mọi hồ sơ online sẽ \"kế thừa\" cái sai đó. Nên sửa ở gốc trước khi cần làm thủ tục quan trọng.\n- **Mất điện thoại, đổi số**: tài khoản gắn với số điện thoại và thiết bị. Khi đổi máy hay đổi số, cần làm thủ tục chuyển theo hướng dẫn trên ứng dụng hoặc ra công an xã, phường.\n\n## Khi người nhà không quen dùng điện thoại\n\nKhông phải ai cũng tự làm được. Theo chỉ đạo của Thủ tướng, Uỷ ban nhân dân các cấp phải bố trí người và phương tiện ở Trung tâm phục vụ hành chính công để **hướng dẫn, hỗ trợ** người dân làm thủ tục trực tuyến. Với bố mẹ lớn tuổi, Vy có thể làm hai việc: đưa bố mẹ ra trung tâm của phường, xã nhờ cán bộ hỗ trợ trên chính điện thoại của bố mẹ; hoặc ngồi cùng bố mẹ làm từng bước, để bố mẹ tự nhập mật khẩu. Không nên giữ hộ mật khẩu VNeID của người khác: tài khoản ấy có giá trị như chữ ký của chính họ.\n\n> Xếp hàng chưa biến mất hẳn, nhưng nó đã chuyển chỗ: từ trước cửa cơ quan vào trong các cơ sở dữ liệu. Ai hiểu điều đó sẽ biết lúc nào nên mở điện thoại, lúc nào nên ra trung tâm hành chính, và giấy tờ nào thật ra không cần mang.",
+ "sources": [
+  {
+   "title": "Báo Luật sư Việt Nam: Người dân chỉ cung cấp thông tin một lần khi làm dịch vụ công trực tuyến (Nghị định 224/2026/NĐ-CP)",
+   "url": "https://lsvn.vn/nguoi-dan-chi-cung-cap-thong-tin-mot-lan-khi-lam-dich-vu-cong-truc-tuyen-a175243.html"
+  },
+  {
+   "title": "Báo Quốc tế: Có mấy mức độ xác thực tài khoản định danh điện tử?",
+   "url": "https://baoquocte.vn/co-may-muc-do-xac-thuc-tai-khoan-dinh-danh-dien-tu-281462.html"
+  },
+  {
+   "title": "Báo Luật sư Việt Nam: Những thủ tục hành chính người dân có thể thực hiện trên VNeID",
+   "url": "https://lsvn.vn/nhung-thu-tuc-hanh-chinh-nguoi-dan-co-the-thuc-hien-tren-vneid-a173216.html"
+  },
+  {
+   "title": "Cổng TTĐT Hà Tĩnh: Từ 15/8, công dân có VNeID mức 2 được miễn, giảm nhiều loại phí, lệ phí",
+   "url": "https://hatinh.gov.vn/vi/bai-viet/tu-158-cong-dan-co-vneid-muc-2-duoc-mien-giam-nhieu-loai-phi-le-phi"
+  },
+  {
+   "title": "Cổng TTĐT Hà Tĩnh: Cổng Dịch vụ công quốc gia tiếp nhận hơn 8,16 triệu hồ sơ trong một tháng",
+   "url": "https://hatinh.gov.vn/vi/bai-viet/cong-dich-vu-cong-quoc-gia-tiep-nhan-hon-816-trieu-ho-so-trong-mot-thang"
+  },
+  {
+   "title": "Pháp luật TP.HCM: Danh sách 25 thủ tục hành chính thiết yếu phải làm online",
+   "url": "https://plo.vn/ky-nguyen-so/tu-ngay-1-10-2025-25-thu-tuc-hanh-chinh-bat-buoc-phai-lam-online-post873231.html"
+  },
+  {
+   "title": "CafeF: Công an khuyến nghị người dân thực hiện ngay bước này với tài khoản VNeID",
+   "url": "https://cafef.vn/cong-an-khuyen-nghi-nguoi-dan-thuc-hien-ngay-buoc-nay-voi-tai-khoan-vneid-188260729070034362.chn"
+  }
+ ],
+ "unsure": [
+  "Mức 1 có tự đăng ký trên ứng dụng được và dùng cho những việc gì: viết theo hiểu biết chung, nguồn đã mở chỉ nêu định nghĩa một và hai yếu tố xác thực.",
+  "Việc đăng nhập Cổng Dịch vụ công quốc gia bằng tài khoản VNeID là cách duy nhất cho cá nhân hiện nay chưa đối chiếu được văn bản gốc (trang Hà Tĩnh về 'điểm truy cập duy nhất' không mở được).",
+  "Chỉ thị 24/CT-TTg: nguồn đã mở không nói rõ 'bắt buộc làm online' nghĩa chính xác là gì, nên bài chỉ nêu yêu cầu bố trí người hỗ trợ.",
+  "Cách đối phó lừa đảo mạo danh và việc đổi thiết bị, đổi số điện thoại viết theo khuyến cáo chung, không có văn bản hướng dẫn cụ thể trong nguồn."
+ ],
+ "connect": [
+  {
+   "id": "2026-11-26-2",
+   "why": "Bài sổ hộ khẩu giải thích số định danh, căn cước và VNeID là gì; bài này đi tiếp sang việc dùng chúng để làm thủ tục mà không phải mang giấy tờ."
+  },
+  {
+   "id": "2026-12-21-3",
+   "why": "Bài một cửa tả cảnh làm thủ tục trực tiếp ở quầy; bài này cho thấy cùng thủ tục ấy đi đường trực tuyến ra sao và khi nào vẫn phải quay về quầy."
+  },
+  {
+   "id": "2026-12-14-2",
+   "why": "Đăng ký thường trú, tạm trú trong bài cư trú là một trong những thủ tục làm được ngay trên VNeID."
+  }
+ ],
+ "check": [
+  {
+   "q": "Vì sao trước kia người dân phải mang nhiều giấy tờ đi làm thủ tục, còn bây giờ thì không cần?",
+   "a": "Vì các cơ quan không chia sẻ dữ liệu nên người dân phải mang 'bản in' của các cơ sở dữ liệu đến; nay số định danh, tài khoản VNeID và Cổng Dịch vụ công nối với nhau nên cơ quan tự tra, theo nguyên tắc chỉ cung cấp thông tin một lần."
+  },
+  {
+   "q": "Thủ tục 'toàn trình' và 'một phần' khác nhau thế nào? Cho một ví dụ vì sao có thủ tục vẫn phải đến tận nơi.",
+   "a": "Toàn trình làm trọn trên mạng từ nộp đến nhận kết quả; một phần có bước phải có mặt. Ví dụ đăng ký xe cần đưa xe đến kiểm tra số khung, số máy."
+  },
+  {
+   "q": "Bố mẹ Vy không quen dùng điện thoại nhưng cần làm thủ tục trực tuyến. Vy nên giúp thế nào cho an toàn?",
+   "a": "Đưa bố mẹ ra Trung tâm phục vụ hành chính công nhờ cán bộ hỗ trợ, hoặc ngồi cùng làm từng bước để bố mẹ tự nhập mật khẩu; không giữ hộ mật khẩu và không làm theo người gọi điện hướng dẫn qua đường link."
+  }
+ ],
+ "try": "Tuần này, mở VNeID kiểm tra tài khoản đã ở mức 2 chưa và thông tin cư trú có đúng không; rồi tìm trên Cổng Dịch vụ công một thủ tục mà cơ quan Vy giải quyết để xem nó đang là toàn trình hay một phần."
+}
