@@ -1,232 +1,344 @@
 {
- "date": "2026-12-23",
- "made": "2026-12-23T09:58:09+07:00",
+ "date": "2026-12-24",
+ "made": "2026-12-24T09:56:43+07:00",
  "items": [
   {
-   "s": "taxi-driver-2021",
-   "t": "Taxi Driver",
+   "s": "the-tragedy-of-macbeth",
+   "t": "The Tragedy of Macbeth",
    "y": "2021",
    "dir": [
-    "Kang Bo-seung"
+    "Joel Coen"
+   ],
+   "dop": [
+    "Bruno Delbonnel"
+   ],
+   "tag": "",
+   "desc": "Macbeth, the Thane of Glamis, receives a prophecy from a trio of witches that one day he will become King of Scotland. Consumed by ambition and spurred to action by his wife, Macbeth murders his king and takes the throne for himself.",
+   "min": 105,
+   "genres": [
+    "drama"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.79,
+   "tmdb": "591538",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/sq/hn/hr/y7/the%20tragedy%20of%20macbeth-1200-1200-675-675-crop-000000.jpg?v=1f322c3d7f",
+   "pal": [
+    [
+     "#030303",
+     0.254
+    ],
+    [
+     "#010101",
+     0.235
+    ],
+    [
+     "#0e0e0e",
+     0.15
+    ],
+    [
+     "#070707",
+     0.136
+    ],
+    [
+     "#cdcccb",
+     0.113
+    ],
+    [
+     "#323131",
+     0.112
+    ]
+   ],
+   "img": "films/img/the-tragedy-of-macbeth.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "gozu",
+   "t": "Gozu",
+   "y": "2003",
+   "dir": [
+    "Takashi Miike"
+   ],
+   "dop": [
+    "Kazushige Tanaka"
+   ],
+   "tag": "",
+   "desc": "Minami mistakenly kills a gangster associate of his named Brother. Almost as soon as the murder takes place, the body of the deceased man is gone, prompting Minami to conduct a search. While looking, he finds a mysterious isolated hotel where he decides to take a rest. Not only are the front desk clerks a bit strange, but even the ambiance feels unusual. Minami soon realizes he may have gotten more than he bargained ",
+   "min": 130,
+   "genres": [
+    "drama",
+    "mystery",
+    "comedy"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 3.68,
+   "tmdb": "12487",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/q3/xl/0a/ly/gozu-1200-1200-675-675-crop-000000.jpg?v=6384bf2a2d",
+   "pal": [
+    [
+     "#b34025",
+     0.225
+    ],
+    [
+     "#090909",
+     0.209
+    ],
+    [
+     "#1d0e0c",
+     0.185
+    ],
+    [
+     "#0b0a09",
+     0.157
+    ],
+    [
+     "#672917",
+     0.15
+    ],
+    [
+     "#c06e40",
+     0.073
+    ]
+   ],
+   "img": "films/img/gozu.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "healer-2014",
+   "t": "Healer",
+   "y": "2014",
+   "dir": [
+    "Kim Jin-woo",
+    "Lee Jung-sub"
    ],
    "dop": [],
-   "tag": "For the wronged victims who no one protect.",
-   "desc": "A former special forces soldier delivers revenge for victims of injustice while working for a secret organization that fronts as a taxi company.",
-   "min": 64,
+   "tag": "",
+   "desc": "A star reporter, a second-rate journalist and a man by the code name \"Healer\" are brought together by a long-buried incident that hides dark truths.",
+   "min": 200,
    "genres": [
-    "crime",
-    "drama"
+    "drama",
+    "comedy",
+    "mystery"
    ],
    "country": [
     "south-korea"
    ],
    "lang": "korean",
-   "avg": 4.19,
+   "avg": 3.8,
    "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/q6/ux/1r/v6/taxi%20driver-1200-1200-675-675-crop-000000.jpg?v=7f9806928f",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/cr/dc/d4/h6/healer-1200-1200-675-675-crop-000000.jpg?v=ae812a519b",
    "pal": [
     [
-     "#1e1b13",
-     0.217
+     "#221715",
+     0.252
     ],
     [
-     "#6e5635",
-     0.197
+     "#f2e7d9",
+     0.209
     ],
     [
-     "#392917",
-     0.18
+     "#9c6e5b",
+     0.154
     ],
     [
-     "#a98e49",
-     0.146
-    ],
-    [
-     "#53311f",
+     "#dbbeab",
      0.141
     ],
     [
-     "#e1d488",
-     0.119
-    ]
-   ],
-   "img": "films/img/taxi-driver-2021.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "hamlet-1996",
-   "t": "Hamlet",
-   "y": "1996",
-   "dir": [
-    "Kenneth Branagh"
-   ],
-   "dop": [
-    "Alex Thomson"
-   ],
-   "tag": "Something is rotten in the state of Denmark.",
-   "desc": "Hamlet, Prince of Denmark, returns home to find his father murdered and his mother now marrying the murderer... his uncle. Meanwhile, war is brewing.",
-   "min": 242,
-   "genres": [
-    "drama"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.66,
-   "tmdb": "10549",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/xf/cm/pl/g0/hamlet-1996-1200-1200-675-675-crop-000000.jpg?v=ee1e7139f0",
-   "pal": [
-    [
-     "#020205",
-     0.269
-    ],
-    [
-     "#0d0505",
-     0.2
-    ],
-    [
-     "#1c0a08",
-     0.162
-    ],
-    [
-     "#e4d7cd",
-     0.132
-    ],
-    [
-     "#33140e",
+     "#f9f4ed",
      0.125
     ],
     [
-     "#966a5b",
-     0.112
+     "#583d34",
+     0.119
     ]
    ],
-   "img": "films/img/hamlet-1996.jpg",
+   "img": "films/img/healer-2014.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "hamlet-2009",
-   "t": "Hamlet",
-   "y": "2009",
+   "s": "the-sacrament",
+   "t": "The Sacrament",
+   "y": "2013",
    "dir": [
-    "Gregory Doran"
+    "Ti West"
    ],
    "dop": [
-    "Chris Seager"
+    "Eric Robbins"
    ],
-   "tag": "To be, or not to be?",
-   "desc": "David Tennant stars in a film of the Royal Shakespeare Company's award-winning production of Shakespeare's great play. Director Gregory Doran's modern-dress production was hailed by the critics as thrilling, fast-moving and, in parts, very funny.",
-   "min": 182,
-   "genres": [
-    "drama",
-    "tv-movie"
-   ],
-   "country": [
-    "uk",
-    "japan"
-   ],
-   "lang": "english",
-   "avg": 3.73,
-   "tmdb": "28238",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/f6/5f/bl/zg/hamlet-1200-1200-675-675-crop-000000.jpg?v=9d3679c1a5",
-   "pal": [
-    [
-     "#030302",
-     0.227
-    ],
-    [
-     "#1f180e",
-     0.186
-    ],
-    [
-     "#100f0b",
-     0.158
-    ],
-    [
-     "#564737",
-     0.155
-    ],
-    [
-     "#b5aa9e",
-     0.14
-    ],
-    [
-     "#e3e3e0",
-     0.135
-    ]
-   ],
-   "img": "films/img/hamlet-2009.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "solaris-2002",
-   "t": "Solaris",
-   "y": "2002",
-   "dir": [
-    "Steven Soderbergh"
-   ],
-   "dop": [
-    "Steven Soderbergh"
-   ],
-   "tag": "How far will you go for a second chance?",
-   "desc": "A troubled psychologist is sent to investigate the crew of an isolated research station orbiting a bizarre planet.",
+   "tag": "Live as one. Die as one.",
+   "desc": "Two journalists set out to document their friend's journey to reunite with his estranged sister. They track her to an undisclosed location where they are welcomed into the remote world of \"Eden Parish,\" a self-sustained rural utopia composed of nearly two hundred members and overseen by a mysterious leader known only as \"Father.\" It quickly becomes evident to the newcomers that this paradise may not be as it seems. E",
    "min": 99,
    "genres": [
-    "science-fiction",
-    "drama",
-    "mystery"
+    "horror",
+    "thriller"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 3.23,
-   "tmdb": "2103",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/p1/3x/vi/s0/solaris-2004-1200-1200-675-675-crop-000000.jpg?v=0a5973b902",
+   "avg": 2.98,
+   "tmdb": "211067",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/xy/bf/8p/li/the-sacrament-1200-1200-675-675-crop-000000.jpg?v=c8d7566535",
    "pal": [
     [
-     "#182933",
-     0.263
+     "#1c1f1c",
+     0.252
     ],
     [
-     "#030a0e",
-     0.201
+     "#151919",
+     0.233
     ],
     [
-     "#324653",
-     0.155
+     "#384242",
+     0.162
     ],
     [
-     "#091317",
-     0.146
+     "#20282a",
+     0.132
     ],
     [
-     "#13181a",
-     0.137
+     "#2c302f",
+     0.115
     ],
     [
-     "#7b97a6",
-     0.098
+     "#525f63",
+     0.106
     ]
    ],
-   "img": "films/img/solaris-2002.jpg",
+   "img": "films/img/the-sacrament.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "our-sticky-love",
-   "t": "Our Sticky Love",
-   "y": "2026",
+   "s": "hamlet-1990",
+   "t": "Hamlet",
+   "y": "1990",
    "dir": [
-    "Kim Jang-han"
+    "Franco Zeffirelli"
    ],
-   "dop": [],
-   "tag": "No past. No proof. He's my only clue!",
-   "desc": "An ambitious prosecutor loses her memory and moves in with a boxing coach who claims to be her boyfriend. Can this sticky situation turn into real love?",
+   "dop": [
+    "David Watkin"
+   ],
+   "tag": "The extraordinary adaptation of Shakespeare's classic tale of vengeance and tragedy.",
+   "desc": "Hamlet, Prince of Denmark, finds out that his uncle Claudius killed his father to obtain the throne, and plans revenge.",
+   "min": 130,
+   "genres": [
+    "drama",
+    "history"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.15,
+   "tmdb": "10264",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/i8/et/dn/nk/6zTbBel2EKhtnh1MujxoMiQAS4A-1200-1200-675-675-crop-000000.jpg?v=e76c12fd24",
+   "pal": [
+    [
+     "#1b1b1a",
+     0.252
+    ],
+    [
+     "#474743",
+     0.211
+    ],
+    [
+     "#51524e",
+     0.197
+    ],
+    [
+     "#3b3a34",
+     0.151
+    ],
+    [
+     "#2b2b26",
+     0.102
+    ],
+    [
+     "#69635e",
+     0.086
+    ]
+   ],
+   "img": "films/img/hamlet-1990.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "ivans-childhood",
+   "t": "Ivan's Childhood",
+   "y": "1962",
+   "dir": [
+    "Andrei Tarkovsky"
+   ],
+   "dop": [
+    "Vadim Yusov"
+   ],
+   "tag": "",
+   "desc": "In WW2, twelve year old Soviet orphan Ivan Bondarev works for the Soviet army as a scout behind the German lines and strikes a friendship with three sympathetic Soviet officers.",
+   "min": 95,
+   "genres": [
+    "war",
+    "drama"
+   ],
+   "country": [
+    "ussr"
+   ],
+   "lang": "russian",
+   "avg": 4.19,
+   "tmdb": "31442",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/d4/ys/sd/m3/ivans-childhood-1200-1200-675-675-crop-000000.jpg?v=b4f29c5e9e",
+   "pal": [
+    [
+     "#090909",
+     0.248
+    ],
+    [
+     "#555555",
+     0.221
+    ],
+    [
+     "#707070",
+     0.165
+    ],
+    [
+     "#3e3e3e",
+     0.15
+    ],
+    [
+     "#242424",
+     0.117
+    ],
+    [
+     "#afafaf",
+     0.099
+    ]
+   ],
+   "img": "films/img/ivans-childhood.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "strong-woman-do-bong-soon",
+   "t": "Strong Woman Do Bong-Soon",
+   "y": "2017",
+   "dir": [
+    "Lee Hyung-min"
+   ],
+   "dop": [
+    "Lee Min-jin",
+    "Moon Se-hong"
+   ],
+   "tag": "I'm No Ordinary Woman! I am Strong!",
+   "desc": "Born with supernatural strength, Bong-soon fights evil and procures justice while getting tangled in a love triangle with her CEO boss and cop crush.",
    "min": null,
    "genres": [
     "drama",
@@ -236,419 +348,308 @@
     "south-korea"
    ],
    "lang": "korean",
-   "avg": 3.72,
+   "avg": 4.08,
    "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/1/2/8/8/6/tmdb/cZTtJVdxKPJMGn6wUlF4WzUdu2v-1200-1200-675-675-crop-000000.jpg?v=24552dd67b",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/do/o9/w4/e7/strong-1200-1200-675-675-crop-000000.jpg?v=b908c339ff",
    "pal": [
     [
-     "#2e323a",
-     0.225
+     "#574944",
+     0.212
     ],
     [
-     "#101620",
-     0.208
+     "#b6a59c",
+     0.202
     ],
     [
-     "#27252b",
-     0.186
+     "#c9c5c0",
+     0.165
     ],
     [
-     "#3c4351",
-     0.16
+     "#71746e",
+     0.155
     ],
     [
-     "#231b21",
-     0.134
+     "#a07f6f",
+     0.146
     ],
     [
-     "#a0837e",
-     0.087
+     "#dbe1e5",
+     0.12
     ]
    ],
-   "img": "films/img/our-sticky-love.jpg",
+   "img": "films/img/strong-woman-do-bong-soon.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "love-untangled",
-   "t": "Love Untangled",
-   "y": "2025",
+   "s": "bad-and-crazy",
+   "t": "Bad and Crazy",
+   "y": "2021",
    "dir": [
-    "Namkoong Sun"
+    "Yoo Sun-dong"
    ],
-   "dop": [
-    "Kim Il-yeon"
-   ],
-   "tag": "Straighten my hair, straight to your heart!",
-   "desc": "A lovestruck teen plans to win the school heartthrob by going from curly to straight hair — until a new transfer student changes everything.",
-   "min": 119,
+   "dop": [],
+   "tag": "An unlikely duo unites to regain humanity!",
+   "desc": "A superhero drama about Soo-yeol who has lived his whole life as a materialistic police detective, but changes into a champion for justice and fights against police corruption when a hidden persona called \"K\" awakens inside him.",
+   "min": 840,
    "genres": [
-    "comedy",
-    "drama",
-    "romance"
+    "crime",
+    "drama"
    ],
    "country": [
     "south-korea"
    ],
    "lang": "korean",
-   "avg": 3.7,
-   "tmdb": "1355666",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/2/4/5/1/3/6/tmdb/oBcvmHD7lbaX8RZ7NXvO05fIJef-1200-1200-675-675-crop-000000.jpg?v=f57a7e03f2",
+   "avg": 3.92,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/o9/iw/63/ao/bad%20and%20crazy-1200-1200-675-675-crop-000000.jpg?v=cad5e69c10",
    "pal": [
     [
-     "#1d2626",
-     0.232
+     "#262f3b",
+     0.234
     ],
     [
-     "#909396",
-     0.183
+     "#c5c7c5",
+     0.191
     ],
     [
-     "#b3bbc0",
-     0.164
-    ],
-    [
-     "#6f625b",
-     0.152
-    ],
-    [
-     "#404948",
-     0.137
-    ],
-    [
-     "#c3cacf",
-     0.133
-    ]
-   ],
-   "img": "films/img/love-untangled.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "romeo-juliet-2013",
-   "t": "Romeo & Juliet",
-   "y": "2013",
-   "dir": [
-    "Carlo Carlei"
-   ],
-   "dop": [
-    "David Tattersall"
-   ],
-   "tag": "The most dangerous love story ever told.",
-   "desc": "In Verona, bad blood between the Montague and Capulet families leads to much bitterness. Despite the hostility, Romeo Montague manages an invitation to a masked ball at the estate of the Capulets and meets Juliet, their daughter. The two are instantly smitten but dismayed to learn that their families are enemies. Romeo and Juliet figure out a way to pursue their romance, but Romeo is banished for his part in the slay",
-   "min": 118,
-   "genres": [
-    "romance",
-    "drama"
-   ],
-   "country": [
-    "usa",
-    "italy"
-   ],
-   "lang": "english",
-   "avg": 2.68,
-   "tmdb": "91745",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/xz/0w/f1/py/romeo-and-juliet-2013-1200-1200-675-675-crop-000000.jpg?v=45665455a7",
-   "pal": [
-    [
-     "#2d1919",
-     0.251
-    ],
-    [
-     "#722f2f",
-     0.215
-    ],
-    [
-     "#7f5e68",
-     0.141
-    ],
-    [
-     "#ceafad",
-     0.138
-    ],
-    [
-     "#b87476",
-     0.132
-    ],
-    [
-     "#dcdcd9",
-     0.123
-    ]
-   ],
-   "img": "films/img/romeo-juliet-2013.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-tale-of-zatoichi",
-   "t": "The Tale of Zatoichi",
-   "y": "1962",
-   "dir": [
-    "Kenji Misumi"
-   ],
-   "dop": [
-    "Chikashi Makiura"
-   ],
-   "tag": "",
-   "desc": "The adventures of a blind, gambling masseur and master swordsman. Zatoichi targets a yakuza-controlled village, because war with a neighbouring town's smaller gang is brewing.",
-   "min": 96,
-   "genres": [
-    "drama",
-    "adventure",
-    "action"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 3.87,
-   "tmdb": "16692",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/om/p9/4g/98/zatoichi-1200-1200-675-675-crop-000000.jpg?v=4a2c03cbd8",
-   "pal": [
-    [
-     "#0f0f0f",
-     0.212
-    ],
-    [
-     "#444444",
-     0.188
-    ],
-    [
-     "#282828",
+     "#dee1e0",
      0.178
     ],
     [
-     "#1d1d1d",
-     0.157
+     "#aa998c",
+     0.141
     ],
     [
-     "#727272",
-     0.14
+     "#6a7681",
+     0.131
     ],
     [
-     "#a7a7a7",
+     "#eff3f7",
      0.125
     ]
    ],
-   "img": "films/img/the-tale-of-zatoichi.jpg",
+   "img": "films/img/bad-and-crazy.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "to-all-the-boys-ps-i-still-love-you",
-   "t": "To All the Boys: P.S. I Still Love You",
-   "y": "2020",
+   "s": "mirror",
+   "t": "Mirror",
+   "y": "1975",
    "dir": [
-    "Michael Fimognari"
+    "Andrei Tarkovsky"
    ],
    "dop": [
-    "Michael Fimognari"
+    "Georgi Rerberg"
    ],
-   "tag": "Follow your heart like never before",
-   "desc": "Lara Jean and Peter have just taken their romance from pretend to officially real when another recipient of one of her love letters enters the picture.",
-   "min": 102,
+   "tag": "",
+   "desc": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
+   "min": 107,
    "genres": [
-    "comedy",
-    "romance"
+    "history",
+    "drama"
    ],
    "country": [
-    "usa"
+    "ussr"
    ],
-   "lang": "english",
-   "avg": 2.8,
-   "tmdb": "565426",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/qh/y9/rl/p9/to-all-the-boys-ps-i-still-love-you-1200-1200-675-675-crop-000000.jpg?v=a4548d49e5",
+   "lang": "russian",
+   "avg": 4.3,
+   "tmdb": "1396",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/gt/sk/my/oj/the-mirror-1200-1200-675-675-crop-000000.jpg?v=36e61479de",
    "pal": [
     [
-     "#040303",
-     0.212
+     "#0e171d",
+     0.248
     ],
     [
-     "#020102",
-     0.186
+     "#374e3c",
+     0.214
     ],
     [
-     "#2a1819",
-     0.183
+     "#6a8172",
+     0.155
     ],
     [
-     "#0d0608",
-     0.171
+     "#dcd9e9",
+     0.154
     ],
     [
-     "#f3b383",
-     0.134
+     "#4d6f5e",
+     0.15
     ],
     [
-     "#89483a",
-     0.113
+     "#7f9f9d",
+     0.08
     ]
    ],
-   "img": "films/img/to-all-the-boys-ps-i-still-love-you.jpg",
+   "img": "films/img/mirror.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "2001-a-space-odyssey",
-   "t": "2001: A Space Odyssey",
-   "y": "1968",
+   "s": "men-2022",
+   "t": "Men",
+   "y": "2022",
    "dir": [
-    "Stanley Kubrick"
+    "Alex Garland"
    ],
    "dop": [
-    "Geoffrey Unsworth"
+    "Rob Hardy"
    ],
-   "tag": "An epic drama of adventure and exploration.",
-   "desc": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
-   "min": 149,
+   "tag": "What haunts you will find you.",
+   "desc": "In the aftermath of a personal tragedy, Harper retreats alone to the beautiful English countryside, hoping to find a place to heal. But someone — or something — from the surrounding woods appears to be stalking her, and what begins as simmering dread becomes a fully-formed nightmare, inhabited by her darkest memories and fears.",
+   "min": 100,
    "genres": [
-    "science-fiction",
-    "adventure",
-    "mystery"
+    "fantasy",
+    "horror",
+    "thriller"
    ],
    "country": [
     "uk",
     "usa"
    ],
    "lang": "english",
-   "avg": 4.22,
-   "tmdb": "62",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/x3/fx/ae/ju/2001-space-odyssey-120-1200-1200-675-675-crop-000000.jpg?v=37a8a99963",
+   "avg": 2.82,
+   "tmdb": "780609",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/1y/fe/hb/if/men-2022-1200-1200-675-675-crop-000000.jpg?v=ed89f7e7bc",
    "pal": [
     [
-     "#08080c",
-     0.29
+     "#6d6247",
+     0.2
     ],
     [
-     "#32090d",
-     0.207
+     "#353225",
+     0.2
     ],
     [
-     "#5f5a59",
-     0.165
+     "#59513b",
+     0.169
     ],
     [
-     "#1d2834",
-     0.137
+     "#897959",
+     0.167
     ],
     [
-     "#513734",
-     0.105
+     "#4f4232",
+     0.166
     ],
     [
-     "#8293a2",
-     0.097
+     "#b3a591",
+     0.098
     ]
    ],
-   "img": "films/img/2001-a-space-odyssey.jpg",
+   "img": "films/img/men-2022.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "us-and-them-2018",
-   "t": "Us and Them",
-   "y": "2018",
+   "s": "bring-her-back",
+   "t": "Bring Her Back",
+   "y": "2025",
    "dir": [
-    "René Liu"
+    "Michael Philippou",
+    "Danny Philippou"
    ],
    "dop": [
-    "Mark Lee Ping-Bing"
+    "Aaron McLisky"
    ],
-   "tag": "",
-   "desc": "Ten years ago, on a train home during the busy Spring Festival travel period, fate brings Xiaoxiao and Jianqing together. Like many young couples, they meet, fall in love, and strive to make it work, but eventually, the harsh realities of life make them drift apart. Ten years later, they run into each other again. Will they make the most of this second chance and rekindle what they once lost?",
-   "min": 120,
+   "tag": "Family requires sacrifices.",
+   "desc": "Following the death of their father, a brother and sister are sent to live with a foster mother, only to learn that she is hiding a terrifying secret.",
+   "min": 104,
    "genres": [
-    "drama",
-    "romance"
+    "horror"
    ],
    "country": [
-    "china"
+    "australia",
+    "usa"
    ],
-   "lang": "chinese",
-   "avg": 4.14,
-   "tmdb": "508747",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/kr/0l/4u/sp/usandthem-1200-1200-675-675-crop-000000.jpg?v=8ca02c9708",
+   "lang": "english",
+   "avg": 3.68,
+   "tmdb": "1151031",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/3/7/6/2/7/tmdb/ayEo9tlBM57ICEDotqTvQLRmstu-1200-1200-675-675-crop-000000.jpg?v=ee4634046f",
    "pal": [
     [
-     "#2c1d16",
-     0.245
+     "#454033",
+     0.304
     ],
     [
-     "#aaa493",
-     0.217
-    ],
-    [
-     "#614a33",
-     0.18
-    ],
-    [
-     "#898069",
-     0.128
-    ],
-    [
-     "#42402e",
-     0.119
-    ],
-    [
-     "#c3b49f",
-     0.11
-    ]
-   ],
-   "img": "films/img/us-and-them-2018.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-hidden-blade",
-   "t": "The Hidden Blade",
-   "y": "2004",
-   "dir": [
-    "Yoji Yamada"
-   ],
-   "dop": [
-    "Mutsuo Naganuma"
-   ],
-   "tag": "",
-   "desc": "Set in 19th Century Japan a young samurai who finds himself in love with a farm girl leaves his home to begin a new life. He has to take stock of his new life when he is put to the test and ordered to kill a traitor who just happens to be his dearest friend.",
-   "min": 132,
-   "genres": [
-    "drama",
-    "romance"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 3.88,
-   "tmdb": "34019",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/ez/l7/pm/4u/yqMcZvT7ILnFseu7tXe6wb0prfy-1200-1200-675-675-crop-000000.jpg?v=bb4105f874",
-   "pal": [
-    [
-     "#0d060b",
-     0.262
-    ],
-    [
-     "#807e89",
-     0.184
-    ],
-    [
-     "#373b4b",
+     "#2d2b22",
      0.159
     ],
     [
-     "#f5f5f9",
-     0.15
+     "#5c5143",
+     0.146
     ],
     [
-     "#d5d6e2",
-     0.126
+     "#988274",
+     0.144
     ],
     [
-     "#181a25",
-     0.119
+     "#b39e92",
+     0.125
+    ],
+    [
+     "#433424",
+     0.123
     ]
    ],
-   "img": "films/img/the-hidden-blade.jpg",
+   "img": "films/img/bring-her-back.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "being-john-malkovich",
+   "t": "Being John Malkovich",
+   "y": "1999",
+   "dir": [
+    "Spike Jonze"
+   ],
+   "dop": [
+    "Lance Acord"
+   ],
+   "tag": "Ever wanted to be someone else? Now you can.",
+   "desc": "One day at work, unsuccessful puppeteer Craig finds a portal into the head of actor John Malkovich. The portal soon becomes a passion for anybody who enters its mad and controlling world of overtaking another human body.",
+   "min": 113,
+   "genres": [
+    "comedy",
+    "drama",
+    "fantasy"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 4.07,
+   "tmdb": "492",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/be/r6/i9/cw/being-john-malkovich-1200-1200-675-675-crop-000000.jpg?v=318a29f183",
+   "pal": [
+    [
+     "#181b14",
+     0.241
+    ],
+    [
+     "#a2a485",
+     0.2
+    ],
+    [
+     "#b8c6b2",
+     0.183
+    ],
+    [
+     "#7e7353",
+     0.148
+    ],
+    [
+     "#4f4c34",
+     0.125
+    ],
+    [
+     "#e2e2d3",
+     0.104
+    ]
+   ],
+   "img": "films/img/being-john-malkovich.jpg",
    "w": 640,
    "h": 360
   }
