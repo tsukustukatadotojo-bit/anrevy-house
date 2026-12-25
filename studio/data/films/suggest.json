@@ -1,20 +1,19 @@
 {
- "date": "2026-12-24",
- "made": "2026-12-24T09:56:43+07:00",
+ "date": "2026-12-25",
+ "made": "2026-12-25T09:47:05+07:00",
  "items": [
   {
-   "s": "the-tragedy-of-macbeth",
-   "t": "The Tragedy of Macbeth",
-   "y": "2021",
+   "s": "the-dropout",
+   "t": "The Dropout",
+   "y": "2022",
    "dir": [
-    "Joel Coen"
+    "Michael Showalter",
+    "Francesca Gregorini"
    ],
-   "dop": [
-    "Bruno Delbonnel"
-   ],
-   "tag": "",
-   "desc": "Macbeth, the Thane of Glamis, receives a prophecy from a trio of witches that one day he will become King of Scotland. Consumed by ambition and spurred to action by his wife, Macbeth murders his king and takes the throne for himself.",
-   "min": 105,
+   "dop": [],
+   "tag": "She had the world at the tip of her finger.",
+   "desc": "The story of Elizabeth Holmes, the enigmatic Stanford dropout who founded medical testing start-up Theranos. Lauded as a Steve Jobs for the next tech generation and once worth billions of dollars, the myth crumbled when it was revealed that none of the tech actually worked, putting thousands of people's health in grave danger.",
+   "min": 410,
    "genres": [
     "drama"
    ],
@@ -22,634 +21,641 @@
     "usa"
    ],
    "lang": "english",
-   "avg": 3.79,
-   "tmdb": "591538",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/sq/hn/hr/y7/the%20tragedy%20of%20macbeth-1200-1200-675-675-crop-000000.jpg?v=1f322c3d7f",
+   "avg": 3.8,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/44/3e/3c/h9/dropout-1200-1200-675-675-crop-000000.jpg?v=f2369f7981",
    "pal": [
     [
-     "#030303",
-     0.254
+     "#e3e5e4",
+     0.217
     ],
     [
-     "#010101",
-     0.235
-    ],
-    [
-     "#0e0e0e",
-     0.15
-    ],
-    [
-     "#070707",
-     0.136
-    ],
-    [
-     "#cdcccb",
-     0.113
-    ],
-    [
-     "#323131",
-     0.112
-    ]
-   ],
-   "img": "films/img/the-tragedy-of-macbeth.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "gozu",
-   "t": "Gozu",
-   "y": "2003",
-   "dir": [
-    "Takashi Miike"
-   ],
-   "dop": [
-    "Kazushige Tanaka"
-   ],
-   "tag": "",
-   "desc": "Minami mistakenly kills a gangster associate of his named Brother. Almost as soon as the murder takes place, the body of the deceased man is gone, prompting Minami to conduct a search. While looking, he finds a mysterious isolated hotel where he decides to take a rest. Not only are the front desk clerks a bit strange, but even the ambiance feels unusual. Minami soon realizes he may have gotten more than he bargained ",
-   "min": 130,
-   "genres": [
-    "drama",
-    "mystery",
-    "comedy"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 3.68,
-   "tmdb": "12487",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/q3/xl/0a/ly/gozu-1200-1200-675-675-crop-000000.jpg?v=6384bf2a2d",
-   "pal": [
-    [
-     "#b34025",
-     0.225
-    ],
-    [
-     "#090909",
-     0.209
-    ],
-    [
-     "#1d0e0c",
+     "#374446",
      0.185
     ],
     [
-     "#0b0a09",
-     0.157
+     "#839ba5",
+     0.184
     ],
     [
-     "#672917",
-     0.15
+     "#c8cfcf",
+     0.163
     ],
     [
-     "#c06e40",
-     0.073
-    ]
-   ],
-   "img": "films/img/gozu.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "healer-2014",
-   "t": "Healer",
-   "y": "2014",
-   "dir": [
-    "Kim Jin-woo",
-    "Lee Jung-sub"
-   ],
-   "dop": [],
-   "tag": "",
-   "desc": "A star reporter, a second-rate journalist and a man by the code name \"Healer\" are brought together by a long-buried incident that hides dark truths.",
-   "min": 200,
-   "genres": [
-    "drama",
-    "comedy",
-    "mystery"
-   ],
-   "country": [
-    "south-korea"
-   ],
-   "lang": "korean",
-   "avg": 3.8,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/cr/dc/d4/h6/healer-1200-1200-675-675-crop-000000.jpg?v=ae812a519b",
-   "pal": [
-    [
-     "#221715",
-     0.252
-    ],
-    [
-     "#f2e7d9",
-     0.209
-    ],
-    [
-     "#9c6e5b",
-     0.154
-    ],
-    [
-     "#dbbeab",
-     0.141
-    ],
-    [
-     "#f9f4ed",
-     0.125
-    ],
-    [
-     "#583d34",
-     0.119
-    ]
-   ],
-   "img": "films/img/healer-2014.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-sacrament",
-   "t": "The Sacrament",
-   "y": "2013",
-   "dir": [
-    "Ti West"
-   ],
-   "dop": [
-    "Eric Robbins"
-   ],
-   "tag": "Live as one. Die as one.",
-   "desc": "Two journalists set out to document their friend's journey to reunite with his estranged sister. They track her to an undisclosed location where they are welcomed into the remote world of \"Eden Parish,\" a self-sustained rural utopia composed of nearly two hundred members and overseen by a mysterious leader known only as \"Father.\" It quickly becomes evident to the newcomers that this paradise may not be as it seems. E",
-   "min": 99,
-   "genres": [
-    "horror",
-    "thriller"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 2.98,
-   "tmdb": "211067",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/xy/bf/8p/li/the-sacrament-1200-1200-675-675-crop-000000.jpg?v=c8d7566535",
-   "pal": [
-    [
-     "#1c1f1c",
-     0.252
-    ],
-    [
-     "#151919",
-     0.233
-    ],
-    [
-     "#384242",
-     0.162
-    ],
-    [
-     "#20282a",
-     0.132
-    ],
-    [
-     "#2c302f",
-     0.115
-    ],
-    [
-     "#525f63",
-     0.106
-    ]
-   ],
-   "img": "films/img/the-sacrament.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "hamlet-1990",
-   "t": "Hamlet",
-   "y": "1990",
-   "dir": [
-    "Franco Zeffirelli"
-   ],
-   "dop": [
-    "David Watkin"
-   ],
-   "tag": "The extraordinary adaptation of Shakespeare's classic tale of vengeance and tragedy.",
-   "desc": "Hamlet, Prince of Denmark, finds out that his uncle Claudius killed his father to obtain the throne, and plans revenge.",
-   "min": 130,
-   "genres": [
-    "drama",
-    "history"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.15,
-   "tmdb": "10264",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/i8/et/dn/nk/6zTbBel2EKhtnh1MujxoMiQAS4A-1200-1200-675-675-crop-000000.jpg?v=e76c12fd24",
-   "pal": [
-    [
-     "#1b1b1a",
-     0.252
-    ],
-    [
-     "#474743",
-     0.211
-    ],
-    [
-     "#51524e",
-     0.197
-    ],
-    [
-     "#3b3a34",
-     0.151
-    ],
-    [
-     "#2b2b26",
-     0.102
-    ],
-    [
-     "#69635e",
-     0.086
-    ]
-   ],
-   "img": "films/img/hamlet-1990.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "ivans-childhood",
-   "t": "Ivan's Childhood",
-   "y": "1962",
-   "dir": [
-    "Andrei Tarkovsky"
-   ],
-   "dop": [
-    "Vadim Yusov"
-   ],
-   "tag": "",
-   "desc": "In WW2, twelve year old Soviet orphan Ivan Bondarev works for the Soviet army as a scout behind the German lines and strikes a friendship with three sympathetic Soviet officers.",
-   "min": 95,
-   "genres": [
-    "war",
-    "drama"
-   ],
-   "country": [
-    "ussr"
-   ],
-   "lang": "russian",
-   "avg": 4.19,
-   "tmdb": "31442",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/d4/ys/sd/m3/ivans-childhood-1200-1200-675-675-crop-000000.jpg?v=b4f29c5e9e",
-   "pal": [
-    [
-     "#090909",
-     0.248
-    ],
-    [
-     "#555555",
-     0.221
-    ],
-    [
-     "#707070",
-     0.165
-    ],
-    [
-     "#3e3e3e",
-     0.15
-    ],
-    [
-     "#242424",
-     0.117
-    ],
-    [
-     "#afafaf",
-     0.099
-    ]
-   ],
-   "img": "films/img/ivans-childhood.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "strong-woman-do-bong-soon",
-   "t": "Strong Woman Do Bong-Soon",
-   "y": "2017",
-   "dir": [
-    "Lee Hyung-min"
-   ],
-   "dop": [
-    "Lee Min-jin",
-    "Moon Se-hong"
-   ],
-   "tag": "I'm No Ordinary Woman! I am Strong!",
-   "desc": "Born with supernatural strength, Bong-soon fights evil and procures justice while getting tangled in a love triangle with her CEO boss and cop crush.",
-   "min": null,
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "country": [
-    "south-korea"
-   ],
-   "lang": "korean",
-   "avg": 4.08,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/do/o9/w4/e7/strong-1200-1200-675-675-crop-000000.jpg?v=b908c339ff",
-   "pal": [
-    [
-     "#574944",
-     0.212
-    ],
-    [
-     "#b6a59c",
-     0.202
-    ],
-    [
-     "#c9c5c0",
-     0.165
-    ],
-    [
-     "#71746e",
-     0.155
-    ],
-    [
-     "#a07f6f",
+     "#aab0b0",
      0.146
     ],
     [
-     "#dbe1e5",
-     0.12
+     "#edf0f0",
+     0.105
     ]
    ],
-   "img": "films/img/strong-woman-do-bong-soon.jpg",
+   "img": "films/img/the-dropout.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "bad-and-crazy",
-   "t": "Bad and Crazy",
-   "y": "2021",
+   "s": "snow-white-a-tale-of-terror",
+   "t": "Snow White: A Tale of Terror",
+   "y": "1997",
    "dir": [
-    "Yoo Sun-dong"
-   ],
-   "dop": [],
-   "tag": "An unlikely duo unites to regain humanity!",
-   "desc": "A superhero drama about Soo-yeol who has lived his whole life as a materialistic police detective, but changes into a champion for justice and fights against police corruption when a hidden persona called \"K\" awakens inside him.",
-   "min": 840,
-   "genres": [
-    "crime",
-    "drama"
-   ],
-   "country": [
-    "south-korea"
-   ],
-   "lang": "korean",
-   "avg": 3.92,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/o9/iw/63/ao/bad%20and%20crazy-1200-1200-675-675-crop-000000.jpg?v=cad5e69c10",
-   "pal": [
-    [
-     "#262f3b",
-     0.234
-    ],
-    [
-     "#c5c7c5",
-     0.191
-    ],
-    [
-     "#dee1e0",
-     0.178
-    ],
-    [
-     "#aa998c",
-     0.141
-    ],
-    [
-     "#6a7681",
-     0.131
-    ],
-    [
-     "#eff3f7",
-     0.125
-    ]
-   ],
-   "img": "films/img/bad-and-crazy.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "mirror",
-   "t": "Mirror",
-   "y": "1975",
-   "dir": [
-    "Andrei Tarkovsky"
+    "Michael Cohn"
    ],
    "dop": [
-    "Georgi Rerberg"
+    "Mike Southon"
    ],
-   "tag": "",
-   "desc": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
-   "min": 107,
-   "genres": [
-    "history",
-    "drama"
-   ],
-   "country": [
-    "ussr"
-   ],
-   "lang": "russian",
-   "avg": 4.3,
-   "tmdb": "1396",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/gt/sk/my/oj/the-mirror-1200-1200-675-675-crop-000000.jpg?v=36e61479de",
-   "pal": [
-    [
-     "#0e171d",
-     0.248
-    ],
-    [
-     "#374e3c",
-     0.214
-    ],
-    [
-     "#6a8172",
-     0.155
-    ],
-    [
-     "#dcd9e9",
-     0.154
-    ],
-    [
-     "#4d6f5e",
-     0.15
-    ],
-    [
-     "#7f9f9d",
-     0.08
-    ]
-   ],
-   "img": "films/img/mirror.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "men-2022",
-   "t": "Men",
-   "y": "2022",
-   "dir": [
-    "Alex Garland"
-   ],
-   "dop": [
-    "Rob Hardy"
-   ],
-   "tag": "What haunts you will find you.",
-   "desc": "In the aftermath of a personal tragedy, Harper retreats alone to the beautiful English countryside, hoping to find a place to heal. But someone — or something — from the surrounding woods appears to be stalking her, and what begins as simmering dread becomes a fully-formed nightmare, inhabited by her darkest memories and fears.",
+   "tag": "The fairy tale is over.",
+   "desc": "When young Lili's mother dies in childbirth, her father remarries Lady Claudia, a woman ruled by an evil mirror with the power to make her queen of all living things. After escaping an attempt on her life, Lili finds herself lost in a dark forest, where living happily ever after seems unlikely.",
    "min": 100,
    "genres": [
-    "fantasy",
     "horror",
-    "thriller"
-   ],
-   "country": [
-    "uk",
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 2.82,
-   "tmdb": "780609",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/1y/fe/hb/if/men-2022-1200-1200-675-675-crop-000000.jpg?v=ed89f7e7bc",
-   "pal": [
-    [
-     "#6d6247",
-     0.2
-    ],
-    [
-     "#353225",
-     0.2
-    ],
-    [
-     "#59513b",
-     0.169
-    ],
-    [
-     "#897959",
-     0.167
-    ],
-    [
-     "#4f4232",
-     0.166
-    ],
-    [
-     "#b3a591",
-     0.098
-    ]
-   ],
-   "img": "films/img/men-2022.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "bring-her-back",
-   "t": "Bring Her Back",
-   "y": "2025",
-   "dir": [
-    "Michael Philippou",
-    "Danny Philippou"
-   ],
-   "dop": [
-    "Aaron McLisky"
-   ],
-   "tag": "Family requires sacrifices.",
-   "desc": "Following the death of their father, a brother and sister are sent to live with a foster mother, only to learn that she is hiding a terrifying secret.",
-   "min": 104,
-   "genres": [
-    "horror"
-   ],
-   "country": [
-    "australia",
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.68,
-   "tmdb": "1151031",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/3/7/6/2/7/tmdb/ayEo9tlBM57ICEDotqTvQLRmstu-1200-1200-675-675-crop-000000.jpg?v=ee4634046f",
-   "pal": [
-    [
-     "#454033",
-     0.304
-    ],
-    [
-     "#2d2b22",
-     0.159
-    ],
-    [
-     "#5c5143",
-     0.146
-    ],
-    [
-     "#988274",
-     0.144
-    ],
-    [
-     "#b39e92",
-     0.125
-    ],
-    [
-     "#433424",
-     0.123
-    ]
-   ],
-   "img": "films/img/bring-her-back.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "being-john-malkovich",
-   "t": "Being John Malkovich",
-   "y": "1999",
-   "dir": [
-    "Spike Jonze"
-   ],
-   "dop": [
-    "Lance Acord"
-   ],
-   "tag": "Ever wanted to be someone else? Now you can.",
-   "desc": "One day at work, unsuccessful puppeteer Craig finds a portal into the head of actor John Malkovich. The portal soon becomes a passion for anybody who enters its mad and controlling world of overtaking another human body.",
-   "min": 113,
-   "genres": [
-    "comedy",
-    "drama",
     "fantasy"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 4.07,
-   "tmdb": "492",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/be/r6/i9/cw/being-john-malkovich-1200-1200-675-675-crop-000000.jpg?v=318a29f183",
+   "avg": 3.05,
+   "tmdb": "9092",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/vs/gc/qc/y8/SnowWhiteTaleOfTerror-1200-1200-675-675-crop-000000.jpg?v=0f3e3af9ca",
    "pal": [
     [
-     "#181b14",
-     0.241
+     "#090809",
+     0.257
     ],
     [
-     "#a2a485",
-     0.2
-    ],
-    [
-     "#b8c6b2",
+     "#a8987e",
      0.183
     ],
     [
-     "#7e7353",
-     0.148
+     "#fcefda",
+     0.169
     ],
     [
-     "#4f4c34",
+     "#584a39",
+     0.153
+    ],
+    [
+     "#272922",
+     0.126
+    ],
+    [
+     "#d4e0d5",
+     0.112
+    ]
+   ],
+   "img": "films/img/snow-white-a-tale-of-terror.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "highest-2-lowest",
+   "t": "Highest 2 Lowest",
+   "y": "2025",
+   "dir": [
+    "Spike Lee"
+   ],
+   "dop": [
+    "Matthew Libatique"
+   ],
+   "tag": "All $$ ain't good $$.",
+   "desc": "When a titan music mogul is targeted with a ransom plot, he is jammed up in a life-or-death moral dilemma. A reinterpretation of Akira Kurosawa's crime thriller ‘High and Low’, now played out on the mean streets of modern day New York City.",
+   "min": 133,
+   "genres": [
+    "drama",
+    "crime"
+   ],
+   "country": [
+    "usa",
+    "japan"
+   ],
+   "lang": "english",
+   "avg": 2.75,
+   "tmdb": "1242434",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/2/5/0/3/1/tmdb/iyHhuR4jEXgOlK309LoPF51dISJ-1200-1200-675-675-crop-000000.jpg?v=42367c3410",
+   "pal": [
+    [
+     "#685a4c",
+     0.222
+    ],
+    [
+     "#161922",
+     0.217
+    ],
+    [
+     "#493c30",
+     0.161
+    ],
+    [
+     "#323131",
+     0.138
+    ],
+    [
+     "#847869",
+     0.137
+    ],
+    [
+     "#a4b0b5",
      0.125
+    ]
+   ],
+   "img": "films/img/highest-2-lowest.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "creep-2014",
+   "t": "Creep",
+   "y": "2014",
+   "dir": [
+    "Patrick Brice"
+   ],
+   "dop": [
+    "Patrick Brice"
+   ],
+   "tag": "",
+   "desc": "Looking for work, Aaron comes across a cryptic online ad: “$1,000 for the day. Filming service. Discretion is appreciated.” Low on cash and full of naiveté, he decides to go for it. He drives to a cabin in a remote mountain town where he meets Josef, his cinematic subject for the day. Josef is sincere and the project seems heartfelt, so Aaron begins to film. But as the day goes on, it becomes clear that Josef is not ",
+   "min": 78,
+   "genres": [
+    "horror",
+    "thriller"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.36,
+   "tmdb": "250574",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/p1/cu/dl/2n/creep-1200-1200-675-675-crop-000000.jpg?v=c424a3acc8",
+   "pal": [
+    [
+     "#333032",
+     0.216
     ],
     [
-     "#e2e2d3",
+     "#161518",
+     0.192
+    ],
+    [
+     "#212021",
+     0.18
+    ],
+    [
+     "#464346",
+     0.165
+    ],
+    [
+     "#292527",
+     0.152
+    ],
+    [
+     "#625f61",
+     0.095
+    ]
+   ],
+   "img": "films/img/creep-2014.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "stray-dog",
+   "t": "Stray Dog",
+   "y": "1949",
+   "dir": [
+    "Akira Kurosawa"
+   ],
+   "dop": [
+    "Asakazu Nakai"
+   ],
+   "tag": "The Suspense Filled Story of 7 Bullets!",
+   "desc": "A bad day gets worse for young detective Murakami when a pickpocket steals his gun on a hot, crowded bus. Desperate to right the wrong, he goes undercover, scavenging Tokyo’s sweltering streets for the stray dog whose desperation has led him to a life of crime. With each step, cop and criminal’s lives become more intertwined and the investigation becomes an examination of Murakami’s own dark side.",
+   "min": 122,
+   "genres": [
+    "mystery",
+    "crime",
+    "drama"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.02,
+   "tmdb": "30368",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/8r/pw/bq/ya/stray%20dog-1200-1200-675-675-crop-000000.jpg?v=8794fd3f04",
+   "pal": [
+    [
+     "#2f2f2f",
+     0.212
+    ],
+    [
+     "#a7a7a7",
+     0.188
+    ],
+    [
+     "#585858",
+     0.164
+    ],
+    [
+     "#d1d1d1",
+     0.162
+    ],
+    [
+     "#777777",
+     0.147
+    ],
+    [
+     "#eeeeee",
+     0.127
+    ]
+   ],
+   "img": "films/img/stray-dog.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "absence-of-malice",
+   "t": "Absence of Malice",
+   "y": "1981",
+   "dir": [
+    "Sydney Pollack"
+   ],
+   "dop": [
+    "Owen Roizman"
+   ],
+   "tag": "In America can a man be guilty until proven innocent?",
+   "desc": "Megan Carter is a reporter duped into running an untrue story on Michael Gallagher, a suspected racketeer. He has an alibi for the time his crime was allegedly committed—but it involves an innocent party. When he tells Carter the truth and the newspaper runs it, tragedy follows, forcing Carter to face up to the responsibilities of her job when she is confronted by Gallagher.",
+   "min": 116,
+   "genres": [
+    "drama",
+    "crime",
+    "romance"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.36,
+   "tmdb": "19429",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/8y/us/xn/cn/absence%20of%20malice-1200-1200-675-675-crop-000000.jpg?v=71f1764b36",
+   "pal": [
+    [
+     "#352b1b",
+     0.219
+    ],
+    [
+     "#84643a",
+     0.207
+    ],
+    [
+     "#412d16",
+     0.191
+    ],
+    [
+     "#21180f",
+     0.157
+    ],
+    [
+     "#564129",
+     0.135
+    ],
+    [
+     "#9c8164",
+     0.091
+    ]
+   ],
+   "img": "films/img/absence-of-malice.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-huntsman-winters-war",
+   "t": "The Huntsman: Winter's War",
+   "y": "2016",
+   "dir": [
+    "Cedric Nicolas-Troyan"
+   ],
+   "dop": [
+    "Phedon Papamichael"
+   ],
+   "tag": "The story before Snow White",
+   "desc": "As two evil sisters prepare to conquer the land, two renegades—Eric the Huntsman, who aided Snow White in defeating Ravenna in Snowwhite and the Huntsman, and his forbidden lover, Sara—set out to stop them.",
+   "min": 114,
+   "genres": [
+    "adventure",
+    "drama",
+    "action"
+   ],
+   "country": [
+    "usa",
+    "china"
+   ],
+   "lang": "english",
+   "avg": 2.61,
+   "tmdb": "290595",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/kh/gz/ec/1j/the-huntsman-winters-war-1200-1200-675-675-crop-000000.jpg?v=62f27c50ef",
+   "pal": [
+    [
+     "#305981",
+     0.203
+    ],
+    [
+     "#5f7e9e",
+     0.18
+    ],
+    [
+     "#1a324e",
+     0.179
+    ],
+    [
+     "#46607d",
+     0.167
+    ],
+    [
+     "#98b3c9",
+     0.138
+    ],
+    [
+     "#cbdeec",
+     0.132
+    ]
+   ],
+   "img": "films/img/the-huntsman-winters-war.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "true-story",
+   "t": "True Story",
+   "y": "2015",
+   "dir": [
+    "Rupert Goold"
+   ],
+   "dop": [
+    "Masanobu Takayanagi"
+   ],
+   "tag": "Some mysteries are beyond belief.",
+   "desc": "A drama centered on the relationship between journalist Michael Finkel and Christian Longo, an FBI Most Wanted List murderer who for years lived outside the U.S. under Finkel's name.",
+   "min": 99,
+   "genres": [
+    "history",
+    "crime",
+    "drama"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 2.94,
+   "tmdb": "245706",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/rb/51/fh/6r/true-story-1200-1200-675-675-crop-000000.jpg?v=486036afa6",
+   "pal": [
+    [
+     "#21201c",
+     0.263
+    ],
+    [
+     "#cbc7bd",
+     0.197
+    ],
+    [
+     "#b7ac9c",
+     0.182
+    ],
+    [
+     "#ad6a43",
+     0.147
+    ],
+    [
+     "#deddd4",
+     0.109
+    ],
+    [
+     "#862d0d",
+     0.103
+    ]
+   ],
+   "img": "films/img/true-story.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "insurgent",
+   "t": "Insurgent",
+   "y": "2015",
+   "dir": [
+    "Robert Schwentke"
+   ],
+   "dop": [
+    "Florian Ballhaus"
+   ],
+   "tag": "Defy reality.",
+   "desc": "Beatrice Prior must confront her inner demons and continue her fight against a powerful alliance which threatens to tear her society apart.",
+   "min": 119,
+   "genres": [
+    "action",
+    "science-fiction",
+    "thriller"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 2.64,
+   "tmdb": "262500",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/wu/zv/b8/v5/insurgent-1200-1200-675-675-crop-000000.jpg?v=c49a4e69c1",
+   "pal": [
+    [
+     "#010004",
+     0.24
+    ],
+    [
+     "#0c0d12",
+     0.186
+    ],
+    [
+     "#29282b",
+     0.18
+    ],
+    [
+     "#5e5958",
+     0.162
+    ],
+    [
+     "#05050b",
+     0.129
+    ],
+    [
+     "#b3aba6",
+     0.103
+    ]
+   ],
+   "img": "films/img/insurgent.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "kerala-crime-files",
+   "t": "Kerala Crime Files",
+   "y": "2023",
+   "dir": [
+    "Ahammed Khabeer"
+   ],
+   "dop": [
+    "Jithin Stanislaus"
+   ],
+   "tag": "",
+   "desc": "A sex worker's mysterious and gruesome murder in a suburban lodge called \"Grand Tourist Home\" baffles the police as the only lead they have is a fake address.",
+   "min": 144,
+   "genres": [
+    "drama",
+    "mystery",
+    "crime"
+   ],
+   "country": [
+    "india"
+   ],
+   "lang": "malayalam",
+   "avg": 3.45,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/aa/2w/4x/p3/Kerala-1200-1200-675-675-crop-000000.jpg?v=08fa2f1c5c",
+   "pal": [
+    [
+     "#372211",
+     0.221
+    ],
+    [
+     "#83755e",
+     0.214
+    ],
+    [
+     "#724d37",
+     0.163
+    ],
+    [
+     "#4c462f",
+     0.143
+    ],
+    [
+     "#ac9c8b",
+     0.134
+    ],
+    [
+     "#cec4a2",
+     0.125
+    ]
+   ],
+   "img": "films/img/kerala-crime-files.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-hunger-games",
+   "t": "The Hunger Games",
+   "y": "2012",
+   "dir": [
+    "Gary Ross"
+   ],
+   "dop": [
+    "Tom Stern"
+   ],
+   "tag": "The world will be watching.",
+   "desc": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
+   "min": 142,
+   "genres": [
+    "action",
+    "science-fiction",
+    "thriller"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.87,
+   "tmdb": "70160",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/z0/te/xv/y3/the-hunger-games-1200-1200-675-675-crop-000000.jpg?v=32b6960277",
+   "pal": [
+    [
+     "#030101",
+     0.228
+    ],
+    [
+     "#501f0b",
+     0.183
+    ],
+    [
+     "#270a04",
+     0.175
+    ],
+    [
+     "#120603",
+     0.158
+    ],
+    [
+     "#eda835",
+     0.136
+    ],
+    [
+     "#ad551d",
+     0.121
+    ]
+   ],
+   "img": "films/img/the-hunger-games.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-running-man-2025",
+   "t": "The Running Man",
+   "y": "2025",
+   "dir": [
+    "Edgar Wright"
+   ],
+   "dop": [
+    "Chung Chung-hoon"
+   ],
+   "tag": "Hunt him down.",
+   "desc": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching ",
+   "min": 136,
+   "genres": [
+    "thriller",
+    "science-fiction",
+    "action"
+   ],
+   "country": [
+    "usa",
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 3.13,
+   "tmdb": "798645",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/76/9d/qq/sn/arPneKwUK8aHXx2Q552vJSW8xzc-1200-1200-675-675-crop-000000.jpg?v=5605098ac5",
+   "pal": [
+    [
+     "#21231e",
+     0.247
+    ],
+    [
+     "#13110d",
+     0.191
+    ],
+    [
+     "#212c25",
+     0.176
+    ],
+    [
+     "#37372c",
+     0.147
+    ],
+    [
+     "#2e2e23",
+     0.136
+    ],
+    [
+     "#535952",
      0.104
     ]
    ],
-   "img": "films/img/being-john-malkovich.jpg",
+   "img": "films/img/the-running-man-2025.jpg",
    "w": 640,
    "h": 360
   }
