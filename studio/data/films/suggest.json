@@ -1,19 +1,20 @@
 {
- "date": "2026-12-25",
- "made": "2026-12-25T09:47:05+07:00",
+ "date": "2026-12-26",
+ "made": "2026-12-26T09:40:04+07:00",
  "items": [
   {
-   "s": "the-dropout",
-   "t": "The Dropout",
-   "y": "2022",
+   "s": "3-women",
+   "t": "3 Women",
+   "y": "1977",
    "dir": [
-    "Michael Showalter",
-    "Francesca Gregorini"
+    "Robert Altman"
    ],
-   "dop": [],
-   "tag": "She had the world at the tip of her finger.",
-   "desc": "The story of Elizabeth Holmes, the enigmatic Stanford dropout who founded medical testing start-up Theranos. Lauded as a Steve Jobs for the next tech generation and once worth billions of dollars, the myth crumbled when it was revealed that none of the tech actually worked, putting thousands of people's health in grave danger.",
-   "min": 410,
+   "dop": [
+    "Charles Rosher Jr."
+   ],
+   "tag": "1 Woman Became 2, 2 Women Became 3, 3 Women Became 1.",
+   "desc": "Two co-workers, one a vain woman and the other an awkward teenager, share an increasingly bizarre relationship after becoming roommates.",
+   "min": 124,
    "genres": [
     "drama"
    ],
@@ -21,641 +22,643 @@
     "usa"
    ],
    "lang": "english",
-   "avg": 3.8,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/44/3e/3c/h9/dropout-1200-1200-675-675-crop-000000.jpg?v=f2369f7981",
+   "avg": 4.14,
+   "tmdb": "41662",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/px/6l/p7/ts/3-women-1200-1200-675-675-crop-000000.jpg?v=12538be268",
    "pal": [
     [
-     "#e3e5e4",
-     0.217
+     "#514036",
+     0.231
     ],
     [
-     "#374446",
-     0.185
+     "#c9c5c3",
+     0.214
     ],
     [
-     "#839ba5",
-     0.184
+     "#959b9b",
+     0.193
     ],
     [
-     "#c8cfcf",
-     0.163
+     "#cdc6c3",
+     0.145
     ],
     [
-     "#aab0b0",
+     "#8a776a",
+     0.115
+    ],
+    [
+     "#bab3af",
+     0.103
+    ]
+   ],
+   "img": "films/img/3-women.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "goyas-ghosts",
+   "t": "Goya's Ghosts",
+   "y": "2006",
+   "dir": [
+    "Miloš Forman"
+   ],
+   "dop": [
+    "Javier Aguirresarobe"
+   ],
+   "tag": "",
+   "desc": "Painter Francisco Goya becomes involved with the Spanish Inquisition after his muse, Inés, is arrested by the church for heresy. Her family turns to him, hoping that his connection with fanatical Inquisitor Lorenzo, whom he is painting, can secure her release.",
+   "min": 114,
+   "genres": [
+    "drama",
+    "history"
+   ],
+   "country": [
+    "spain",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.23,
+   "tmdb": "11515",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/no/xl/ej/21/jqgyzHRFwQaXlDdO8gVddcnsTAd-1200-1200-675-675-crop-000000.jpg?v=80cdb980d0",
+   "pal": [
+    [
+     "#202022",
+     0.228
+    ],
+    [
+     "#9f9995",
+     0.204
+    ],
+    [
+     "#cfcbc5",
+     0.15
+    ],
+    [
+     "#413f3d",
      0.146
     ],
     [
-     "#edf0f0",
-     0.105
+     "#70675e",
+     0.145
+    ],
+    [
+     "#f2f1ee",
+     0.127
     ]
    ],
-   "img": "films/img/the-dropout.jpg",
+   "img": "films/img/goyas-ghosts.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "snow-white-a-tale-of-terror",
-   "t": "Snow White: A Tale of Terror",
-   "y": "1997",
+   "s": "anohana-the-flower-we-saw-that-day-2011",
+   "t": "AnoHana: The Flower We Saw That Day",
+   "y": "2011",
    "dir": [
-    "Michael Cohn"
+    "Tatsuyuki Nagai",
+    "Fumie Muroi"
    ],
    "dop": [
-    "Mike Southon"
-   ],
-   "tag": "The fairy tale is over.",
-   "desc": "When young Lili's mother dies in childbirth, her father remarries Lady Claudia, a woman ruled by an evil mirror with the power to make her queen of all living things. After escaping an attempt on her life, Lili finds herself lost in a dark forest, where living happily ever after seems unlikely.",
-   "min": 100,
-   "genres": [
-    "horror",
-    "fantasy"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.05,
-   "tmdb": "9092",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/vs/gc/qc/y8/SnowWhiteTaleOfTerror-1200-1200-675-675-crop-000000.jpg?v=0f3e3af9ca",
-   "pal": [
-    [
-     "#090809",
-     0.257
-    ],
-    [
-     "#a8987e",
-     0.183
-    ],
-    [
-     "#fcefda",
-     0.169
-    ],
-    [
-     "#584a39",
-     0.153
-    ],
-    [
-     "#272922",
-     0.126
-    ],
-    [
-     "#d4e0d5",
-     0.112
-    ]
-   ],
-   "img": "films/img/snow-white-a-tale-of-terror.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "highest-2-lowest",
-   "t": "Highest 2 Lowest",
-   "y": "2025",
-   "dir": [
-    "Spike Lee"
-   ],
-   "dop": [
-    "Matthew Libatique"
-   ],
-   "tag": "All $$ ain't good $$.",
-   "desc": "When a titan music mogul is targeted with a ransom plot, he is jammed up in a life-or-death moral dilemma. A reinterpretation of Akira Kurosawa's crime thriller ‘High and Low’, now played out on the mean streets of modern day New York City.",
-   "min": 133,
-   "genres": [
-    "drama",
-    "crime"
-   ],
-   "country": [
-    "usa",
-    "japan"
-   ],
-   "lang": "english",
-   "avg": 2.75,
-   "tmdb": "1242434",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/2/5/0/3/1/tmdb/iyHhuR4jEXgOlK309LoPF51dISJ-1200-1200-675-675-crop-000000.jpg?v=42367c3410",
-   "pal": [
-    [
-     "#685a4c",
-     0.222
-    ],
-    [
-     "#161922",
-     0.217
-    ],
-    [
-     "#493c30",
-     0.161
-    ],
-    [
-     "#323131",
-     0.138
-    ],
-    [
-     "#847869",
-     0.137
-    ],
-    [
-     "#a4b0b5",
-     0.125
-    ]
-   ],
-   "img": "films/img/highest-2-lowest.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "creep-2014",
-   "t": "Creep",
-   "y": "2014",
-   "dir": [
-    "Patrick Brice"
-   ],
-   "dop": [
-    "Patrick Brice"
+    "Shinji Nasu"
    ],
    "tag": "",
-   "desc": "Looking for work, Aaron comes across a cryptic online ad: “$1,000 for the day. Filming service. Discretion is appreciated.” Low on cash and full of naiveté, he decides to go for it. He drives to a cabin in a remote mountain town where he meets Josef, his cinematic subject for the day. Josef is sincere and the project seems heartfelt, so Aaron begins to film. But as the day goes on, it becomes clear that Josef is not ",
-   "min": 78,
+   "desc": "When Yadomi Jinta was a child, he was a central piece in a group of close friends. In time, however, these childhood friends drifted apart, and when they became high school students, they had long ceased to think of each other as friends. One of the friends from that group, Honma Meiko, now has a wish she asks Jinta to fulfil. The problem is, she can't remember what her wish is anymore.",
+   "min": 253,
    "genres": [
-    "horror",
-    "thriller"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.36,
-   "tmdb": "250574",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/p1/cu/dl/2n/creep-1200-1200-675-675-crop-000000.jpg?v=c424a3acc8",
-   "pal": [
-    [
-     "#333032",
-     0.216
-    ],
-    [
-     "#161518",
-     0.192
-    ],
-    [
-     "#212021",
-     0.18
-    ],
-    [
-     "#464346",
-     0.165
-    ],
-    [
-     "#292527",
-     0.152
-    ],
-    [
-     "#625f61",
-     0.095
-    ]
-   ],
-   "img": "films/img/creep-2014.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "stray-dog",
-   "t": "Stray Dog",
-   "y": "1949",
-   "dir": [
-    "Akira Kurosawa"
-   ],
-   "dop": [
-    "Asakazu Nakai"
-   ],
-   "tag": "The Suspense Filled Story of 7 Bullets!",
-   "desc": "A bad day gets worse for young detective Murakami when a pickpocket steals his gun on a hot, crowded bus. Desperate to right the wrong, he goes undercover, scavenging Tokyo’s sweltering streets for the stray dog whose desperation has led him to a life of crime. With each step, cop and criminal’s lives become more intertwined and the investigation becomes an examination of Murakami’s own dark side.",
-   "min": 122,
-   "genres": [
+    "drama",
     "mystery",
-    "crime",
-    "drama"
+    "animation"
    ],
    "country": [
     "japan"
    ],
    "lang": "japanese",
-   "avg": 4.02,
-   "tmdb": "30368",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/8r/pw/bq/ya/stray%20dog-1200-1200-675-675-crop-000000.jpg?v=8794fd3f04",
-   "pal": [
-    [
-     "#2f2f2f",
-     0.212
-    ],
-    [
-     "#a7a7a7",
-     0.188
-    ],
-    [
-     "#585858",
-     0.164
-    ],
-    [
-     "#d1d1d1",
-     0.162
-    ],
-    [
-     "#777777",
-     0.147
-    ],
-    [
-     "#eeeeee",
-     0.127
-    ]
-   ],
-   "img": "films/img/stray-dog.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "absence-of-malice",
-   "t": "Absence of Malice",
-   "y": "1981",
-   "dir": [
-    "Sydney Pollack"
-   ],
-   "dop": [
-    "Owen Roizman"
-   ],
-   "tag": "In America can a man be guilty until proven innocent?",
-   "desc": "Megan Carter is a reporter duped into running an untrue story on Michael Gallagher, a suspected racketeer. He has an alibi for the time his crime was allegedly committed—but it involves an innocent party. When he tells Carter the truth and the newspaper runs it, tragedy follows, forcing Carter to face up to the responsibilities of her job when she is confronted by Gallagher.",
-   "min": 116,
-   "genres": [
-    "drama",
-    "crime",
-    "romance"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.36,
-   "tmdb": "19429",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/8y/us/xn/cn/absence%20of%20malice-1200-1200-675-675-crop-000000.jpg?v=71f1764b36",
-   "pal": [
-    [
-     "#352b1b",
-     0.219
-    ],
-    [
-     "#84643a",
-     0.207
-    ],
-    [
-     "#412d16",
-     0.191
-    ],
-    [
-     "#21180f",
-     0.157
-    ],
-    [
-     "#564129",
-     0.135
-    ],
-    [
-     "#9c8164",
-     0.091
-    ]
-   ],
-   "img": "films/img/absence-of-malice.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-huntsman-winters-war",
-   "t": "The Huntsman: Winter's War",
-   "y": "2016",
-   "dir": [
-    "Cedric Nicolas-Troyan"
-   ],
-   "dop": [
-    "Phedon Papamichael"
-   ],
-   "tag": "The story before Snow White",
-   "desc": "As two evil sisters prepare to conquer the land, two renegades—Eric the Huntsman, who aided Snow White in defeating Ravenna in Snowwhite and the Huntsman, and his forbidden lover, Sara—set out to stop them.",
-   "min": 114,
-   "genres": [
-    "adventure",
-    "drama",
-    "action"
-   ],
-   "country": [
-    "usa",
-    "china"
-   ],
-   "lang": "english",
-   "avg": 2.61,
-   "tmdb": "290595",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/kh/gz/ec/1j/the-huntsman-winters-war-1200-1200-675-675-crop-000000.jpg?v=62f27c50ef",
-   "pal": [
-    [
-     "#305981",
-     0.203
-    ],
-    [
-     "#5f7e9e",
-     0.18
-    ],
-    [
-     "#1a324e",
-     0.179
-    ],
-    [
-     "#46607d",
-     0.167
-    ],
-    [
-     "#98b3c9",
-     0.138
-    ],
-    [
-     "#cbdeec",
-     0.132
-    ]
-   ],
-   "img": "films/img/the-huntsman-winters-war.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "true-story",
-   "t": "True Story",
-   "y": "2015",
-   "dir": [
-    "Rupert Goold"
-   ],
-   "dop": [
-    "Masanobu Takayanagi"
-   ],
-   "tag": "Some mysteries are beyond belief.",
-   "desc": "A drama centered on the relationship between journalist Michael Finkel and Christian Longo, an FBI Most Wanted List murderer who for years lived outside the U.S. under Finkel's name.",
-   "min": 99,
-   "genres": [
-    "history",
-    "crime",
-    "drama"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 2.94,
-   "tmdb": "245706",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/rb/51/fh/6r/true-story-1200-1200-675-675-crop-000000.jpg?v=486036afa6",
-   "pal": [
-    [
-     "#21201c",
-     0.263
-    ],
-    [
-     "#cbc7bd",
-     0.197
-    ],
-    [
-     "#b7ac9c",
-     0.182
-    ],
-    [
-     "#ad6a43",
-     0.147
-    ],
-    [
-     "#deddd4",
-     0.109
-    ],
-    [
-     "#862d0d",
-     0.103
-    ]
-   ],
-   "img": "films/img/true-story.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "insurgent",
-   "t": "Insurgent",
-   "y": "2015",
-   "dir": [
-    "Robert Schwentke"
-   ],
-   "dop": [
-    "Florian Ballhaus"
-   ],
-   "tag": "Defy reality.",
-   "desc": "Beatrice Prior must confront her inner demons and continue her fight against a powerful alliance which threatens to tear her society apart.",
-   "min": 119,
-   "genres": [
-    "action",
-    "science-fiction",
-    "thriller"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 2.64,
-   "tmdb": "262500",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/wu/zv/b8/v5/insurgent-1200-1200-675-675-crop-000000.jpg?v=c49a4e69c1",
-   "pal": [
-    [
-     "#010004",
-     0.24
-    ],
-    [
-     "#0c0d12",
-     0.186
-    ],
-    [
-     "#29282b",
-     0.18
-    ],
-    [
-     "#5e5958",
-     0.162
-    ],
-    [
-     "#05050b",
-     0.129
-    ],
-    [
-     "#b3aba6",
-     0.103
-    ]
-   ],
-   "img": "films/img/insurgent.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "kerala-crime-files",
-   "t": "Kerala Crime Files",
-   "y": "2023",
-   "dir": [
-    "Ahammed Khabeer"
-   ],
-   "dop": [
-    "Jithin Stanislaus"
-   ],
-   "tag": "",
-   "desc": "A sex worker's mysterious and gruesome murder in a suburban lodge called \"Grand Tourist Home\" baffles the police as the only lead they have is a fake address.",
-   "min": 144,
-   "genres": [
-    "drama",
-    "mystery",
-    "crime"
-   ],
-   "country": [
-    "india"
-   ],
-   "lang": "malayalam",
-   "avg": 3.45,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/aa/2w/4x/p3/Kerala-1200-1200-675-675-crop-000000.jpg?v=08fa2f1c5c",
-   "pal": [
-    [
-     "#372211",
-     0.221
-    ],
-    [
-     "#83755e",
-     0.214
-    ],
-    [
-     "#724d37",
-     0.163
-    ],
-    [
-     "#4c462f",
-     0.143
-    ],
-    [
-     "#ac9c8b",
-     0.134
-    ],
-    [
-     "#cec4a2",
-     0.125
-    ]
-   ],
-   "img": "films/img/kerala-crime-files.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-hunger-games",
-   "t": "The Hunger Games",
-   "y": "2012",
-   "dir": [
-    "Gary Ross"
-   ],
-   "dop": [
-    "Tom Stern"
-   ],
-   "tag": "The world will be watching.",
-   "desc": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
-   "min": 142,
-   "genres": [
-    "action",
-    "science-fiction",
-    "thriller"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
    "avg": 3.87,
-   "tmdb": "70160",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/z0/te/xv/y3/the-hunger-games-1200-1200-675-675-crop-000000.jpg?v=32b6960277",
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/w3/gm/3z/4g/anohana-1200-1200-675-675-crop-000000.jpg?v=9989c385f5",
    "pal": [
     [
-     "#030101",
-     0.228
+     "#162712",
+     0.227
     ],
     [
-     "#501f0b",
-     0.183
-    ],
-    [
-     "#270a04",
+     "#5e8243",
      0.175
     ],
     [
-     "#120603",
-     0.158
+     "#7bbc60",
+     0.171
     ],
     [
-     "#eda835",
-     0.136
+     "#22451b",
+     0.16
     ],
     [
-     "#ad551d",
-     0.121
+     "#3e5028",
+     0.154
+    ],
+    [
+     "#c1d4a1",
+     0.113
     ]
    ],
-   "img": "films/img/the-hunger-games.jpg",
+   "img": "films/img/anohana-the-flower-we-saw-that-day-2011.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "the-running-man-2025",
-   "t": "The Running Man",
-   "y": "2025",
+   "s": "when-marnie-was-there",
+   "t": "When Marnie Was There",
+   "y": "2014",
    "dir": [
-    "Edgar Wright"
+    "Hiromasa Yonebayashi"
    ],
    "dop": [
-    "Chung Chung-hoon"
+    "Atsushi Okui"
    ],
-   "tag": "Hunt him down.",
-   "desc": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching ",
-   "min": 136,
+   "tag": "Promise we'll remain a secret, forever.",
+   "desc": "Upon being sent to live with relatives in the countryside due to an illness, an emotionally distant adolescent girl becomes obsessed with an abandoned mansion and infatuated with a girl who lives there - a girl who may or may not be real.",
+   "min": 103,
    "genres": [
-    "thriller",
-    "science-fiction",
-    "action"
+    "drama",
+    "family",
+    "animation"
    ],
    "country": [
-    "usa",
-    "uk"
+    "japan"
    ],
-   "lang": "english",
-   "avg": 3.13,
-   "tmdb": "798645",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/76/9d/qq/sn/arPneKwUK8aHXx2Q552vJSW8xzc-1200-1200-675-675-crop-000000.jpg?v=5605098ac5",
+   "lang": "japanese",
+   "avg": 3.92,
+   "tmdb": "242828",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/c3/eb/f4/dg/when-marnie-was-there-1200-1200-675-675-crop-000000.jpg?v=7843c2fb78",
    "pal": [
     [
-     "#21231e",
-     0.247
+     "#334739",
+     0.206
     ],
     [
-     "#13110d",
-     0.191
-    ],
-    [
-     "#212c25",
+     "#546856",
      0.176
     ],
     [
-     "#37372c",
+     "#3a6449",
+     0.171
+    ],
+    [
+     "#768872",
+     0.166
+    ],
+    [
+     "#d8c9af",
+     0.143
+    ],
+    [
+     "#94b2a4",
+     0.138
+    ]
+   ],
+   "img": "films/img/when-marnie-was-there.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "caravaggio",
+   "t": "Caravaggio",
+   "y": "1986",
+   "dir": [
+    "Derek Jarman"
+   ],
+   "dop": [
+    "Gabriel Beristain"
+   ],
+   "tag": "His passion came with a price.",
+   "desc": "A retelling of the life of the celebrated 17th-century Baroque painter Michelangelo Merisi da Caravaggio through his brilliant, nearly blasphemous paintings and his flirtations with the underworld.",
+   "min": 93,
+   "genres": [
+    "history",
+    "romance",
+    "drama"
+   ],
+   "country": [
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 3.55,
+   "tmdb": "20537",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/gg/dr/1r/60/caravaggio-1200-1200-675-675-crop-000000.jpg?v=ae174ccb50",
+   "pal": [
+    [
+     "#a68a68",
+     0.235
+    ],
+    [
+     "#1d1806",
+     0.232
+    ],
+    [
+     "#947653",
+     0.164
+    ],
+    [
+     "#3c2e13",
+     0.146
+    ],
+    [
+     "#6f4c23",
+     0.13
+    ],
+    [
+     "#b79f7d",
+     0.092
+    ]
+   ],
+   "img": "films/img/caravaggio.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "bocchi-the-rock",
+   "t": "BOCCHI THE ROCK!",
+   "y": "2022",
+   "dir": [
+    "Keiichiro Saito",
+    "Yoshiyuki Fujiwara"
+   ],
+   "dop": [
+    "Tsubasa Kanamori"
+   ],
+   "tag": "",
+   "desc": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true.",
+   "min": 288,
+   "genres": [
+    "comedy",
+    "animation"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.29,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ew/ua/tk/z9/bocchi-1200-1200-675-675-crop-000000.jpg?v=cdf00dc466",
+   "pal": [
+    [
+     "#7fc4f0",
+     0.239
+    ],
+    [
+     "#f0b9bd",
+     0.223
+    ],
+    [
+     "#544d58",
+     0.213
+    ],
+    [
+     "#abcff2",
+     0.143
+    ],
+    [
+     "#dbe2ee",
+     0.106
+    ],
+    [
+     "#a49cc6",
+     0.077
+    ]
+   ],
+   "img": "films/img/bocchi-the-rock.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "roma",
+   "t": "Roma",
+   "y": "1972",
+   "dir": [
+    "Federico Fellini"
+   ],
+   "dop": [
+    "Giuseppe Rotunno"
+   ],
+   "tag": "The fall of the Roman Empire 1931-1972.",
+   "desc": "A virtually plotless, gaudy, impressionistic portrait of Rome through the eyes of one of its most famous citizens.",
+   "min": 120,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "country": [
+    "france",
+    "italy"
+   ],
+   "lang": "italian",
+   "avg": 3.86,
+   "tmdb": "11035",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ah/bp/gq/zj/roma-1200-1200-675-675-crop-000000.jpg?v=1921fd58f8",
+   "pal": [
+    [
+     "#181a15",
+     0.226
+    ],
+    [
+     "#666944",
+     0.206
+    ],
+    [
+     "#daf0af",
+     0.173
+    ],
+    [
+     "#493a27",
+     0.168
+    ],
+    [
+     "#322f22",
+     0.146
+    ],
+    [
+     "#c0cb86",
+     0.08
+    ]
+   ],
+   "img": "films/img/roma.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "psycho",
+   "t": "Psycho",
+   "y": "1960",
+   "dir": [
+    "Alfred Hitchcock"
+   ],
+   "dop": [
+    "John L. Russell"
+   ],
+   "tag": "A new and altogether different screen excitement!",
+   "desc": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.",
+   "min": 109,
+   "genres": [
+    "mystery",
+    "thriller",
+    "horror"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 4.3,
+   "tmdb": "539",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/0o/2e/y3/39/psycho-1200-1200-675-675-crop-000000.jpg?v=f3bb2c1d1d",
+   "pal": [
+    [
+     "#333333",
+     0.216
+    ],
+    [
+     "#0e0e0e",
+     0.195
+    ],
+    [
+     "#181818",
+     0.189
+    ],
+    [
+     "#414141",
+     0.137
+    ],
+    [
+     "#565656",
+     0.133
+    ],
+    [
+     "#212121",
+     0.13
+    ]
+   ],
+   "img": "films/img/psycho.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-music-man",
+   "t": "The Music Man",
+   "y": "1962",
+   "dir": [
+    "Morton DaCosta"
+   ],
+   "dop": [
+    "Robert Burks"
+   ],
+   "tag": "The story of that man and his 76 trombones, and the wonderful, wonderful tune he played on every heart in town!",
+   "desc": "Traveling con artist Harold Hill targets the naïve residents of a small town in 1910s Iowa by posing as a boys' bandleader to raise money before he can skip town.",
+   "min": 151,
+   "genres": [
+    "comedy",
+    "romance",
+    "music"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.65,
+   "tmdb": "13671",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/pn/zz/by/rw/music-man-1200-1200-675-675-crop-000000.jpg?v=776eff3e44",
+   "pal": [
+    [
+     "#1c1414",
+     0.214
+    ],
+    [
+     "#301d1d",
+     0.207
+    ],
+    [
+     "#845c5a",
+     0.184
+    ],
+    [
+     "#5e3b39",
+     0.18
+    ],
+    [
+     "#4c201d",
+     0.114
+    ],
+    [
+     "#af9291",
+     0.101
+    ]
+   ],
+   "img": "films/img/the-music-man.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "stay",
+   "t": "Stay",
+   "y": "2005",
+   "dir": [
+    "Marc Forster"
+   ],
+   "dop": [
+    "Roberto Schaefer"
+   ],
+   "tag": "Between the worlds of the living and the dead there is a place you're not supposed to stay.",
+   "desc": "Psychiatrist Sam Foster has a new patient, Henry Letham, who claims to be suicidal. In trying to diagnose him, Sam visits Henry's prior therapist and also finds Henry's mother -- even though Henry has said that he murdered both of his parents. As reality starts to contradict fact, Sam spirals into an unstable mental state. Then he finds a clue as to how and when Henry may try to kill himself, and races to try to stop",
+   "min": 99,
+   "genres": [
+    "drama",
+    "mystery",
+    "thriller"
+   ],
+   "country": [
+    "switzerland",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.63,
+   "tmdb": "8066",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/tv/er/pz/gd/stay-1200-1200-675-675-crop-000000.jpg?v=e4e35186d2",
+   "pal": [
+    [
+     "#0f070c",
+     0.301
+    ],
+    [
+     "#53361b",
+     0.17
+    ],
+    [
+     "#855c2a",
+     0.163
+    ],
+    [
+     "#301b12",
      0.147
     ],
     [
-     "#2e2e23",
-     0.136
+     "#6e461f",
+     0.135
     ],
     [
-     "#535952",
-     0.104
+     "#c09b6b",
+     0.085
     ]
    ],
-   "img": "films/img/the-running-man-2025.jpg",
+   "img": "films/img/stay.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-band-wagon",
+   "t": "The Band Wagon",
+   "y": "1953",
+   "dir": [
+    "Vincente Minnelli"
+   ],
+   "dop": [
+    "Harry Jackson"
+   ],
+   "tag": "Get Aboard!",
+   "desc": "A Broadway artiste turns a faded film star's comeback vehicle into an artsy flop.",
+   "min": 112,
+   "genres": [
+    "comedy",
+    "romance",
+    "music"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.83,
+   "tmdb": "29376",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/8p/7c/xb/pd/bud4H3I6X9b9HIcilAb33k6mNES-1200-1200-675-675-crop-000000.jpg?v=7b83247f18",
+   "pal": [
+    [
+     "#393033",
+     0.231
+    ],
+    [
+     "#745a64",
+     0.198
+    ],
+    [
+     "#624b52",
+     0.193
+    ],
+    [
+     "#826975",
+     0.171
+    ],
+    [
+     "#917983",
+     0.117
+    ],
+    [
+     "#673032",
+     0.092
+    ]
+   ],
+   "img": "films/img/the-band-wagon.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "whisper-of-the-heart",
+   "t": "Whisper of the Heart",
+   "y": "1995",
+   "dir": [
+    "Yoshifumi Kondo"
+   ],
+   "dop": [
+    "Atsushi Okui"
+   ],
+   "tag": "I found someone I like.",
+   "desc": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
+   "min": 111,
+   "genres": [
+    "drama",
+    "animation",
+    "family"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.19,
+   "tmdb": "37797",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ut/1u/0e/hi/whisper-of-heart-1200-1200-675-675-crop-000000.jpg?v=520f183aff",
+   "pal": [
+    [
+     "#bc8454",
+     0.261
+    ],
+    [
+     "#1f202a",
+     0.252
+    ],
+    [
+     "#3f312e",
+     0.159
+    ],
+    [
+     "#aa9c67",
+     0.125
+    ],
+    [
+     "#cacea9",
+     0.117
+    ],
+    [
+     "#a9533e",
+     0.086
+    ]
+   ],
+   "img": "films/img/whisper-of-the-heart.jpg",
    "w": 640,
    "h": 360
   }
