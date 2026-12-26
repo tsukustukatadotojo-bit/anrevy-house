@@ -846,7 +846,7 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 541,
+  "total": 540,
   "items": [
    {
     "t": "The Empire Strikes Back",
@@ -854,8 +854,8 @@
     "s": "the-empire-strikes-back",
     "f": "50713",
     "k": "26f93976",
-    "p": "https://m.media-amazon.com/images/M/MV5BMTkxNGFlNDktZmJkNC00MDdhLTg0MTEtZjZiYWI3MGE5NWIwXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BMTkxNGFlNDktZmJkNC00MDdhLTg0MTEtZjZiYWI3MGE5NWIwXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "No Country for Old Men",
@@ -895,8 +895,8 @@
     "s": "bocchi-the-rock",
     "f": "967485",
     "k": "4fad023f",
-    "p": "https://m.media-amazon.com/images/M/MV5BOWI1MzA5YTMtNDZiYy00M2Q2LTgxNzQtZTE1MGJmMDhhZWI3XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BOWI1MzA5YTMtNDZiYy00M2Q2LTgxNzQtZTE1MGJmMDhhZWI3XkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "AnoHana: The Flower We Saw That Day",
@@ -904,8 +904,8 @@
     "s": "anohana-the-flower-we-saw-that-day-2011",
     "f": "608908",
     "k": "2d40a605",
-    "p": "https://m.media-amazon.com/images/M/MV5BMjc3ODU0ZTctNDgzYS00OWM2LTk0MGQtMzJiZmE1OTFjZTdkXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BMjc3ODU0ZTctNDgzYS00OWM2LTk0MGQtMzJiZmE1OTFjZTdkXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "The Fly",
@@ -3469,14 +3469,6 @@
     "pc": 1
    },
    {
-    "t": "The Color of Pomegranates",
-    "y": "1969",
-    "s": "the-color-of-pomegranates",
-    "f": "35421",
-    "k": "e2b73872",
-    "pc": 1
-   },
-   {
     "t": "Your Eyes Tell",
     "y": "2020",
     "s": "your-eyes-tell",
@@ -5306,5 +5298,5 @@
    }
   ]
  },
- "updated": "2026-12-26T08:38:26Z"
+ "updated": "2026-12-26T14:49:56Z"
 }

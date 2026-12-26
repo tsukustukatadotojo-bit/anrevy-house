@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "made": "2026-12-26T15:39:09+07:00",
+ "made": "2026-12-26T21:50:51+07:00",
  "by": "studio-sync",
  "items": [
   {
@@ -12,17 +12,21 @@
    "maker_full": "Peter Paul Rubens (Flemish, 1577–1640)",
    "year": "c. 1620–25",
    "place": "Cleveland Museum of Art, Hoa Kỳ",
-   "origin": "Flanders",
-   "medium": "oil on wood",
-   "style": "European Painting and Sculpture",
+   "origin": "người Flanders",
+   "medium": "dầu trên gỗ",
+   "style": "Hội họa và điêu khắc châu Âu",
    "img": "img/cma-125247.jpg",
    "full": "img/cma-125247.jpg",
    "url": "https://clevelandart.org/art/1947.207",
    "rights": "CC0 · Open Access — Cleveland Museum of Art",
    "en": "Isabella Brant was Rubens’s first wife. He painted her many times in many different ways before she died at the age of 35 (she is a model for a nymph in the other work by Rubens in this room). This intimate portrait, painted at least five years before her death, suggests the close relationship between the painter and sitter through the warm palette, the luscious brushstrokes, and her lively expression.",
    "img_src": "https://openaccess-cdn.clevelandart.org/1947.207/1947.207_print.jpg",
-   "vi": "",
-   "tr": "google"
+   "vi": "Isabella Brant là người vợ đầu tiên của Rubens. Ông đã vẽ cô ấy nhiều lần theo nhiều cách khác nhau trước khi cô ấy qua đời ở tuổi 35 (cô ấy là hình mẫu cho một nữ thần trong tác phẩm khác của Rubens trong căn phòng này). Bức chân dung thân mật này, được vẽ ít nhất 5 năm trước khi bà qua đời, gợi ý mối quan hệ chặt chẽ giữa họa sĩ và người trông trẻ qua bảng màu ấm áp, những nét vẽ quyến rũ và biểu cảm sống động của bà.",
+   "tr": "google",
+   "title_vi": "Chân dung Isabella Brant",
+   "medium_en": "oil on wood",
+   "style_en": "European Painting and Sculpture",
+   "origin_en": "Flanders"
   },
   {
    "id": "cma-160300",
@@ -33,17 +37,21 @@
    "maker_full": "Katsushika Ōi (Japanese, c. 1800-after 1857)",
    "year": "1840s",
    "place": "Cleveland Museum of Art, Hoa Kỳ",
-   "origin": "Japan, Edo period (1615–1868)",
-   "medium": "hanging scroll; ink, color, and gold on silk",
-   "style": "Japanese Art",
+   "origin": "Nhật Bản, thời Edo (1615–1868)",
+   "medium": "cuộn treo; mực, màu và vàng trên lụa",
+   "style": "Nghệ Thuật Nhật Bản",
    "img": "img/cma-160300.jpg",
    "full": "img/cma-160300.jpg",
    "url": "https://clevelandart.org/art/1998.178",
    "rights": "CC0 · Open Access — Cleveland Museum of Art",
    "en": "Ukiyo-e artists’ subject matter extended to popular literature. Katsushika Ōi used color to great effect in her gruesome version of an episode from a 14th-century Chinese novel, Romance of the Three Kingdoms. Ōi portrayed the passage in which legendary 3rd-century military leader Guan Yu undergoes a bone scraping to remove poisons received from an arrow wound. In this sensationalist portrayal, Guan Yu’s attendants cower at the sight of his bloody arm while he remains unflinchingly focused on his game. As a woman, Ōi was an outlier in her era, but her talent was allowed to shine due to collaboration with her father, Katsushika Hokusai (1760–1849), the famed designer of the print known as The Great Wave .",
    "img_src": "https://openaccess-cdn.clevelandart.org/1998.178/1998.178_print.jpg",
-   "vi": "",
-   "tr": "google"
+   "vi": "Chủ đề của các nghệ sĩ Ukiyo-e mở rộng sang văn học đại chúng. Katsushika Ōi đã sử dụng màu sắc để tạo hiệu ứng tuyệt vời trong phiên bản khủng khiếp của một tập trong tiểu thuyết Trung Quốc thế kỷ 14, Tam Quốc Chí. Ōi miêu tả đoạn văn trong đó nhà lãnh đạo quân sự huyền thoại thế kỷ thứ 3 Quan Vũ trải qua quá trình cạo xương để loại bỏ chất độc từ vết thương do mũi tên. Trong miêu tả giật gân này, những người hầu cận của Quan Vũ thu mình lại khi nhìn thấy cánh tay đẫm máu của ông trong khi ông vẫn thản nhiên tập trung vào trò chơi của mình. Là phụ nữ, Ōi là một người ngoại lệ trong thời đại của mình, nhưng tài năng của cô đã được tỏa sáng nhờ sự cộng tác với cha cô, Katsushika Hokusai (1760–1849), nhà thiết kế in ấn nổi tiếng với cái tên The Great Wave.",
+   "tr": "google",
+   "title_vi": "Hoạt động trên cánh tay của Quan Vũ",
+   "medium_en": "hanging scroll; ink, color, and gold on silk",
+   "style_en": "Japanese Art",
+   "origin_en": "Japan, Edo period (1615–1868)"
   },
   {
    "id": "potd-2026-12-26",
@@ -59,8 +67,9 @@
    "rights": "CC BY-SA 4.0 · Giles Laurent — Wikimedia Commons (ghi nguồn khi dùng lại)",
    "en": "Baby wild alpine ibex at Creux du Van with snow",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "vi": "",
-   "tr": "google"
+   "vi": "Bò rừng núi non hoang dã ở Creux du Van với tuyết",
+   "tr": "google",
+   "title_vi": "021 Wild Baby Alpine Ibex Creux du Van Ảnh của Giles Laurent"
   },
   {
    "id": "cma-125103",
@@ -71,17 +80,21 @@
    "maker_full": "Tilman Riemenschneider (German, active Würzburg, c. 1460–1531)",
    "year": "c. 1495",
    "place": "Cleveland Museum of Art, Hoa Kỳ",
-   "origin": "Germany, Würzburg, late 15th Century",
-   "medium": "alabaster, traces of polychromy",
-   "style": "Medieval Art",
+   "origin": "Đức, Würzburg, cuối thế kỷ 15",
+   "medium": "thạch cao, dấu vết đa sắc",
+   "style": "Nghệ Thuật Thời Trung Cổ",
    "img": "img/cma-125103.jpg",
    "full": "img/cma-125103.jpg",
    "url": "https://clevelandart.org/art/1946.82",
    "rights": "CC0 · Open Access — Cleveland Museum of Art",
    "en": "This statue shows an important moment from a story about Saint Jerome. One day Jerome encountered a hurt lion. He removed a thorn from its paw, and the grateful animal became Jerome’s lifelong companion. \n\nThis sculpture is made of alabaster, a soft stone suited for carving fine detail. Look closely! You can see flecks of paint and gold from when it was originally painted. Conservators looked at this sculpture under a microscope and found that the lion once had a red mouth, yellow fur, and black claws.",
    "img_src": "https://openaccess-cdn.clevelandart.org/1946.82/1946.82_print.jpg",
-   "vi": "",
-   "tr": "google"
+   "vi": "Bức tượng này thể hiện một khoảnh khắc quan trọng trong câu chuyện về Thánh Jerome. Một ngày nọ, Jerome gặp một con sư tử bị thương. Anh ta gỡ bỏ một chiếc gai khỏi chân nó và con vật biết ơn đã trở thành người bạn đồng hành suốt đời của Jerome. \n\nTác phẩm điêu khắc này được làm bằng thạch cao, một loại đá mềm thích hợp để chạm khắc các chi tiết tinh xảo. Hãy nhìn kỹ! Bạn có thể thấy những vệt sơn và vàng từ khi nó được sơn ban đầu. Các nhà bảo tồn đã xem xét tác phẩm điêu khắc này dưới kính hiển vi và phát hiện ra rằng con sư tử từng có miệng màu đỏ, bộ lông màu vàng và móng vuốt màu đen.",
+   "tr": "google",
+   "title_vi": "Thánh Jerome và Sư tử (Từ Nhà thờ Thánh Peter cũ ở Erfurt)",
+   "medium_en": "alabaster, traces of polychromy",
+   "style_en": "Medieval Art",
+   "origin_en": "Germany, Würzburg, late 15th Century"
   },
   {
    "id": "cma-324444",
@@ -92,17 +105,21 @@
    "maker_full": "Édouard Manet (French, 1832–1883)",
    "year": "1874",
    "place": "Cleveland Museum of Art, Hoa Kỳ",
-   "origin": "France",
-   "medium": "gillotage",
-   "style": "Prints",
+   "origin": "Pháp",
+   "medium": "mang thai",
+   "style": "Bản in",
    "img": "img/cma-324444.jpg",
    "full": "img/cma-324444.jpg",
    "url": "https://clevelandart.org/art/2019.57",
    "rights": "CC0 · Open Access — Cleveland Museum of Art",
    "en": "This print by Édouard Manet depicts the Café Guerbois, a gathering place for Impressionist artists in 19th-century Paris. Although best known for his paintings, the artist was an avid printmaker throughout his entire career. Here, he experimented with gillotage —a new technique at the time—to suggest the quick, sketchy lines of drawing, making the image appear as if it had been created quickly and spontaneously.",
    "img_src": "https://openaccess-cdn.clevelandart.org/2019.57/2019.57_print.jpg",
-   "vi": "",
-   "tr": "google"
+   "vi": "Bản in này của Édouard Manet mô tả Café Guerbois, nơi tụ tập của các nghệ sĩ theo trường phái Ấn tượng ở Paris thế kỷ 19. Mặc dù được biết đến nhiều nhất nhờ những bức tranh của mình, nhưng họa sĩ này vẫn là một thợ in nhiệt huyết trong suốt sự nghiệp của mình. Tại đây, ông đã thử nghiệm Gillotage —một kỹ thuật mới vào thời điểm đó — để gợi ý những đường vẽ nhanh, sơ sài, làm cho hình ảnh có vẻ như được tạo ra một cách nhanh chóng và ngẫu hứng.",
+   "tr": "google",
+   "title_vi": "Tại quán cà phê",
+   "medium_en": "gillotage",
+   "style_en": "Prints",
+   "origin_en": "France"
   },
   {
    "id": "ad-1190887",
@@ -119,8 +136,9 @@
    "rights": "Ảnh thuộc ArchDaily và các nhiếp ảnh gia — chưa rõ quyền nhúng, xem bộ ảnh tại nguồn",
    "en": "The residential complex is organized into two blocks that contain a total of 19 housing units, articulated around a close relationship between architecture, landscape, and the care of shared spaces. The front block features through-units with two bedrooms, favoring cross-ventilation and a direct connection to the outdoors, while the rear block houses the one-bedroom and studio apartments.",
    "meta": 1,
-   "vi": "",
-   "tr": "google"
+   "vi": "Khu phức hợp dân cư được tổ chức thành hai khối có tổng cộng 19 đơn vị nhà ở, được thể hiện xung quanh mối quan hệ chặt chẽ giữa kiến ​​trúc, cảnh quan và việc chăm sóc không gian chung. Khối phía trước có các căn hộ thông suốt với hai phòng ngủ, ưu tiên thông gió chéo và kết nối trực tiếp với ngoài trời, trong khi khối phía sau chứa các căn hộ một phòng ngủ và studio.",
+   "tr": "google",
+   "title_vi": "Tòa nhà ZuF"
   }
  ]
 }
