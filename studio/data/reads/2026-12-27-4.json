@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-27-4",
+ "date": "2026-12-27",
+ "title": "Mười câu Chủ nhật: tự kiểm tra tuần bộ máy nhà nước nhìn từ trên xuống",
+ "topic": "tư duy: tự kiểm tra tuần bộ máy nhà nước",
+ "kind": "small",
+ "lang": "vi",
+ "minutes": 10,
+ "track": "D",
+ "role": "quiz",
+ "stage": 2,
+ "week": 1,
+ "unit": "Chặng 2/12 · Công sở & bộ máy nhà nước · Tuần 1/4: Bộ máy nhà nước nhìn từ trên xuống",
+ "summary": "Mười câu tự kiểm tra: bảy câu từ tuần bộ máy nhà nước (sơ đồ năm thiết chế, chính quyền hai cấp, lá đơn, việc của phường, cách nói với cấp trên, Kiểm toán nhà nước, phiếu bầu) và ba câu từ tuần làng xóm, khu dân cư (cư trú, quỹ bảo trì chung cư, góp ý với hàng xóm).",
+ "body": "Mười câu dưới đây đi qua bảy bài của tuần bộ máy nhà nước, chọn những bài chưa được hỏi trong bài ôn giữa tuần, và ba bài của tuần làng xóm, khu dân cư trước đó. Cố trả lời trong đầu hoặc nói thành tiếng trước khi mở đáp án; câu nào quên thì bấm vào bài gốc đọc lại đúng đoạn ấy.",
+ "sources": [],
+ "unsure": [
+  "Đáp án lấy từ nội dung các bài gốc, không tra lại riêng cho bài tự kiểm tra."
+ ],
+ "connect": [
+  {
+   "id": "2026-12-27-1",
+   "why": "Bài tổng kết tuần kể lại cả mười bài gốc của tuần thành một vòng tròn, đọc trước hoặc sau khi tự kiểm tra."
+  }
+ ],
+ "check": [
+  {
+   "q": "Vì sao hỏi 'ai to nhất' trong bộ máy nhà nước là câu hỏi sai, và nên thay bằng những câu hỏi nào?",
+   "a": "Vì các cơ quan không xếp thành một cái thang mà ràng vào nhau theo nguyên tắc thống nhất, phân công, phối hợp, kiểm soát; nên hỏi ai bầu ai, ai báo cáo ai, ai được làm gì và ai kiểm soát việc đó.",
+   "from": "2026-12-22-1"
+  },
+  {
+   "q": "Việc trước đây của cấp huyện được chuyển đi theo ba hướng nào sau 1/7/2025?",
+   "a": "Đưa lên tỉnh những việc cần tầm nhìn rộng hoặc chuyên môn sâu, giao xuống xã những việc gần dân, và giao cho cơ quan chuyên môn hoặc ngành dọc ở khu vực những việc dùng chung cho nhiều xã.",
+   "from": "2026-12-23-1"
+  },
+  {
+   "q": "Phân biệt đơn khiếu nại và đơn tố cáo bằng một câu hỏi tự kiểm tra.",
+   "a": "Mình đề nghị xem lại một quyết định, hành vi hành chính làm ảnh hưởng tới quyền lợi của chính mình (khiếu nại), hay báo cho cơ quan biết hành vi vi phạm pháp luật của một người, cơ quan cụ thể (tố cáo)?",
+   "from": "2026-12-23-3"
+  },
+  {
+   "q": "Người dân hỏi về tạm trú và thuế hộ kinh doanh ở uỷ ban phường thì thường được chỉ sang cửa khác. Vì sao?",
+   "a": "Vì cư trú do công an xã, phường làm (ngành dọc Bộ Công an), thuế do Thuế cơ sở thuộc ngành thuế làm; uỷ ban chỉ đăng ký hộ kinh doanh, không tính thuế.",
+   "from": "2026-12-24-2"
+  },
+  {
+   "q": "Rewrite a hint like 'Dạ, em nghĩ có lẽ mình nên xem lại số liệu một chút ạ' as an obligation statement. What three parts should it contain?",
+   "a": "State the problem, the evidence and a proposed next step, keeping politeness in the particles; for example: 'Dạ, bảng ở mục 2 đang dùng số năm 2025 ạ; mình cần thay số 2026 trước khi trình, em xin sửa và gửi lại trước 3 giờ ạ.'",
+   "from": "2026-12-24-4"
+  },
+  {
+   "q": "Vì sao Kiểm toán nhà nước được xem là con mắt của cơ quan dân cử chứ không phải của Chính phủ?",
+   "a": "Theo Điều 118 Hiến pháp, Kiểm toán nhà nước do Quốc hội thành lập, hoạt động độc lập và chỉ tuân theo pháp luật; Tổng Kiểm toán do Quốc hội bầu và báo cáo trước Quốc hội, và nó kiểm toán chính việc chi tiêu của các cơ quan hành pháp.",
+   "from": "2026-12-26-1"
+  },
+  {
+   "q": "Đơn vị bầu cử bầu 3 đại biểu, phiếu có 5 tên. Một người chỉ gạch 1 tên, người khác gạch cả 5 tên. Hai phiếu ấy có hợp lệ không?",
+   "a": "Cả hai đều không hợp lệ: gạch 1 tên là bầu 4 người, quá số được bầu; gạch hết 5 tên cũng là phiếu không hợp lệ. Phải để lại từ 1 đến 3 tên.",
+   "from": "2026-12-26-2"
+  },
+  {
+   "q": "Phân biệt thường trú, tạm trú và lưu trú. Ngưỡng 30 ngày nằm ở đâu?",
+   "a": "Thường trú là nơi sống ổn định, lâu dài; tạm trú là ở chỗ khác ngoài xã, phường thường trú từ 30 ngày trở lên (tối đa 2 năm, gia hạn được); lưu trú là ở lại dưới 30 ngày, chỉ cần thông báo.",
+   "from": "2026-12-14-2"
+  },
+  {
+   "q": "Phí dịch vụ quản lý vận hành và kinh phí bảo trì 2% ở chung cư khác nhau thế nào, có được dùng lẫn không?",
+   "a": "Phí dịch vụ đóng hằng tháng theo m² để trả vận hành hằng ngày; kinh phí bảo trì 2% đóng một lần trước khi nhận nhà, giữ trong tài khoản riêng để sửa chữa lớn phần sở hữu chung. Không được dùng quỹ bảo trì cho chi phí vận hành.",
+   "from": "2026-12-18-1"
+  },
+  {
+   "q": "Nêu bốn phần của một lời góp ý dễ nghe với hàng xóm, và vì sao phần cuối quan trọng.",
+   "a": "Quan hệ trước, sự việc không phán xét, ảnh hưởng tới mình, đề nghị nhỏ kèm lời mời họ góp ý. Phần cuối cho người kia một việc cụ thể dễ đồng ý và giữ thể diện cho họ như người cùng giải quyết.",
+   "from": "2026-12-16-3"
+  }
+ ],
+ "try": ""
+}
