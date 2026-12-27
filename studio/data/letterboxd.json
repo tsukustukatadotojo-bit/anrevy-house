@@ -846,8 +846,33 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 539,
+  "total": 542,
   "items": [
+   {
+    "t": "Phantom Thread",
+    "y": "2017",
+    "s": "phantom-thread",
+    "f": "335384",
+    "k": "2eff9316",
+    "pc": 1
+   },
+   {
+    "t": "The Message",
+    "y": "2009",
+    "s": "the-message",
+    "f": "30331",
+    "k": "84bf1300",
+    "pc": 1
+   },
+   {
+    "t": "Assassination",
+    "y": "2015",
+    "s": "assassination-2015",
+    "f": "217767",
+    "k": "f3e37a6f",
+    "p": "https://m.media-amazon.com/images/M/MV5BODE4MjQ0MjMzNl5BMl5BanBnXkFtZTgwNTE2ODUyNjE@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
    {
     "t": "No Country for Old Men",
     "y": "2007",
@@ -5289,5 +5314,5 @@
    }
   ]
  },
- "updated": "2026-12-26T19:43:28Z"
+ "updated": "2026-12-27T10:14:55Z"
 }
