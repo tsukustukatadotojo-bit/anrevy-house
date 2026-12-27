@@ -1,664 +1,660 @@
 {
- "date": "2026-12-26",
- "made": "2026-12-26T09:40:04+07:00",
+ "date": "2026-12-27",
+ "made": "2026-12-27T08:57:28+07:00",
  "items": [
   {
-   "s": "3-women",
-   "t": "3 Women",
-   "y": "1977",
+   "s": "sharp-objects",
+   "t": "Sharp Objects",
+   "y": "2018",
    "dir": [
-    "Robert Altman"
+    "Jean-Marc Vallée"
    ],
    "dop": [
-    "Charles Rosher Jr."
+    "Yves Bélanger"
    ],
-   "tag": "1 Woman Became 2, 2 Women Became 3, 3 Women Became 1.",
-   "desc": "Two co-workers, one a vain woman and the other an awkward teenager, share an increasingly bizarre relationship after becoming roommates.",
+   "tag": "Welcome home.",
+   "desc": "Reporter Camille Preaker confronts the psychological demons from her past when she returns to her hometown to investigate the murders of two young girls.",
+   "min": 422,
+   "genres": [
+    "mystery",
+    "drama",
+    "crime"
+   ],
+   "country": [
+    "canada",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 4.32,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/wx/zx/15/jn/sharp-objects-1200-1200-675-675-crop-000000.jpg?v=eb028e958c",
+   "pal": [
+    [
+     "#221d24",
+     0.225
+    ],
+    [
+     "#5a6045",
+     0.195
+    ],
+    [
+     "#434133",
+     0.162
+    ],
+    [
+     "#7c8669",
+     0.153
+    ],
+    [
+     "#2f3328",
+     0.15
+    ],
+    [
+     "#a1b097",
+     0.114
+    ]
+   ],
+   "img": "films/img/sharp-objects.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "letters-to-juliet",
+   "t": "Letters to Juliet",
+   "y": "2010",
+   "dir": [
+    "Gary Winick"
+   ],
+   "dop": [
+    "Marco Pontecorvo"
+   ],
+   "tag": "What if you had a second chance to find true love?",
+   "desc": "An American girl on vacation in Italy finds an unanswered \"letter to Juliet\" -- one of thousands of missives left at the fictional lover's Verona courtyard, which are typically answered by the \"secretaries of Juliet\" -- and she goes on a quest to find the lovers referenced in the letter.",
+   "min": 105,
+   "genres": [
+    "comedy",
+    "romance",
+    "drama"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.42,
+   "tmdb": "37056",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/5b/4p/9x/wl/TvmWJAXX7rvBaA6KeVGXo0TJmH-1200-1200-675-675-crop-000000.jpg?v=7dad157fb6",
+   "pal": [
+    [
+     "#393928",
+     0.215
+    ],
+    [
+     "#b7a480",
+     0.194
+    ],
+    [
+     "#5f6649",
+     0.162
+    ],
+    [
+     "#d7ccaf",
+     0.159
+    ],
+    [
+     "#907953",
+     0.148
+    ],
+    [
+     "#f3f4e2",
+     0.122
+    ]
+   ],
+   "img": "films/img/letters-to-juliet.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-age-of-adaline",
+   "t": "The Age of Adaline",
+   "y": "2015",
+   "dir": [
+    "Lee Toland Krieger"
+   ],
+   "dop": [
+    "David Lanzenberg"
+   ],
+   "tag": "Love is timeless.",
+   "desc": "After 29-year-old Adaline recovers from a nearly lethal accident, she inexplicably stops growing older. As the years stretch on and on, Adaline keeps her secret to herself until she meets a man who changes her life.",
+   "min": 112,
+   "genres": [
+    "drama",
+    "fantasy",
+    "romance"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.26,
+   "tmdb": "293863",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/z2/du/4g/fb/age-of-adaline-1200-1200-675-675-crop-000000.jpg?v=e8d9978b30",
+   "pal": [
+    [
+     "#020206",
+     0.277
+    ],
+    [
+     "#1a0b0a",
+     0.195
+    ],
+    [
+     "#311e12",
+     0.151
+    ],
+    [
+     "#6f5331",
+     0.134
+    ],
+    [
+     "#4c301a",
+     0.129
+    ],
+    [
+     "#a2855d",
+     0.113
+    ]
+   ],
+   "img": "films/img/the-age-of-adaline.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "viet-and-nam",
+   "t": "Việt and Nam",
+   "y": "2024",
+   "dir": [
+    "Trương Minh Quý"
+   ],
+   "dop": [
+    "Son Doan"
+   ],
+   "tag": "",
+   "desc": "In the depths of the underground coal mines, where danger awaits and darkness prevails, Nam and Việt, both young miners, cherish fleeting moments, knowing that one of them will soon leave for a new life across the sea.",
    "min": 124,
    "genres": [
     "drama"
    ],
    "country": [
-    "usa"
+    "vietnam",
+    "philippines"
    ],
-   "lang": "english",
-   "avg": 4.14,
-   "tmdb": "41662",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/px/6l/p7/ts/3-women-1200-1200-675-675-crop-000000.jpg?v=12538be268",
+   "lang": "vietnamese",
+   "avg": 3.59,
+   "tmdb": "846586",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/5i/sc/ij/av/VietAndNam-1200-1200-675-675-crop-000000.jpg?v=0185795045",
    "pal": [
     [
-     "#514036",
-     0.231
+     "#171813",
+     0.286
     ],
     [
-     "#c9c5c3",
-     0.214
+     "#dbcdbc",
+     0.27
     ],
     [
-     "#959b9b",
-     0.193
+     "#f3f1f2",
+     0.163
     ],
     [
-     "#cdc6c3",
-     0.145
+     "#eeeaeb",
+     0.128
     ],
     [
-     "#8a776a",
-     0.115
+     "#ab987d",
+     0.085
     ],
     [
-     "#bab3af",
-     0.103
+     "#e2d8d0",
+     0.068
     ]
    ],
-   "img": "films/img/3-women.jpg",
+   "img": "films/img/viet-and-nam.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "goyas-ghosts",
-   "t": "Goya's Ghosts",
-   "y": "2006",
+   "s": "maborosi",
+   "t": "Maborosi",
+   "y": "1995",
    "dir": [
-    "Miloš Forman"
+    "Hirokazu Kore-eda"
    ],
    "dop": [
-    "Javier Aguirresarobe"
+    "Masao Nakabori"
    ],
    "tag": "",
-   "desc": "Painter Francisco Goya becomes involved with the Spanish Inquisition after his muse, Inés, is arrested by the church for heresy. Her family turns to him, hoping that his connection with fanatical Inquisitor Lorenzo, whom he is painting, can secure her release.",
-   "min": 114,
+   "desc": "A tragedy strikes a young woman's life without warning or reason. She continues living while searching for meaning in a lonely world.",
+   "min": 110,
    "genres": [
-    "drama",
-    "history"
-   ],
-   "country": [
-    "spain",
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.23,
-   "tmdb": "11515",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/no/xl/ej/21/jqgyzHRFwQaXlDdO8gVddcnsTAd-1200-1200-675-675-crop-000000.jpg?v=80cdb980d0",
-   "pal": [
-    [
-     "#202022",
-     0.228
-    ],
-    [
-     "#9f9995",
-     0.204
-    ],
-    [
-     "#cfcbc5",
-     0.15
-    ],
-    [
-     "#413f3d",
-     0.146
-    ],
-    [
-     "#70675e",
-     0.145
-    ],
-    [
-     "#f2f1ee",
-     0.127
-    ]
-   ],
-   "img": "films/img/goyas-ghosts.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "anohana-the-flower-we-saw-that-day-2011",
-   "t": "AnoHana: The Flower We Saw That Day",
-   "y": "2011",
-   "dir": [
-    "Tatsuyuki Nagai",
-    "Fumie Muroi"
-   ],
-   "dop": [
-    "Shinji Nasu"
-   ],
-   "tag": "",
-   "desc": "When Yadomi Jinta was a child, he was a central piece in a group of close friends. In time, however, these childhood friends drifted apart, and when they became high school students, they had long ceased to think of each other as friends. One of the friends from that group, Honma Meiko, now has a wish she asks Jinta to fulfil. The problem is, she can't remember what her wish is anymore.",
-   "min": 253,
-   "genres": [
-    "drama",
-    "mystery",
-    "animation"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 3.87,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/w3/gm/3z/4g/anohana-1200-1200-675-675-crop-000000.jpg?v=9989c385f5",
-   "pal": [
-    [
-     "#162712",
-     0.227
-    ],
-    [
-     "#5e8243",
-     0.175
-    ],
-    [
-     "#7bbc60",
-     0.171
-    ],
-    [
-     "#22451b",
-     0.16
-    ],
-    [
-     "#3e5028",
-     0.154
-    ],
-    [
-     "#c1d4a1",
-     0.113
-    ]
-   ],
-   "img": "films/img/anohana-the-flower-we-saw-that-day-2011.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "when-marnie-was-there",
-   "t": "When Marnie Was There",
-   "y": "2014",
-   "dir": [
-    "Hiromasa Yonebayashi"
-   ],
-   "dop": [
-    "Atsushi Okui"
-   ],
-   "tag": "Promise we'll remain a secret, forever.",
-   "desc": "Upon being sent to live with relatives in the countryside due to an illness, an emotionally distant adolescent girl becomes obsessed with an abandoned mansion and infatuated with a girl who lives there - a girl who may or may not be real.",
-   "min": 103,
-   "genres": [
-    "drama",
-    "family",
-    "animation"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 3.92,
-   "tmdb": "242828",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/c3/eb/f4/dg/when-marnie-was-there-1200-1200-675-675-crop-000000.jpg?v=7843c2fb78",
-   "pal": [
-    [
-     "#334739",
-     0.206
-    ],
-    [
-     "#546856",
-     0.176
-    ],
-    [
-     "#3a6449",
-     0.171
-    ],
-    [
-     "#768872",
-     0.166
-    ],
-    [
-     "#d8c9af",
-     0.143
-    ],
-    [
-     "#94b2a4",
-     0.138
-    ]
-   ],
-   "img": "films/img/when-marnie-was-there.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "caravaggio",
-   "t": "Caravaggio",
-   "y": "1986",
-   "dir": [
-    "Derek Jarman"
-   ],
-   "dop": [
-    "Gabriel Beristain"
-   ],
-   "tag": "His passion came with a price.",
-   "desc": "A retelling of the life of the celebrated 17th-century Baroque painter Michelangelo Merisi da Caravaggio through his brilliant, nearly blasphemous paintings and his flirtations with the underworld.",
-   "min": 93,
-   "genres": [
-    "history",
-    "romance",
     "drama"
    ],
    "country": [
-    "uk"
-   ],
-   "lang": "english",
-   "avg": 3.55,
-   "tmdb": "20537",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/gg/dr/1r/60/caravaggio-1200-1200-675-675-crop-000000.jpg?v=ae174ccb50",
-   "pal": [
-    [
-     "#a68a68",
-     0.235
-    ],
-    [
-     "#1d1806",
-     0.232
-    ],
-    [
-     "#947653",
-     0.164
-    ],
-    [
-     "#3c2e13",
-     0.146
-    ],
-    [
-     "#6f4c23",
-     0.13
-    ],
-    [
-     "#b79f7d",
-     0.092
-    ]
-   ],
-   "img": "films/img/caravaggio.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "bocchi-the-rock",
-   "t": "BOCCHI THE ROCK!",
-   "y": "2022",
-   "dir": [
-    "Keiichiro Saito",
-    "Yoshiyuki Fujiwara"
-   ],
-   "dop": [
-    "Tsubasa Kanamori"
-   ],
-   "tag": "",
-   "desc": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true.",
-   "min": 288,
-   "genres": [
-    "comedy",
-    "animation"
-   ],
-   "country": [
     "japan"
    ],
    "lang": "japanese",
-   "avg": 4.29,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/ew/ua/tk/z9/bocchi-1200-1200-675-675-crop-000000.jpg?v=cdf00dc466",
+   "avg": 4.1,
+   "tmdb": "18872",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/9k/43/08/2o/Maborosi%20(1993)-1200-1200-675-675-crop-000000.jpg?v=6f42fdb96a",
    "pal": [
     [
-     "#7fc4f0",
-     0.239
+     "#30333d",
+     0.253
     ],
     [
-     "#f0b9bd",
-     0.223
+     "#867d70",
+     0.193
     ],
     [
-     "#544d58",
-     0.213
+     "#aca297",
+     0.172
     ],
     [
-     "#abcff2",
-     0.143
+     "#dddbdf",
+     0.145
     ],
     [
-     "#dbe2ee",
-     0.106
+     "#bead9d",
+     0.13
     ],
     [
-     "#a49cc6",
-     0.077
+     "#cbc6c5",
+     0.108
     ]
    ],
-   "img": "films/img/bocchi-the-rock.jpg",
+   "img": "films/img/maborosi.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "roma",
-   "t": "Roma",
-   "y": "1972",
+   "s": "masaan",
+   "t": "Masaan",
+   "y": "2015",
    "dir": [
-    "Federico Fellini"
+    "Neeraj Ghaywan"
    ],
    "dop": [
-    "Giuseppe Rotunno"
+    "Avinash Arun"
    ],
-   "tag": "The fall of the Roman Empire 1931-1972.",
-   "desc": "A virtually plotless, gaudy, impressionistic portrait of Rome through the eyes of one of its most famous citizens.",
-   "min": 120,
+   "tag": "A Celebration Of Life, Death And Everything in Between",
+   "desc": "Four lives intersect along the Ganges: a low caste boy in hopeless love, a daughter ridden with guilt of a sexual encounter ending in a tragedy, a hapless father with fading morality, and a spirited child yearning for a family, long to escape the moral constructs of a small-town.",
+   "min": 109,
    "genres": [
-    "comedy",
     "drama"
    ],
    "country": [
     "france",
-    "italy"
+    "india"
    ],
-   "lang": "italian",
-   "avg": 3.86,
-   "tmdb": "11035",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/ah/bp/gq/zj/roma-1200-1200-675-675-crop-000000.jpg?v=1921fd58f8",
+   "lang": "hindi",
+   "avg": 4.11,
+   "tmdb": "336203",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/1y/ac/ys/1l/masaan-1200-1200-675-675-crop-000000.jpg?v=6a7f7ea8a3",
    "pal": [
     [
-     "#181a15",
-     0.226
-    ],
-    [
-     "#666944",
-     0.206
-    ],
-    [
-     "#daf0af",
-     0.173
-    ],
-    [
-     "#493a27",
-     0.168
-    ],
-    [
-     "#322f22",
-     0.146
-    ],
-    [
-     "#c0cb86",
-     0.08
-    ]
-   ],
-   "img": "films/img/roma.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "psycho",
-   "t": "Psycho",
-   "y": "1960",
-   "dir": [
-    "Alfred Hitchcock"
-   ],
-   "dop": [
-    "John L. Russell"
-   ],
-   "tag": "A new and altogether different screen excitement!",
-   "desc": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.",
-   "min": 109,
-   "genres": [
-    "mystery",
-    "thriller",
-    "horror"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 4.3,
-   "tmdb": "539",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/0o/2e/y3/39/psycho-1200-1200-675-675-crop-000000.jpg?v=f3bb2c1d1d",
-   "pal": [
-    [
-     "#333333",
-     0.216
-    ],
-    [
-     "#0e0e0e",
-     0.195
-    ],
-    [
-     "#181818",
-     0.189
-    ],
-    [
-     "#414141",
-     0.137
-    ],
-    [
-     "#565656",
-     0.133
-    ],
-    [
-     "#212121",
-     0.13
-    ]
-   ],
-   "img": "films/img/psycho.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-music-man",
-   "t": "The Music Man",
-   "y": "1962",
-   "dir": [
-    "Morton DaCosta"
-   ],
-   "dop": [
-    "Robert Burks"
-   ],
-   "tag": "The story of that man and his 76 trombones, and the wonderful, wonderful tune he played on every heart in town!",
-   "desc": "Traveling con artist Harold Hill targets the naïve residents of a small town in 1910s Iowa by posing as a boys' bandleader to raise money before he can skip town.",
-   "min": 151,
-   "genres": [
-    "comedy",
-    "romance",
-    "music"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.65,
-   "tmdb": "13671",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/pn/zz/by/rw/music-man-1200-1200-675-675-crop-000000.jpg?v=776eff3e44",
-   "pal": [
-    [
-     "#1c1414",
+     "#100c04",
      0.214
     ],
     [
-     "#301d1d",
-     0.207
-    ],
-    [
-     "#845c5a",
-     0.184
-    ],
-    [
-     "#5e3b39",
-     0.18
-    ],
-    [
-     "#4c201d",
-     0.114
-    ],
-    [
-     "#af9291",
-     0.101
-    ]
-   ],
-   "img": "films/img/the-music-man.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "stay",
-   "t": "Stay",
-   "y": "2005",
-   "dir": [
-    "Marc Forster"
-   ],
-   "dop": [
-    "Roberto Schaefer"
-   ],
-   "tag": "Between the worlds of the living and the dead there is a place you're not supposed to stay.",
-   "desc": "Psychiatrist Sam Foster has a new patient, Henry Letham, who claims to be suicidal. In trying to diagnose him, Sam visits Henry's prior therapist and also finds Henry's mother -- even though Henry has said that he murdered both of his parents. As reality starts to contradict fact, Sam spirals into an unstable mental state. Then he finds a clue as to how and when Henry may try to kill himself, and races to try to stop",
-   "min": 99,
-   "genres": [
-    "drama",
-    "mystery",
-    "thriller"
-   ],
-   "country": [
-    "switzerland",
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.63,
-   "tmdb": "8066",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/tv/er/pz/gd/stay-1200-1200-675-675-crop-000000.jpg?v=e4e35186d2",
-   "pal": [
-    [
-     "#0f070c",
-     0.301
-    ],
-    [
-     "#53361b",
-     0.17
-    ],
-    [
-     "#855c2a",
-     0.163
-    ],
-    [
-     "#301b12",
-     0.147
-    ],
-    [
-     "#6e461f",
-     0.135
-    ],
-    [
-     "#c09b6b",
-     0.085
-    ]
-   ],
-   "img": "films/img/stay.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-band-wagon",
-   "t": "The Band Wagon",
-   "y": "1953",
-   "dir": [
-    "Vincente Minnelli"
-   ],
-   "dop": [
-    "Harry Jackson"
-   ],
-   "tag": "Get Aboard!",
-   "desc": "A Broadway artiste turns a faded film star's comeback vehicle into an artsy flop.",
-   "min": 112,
-   "genres": [
-    "comedy",
-    "romance",
-    "music"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.83,
-   "tmdb": "29376",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/8p/7c/xb/pd/bud4H3I6X9b9HIcilAb33k6mNES-1200-1200-675-675-crop-000000.jpg?v=7b83247f18",
-   "pal": [
-    [
-     "#393033",
-     0.231
-    ],
-    [
-     "#745a64",
-     0.198
-    ],
-    [
-     "#624b52",
+     "#432914",
      0.193
     ],
     [
-     "#826975",
-     0.171
+     "#694123",
+     0.186
     ],
     [
-     "#917983",
-     0.117
+     "#21180a",
+     0.174
     ],
     [
-     "#673032",
-     0.092
+     "#311b0c",
+     0.147
+    ],
+    [
+     "#b89068",
+     0.085
     ]
    ],
-   "img": "films/img/the-band-wagon.jpg",
+   "img": "films/img/masaan.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "whisper-of-the-heart",
-   "t": "Whisper of the Heart",
-   "y": "1995",
+   "s": "demolition",
+   "t": "Demolition",
+   "y": "2015",
    "dir": [
-    "Yoshifumi Kondo"
+    "Jean-Marc Vallée"
    ],
    "dop": [
-    "Atsushi Okui"
+    "Yves Bélanger"
    ],
-   "tag": "I found someone I like.",
-   "desc": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
-   "min": 111,
+   "tag": "Life: Some disassembly required.",
+   "desc": "An emotionally desperate investment banker finds hope through a woman he meets.",
+   "min": 101,
    "genres": [
     "drama",
+    "comedy"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.7,
+   "tmdb": "303991",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/sq/2u/0a/al/demolition-1200-1200-675-675-crop-000000.jpg?v=2ea7d5c814",
+   "pal": [
+    [
+     "#1c2529",
+     0.239
+    ],
+    [
+     "#495352",
+     0.208
+    ],
+    [
+     "#7b7c72",
+     0.158
+    ],
+    [
+     "#32393a",
+     0.149
+    ],
+    [
+     "#20333e",
+     0.144
+    ],
+    [
+     "#b4b9b3",
+     0.102
+    ]
+   ],
+   "img": "films/img/demolition.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "a-big-bold-beautiful-journey",
+   "t": "A Big Bold Beautiful Journey",
+   "y": "2025",
+   "dir": [
+    "Kogonada"
+   ],
+   "dop": [
+    "Benjamin Loeb"
+   ],
+   "tag": "Relive your past. Change your future.",
+   "desc": "Sarah and David are single strangers who meet at a mutual friend’s wedding and soon, through a surprising twist of fate, find themselves on a funny, fantastical, sweeping adventure together where they get to re-live important moments from their respective pasts, illuminating how they got to where they are in the present... and possibly getting a chance to alter their futures.",
+   "min": 109,
+   "genres": [
+    "fantasy",
+    "drama",
+    "romance"
+   ],
+   "country": [
+    "usa",
+    "ireland"
+   ],
+   "lang": "english",
+   "avg": 2.78,
+   "tmdb": "1241921",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/4o/7j/5b/vf/y6MbJjX4CYVkCeo9VPeoYuHqolz-1200-1200-675-675-crop-000000.jpg?v=ce30adf871",
+   "pal": [
+    [
+     "#101b22",
+     0.218
+    ],
+    [
+     "#3e2321",
+     0.189
+    ],
+    [
+     "#917452",
+     0.187
+    ],
+    [
+     "#6f4e3e",
+     0.184
+    ],
+    [
+     "#978466",
+     0.122
+    ],
+    [
+     "#5a221f",
+     0.1
+    ]
+   ],
+   "img": "films/img/a-big-bold-beautiful-journey.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "mezzo-forte",
+   "t": "Mezzo Forte",
+   "y": "2000",
+   "dir": [
+    "Yasuomi Umetsu"
+   ],
+   "dop": [
+    "Hisao Kuroi"
+   ],
+   "tag": "Double the girls, double the guns!!",
+   "desc": "The target of hitgirl Mikura is a wealthy baseball team owner, but he turns out to be a powerful underworld boss. Mikura and her team are beset by countless heavily armed bodyguards and the boss' vicious daughter.",
+   "min": 55,
+   "genres": [
+    "thriller",
     "animation",
-    "family"
+    "action"
    ],
    "country": [
     "japan"
    ],
    "lang": "japanese",
-   "avg": 4.19,
-   "tmdb": "37797",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/ut/1u/0e/hi/whisper-of-heart-1200-1200-675-675-crop-000000.jpg?v=520f183aff",
+   "avg": 3.33,
+   "tmdb": "55892",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/2/9/0/tmdb/jubt23z0tMFt8jmjRYSPQoqpzmu-1200-1200-675-675-crop-000000.jpg?v=76d2d8761d",
    "pal": [
     [
-     "#bc8454",
-     0.261
+     "#f0e5d2",
+     0.213
     ],
     [
-     "#1f202a",
-     0.252
+     "#797771",
+     0.193
     ],
     [
-     "#3f312e",
-     0.159
+     "#e8c1b0",
+     0.173
     ],
     [
-     "#aa9c67",
-     0.125
+     "#b08e82",
+     0.156
     ],
     [
-     "#cacea9",
-     0.117
+     "#7e525d",
+     0.154
     ],
     [
-     "#a9533e",
-     0.086
+     "#fcfaef",
+     0.111
     ]
    ],
-   "img": "films/img/whisper-of-the-heart.jpg",
+   "img": "films/img/mezzo-forte.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "we-have-always-lived-in-the-castle",
+   "t": "We Have Always Lived in the Castle",
+   "y": "2018",
+   "dir": [
+    "Stacie Passon"
+   ],
+   "dop": [
+    "Piers McGrail"
+   ],
+   "tag": "",
+   "desc": "In Shirleyville, Vermont, during the sixties, sisters Merricat and Constance, along with their ailing uncle Julian, confined to a wheelchair, live isolated in a big mansion located on the hill overlooking the town, tormented by the memories of a family tragedy occurred six years ago. The arrival of cousin Charles will threaten the fragile equilibrium of their minds, haunted by madness, fear and superstition.",
+   "min": 96,
+   "genres": [
+    "mystery",
+    "thriller"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 2.75,
+   "tmdb": "411144",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/8c/zx/k4/72/we-have-always-lived-in-the-castle-1200-1200-675-675-crop-000000.jpg?v=ab43f1ebc5",
+   "pal": [
+    [
+     "#303112",
+     0.215
+    ],
+    [
+     "#9a8864",
+     0.182
+    ],
+    [
+     "#514e26",
+     0.169
+    ],
+    [
+     "#725c3f",
+     0.153
+    ],
+    [
+     "#c9b48d",
+     0.145
+    ],
+    [
+     "#e7d1b6",
+     0.136
+    ]
+   ],
+   "img": "films/img/we-have-always-lived-in-the-castle.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "edward-scissorhands",
+   "t": "Edward Scissorhands",
+   "y": "1990",
+   "dir": [
+    "Tim Burton"
+   ],
+   "dop": [
+    "Stefan Czapsky"
+   ],
+   "tag": "Innocence is what he knows. Beauty is what she sees.",
+   "desc": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward.",
+   "min": 105,
+   "genres": [
+    "fantasy",
+    "drama",
+    "romance"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.91,
+   "tmdb": "162",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/1i/t3/i8/lj/edward-scissorhands-1200-1200-675-675-crop-000000.jpg?v=5fb90c87db",
+   "pal": [
+    [
+     "#19190d",
+     0.215
+    ],
+    [
+     "#8e95a1",
+     0.205
+    ],
+    [
+     "#2f3f20",
+     0.178
+    ],
+    [
+     "#6f6d63",
+     0.149
+    ],
+    [
+     "#4d4634",
+     0.149
+    ],
+    [
+     "#bab0b5",
+     0.104
+    ]
+   ],
+   "img": "films/img/edward-scissorhands.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-map-that-leads-to-you",
+   "t": "The Map That Leads to You",
+   "y": "2025",
+   "dir": [
+    "Lasse Hallström"
+   ],
+   "dop": [
+    "Elías M. Félix"
+   ],
+   "tag": "Love is a journey worth taking.",
+   "desc": "Heather is a young woman traveling Europe with friends before starting her perfectly planned life. A chance meeting with Jack sparks an unexpected romance that leads to deep emotional discovery. As secrets and life choices test their bond, her path changes forever.",
+   "min": 96,
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "country": [
+    "usa",
+    "spain"
+   ],
+   "lang": "english",
+   "avg": 2.79,
+   "tmdb": "1312946",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/9/3/7/5/0/tmdb/eEi749fbNooTm1ba4bjOmBwhE9l-1200-1200-675-675-crop-000000.jpg?v=c7d9d9b084",
+   "pal": [
+    [
+     "#5b3b47",
+     0.268
+    ],
+    [
+     "#8cb3df",
+     0.265
+    ],
+    [
+     "#fdf6f0",
+     0.144
+    ],
+    [
+     "#b6bfd5",
+     0.112
+    ],
+    [
+     "#efe3e3",
+     0.108
+    ],
+    [
+     "#8695b0",
+     0.103
+    ]
+   ],
+   "img": "films/img/the-map-that-leads-to-you.jpg",
    "w": 640,
    "h": 360
   }
