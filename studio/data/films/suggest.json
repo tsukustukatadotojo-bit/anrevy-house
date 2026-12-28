@@ -1,293 +1,128 @@
 {
- "date": "2026-12-27",
- "made": "2026-12-27T08:57:28+07:00",
+ "date": "2026-12-28",
+ "made": "2026-12-28T09:26:04+07:00",
  "items": [
   {
-   "s": "sharp-objects",
-   "t": "Sharp Objects",
-   "y": "2018",
+   "s": "east-of-eden",
+   "t": "East of Eden",
+   "y": "1955",
    "dir": [
-    "Jean-Marc Vallée"
+    "Elia Kazan"
    ],
    "dop": [
-    "Yves Bélanger"
+    "Ted D. McCord"
    ],
-   "tag": "Welcome home.",
-   "desc": "Reporter Camille Preaker confronts the psychological demons from her past when she returns to her hometown to investigate the murders of two young girls.",
-   "min": 422,
+   "tag": "Sometimes you can't tell who's good and who's bad! ...",
+   "desc": "In the Salinas Valley in and around World War I, Cal Trask feels he must compete against overwhelming odds with his brother for the love of their father. Cal is frustrated at every turn, from his reaction to the war, how to get ahead in business and in life, and how to relate to his estranged mother.",
+   "min": 115,
    "genres": [
-    "mystery",
-    "drama",
-    "crime"
-   ],
-   "country": [
-    "canada",
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 4.32,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/wx/zx/15/jn/sharp-objects-1200-1200-675-675-crop-000000.jpg?v=eb028e958c",
-   "pal": [
-    [
-     "#221d24",
-     0.225
-    ],
-    [
-     "#5a6045",
-     0.195
-    ],
-    [
-     "#434133",
-     0.162
-    ],
-    [
-     "#7c8669",
-     0.153
-    ],
-    [
-     "#2f3328",
-     0.15
-    ],
-    [
-     "#a1b097",
-     0.114
-    ]
-   ],
-   "img": "films/img/sharp-objects.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "letters-to-juliet",
-   "t": "Letters to Juliet",
-   "y": "2010",
-   "dir": [
-    "Gary Winick"
-   ],
-   "dop": [
-    "Marco Pontecorvo"
-   ],
-   "tag": "What if you had a second chance to find true love?",
-   "desc": "An American girl on vacation in Italy finds an unanswered \"letter to Juliet\" -- one of thousands of missives left at the fictional lover's Verona courtyard, which are typically answered by the \"secretaries of Juliet\" -- and she goes on a quest to find the lovers referenced in the letter.",
-   "min": 105,
-   "genres": [
-    "comedy",
-    "romance",
     "drama"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 3.42,
-   "tmdb": "37056",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/5b/4p/9x/wl/TvmWJAXX7rvBaA6KeVGXo0TJmH-1200-1200-675-675-crop-000000.jpg?v=7dad157fb6",
+   "avg": 3.87,
+   "tmdb": "220",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/34/hx/m8/wu/east-1200-1200-675-675-crop-000000.jpg?v=a86a34fe35",
    "pal": [
     [
-     "#393928",
-     0.215
+     "#282321",
+     0.199
     ],
     [
-     "#b7a480",
-     0.194
+     "#645149",
+     0.198
     ],
     [
-     "#5f6649",
-     0.162
+     "#745e56",
+     0.192
     ],
     [
-     "#d7ccaf",
-     0.159
+     "#46342d",
+     0.16
     ],
     [
-     "#907953",
-     0.148
+     "#51423a",
+     0.149
     ],
     [
-     "#f3f4e2",
-     0.122
+     "#897571",
+     0.102
     ]
    ],
-   "img": "films/img/letters-to-juliet.jpg",
+   "img": "films/img/east-of-eden.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "the-age-of-adaline",
-   "t": "The Age of Adaline",
-   "y": "2015",
+   "s": "breaking-the-waves",
+   "t": "Breaking the Waves",
+   "y": "1996",
    "dir": [
-    "Lee Toland Krieger"
+    "Lars von Trier"
    ],
    "dop": [
-    "David Lanzenberg"
+    "Robby Müller"
    ],
-   "tag": "Love is timeless.",
-   "desc": "After 29-year-old Adaline recovers from a nearly lethal accident, she inexplicably stops growing older. As the years stretch on and on, Adaline keeps her secret to herself until she meets a man who changes her life.",
-   "min": 112,
+   "tag": "Love is a mighty power.",
+   "desc": "In a small, conservative Scottish village, an oilman is paralyzed in an accident. His wife, who prayed for his return, feels guilty; even more, when he urges her to have sex with another.",
+   "min": 159,
    "genres": [
     "drama",
-    "fantasy",
     "romance"
    ],
    "country": [
-    "usa"
+    "denmark",
+    "france"
    ],
    "lang": "english",
-   "avg": 3.26,
-   "tmdb": "293863",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/z2/du/4g/fb/age-of-adaline-1200-1200-675-675-crop-000000.jpg?v=e8d9978b30",
+   "avg": 4.13,
+   "tmdb": "145",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/fo/ci/x3/57/breaking%20the%20waves-1200-1200-675-675-crop-000000.jpg?v=6cd2a8bfb6",
    "pal": [
     [
-     "#020206",
-     0.277
+     "#0e1412",
+     0.221
     ],
     [
-     "#1a0b0a",
-     0.195
+     "#3b2b25",
+     0.205
     ],
     [
-     "#311e12",
-     0.151
+     "#121614",
+     0.165
     ],
     [
-     "#6f5331",
-     0.134
+     "#1f1a16",
+     0.162
     ],
     [
-     "#4c301a",
-     0.129
+     "#c4b6a9",
+     0.125
     ],
     [
-     "#a2855d",
-     0.113
+     "#7a695f",
+     0.123
     ]
    ],
-   "img": "films/img/the-age-of-adaline.jpg",
+   "img": "films/img/breaking-the-waves.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "viet-and-nam",
-   "t": "Việt and Nam",
-   "y": "2024",
+   "s": "last-film-show",
+   "t": "Last Film Show",
+   "y": "2021",
    "dir": [
-    "Trương Minh Quý"
+    "Pan Nalin"
    ],
    "dop": [
-    "Son Doan"
+    "Swapnil S. Sonawane"
    ],
-   "tag": "",
-   "desc": "In the depths of the underground coal mines, where danger awaits and darkness prevails, Nam and Việt, both young miners, cherish fleeting moments, knowing that one of them will soon leave for a new life across the sea.",
-   "min": 124,
-   "genres": [
-    "drama"
-   ],
-   "country": [
-    "vietnam",
-    "philippines"
-   ],
-   "lang": "vietnamese",
-   "avg": 3.59,
-   "tmdb": "846586",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/5i/sc/ij/av/VietAndNam-1200-1200-675-675-crop-000000.jpg?v=0185795045",
-   "pal": [
-    [
-     "#171813",
-     0.286
-    ],
-    [
-     "#dbcdbc",
-     0.27
-    ],
-    [
-     "#f3f1f2",
-     0.163
-    ],
-    [
-     "#eeeaeb",
-     0.128
-    ],
-    [
-     "#ab987d",
-     0.085
-    ],
-    [
-     "#e2d8d0",
-     0.068
-    ]
-   ],
-   "img": "films/img/viet-and-nam.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "maborosi",
-   "t": "Maborosi",
-   "y": "1995",
-   "dir": [
-    "Hirokazu Kore-eda"
-   ],
-   "dop": [
-    "Masao Nakabori"
-   ],
-   "tag": "",
-   "desc": "A tragedy strikes a young woman's life without warning or reason. She continues living while searching for meaning in a lonely world.",
+   "tag": "The future belongs to storytellers.",
+   "desc": "A 9-year-old boy in a remote village in India begins a lifelong love affair with cinema when he bribes his way into a rundown movie palace and spends a summer watching movies from the projection booth.",
    "min": 110,
-   "genres": [
-    "drama"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 4.1,
-   "tmdb": "18872",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/9k/43/08/2o/Maborosi%20(1993)-1200-1200-675-675-crop-000000.jpg?v=6f42fdb96a",
-   "pal": [
-    [
-     "#30333d",
-     0.253
-    ],
-    [
-     "#867d70",
-     0.193
-    ],
-    [
-     "#aca297",
-     0.172
-    ],
-    [
-     "#dddbdf",
-     0.145
-    ],
-    [
-     "#bead9d",
-     0.13
-    ],
-    [
-     "#cbc6c5",
-     0.108
-    ]
-   ],
-   "img": "films/img/maborosi.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "masaan",
-   "t": "Masaan",
-   "y": "2015",
-   "dir": [
-    "Neeraj Ghaywan"
-   ],
-   "dop": [
-    "Avinash Arun"
-   ],
-   "tag": "A Celebration Of Life, Death And Everything in Between",
-   "desc": "Four lives intersect along the Ganges: a low caste boy in hopeless love, a daughter ridden with guilt of a sexual encounter ending in a tragedy, a hapless father with fading morality, and a spirited child yearning for a family, long to escape the moral constructs of a small-town.",
-   "min": 109,
    "genres": [
     "drama"
    ],
@@ -295,366 +130,525 @@
     "france",
     "india"
    ],
-   "lang": "hindi",
-   "avg": 4.11,
-   "tmdb": "336203",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/1y/ac/ys/1l/masaan-1200-1200-675-675-crop-000000.jpg?v=6a7f7ea8a3",
+   "lang": "gujarati",
+   "avg": 3.79,
+   "tmdb": "821494",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/39/65/s2/eg/last%20film-1200-1200-675-675-crop-000000.jpg?v=1333d9de89",
    "pal": [
     [
-     "#100c04",
-     0.214
+     "#111107",
+     0.215
     ],
     [
-     "#432914",
-     0.193
+     "#9ea878",
+     0.185
     ],
     [
-     "#694123",
-     0.186
+     "#222515",
+     0.171
     ],
     [
-     "#21180a",
-     0.174
+     "#68674a",
+     0.161
     ],
     [
-     "#311b0c",
-     0.147
+     "#36331e",
+     0.159
     ],
     [
-     "#b89068",
-     0.085
+     "#ced2b9",
+     0.108
     ]
    ],
-   "img": "films/img/masaan.jpg",
+   "img": "films/img/last-film-show.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "demolition",
-   "t": "Demolition",
-   "y": "2015",
+   "s": "i-want-to-eat-your-pancreas",
+   "t": "I Want to Eat Your Pancreas",
+   "y": "2018",
    "dir": [
-    "Jean-Marc Vallée"
+    "Shinichiro Ushijima"
    ],
    "dop": [
-    "Yves Bélanger"
+    "Mayuko Koike"
    ],
-   "tag": "Life: Some disassembly required.",
-   "desc": "An emotionally desperate investment banker finds hope through a woman he meets.",
-   "min": 101,
+   "tag": "This is a story about an unforgettable spring...",
+   "desc": "After his classmate and crush is diagnosed with a pancreatic disease, an average high schooler sets out to make the most of her final days.",
+   "min": 108,
    "genres": [
     "drama",
-    "comedy"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.7,
-   "tmdb": "303991",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/sq/2u/0a/al/demolition-1200-1200-675-675-crop-000000.jpg?v=2ea7d5c814",
-   "pal": [
-    [
-     "#1c2529",
-     0.239
-    ],
-    [
-     "#495352",
-     0.208
-    ],
-    [
-     "#7b7c72",
-     0.158
-    ],
-    [
-     "#32393a",
-     0.149
-    ],
-    [
-     "#20333e",
-     0.144
-    ],
-    [
-     "#b4b9b3",
-     0.102
-    ]
-   ],
-   "img": "films/img/demolition.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "a-big-bold-beautiful-journey",
-   "t": "A Big Bold Beautiful Journey",
-   "y": "2025",
-   "dir": [
-    "Kogonada"
-   ],
-   "dop": [
-    "Benjamin Loeb"
-   ],
-   "tag": "Relive your past. Change your future.",
-   "desc": "Sarah and David are single strangers who meet at a mutual friend’s wedding and soon, through a surprising twist of fate, find themselves on a funny, fantastical, sweeping adventure together where they get to re-live important moments from their respective pasts, illuminating how they got to where they are in the present... and possibly getting a chance to alter their futures.",
-   "min": 109,
-   "genres": [
-    "fantasy",
-    "drama",
-    "romance"
-   ],
-   "country": [
-    "usa",
-    "ireland"
-   ],
-   "lang": "english",
-   "avg": 2.78,
-   "tmdb": "1241921",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/4o/7j/5b/vf/y6MbJjX4CYVkCeo9VPeoYuHqolz-1200-1200-675-675-crop-000000.jpg?v=ce30adf871",
-   "pal": [
-    [
-     "#101b22",
-     0.218
-    ],
-    [
-     "#3e2321",
-     0.189
-    ],
-    [
-     "#917452",
-     0.187
-    ],
-    [
-     "#6f4e3e",
-     0.184
-    ],
-    [
-     "#978466",
-     0.122
-    ],
-    [
-     "#5a221f",
-     0.1
-    ]
-   ],
-   "img": "films/img/a-big-bold-beautiful-journey.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "mezzo-forte",
-   "t": "Mezzo Forte",
-   "y": "2000",
-   "dir": [
-    "Yasuomi Umetsu"
-   ],
-   "dop": [
-    "Hisao Kuroi"
-   ],
-   "tag": "Double the girls, double the guns!!",
-   "desc": "The target of hitgirl Mikura is a wealthy baseball team owner, but he turns out to be a powerful underworld boss. Mikura and her team are beset by countless heavily armed bodyguards and the boss' vicious daughter.",
-   "min": 55,
-   "genres": [
-    "thriller",
-    "animation",
-    "action"
+    "romance",
+    "animation"
    ],
    "country": [
     "japan"
    ],
    "lang": "japanese",
-   "avg": 3.33,
-   "tmdb": "55892",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/2/9/0/tmdb/jubt23z0tMFt8jmjRYSPQoqpzmu-1200-1200-675-675-crop-000000.jpg?v=76d2d8761d",
+   "avg": 3.97,
+   "tmdb": "504253",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/r7/qp/kp/ew/i-want-to-eat-your-pancreas-1200-1200-675-675-crop-000000.jpg?v=565df2e091",
    "pal": [
     [
-     "#f0e5d2",
-     0.213
+     "#5f535e",
+     0.202
     ],
     [
-     "#797771",
-     0.193
-    ],
-    [
-     "#e8c1b0",
-     0.173
-    ],
-    [
-     "#b08e82",
-     0.156
-    ],
-    [
-     "#7e525d",
-     0.154
-    ],
-    [
-     "#fcfaef",
-     0.111
-    ]
-   ],
-   "img": "films/img/mezzo-forte.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "we-have-always-lived-in-the-castle",
-   "t": "We Have Always Lived in the Castle",
-   "y": "2018",
-   "dir": [
-    "Stacie Passon"
-   ],
-   "dop": [
-    "Piers McGrail"
-   ],
-   "tag": "",
-   "desc": "In Shirleyville, Vermont, during the sixties, sisters Merricat and Constance, along with their ailing uncle Julian, confined to a wheelchair, live isolated in a big mansion located on the hill overlooking the town, tormented by the memories of a family tragedy occurred six years ago. The arrival of cousin Charles will threaten the fragile equilibrium of their minds, haunted by madness, fear and superstition.",
-   "min": 96,
-   "genres": [
-    "mystery",
-    "thriller"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 2.75,
-   "tmdb": "411144",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/8c/zx/k4/72/we-have-always-lived-in-the-castle-1200-1200-675-675-crop-000000.jpg?v=ab43f1ebc5",
-   "pal": [
-    [
-     "#303112",
-     0.215
-    ],
-    [
-     "#9a8864",
+     "#849275",
      0.182
     ],
     [
-     "#514e26",
-     0.169
+     "#eedee8",
+     0.171
     ],
     [
-     "#725c3f",
-     0.153
+     "#fceafa",
+     0.17
     ],
     [
-     "#c9b48d",
-     0.145
+     "#ce9dbd",
+     0.148
     ],
     [
-     "#e7d1b6",
-     0.136
+     "#d9c1cb",
+     0.127
     ]
    ],
-   "img": "films/img/we-have-always-lived-in-the-castle.jpg",
+   "img": "films/img/i-want-to-eat-your-pancreas.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "edward-scissorhands",
-   "t": "Edward Scissorhands",
-   "y": "1990",
+   "s": "tekkonkinkreet",
+   "t": "Tekkonkinkreet",
+   "y": "2006",
    "dir": [
-    "Tim Burton"
+    "Michael Arias"
+   ],
+   "dop": [],
+   "tag": "",
+   "desc": "Two penniless orphans, Black and White, struggle to survive on the mean streets of Treasure Town. When a megacorporation threatens to tear down the town to build an amusement park, Black and White engage in the fight of their life.",
+   "min": 103,
+   "genres": [
+    "action",
+    "adventure",
+    "animation"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.12,
+   "tmdb": "13754",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/06/zd/ws/l8/tak-1200-1200-675-675-crop-000000.jpg?v=d43bff74ec",
+   "pal": [
+    [
+     "#2a2d28",
+     0.218
+    ],
+    [
+     "#6f6959",
+     0.21
+    ],
+    [
+     "#404037",
+     0.173
+    ],
+    [
+     "#a59b84",
+     0.137
+    ],
+    [
+     "#5c463d",
+     0.137
+    ],
+    [
+     "#d4cbb8",
+     0.125
+    ]
+   ],
+   "img": "films/img/tekkonkinkreet.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-phantom-of-the-opera-at-the-royal-albert-hall",
+   "t": "The Phantom of the Opera at the Royal Albert Hall",
+   "y": "2011",
+   "dir": [
+    "Laurence Connor",
+    "Nick Morris"
+   ],
+   "dop": [],
+   "tag": "The 25th anniversary of the first public performance of Phantom of the Opera.",
+   "desc": "A disfigured musical genius, hidden away in the Paris Opera House, terrorises the opera company for the unwitting benefit of a young protégée whom he trains and loves. The 25th anniversary of the first public performance of Phantom of the Opera was celebrated with a grand performance at the Royal Albert Hall in London.",
+   "min": 160,
+   "genres": [
+    "romance",
+    "music",
+    "drama"
+   ],
+   "country": [
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 4.41,
+   "tmdb": "76115",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/nb/fi/5b/28/hjmKqTwOIwN52RBGM72bLSq9Gay-1200-1200-675-675-crop-000000.jpg?v=d26dc525f3",
+   "pal": [
+    [
+     "#10181f",
+     0.248
+    ],
+    [
+     "#020409",
+     0.209
+    ],
+    [
+     "#172028",
+     0.183
+    ],
+    [
+     "#050c15",
+     0.14
+    ],
+    [
+     "#0c1014",
+     0.134
+    ],
+    [
+     "#5c646b",
+     0.086
+    ]
+   ],
+   "img": "films/img/the-phantom-of-the-opera-at-the-royal-albert-hall.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-trial-of-joan-of-arc",
+   "t": "The Trial of Joan of Arc",
+   "y": "1962",
+   "dir": [
+    "Robert Bresson"
    ],
    "dop": [
-    "Stefan Czapsky"
+    "Léonce-Henri Burel"
    ],
-   "tag": "Innocence is what he knows. Beauty is what she sees.",
-   "desc": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward.",
-   "min": 105,
+   "tag": "",
+   "desc": "Rouen, Normandy, 1431, during the Hundred Years' War. After being captured by French soldiers from an opposing faction, Joan of Arc, the Maid of Orléans, is unjustly tried by an ecclesiastical court overseen by her English enemies.",
+   "min": 62,
    "genres": [
-    "fantasy",
+    "history",
+    "drama"
+   ],
+   "country": [
+    "france"
+   ],
+   "lang": "french",
+   "avg": 3.78,
+   "tmdb": "48764",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ck/g4/4w/hj/joan%20of%20arc-1200-1200-675-675-crop-000000.jpg?v=01ad368b01",
+   "pal": [
+    [
+     "#343434",
+     0.244
+    ],
+    [
+     "#e2e2e2",
+     0.229
+    ],
+    [
+     "#ffffff",
+     0.18
+    ],
+    [
+     "#656565",
+     0.135
+    ],
+    [
+     "#f7f7f7",
+     0.117
+    ],
+    [
+     "#b2b2b2",
+     0.096
+    ]
+   ],
+   "img": "films/img/the-trial-of-joan-of-arc.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "aria",
+   "t": "Aria",
+   "y": "1987",
+   "dir": [
+    "Nicolas Roeg",
+    "Charles Sturridge"
+   ],
+   "dop": [
+    "Harvey Harrison",
+    "Gale Tattersall"
+   ],
+   "tag": "Ten great directors. One unforgettable film. The most sensual experience you'll ever have in a movie theater.",
+   "desc": "Ten short pieces directed by ten different directors, including Ken Russell, Jean-Luc Godard, Robert Altman, Bruce Beresford, and Nicolas Roeg. Each short uses an aria as soundtrack/sound, and is an interpretation of the particular aria.",
+   "min": 97,
+   "genres": [
+    "music",
     "drama",
-    "romance"
+    "comedy"
+   ],
+   "country": [
+    "uk",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.15,
+   "tmdb": "25832",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/dp/e6/0l/9h/aria%20bd-1200-1200-675-675-crop-000000.jpg?v=96774612f4",
+   "pal": [
+    [
+     "#3a3951",
+     0.224
+    ],
+    [
+     "#514655",
+     0.21
+    ],
+    [
+     "#564e60",
+     0.179
+    ],
+    [
+     "#6a5866",
+     0.162
+    ],
+    [
+     "#63525c",
+     0.126
+    ],
+    [
+     "#8d7286",
+     0.098
+    ]
+   ],
+   "img": "films/img/aria.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "liz-and-the-blue-bird",
+   "t": "Liz and the Blue Bird",
+   "y": "2018",
+   "dir": [
+    "Naoko Yamada"
+   ],
+   "dop": [
+    "Kazuya Takao"
+   ],
+   "tag": "The truth will break your heart.",
+   "desc": "In their last year of high school, two girls in the brass band club perform a song inspired by a fairy tale that parallels their friendship.",
+   "min": 91,
+   "genres": [
+    "animation",
+    "drama",
+    "music"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.02,
+   "tmdb": "482150",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/cw/hq/7r/40/liz-1200-1200-675-675-crop-000000.jpg?v=06ae8f4f41",
+   "pal": [
+    [
+     "#99b2b8",
+     0.23
+    ],
+    [
+     "#bed5c7",
+     0.199
+    ],
+    [
+     "#6f7a7d",
+     0.151
+    ],
+    [
+     "#e0e5dc",
+     0.145
+    ],
+    [
+     "#abb6b7",
+     0.139
+    ],
+    [
+     "#f2fbfa",
+     0.135
+    ]
+   ],
+   "img": "films/img/liz-and-the-blue-bird.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "ordinary-people",
+   "t": "Ordinary People",
+   "y": "1980",
+   "dir": [
+    "Robert Redford"
+   ],
+   "dop": [
+    "John Bailey"
+   ],
+   "tag": "Everything is in its proper place... except the past.",
+   "desc": "Beth, Calvin, and their son Conrad are living in the aftermath of the death of the other son. Conrad is overcome by grief and misplaced guilt to the extent of a suicide attempt. He is in therapy. Beth had always preferred his brother and is having difficulty being supportive to Conrad. Calvin is trapped between the two trying to hold the family together.",
+   "min": 124,
+   "genres": [
+    "drama"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 3.91,
-   "tmdb": "162",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/1i/t3/i8/lj/edward-scissorhands-1200-1200-675-675-crop-000000.jpg?v=5fb90c87db",
+   "avg": 4.06,
+   "tmdb": "16619",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/m6/a5/3u/5r/ordinary-people-1200-1200-675-675-crop-000000.jpg?v=5b5d658f3e",
    "pal": [
     [
-     "#19190d",
-     0.215
+     "#382a24",
+     0.236
     ],
     [
-     "#8e95a1",
-     0.205
+     "#85726a",
+     0.226
     ],
     [
-     "#2f3f20",
-     0.178
+     "#a39f99",
+     0.158
     ],
     [
-     "#6f6d63",
-     0.149
+     "#f3f8fb",
+     0.145
     ],
     [
-     "#4d4634",
-     0.149
+     "#c7aca2",
+     0.134
     ],
     [
-     "#bab0b5",
-     0.104
+     "#dcd4d3",
+     0.1
     ]
    ],
-   "img": "films/img/edward-scissorhands.jpg",
+   "img": "films/img/ordinary-people.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "the-map-that-leads-to-you",
-   "t": "The Map That Leads to You",
-   "y": "2025",
+   "s": "look-back-2026",
+   "t": "Look Back",
+   "y": "2026",
    "dir": [
-    "Lasse Hallström"
+    "Hirokazu Kore-eda"
    ],
    "dop": [
-    "Elías M. Félix"
+    "Senzo Ueno"
    ],
-   "tag": "Love is a journey worth taking.",
-   "desc": "Heather is a young woman traveling Europe with friends before starting her perfectly planned life. A chance meeting with Jack sparks an unexpected romance that leads to deep emotional discovery. As secrets and life choices test their bond, her path changes forever.",
-   "min": 96,
+   "tag": "Keep your eyes on my back and you'll grow too.",
+   "desc": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+   "min": 100,
    "genres": [
-    "drama",
-    "romance"
+    "drama"
    ],
    "country": [
-    "usa",
-    "spain"
+    "japan"
    ],
-   "lang": "english",
-   "avg": 2.79,
-   "tmdb": "1312946",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/9/3/7/5/0/tmdb/eEi749fbNooTm1ba4bjOmBwhE9l-1200-1200-675-675-crop-000000.jpg?v=c7d9d9b084",
+   "lang": "japanese",
+   "avg": 4.01,
+   "tmdb": "1591675",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/le/q4/xj/18/xQrRw33fihQ2CvuOmqYwJDGOSLO-1200-1200-675-675-crop-000000.jpg?v=8dddcdca06",
    "pal": [
     [
-     "#5b3b47",
-     0.268
+     "#533d2f",
+     0.253
     ],
     [
-     "#8cb3df",
-     0.265
+     "#2b2a29",
+     0.236
     ],
     [
-     "#fdf6f0",
+     "#9e7d66",
+     0.149
+    ],
+    [
+     "#5f5247",
+     0.14
+    ],
+    [
+     "#835e45",
+     0.116
+    ],
+    [
+     "#c0ac99",
+     0.106
+    ]
+   ],
+   "img": "films/img/look-back-2026.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "one-day-2024",
+   "t": "One Day",
+   "y": "2024",
+   "dir": [
+    "Molly Manners",
+    "Kate Hewitt"
+   ],
+   "dop": [],
+   "tag": "Twenty Years. Two People.",
+   "desc": "After spending graduation night together, Emma and Dexter go their separate ways — but their lives remain intertwined.",
+   "min": 394,
+   "genres": [
+    "drama"
+   ],
+   "country": [
+    "uk",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 4.15,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/6k/ev/6k/m1/one%20day-1200-1200-675-675-crop-000000.jpg?v=ea7aa36290",
+   "pal": [
+    [
+     "#292a2d",
+     0.206
+    ],
+    [
+     "#9b968f",
+     0.193
+    ],
+    [
+     "#50554b",
+     0.176
+    ],
+    [
+     "#7c6457",
+     0.149
+    ],
+    [
+     "#e9eff4",
      0.144
     ],
     [
-     "#b6bfd5",
-     0.112
-    ],
-    [
-     "#efe3e3",
-     0.108
-    ],
-    [
-     "#8695b0",
-     0.103
+     "#c5d4dc",
+     0.131
     ]
    ],
-   "img": "films/img/the-map-that-leads-to-you.jpg",
+   "img": "films/img/one-day-2024.jpg",
    "w": 640,
    "h": 360
   }
