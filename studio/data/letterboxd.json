@@ -4,6 +4,19 @@
  "profile": "https://letterboxd.com/haanvie/",
  "items": [
   {
+   "title": "A New Dawn",
+   "year": "2026",
+   "rating": 3.0,
+   "liked": false,
+   "rewatch": false,
+   "watched": "",
+   "published": "2026-12-29T17:05:26Z",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/3/6/9/6/1163696-a-new-dawn-2026-0-600-0-900-crop.jpg?v=7798373691",
+   "review": "Pháo hoa chứng giám chuyện chúng mình",
+   "link": "https://letterboxd.com/haanvie/film/a-new-dawn-2026/",
+   "tmdb": "1279865"
+  },
+  {
    "title": "Shutter Island",
    "year": "2010",
    "rating": 4.0,
@@ -846,16 +859,83 @@
   "stay-awake-be-ready": "2026-12-01T20:53:06Z"
  },
  "watchlist": {
-  "total": 549,
+  "total": 557,
   "items": [
+   {
+    "t": "A Whisker Away",
+    "y": "2020",
+    "s": "a-whisker-away",
+    "f": "592225",
+    "k": "451f3610",
+    "pc": 1
+   },
+   {
+    "t": "The Girl Who Cried Pearls",
+    "y": "2025",
+    "s": "the-girl-who-cried-pearls",
+    "f": "1029188",
+    "k": "c1f66143",
+    "pc": 1
+   },
+   {
+    "t": "In This Corner of the World",
+    "y": "2016",
+    "s": "in-this-corner-of-the-world",
+    "f": "313416",
+    "k": "8fa082f4",
+    "pc": 1
+   },
+   {
+    "t": "The Place Promised in Our Early Days",
+    "y": "2004",
+    "s": "the-place-promised-in-our-early-days",
+    "f": "44229",
+    "k": "15c7a1ca",
+    "pc": 1
+   },
+   {
+    "t": "Your Lie in April",
+    "y": "2014",
+    "s": "your-lie-in-april-2014",
+    "f": "608523",
+    "k": "22ae1fc6",
+    "p": "https://m.media-amazon.com/images/M/MV5BZjRhOGVhOGEtNzYyNy00YjVlLWI3MDQtZjkxZmYzZTBkODdjXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
+   {
+    "t": "Josee, the Tiger and the Fish",
+    "y": "2020",
+    "s": "josee-the-tiger-and-the-fish-2020",
+    "f": "578530",
+    "k": "c5d1f038",
+    "p": "https://m.media-amazon.com/images/M/MV5BN2IwMDQ4ZTEtMzMxNy00NDY3LWEzYzItZjA5MTFkOWRiOThmXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
+   {
+    "t": "Ride Your Wave",
+    "y": "2019",
+    "s": "ride-your-wave",
+    "f": "459434",
+    "k": "fa344fcc",
+    "pc": 1
+   },
+   {
+    "t": "From Up on Poppy Hill",
+    "y": "2011",
+    "s": "from-up-on-poppy-hill",
+    "f": "69813",
+    "k": "08bbb63d",
+    "p": "https://m.media-amazon.com/images/M/MV5BMWVjMWRhMzYtOGRmMi00ODExLTk2M2YtZDhjNGY5OWQ5NDY4XkEyXkFqcGc@._V1_QL75_UX150_.jpg",
+    "pc": 1
+   },
    {
     "t": "Ordinary People",
     "y": "1980",
     "s": "ordinary-people",
     "f": "41474",
     "k": "6a7462ef",
-    "p": "https://m.media-amazon.com/images/M/MV5BODkyODllNDQtMTRjZS00ZGM5LWFmYmQtMzlhZjNhZjgwOGVhXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BODkyODllNDQtMTRjZS00ZGM5LWFmYmQtMzlhZjNhZjgwOGVhXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "Liz and the Blue Bird",
@@ -895,8 +975,8 @@
     "s": "breaking-the-waves",
     "f": "51906",
     "k": "cc43e70a",
-    "p": "https://m.media-amazon.com/images/M/MV5BYTdjYjg4MTAtMzU4Ny00ODVkLTlhZDItOThiMDBhODI4MTVhXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BYTdjYjg4MTAtMzU4Ny00ODVkLTlhZDItOThiMDBhODI4MTVhXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "East of Eden",
@@ -904,8 +984,8 @@
     "s": "east-of-eden",
     "f": "51836",
     "k": "8f0de440",
-    "p": "https://m.media-amazon.com/images/M/MV5BYjkyNzQ0MTgtOTk5Yi00NWVjLTkwYmMtZjhhMDkxMmZmMGZiXkEyXkFqcGc@._V1_QL75_UX150_.jpg",
-    "pc": 1
+    "pc": 1,
+    "p": "https://m.media-amazon.com/images/M/MV5BYjkyNzQ0MTgtOTk5Yi00NWVjLTkwYmMtZjhhMDkxMmZmMGZiXkEyXkFqcGc@._V1_QL75_UX150_.jpg"
    },
    {
     "t": "Phantom Thread",
@@ -2452,7 +2532,7 @@
     "y": "1974",
     "s": "himiko",
     "f": "73117",
-    "k": "1538702e",
+    "k": "c5e4a02e",
     "pc": 1
    },
    {
@@ -5373,5 +5453,5 @@
    }
   ]
  },
- "updated": "2026-12-29T02:24:42Z"
+ "updated": "2026-12-29T20:29:28Z"
 }
