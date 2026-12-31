@@ -1,463 +1,76 @@
 {
- "date": "2026-12-30",
- "made": "2026-12-30T10:03:22+07:00",
+ "date": "2026-12-31",
+ "made": "2026-12-31T10:08:08+07:00",
  "items": [
   {
-   "s": "fat-man-and-little-boy",
-   "t": "Fat Man and Little Boy",
-   "y": "1989",
+   "s": "blue-lock-the-movie-episode-nagi",
+   "t": "BLUE LOCK THE MOVIE -EPISODE NAGI-",
+   "y": "2024",
    "dir": [
-    "Roland Joffé"
+    "Shunsuke Ishikawa"
    ],
-   "dop": [
-    "Vilmos Zsigmond"
-   ],
-   "tag": "The story of the extraordinary people who changed our world.",
-   "desc": "Assigned to oversee the development of the atomic bomb, Gen. Leslie Groves is a stern military man determined to have the project go according to plan. He selects J. Robert Oppenheimer as the key scientist on the top-secret operation, but the two men clash fiercely on a number of issues. Despite their frequent conflicts, Groves and Oppenheimer ultimately push ahead with two bomb designs — the bigger \"Fat Man\" and the",
-   "min": 127,
+   "dop": [],
+   "tag": "",
+   "desc": "When apathetic gamer Nagi agrees to join his rich classmate Mikage in soccer, their partnership leads to the famous Blue Lock program — and to changes.",
+   "min": 91,
    "genres": [
-    "history",
-    "war",
+    "animation",
+    "action",
     "drama"
    ],
    "country": [
-    "uk",
-    "usa"
+    "japan"
    ],
-   "lang": "english",
-   "avg": 3.09,
-   "tmdb": "27461",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/zd/j8/t2/gi/a9in0AcmuHD5w6Fptz6pvj59LEG-1200-1200-675-675-crop-000000.jpg?v=db4578e187",
+   "lang": "japanese",
+   "avg": 3.25,
+   "tmdb": "1104844",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/9/9/6/1/8/7/tmdb/kf2WKrAzJ57AAvAAwbWH5BRzPY-1200-1200-675-675-crop-000000.jpg?v=186b930dc7",
    "pal": [
     [
-     "#06070a",
-     0.24
+     "#040914",
+     0.249
     ],
     [
-     "#453c3d",
-     0.23
+     "#4372af",
+     0.202
     ],
     [
-     "#271d1d",
-     0.157
+     "#84bce0",
+     0.146
     ],
     [
-     "#c3c5d2",
-     0.132
-    ],
-    [
-     "#131113",
-     0.13
-    ],
-    [
-     "#957977",
-     0.11
-    ]
-   ],
-   "img": "films/img/fat-man-and-little-boy.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "menace-ii-society",
-   "t": "Menace II Society",
-   "y": "1993",
-   "dir": [
-    "Allen Hughes",
-    "Albert Hughes"
-   ],
-   "dop": [
-    "Lisa Rinzler"
-   ],
-   "tag": "This is the truth. This is what's real.",
-   "desc": "A young street hustler attempts to escape the rigors and temptations of the ghetto in a quest for a better life.",
-   "min": 97,
-   "genres": [
-    "crime",
-    "drama",
-    "thriller"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.92,
-   "tmdb": "9516",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/nj/0p/nm/fg/menace-ii-society-1200-1200-675-675-crop-000000.jpg?v=7f749bb4ec",
-   "pal": [
-    [
-     "#465575",
-     0.234
-    ],
-    [
-     "#a1b1c2",
-     0.231
-    ],
-    [
-     "#19274d",
-     0.186
-    ],
-    [
-     "#2e4774",
-     0.161
-    ],
-    [
-     "#707d94",
-     0.095
-    ],
-    [
-     "#d0d5d9",
-     0.093
-    ]
-   ],
-   "img": "films/img/menace-ii-society.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "book-of-shadows-blair-witch-2",
-   "t": "Book of Shadows: Blair Witch 2",
-   "y": "2000",
-   "dir": [
-    "Joe Berlinger"
-   ],
-   "dop": [
-    "Nancy Schreiber"
-   ],
-   "tag": "Evil Doesn't Die.",
-   "desc": "A group of college students decide to take part in a witch hunt tour inspired by a horror movie. As the adventure goes awry, the students realise that an evil being has followed them home.",
-   "min": 90,
-   "genres": [
-    "mystery",
-    "horror"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 1.92,
-   "tmdb": "11531",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/44/nu/iv/zy/6PQu5mOJw3mPN7Woip6idRC2gXn-1200-1200-675-675-crop-000000.jpg?v=fac6fd5184",
-   "pal": [
-    [
-     "#080b13",
-     0.242
-    ],
-    [
-     "#040812",
-     0.185
-    ],
-    [
-     "#342217",
-     0.162
-    ],
-    [
-     "#1e0d0d",
-     0.148
-    ],
-    [
-     "#98754d",
-     0.137
-    ],
-    [
-     "#ddcea4",
-     0.127
-    ]
-   ],
-   "img": "films/img/book-of-shadows-blair-witch-2.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-imitation-game",
-   "t": "The Imitation Game",
-   "y": "2014",
-   "dir": [
-    "Morten Tyldum"
-   ],
-   "dop": [
-    "Óscar Faura"
-   ],
-   "tag": "The true enigma was the man who cracked the code.",
-   "desc": "Based on the real life story of legendary cryptanalyst Alan Turing, the film portrays the nail-biting race against time by Turing and his brilliant team of code-breakers at Britain's top-secret Government Code and Cypher School at Bletchley Park, during the darkest days of World War II.",
-   "min": 113,
-   "genres": [
-    "drama",
-    "war",
-    "thriller"
-   ],
-   "country": [
-    "usa",
-    "uk"
-   ],
-   "lang": "english",
-   "avg": 3.86,
-   "tmdb": "205596",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/qs/7f/ft/0u/the-imitation-game-1200-1200-675-675-crop-000000.jpg?v=3cec35914a",
-   "pal": [
-    [
-     "#061722",
-     0.197
-    ],
-    [
-     "#282f34",
-     0.19
-    ],
-    [
-     "#0c1d27",
-     0.179
-    ],
-    [
-     "#162029",
-     0.171
-    ],
-    [
-     "#524b48",
-     0.158
-    ],
-    [
-     "#9a847a",
-     0.105
-    ]
-   ],
-   "img": "films/img/the-imitation-game.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "i-stand-alone",
-   "t": "I Stand Alone",
-   "y": "1998",
-   "dir": [
-    "Gaspar Noé"
-   ],
-   "dop": [
-    "Dominique Colin",
-    "Gaspar Noé"
-   ],
-   "tag": "In the bowels of France.",
-   "desc": "After completing jail time for beating up a man who tried to seduce his mentally-handicapped teenage daughter, the Butcher wants to start life anew. He institutionalizes his daughter and moves to the Lille suburbs with his mistress, who promises him a new butcher shop. Learning that she lied, the Butcher returns to Paris to find his daughter.",
-   "min": 89,
-   "genres": [
-    "drama",
-    "thriller"
-   ],
-   "country": [
-    "france"
-   ],
-   "lang": "french",
-   "avg": 3.58,
-   "tmdb": "1567",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/8j/lm/fm/cx/i-stand-alone-1200-1200-675-675-crop-000000.jpg?v=430c305e9a",
-   "pal": [
-    [
-     "#0f0606",
-     0.248
-    ],
-    [
-     "#952721",
-     0.237
-    ],
-    [
-     "#5d1817",
-     0.152
-    ],
-    [
-     "#310f0f",
+     "#0c1a38",
      0.138
     ],
     [
-     "#dab36d",
-     0.124
-    ],
-    [
-     "#a85733",
-     0.101
-    ]
-   ],
-   "img": "films/img/i-stand-alone.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "willow-creek",
-   "t": "Willow Creek",
-   "y": "2013",
-   "dir": [
-    "Bobcat Goldthwait"
-   ],
-   "dop": [
-    "Evan Phelan"
-   ],
-   "tag": "Believe the legend... fear the truth.",
-   "desc": "Looking to make a splash online with his research videos into the existence of Bigfoot, Jim and his girlfriend Kelly take a camping trip to the small town of Willow Creek, California, and the surrounding mountains where the infamous footage of the supposed sasquatch was filmed.",
-   "min": 80,
-   "genres": [
-    "mystery",
-    "horror",
-    "thriller"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 2.53,
-   "tmdb": "185460",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/da/lj/9n/e8/willow-creek-1200-1200-675-675-crop-000000.jpg?v=9867184984",
-   "pal": [
-    [
-     "#354042",
-     0.247
-    ],
-    [
-     "#89613c",
-     0.178
-    ],
-    [
-     "#d9a95e",
-     0.176
-    ],
-    [
-     "#ab7a4d",
-     0.165
-    ],
-    [
-     "#6d4b2f",
-     0.129
-    ],
-    [
-     "#dedb9e",
-     0.105
-    ]
-   ],
-   "img": "films/img/willow-creek.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "innocent-voices",
-   "t": "Innocent Voices",
-   "y": "2004",
-   "dir": [
-    "Luis Mandoki"
-   ],
-   "dop": [
-    "Juan Ruiz Anchía"
-   ],
-   "tag": "",
-   "desc": "A young boy, attempting to have a normal childhood in 1980s El Salvador, is caught up in a dramatic fight for his life when he desperately tries to avoid the war that is raging all around him.",
-   "min": 120,
-   "genres": [
-    "drama",
-    "war"
-   ],
-   "country": [
-    "usa",
-    "mexico"
-   ],
-   "lang": "spanish",
-   "avg": 3.93,
-   "tmdb": "20941",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/pi/o6/3v/bl/rBqJM7BsLFFTjttEOJtsRVvj6Ex-1200-1200-675-675-crop-000000.jpg?v=653441941d",
-   "pal": [
-    [
-     "#2e353c",
-     0.218
-    ],
-    [
-     "#878388",
-     0.209
-    ],
-    [
-     "#676367",
-     0.17
-    ],
-    [
-     "#4a545d",
-     0.14
-    ],
-    [
-     "#e9dfd8",
+     "#1f3565",
      0.134
     ],
     [
-     "#c0b2ac",
-     0.129
+     "#e0e7f0",
+     0.132
     ]
    ],
-   "img": "films/img/innocent-voices.jpg",
+   "img": "films/img/blue-lock-the-movie-episode-nagi.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "pusher",
-   "t": "Pusher",
-   "y": "1996",
+   "s": "wicker",
+   "t": "Wicker",
+   "y": "2026",
    "dir": [
-    "Nicolas Winding Refn"
+    "Eleanor Wilson",
+    "Alex Huston Fischer"
    ],
    "dop": [
-    "Morten Søborg"
+    "Lol Crawley"
    ],
-   "tag": "You don't have a chance. Seize it!",
-   "desc": "A drug pusher grows increasingly desperate after a botched deal leaves him with a large debt to a ruthless drug lord.",
-   "min": 110,
+   "tag": "Marriage material.",
+   "desc": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+   "min": 105,
    "genres": [
-    "action",
-    "crime",
-    "drama"
-   ],
-   "country": [
-    "denmark"
-   ],
-   "lang": "danish",
-   "avg": 3.74,
-   "tmdb": "2061",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/8d/5c/wg/3q/pusher-1200-1200-675-675-crop-000000.jpg?v=e7e2b6356c",
-   "pal": [
-    [
-     "#0b0c11",
-     0.28
-    ],
-    [
-     "#4d535b",
-     0.174
-    ],
-    [
-     "#7b9ea6",
-     0.168
-    ],
-    [
-     "#141318",
-     0.139
-    ],
-    [
-     "#cacdc9",
-     0.122
-    ],
-    [
-     "#0a0c10",
-     0.117
-    ]
-   ],
-   "img": "films/img/pusher.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "mamma-mia-here-we-go-again",
-   "t": "Mamma Mia! Here We Go Again",
-   "y": "2018",
-   "dir": [
-    "Ol Parker"
-   ],
-   "dop": [
-    "Robert D. Yeoman"
-   ],
-   "tag": "Discover how it all began.",
-   "desc": "Five years after meeting her three fathers, Sophie Sheridan prepares to open her mother’s hotel. In 1979, young Donna Sheridan meets the men who each could be Sophie’s biological father.",
-   "min": 114,
-   "genres": [
+    "fantasy",
     "comedy",
     "romance"
    ],
@@ -466,201 +79,586 @@
     "usa"
    ],
    "lang": "english",
-   "avg": 3.46,
-   "tmdb": "458423",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/3t/re/cl/n0/mamma-mia-here-we-go-again-1200-1200-675-675-crop-000000.jpg?v=96a55f689e",
+   "avg": 3.64,
+   "tmdb": "1195803",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/8/0/8/9/2/tmdb/95FAaZea15Kjz4TVcCraWhMXt9H-1200-1200-675-675-crop-000000.jpg?v=3471d8c823",
    "pal": [
     [
-     "#877573",
-     0.187
+     "#1e160f",
+     0.217
     ],
     [
-     "#423949",
-     0.184
+     "#060605",
+     0.197
     ],
     [
-     "#7c5e58",
-     0.178
-    ],
-    [
-     "#5c5962",
-     0.178
-    ],
-    [
-     "#9d918c",
-     0.163
-    ],
-    [
-     "#c5bab2",
-     0.11
-    ]
-   ],
-   "img": "films/img/mamma-mia-here-we-go-again.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "meet-me-in-st-louis",
-   "t": "Meet Me in St. Louis",
-   "y": "1944",
-   "dir": [
-    "Vincente Minnelli"
-   ],
-   "dop": [
-    "George J. Folsey"
-   ],
-   "tag": "Glorious love story with music!",
-   "desc": "A year in the life of a turn-of-the-century middle class family, leading up to the opening of the 1904 St. Louis World's Fair.",
-   "min": 114,
-   "genres": [
-    "drama",
-    "family",
-    "romance"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.82,
-   "tmdb": "909",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/5/1/2/4/3/tmdb/fQ93o3wVSIe0dXMLTVTBHoqWwew-1200-1200-675-675-crop-000000.jpg?v=bc0b2c6eb5",
-   "pal": [
-    [
-     "#371e14",
-     0.21
-    ],
-    [
-     "#b1af99",
-     0.195
-    ],
-    [
-     "#696448",
+     "#0f0d0a",
      0.175
     ],
     [
-     "#ecdad2",
-     0.166
+     "#372416",
+     0.159
     ],
     [
-     "#a0775d",
-     0.131
+     "#0a0a07",
+     0.157
     ],
     [
-     "#bad7cb",
-     0.124
+     "#70533a",
+     0.095
     ]
    ],
-   "img": "films/img/meet-me-in-st-louis.jpg",
+   "img": "films/img/wicker.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "lincoln",
-   "t": "Lincoln",
-   "y": "2012",
+   "s": "umamusume-pretty-derby-beginning-of-a-new",
+   "t": "Umamusume: Pretty Derby - Beginning of a New Era",
+   "y": "2024",
    "dir": [
-    "Steven Spielberg"
+    "Ken Yamamoto"
    ],
    "dop": [
-    "Janusz Kamiński"
-   ],
-   "tag": "The hours that changed history.",
-   "desc": "The revealing story of the 16th US President's tumultuous final months in office. In a nation divided by war and the strong winds of change, Lincoln pursues a course of action designed to end the war, unite the country and abolish slavery. With the moral courage and fierce determination to succeed, his choices during this critical moment will change the fate of generations to come.",
-   "min": 150,
-   "genres": [
-    "history",
-    "drama"
-   ],
-   "country": [
-    "usa",
-    "india"
-   ],
-   "lang": "english",
-   "avg": 3.59,
-   "tmdb": "72976",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/be/2a/jc/1u/lincoln-1200-1200-675-675-crop-000000.jpg?v=23cac630c0",
-   "pal": [
-    [
-     "#010101",
-     0.259
-    ],
-    [
-     "#392822",
-     0.189
-    ],
-    [
-     "#69554d",
-     0.152
-    ],
-    [
-     "#210909",
-     0.145
-    ],
-    [
-     "#0b0808",
-     0.144
-    ],
-    [
-     "#9e9e93",
-     0.11
-    ]
-   ],
-   "img": "films/img/lincoln.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-fragrant-flower-blooms-with-dignity",
-   "t": "The Fragrant Flower Blooms with Dignity",
-   "y": "2025",
-   "dir": [
-    "Miyuki Kuroki",
-    "Haruka Tsuzuki"
-   ],
-   "dop": [
-    "Yukiko Nagase"
+    "Yuki Kawashita",
+    "Akane Fushihara"
    ],
    "tag": "",
-   "desc": "When the intimidating Rintaro meets the open-minded Kaoruko, the unlikely duo grows closer. The issue? Their neighboring high schools hate each other.",
-   "min": 312,
+   "desc": "Jungle Pocket, an Umamusume who has been racing tirelessly in pursuit of becoming the greatest, is ready to take on the once-in-a-lifetime Classic Triple Crown series. However, standing in her way are rivals from the same generation, whose talent may even surpass her own.",
+   "min": 108,
    "genres": [
-    "drama",
+    "fantasy",
+    "comedy",
     "animation"
    ],
    "country": [
     "japan"
    ],
    "lang": "japanese",
-   "avg": 3.75,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/2/7/1/9/8/tmdb/dl3pdT1NZiqRM4aDBwsD2TtO8x9-1200-1200-675-675-crop-000000.jpg?v=684a006a66",
+   "avg": 4.03,
+   "tmdb": "1223178",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/x2/qw/u8/kh/dXI7HXKQ1xeVUAaWMT67onX7XXJ%20(1)-1200-1200-675-675-crop-000000.jpg?v=fc7cfa0189",
    "pal": [
     [
-     "#68525b",
-     0.213
+     "#2a3534",
+     0.21
     ],
     [
-     "#bade8e",
-     0.184
+     "#48484d",
+     0.177
     ],
     [
-     "#dceab0",
-     0.163
+     "#d4d9e9",
+     0.175
     ],
     [
-     "#9d8f88",
-     0.148
+     "#665963",
+     0.165
     ],
     [
-     "#e4f6aa",
-     0.146
+     "#9597a3",
+     0.149
     ],
     [
-     "#aab889",
-     0.146
+     "#f1f1f5",
+     0.125
     ]
    ],
-   "img": "films/img/the-fragrant-flower-blooms-with-dignity.jpg",
+   "img": "films/img/umamusume-pretty-derby-beginning-of-a-new.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "ping-pong-the-animation",
+   "t": "Ping Pong the Animation",
+   "y": "2014",
+   "dir": [
+    "Takehiro Kubota",
+    "Hideki Ito"
+   ],
+   "dop": [
+    "Shunsuke Nakamura"
+   ],
+   "tag": "Enter the hero! Enter the hero! Enter the hero!",
+   "desc": "Makoto 'Smile' Tsukimoto and his friend Yutaka 'Peco' Hoshino have been playing table tennis together since they were kids, but as they enter high school, they find that the game, and how they see it, has changed. Peco, brimming with confidence and energy, wants to be the best in the world, but the reserved Smile has little fighting spirit and doesn't want to sacrifice others' happiness just to win, despite his innat",
+   "min": 250,
+   "genres": [
+    "animation",
+    "drama"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.62,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/6x/lu/9q/m2/ping%20pong-1200-1200-675-675-crop-000000.jpg?v=b45b350d39",
+   "pal": [
+    [
+     "#221410",
+     0.236
+    ],
+    [
+     "#f8ccc6",
+     0.198
+    ],
+    [
+     "#ccad94",
+     0.174
+    ],
+    [
+     "#796962",
+     0.134
+    ],
+    [
+     "#56382b",
+     0.134
+    ],
+    [
+     "#ebe6e3",
+     0.124
+    ]
+   ],
+   "img": "films/img/ping-pong-the-animation.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "beginners",
+   "t": "Beginners",
+   "y": "2010",
+   "dir": [
+    "Mike Mills"
+   ],
+   "dop": [
+    "Kasper Tuxen"
+   ],
+   "tag": "This is what love feels like.",
+   "desc": "Oliver meets the irreverent and unpredictable Anna only months after his father Hal Fields has passed away. This new love floods Oliver with memories of his father, who, following the death of his wife of 44 years, came out of the closet at age 75 to live a full, energized, and wonderfully tumultuous gay life – which included a younger boyfriend.",
+   "min": 105,
+   "genres": [
+    "comedy",
+    "romance",
+    "drama"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.97,
+   "tmdb": "55347",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/a4/b0/k2/sa/beginners-1200-1200-675-675-crop-000000.jpg?v=4d2e7fb8c0",
+   "pal": [
+    [
+     "#1f2220",
+     0.291
+    ],
+    [
+     "#2e3229",
+     0.187
+    ],
+    [
+     "#5b5945",
+     0.144
+    ],
+    [
+     "#697161",
+     0.136
+    ],
+    [
+     "#454d3f",
+     0.133
+    ],
+    [
+     "#92a699",
+     0.11
+    ]
+   ],
+   "img": "films/img/beginners.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-mehta-boys",
+   "t": "The Mehta Boys",
+   "y": "2024",
+   "dir": [
+    "Boman Irani"
+   ],
+   "dop": [
+    "Krish Makhija"
+   ],
+   "tag": "",
+   "desc": "After the loss of his mother, Amay, a struggling young architect is forced to live for 48 hours with the one person he cannot stand, his father. It seems like a recipe for disaster. Wrong! It's much worse. Will the young architect crumble or will this bumpy ride help him rebuild his relationship with his crabby old man?",
+   "min": 116,
+   "genres": [
+    "comedy",
+    "drama",
+    "family"
+   ],
+   "country": [
+    "india"
+   ],
+   "lang": "hindi",
+   "avg": 3.63,
+   "tmdb": "1262530",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ty/2x/5s/07/s1ZTco5okL1fsVORxxOduJsVTxX-1200-1200-675-675-crop-000000.jpg?v=a0f465d55e",
+   "pal": [
+    [
+     "#121817",
+     0.222
+    ],
+    [
+     "#413e38",
+     0.214
+    ],
+    [
+     "#222321",
+     0.183
+    ],
+    [
+     "#5d5951",
+     0.152
+    ],
+    [
+     "#382820",
+     0.118
+    ],
+    [
+     "#868277",
+     0.11
+    ]
+   ],
+   "img": "films/img/the-mehta-boys.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "stardust-2007",
+   "t": "Stardust",
+   "y": "2007",
+   "dir": [
+    "Matthew Vaughn"
+   ],
+   "dop": [
+    "Ben Davis"
+   ],
+   "tag": "This summer a star falls. The chase begins.",
+   "desc": "In a countryside town bordering on a magical land, a young man makes a promise to his beloved that he'll retrieve a fallen star by venturing into the magical realm. His journey takes him into a world beyond his wildest dreams and reveals his true identity.",
+   "min": 127,
+   "genres": [
+    "romance",
+    "family",
+    "adventure"
+   ],
+   "country": [
+    "iceland",
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 3.7,
+   "tmdb": "2270",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/c8/aa/hw/j8/stardust-2007-1200-1200-675-675-crop-000000.jpg?v=b55787d97f",
+   "pal": [
+    [
+     "#552819",
+     0.191
+    ],
+    [
+     "#dd7f32",
+     0.185
+    ],
+    [
+     "#a84824",
+     0.177
+    ],
+    [
+     "#f2a84c",
+     0.171
+    ],
+    [
+     "#c05c28",
+     0.166
+    ],
+    [
+     "#f9ce74",
+     0.109
+    ]
+   ],
+   "img": "films/img/stardust-2007.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "a-minecraft-movie",
+   "t": "A Minecraft Movie",
+   "y": "2025",
+   "dir": [
+    "Jared Hess"
+   ],
+   "dop": [
+    "Enrique Chediak"
+   ],
+   "tag": "Be there and be square.",
+   "desc": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve.",
+   "min": 101,
+   "genres": [
+    "adventure",
+    "family",
+    "fantasy"
+   ],
+   "country": [
+    "sweden",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 2.42,
+   "tmdb": "950387",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/my/mk/mx/qi/c5S7U7Uvv1lzKraEaRAa63bDR8l-1200-1200-675-675-crop-000000.jpg?v=167bacd98f",
+   "pal": [
+    [
+     "#97a950",
+     0.259
+    ],
+    [
+     "#455440",
+     0.254
+    ],
+    [
+     "#658268",
+     0.141
+    ],
+    [
+     "#63a79c",
+     0.127
+    ],
+    [
+     "#acb56d",
+     0.124
+    ],
+    [
+     "#c1cb7d",
+     0.095
+    ]
+   ],
+   "img": "films/img/a-minecraft-movie.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "scrambled-2023",
+   "t": "Scrambled",
+   "y": "2023",
+   "dir": [
+    "Leah McKendrick"
+   ],
+   "dop": [
+    "Julia Swain"
+   ],
+   "tag": "Use by age 35.",
+   "desc": "When a doctor visit reveals her fertility may be in jeopardy, thirty-something Nellie Robinson stares down the barrel of a future without options and decides to freeze her eggs.",
+   "min": 97,
+   "genres": [
+    "comedy"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.25,
+   "tmdb": "1073087",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/vz/t4/k4/e5/scrambled-1200-1200-675-675-crop-000000.jpg?v=c639b91792",
+   "pal": [
+    [
+     "#121921",
+     0.231
+    ],
+    [
+     "#47444b",
+     0.207
+    ],
+    [
+     "#382f44",
+     0.192
+    ],
+    [
+     "#251e27",
+     0.172
+    ],
+    [
+     "#362233",
+     0.12
+    ],
+    [
+     "#556f78",
+     0.079
+    ]
+   ],
+   "img": "films/img/scrambled-2023.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "up-in-the-air",
+   "t": "Up in the Air",
+   "y": "2009",
+   "dir": [
+    "Jason Reitman"
+   ],
+   "dop": [
+    "Eric Steelberg"
+   ],
+   "tag": "The story of a man ready to make a connection.",
+   "desc": "Corporate downsizing expert Ryan Bingham spends his life in planes, airports, and hotels, but just as he’s about to reach a milestone of ten million frequent flyer miles, he meets a woman who causes him to rethink his transient life.",
+   "min": 110,
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.58,
+   "tmdb": "22947",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/cw/8v/4u/j3/up-in-the-air-1200-1200-675-675-crop-000000.jpg?v=ce5d517710",
+   "pal": [
+    [
+     "#1d1c1c",
+     0.237
+    ],
+    [
+     "#b3c3c4",
+     0.209
+    ],
+    [
+     "#a0aead",
+     0.174
+    ],
+    [
+     "#7c8681",
+     0.147
+    ],
+    [
+     "#575f5b",
+     0.132
+    ],
+    [
+     "#d5dcdc",
+     0.101
+    ]
+   ],
+   "img": "films/img/up-in-the-air.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "onward-2020",
+   "t": "Onward",
+   "y": "2020",
+   "dir": [
+    "Dan Scanlon"
+   ],
+   "dop": [
+    "Adam Habib",
+    "Sharon Calahan"
+   ],
+   "tag": "Their quest beginneth.",
+   "desc": "In a suburban fantasy world, two teenage elf brothers embark on an extraordinary quest to discover if there is still a little magic left out there.",
+   "min": 102,
+   "genres": [
+    "comedy",
+    "fantasy",
+    "adventure"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.32,
+   "tmdb": "508439",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/sz/jd/9k/gt/5A01566A-D3AA-4DAB-9C93-C37727F89319-1200-1200-675-675-crop-000000.jpg?v=24f4d28b90",
+   "pal": [
+    [
+     "#545257",
+     0.224
+    ],
+    [
+     "#373442",
+     0.208
+    ],
+    [
+     "#24293e",
+     0.192
+    ],
+    [
+     "#747671",
+     0.155
+    ],
+    [
+     "#573236",
+     0.112
+    ],
+    [
+     "#98afa6",
+     0.109
+    ]
+   ],
+   "img": "films/img/onward-2020.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "theater-camp-2023",
+   "t": "Theater Camp",
+   "y": "2023",
+   "dir": [
+    "Molly Gordon",
+    "Nick Lieberman"
+   ],
+   "dop": [
+    "Nate Hurtsellers"
+   ],
+   "tag": "You only fit in by acting out.",
+   "desc": "After the indomitable and beloved founder of a scrappy theater camp in upstate New York falls into a coma, the eccentric staff must band together with her clueless \"crypto-bro\" son to keep the thespian paradise afloat.",
+   "min": 93,
+   "genres": [
+    "comedy"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.77,
+   "tmdb": "986054",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/mb/bo/i3/qe/theater-camp-1200-1200-675-675-crop-000000.jpg?v=7c8b04b42a",
+   "pal": [
+    [
+     "#100e0e",
+     0.205
+    ],
+    [
+     "#060606",
+     0.185
+    ],
+    [
+     "#090a0a",
+     0.168
+    ],
+    [
+     "#2d1d16",
+     0.166
+    ],
+    [
+     "#603827",
+     0.166
+    ],
+    [
+     "#9d7255",
+     0.11
+    ]
+   ],
+   "img": "films/img/theater-camp-2023.jpg",
    "w": 640,
    "h": 360
   }
