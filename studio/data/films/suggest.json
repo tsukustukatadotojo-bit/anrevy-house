@@ -1,664 +1,550 @@
 {
- "date": "2026-12-31",
- "made": "2026-12-31T10:08:08+07:00",
+ "date": "2027-01-01",
+ "made": "2027-01-01T10:18:15+07:00",
  "items": [
   {
-   "s": "blue-lock-the-movie-episode-nagi",
-   "t": "BLUE LOCK THE MOVIE -EPISODE NAGI-",
-   "y": "2024",
+   "s": "three-wishes-for-cinderella",
+   "t": "Three Wishes for Cinderella",
+   "y": "1973",
    "dir": [
-    "Shunsuke Ishikawa"
-   ],
-   "dop": [],
-   "tag": "",
-   "desc": "When apathetic gamer Nagi agrees to join his rich classmate Mikage in soccer, their partnership leads to the famous Blue Lock program — and to changes.",
-   "min": 91,
-   "genres": [
-    "animation",
-    "action",
-    "drama"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 3.25,
-   "tmdb": "1104844",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/9/9/6/1/8/7/tmdb/kf2WKrAzJ57AAvAAwbWH5BRzPY-1200-1200-675-675-crop-000000.jpg?v=186b930dc7",
-   "pal": [
-    [
-     "#040914",
-     0.249
-    ],
-    [
-     "#4372af",
-     0.202
-    ],
-    [
-     "#84bce0",
-     0.146
-    ],
-    [
-     "#0c1a38",
-     0.138
-    ],
-    [
-     "#1f3565",
-     0.134
-    ],
-    [
-     "#e0e7f0",
-     0.132
-    ]
-   ],
-   "img": "films/img/blue-lock-the-movie-episode-nagi.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "wicker",
-   "t": "Wicker",
-   "y": "2026",
-   "dir": [
-    "Eleanor Wilson",
-    "Alex Huston Fischer"
+    "Václav Vorlíček"
    ],
    "dop": [
-    "Lol Crawley"
-   ],
-   "tag": "Marriage material.",
-   "desc": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-   "min": 105,
-   "genres": [
-    "fantasy",
-    "comedy",
-    "romance"
-   ],
-   "country": [
-    "uk",
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.64,
-   "tmdb": "1195803",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/8/0/8/9/2/tmdb/95FAaZea15Kjz4TVcCraWhMXt9H-1200-1200-675-675-crop-000000.jpg?v=3471d8c823",
-   "pal": [
-    [
-     "#1e160f",
-     0.217
-    ],
-    [
-     "#060605",
-     0.197
-    ],
-    [
-     "#0f0d0a",
-     0.175
-    ],
-    [
-     "#372416",
-     0.159
-    ],
-    [
-     "#0a0a07",
-     0.157
-    ],
-    [
-     "#70533a",
-     0.095
-    ]
-   ],
-   "img": "films/img/wicker.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "umamusume-pretty-derby-beginning-of-a-new",
-   "t": "Umamusume: Pretty Derby - Beginning of a New Era",
-   "y": "2024",
-   "dir": [
-    "Ken Yamamoto"
-   ],
-   "dop": [
-    "Yuki Kawashita",
-    "Akane Fushihara"
+    "Josef Illík"
    ],
    "tag": "",
-   "desc": "Jungle Pocket, an Umamusume who has been racing tirelessly in pursuit of becoming the greatest, is ready to take on the once-in-a-lifetime Classic Triple Crown series. However, standing in her way are rivals from the same generation, whose talent may even surpass her own.",
-   "min": 108,
-   "genres": [
-    "fantasy",
-    "comedy",
-    "animation"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 4.03,
-   "tmdb": "1223178",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/x2/qw/u8/kh/dXI7HXKQ1xeVUAaWMT67onX7XXJ%20(1)-1200-1200-675-675-crop-000000.jpg?v=fc7cfa0189",
-   "pal": [
-    [
-     "#2a3534",
-     0.21
-    ],
-    [
-     "#48484d",
-     0.177
-    ],
-    [
-     "#d4d9e9",
-     0.175
-    ],
-    [
-     "#665963",
-     0.165
-    ],
-    [
-     "#9597a3",
-     0.149
-    ],
-    [
-     "#f1f1f5",
-     0.125
-    ]
-   ],
-   "img": "films/img/umamusume-pretty-derby-beginning-of-a-new.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "ping-pong-the-animation",
-   "t": "Ping Pong the Animation",
-   "y": "2014",
-   "dir": [
-    "Takehiro Kubota",
-    "Hideki Ito"
-   ],
-   "dop": [
-    "Shunsuke Nakamura"
-   ],
-   "tag": "Enter the hero! Enter the hero! Enter the hero!",
-   "desc": "Makoto 'Smile' Tsukimoto and his friend Yutaka 'Peco' Hoshino have been playing table tennis together since they were kids, but as they enter high school, they find that the game, and how they see it, has changed. Peco, brimming with confidence and energy, wants to be the best in the world, but the reserved Smile has little fighting spirit and doesn't want to sacrifice others' happiness just to win, despite his innat",
-   "min": 250,
-   "genres": [
-    "animation",
-    "drama"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 4.62,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/6x/lu/9q/m2/ping%20pong-1200-1200-675-675-crop-000000.jpg?v=b45b350d39",
-   "pal": [
-    [
-     "#221410",
-     0.236
-    ],
-    [
-     "#f8ccc6",
-     0.198
-    ],
-    [
-     "#ccad94",
-     0.174
-    ],
-    [
-     "#796962",
-     0.134
-    ],
-    [
-     "#56382b",
-     0.134
-    ],
-    [
-     "#ebe6e3",
-     0.124
-    ]
-   ],
-   "img": "films/img/ping-pong-the-animation.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "beginners",
-   "t": "Beginners",
-   "y": "2010",
-   "dir": [
-    "Mike Mills"
-   ],
-   "dop": [
-    "Kasper Tuxen"
-   ],
-   "tag": "This is what love feels like.",
-   "desc": "Oliver meets the irreverent and unpredictable Anna only months after his father Hal Fields has passed away. This new love floods Oliver with memories of his father, who, following the death of his wife of 44 years, came out of the closet at age 75 to live a full, energized, and wonderfully tumultuous gay life – which included a younger boyfriend.",
-   "min": 105,
-   "genres": [
-    "comedy",
-    "romance",
-    "drama"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.97,
-   "tmdb": "55347",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/a4/b0/k2/sa/beginners-1200-1200-675-675-crop-000000.jpg?v=4d2e7fb8c0",
-   "pal": [
-    [
-     "#1f2220",
-     0.291
-    ],
-    [
-     "#2e3229",
-     0.187
-    ],
-    [
-     "#5b5945",
-     0.144
-    ],
-    [
-     "#697161",
-     0.136
-    ],
-    [
-     "#454d3f",
-     0.133
-    ],
-    [
-     "#92a699",
-     0.11
-    ]
-   ],
-   "img": "films/img/beginners.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-mehta-boys",
-   "t": "The Mehta Boys",
-   "y": "2024",
-   "dir": [
-    "Boman Irani"
-   ],
-   "dop": [
-    "Krish Makhija"
-   ],
-   "tag": "",
-   "desc": "After the loss of his mother, Amay, a struggling young architect is forced to live for 48 hours with the one person he cannot stand, his father. It seems like a recipe for disaster. Wrong! It's much worse. Will the young architect crumble or will this bumpy ride help him rebuild his relationship with his crabby old man?",
-   "min": 116,
-   "genres": [
-    "comedy",
-    "drama",
-    "family"
-   ],
-   "country": [
-    "india"
-   ],
-   "lang": "hindi",
-   "avg": 3.63,
-   "tmdb": "1262530",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/ty/2x/5s/07/s1ZTco5okL1fsVORxxOduJsVTxX-1200-1200-675-675-crop-000000.jpg?v=a0f465d55e",
-   "pal": [
-    [
-     "#121817",
-     0.222
-    ],
-    [
-     "#413e38",
-     0.214
-    ],
-    [
-     "#222321",
-     0.183
-    ],
-    [
-     "#5d5951",
-     0.152
-    ],
-    [
-     "#382820",
-     0.118
-    ],
-    [
-     "#868277",
-     0.11
-    ]
-   ],
-   "img": "films/img/the-mehta-boys.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "stardust-2007",
-   "t": "Stardust",
-   "y": "2007",
-   "dir": [
-    "Matthew Vaughn"
-   ],
-   "dop": [
-    "Ben Davis"
-   ],
-   "tag": "This summer a star falls. The chase begins.",
-   "desc": "In a countryside town bordering on a magical land, a young man makes a promise to his beloved that he'll retrieve a fallen star by venturing into the magical realm. His journey takes him into a world beyond his wildest dreams and reveals his true identity.",
-   "min": 127,
+   "desc": "Popelka, a resourceful and independent young girl, is a servant in her stepmother's house and confides in her closest friend the owl. When she comes across three magical acorns, she's granted a single wish for each one of them.",
+   "min": 82,
    "genres": [
     "romance",
-    "family",
-    "adventure"
-   ],
-   "country": [
-    "iceland",
-    "uk"
-   ],
-   "lang": "english",
-   "avg": 3.7,
-   "tmdb": "2270",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/c8/aa/hw/j8/stardust-2007-1200-1200-675-675-crop-000000.jpg?v=b55787d97f",
-   "pal": [
-    [
-     "#552819",
-     0.191
-    ],
-    [
-     "#dd7f32",
-     0.185
-    ],
-    [
-     "#a84824",
-     0.177
-    ],
-    [
-     "#f2a84c",
-     0.171
-    ],
-    [
-     "#c05c28",
-     0.166
-    ],
-    [
-     "#f9ce74",
-     0.109
-    ]
-   ],
-   "img": "films/img/stardust-2007.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "a-minecraft-movie",
-   "t": "A Minecraft Movie",
-   "y": "2025",
-   "dir": [
-    "Jared Hess"
-   ],
-   "dop": [
-    "Enrique Chediak"
-   ],
-   "tag": "Be there and be square.",
-   "desc": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve.",
-   "min": 101,
-   "genres": [
-    "adventure",
     "family",
     "fantasy"
    ],
    "country": [
-    "sweden",
-    "usa"
+    "czechoslovakia",
+    "east-germany"
    ],
-   "lang": "english",
-   "avg": 2.42,
-   "tmdb": "950387",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/my/mk/mx/qi/c5S7U7Uvv1lzKraEaRAa63bDR8l-1200-1200-675-675-crop-000000.jpg?v=167bacd98f",
+   "lang": "czech",
+   "avg": 3.99,
+   "tmdb": "8703",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/jn/wu/60/e1/xH8RYoXVl703Wb7ryDfGTJu4AT9-1200-1200-675-675-crop-000000.jpg?v=801b8f8f11",
    "pal": [
     [
-     "#97a950",
-     0.259
+     "#1a120f",
+     0.225
     ],
     [
-     "#455440",
-     0.254
+     "#6d6a59",
+     0.192
     ],
     [
-     "#658268",
-     0.141
+     "#878575",
+     0.175
     ],
     [
-     "#63a79c",
-     0.127
+     "#462d22",
+     0.15
     ],
     [
-     "#acb56d",
-     0.124
+     "#514a3a",
+     0.148
     ],
     [
-     "#c1cb7d",
-     0.095
+     "#a7a190",
+     0.111
     ]
    ],
-   "img": "films/img/a-minecraft-movie.jpg",
+   "img": "films/img/three-wishes-for-cinderella.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "scrambled-2023",
-   "t": "Scrambled",
-   "y": "2023",
+   "s": "katseye-wild-hearts",
+   "t": "KATSEYE: Wild Hearts",
+   "y": "2026",
    "dir": [
-    "Leah McKendrick"
+    "Nadia Hallgren"
    ],
-   "dop": [
-    "Julia Swain"
-   ],
-   "tag": "Use by age 35.",
-   "desc": "When a doctor visit reveals her fertility may be in jeopardy, thirty-something Nellie Robinson stares down the barrel of a future without options and decides to freeze her eggs.",
-   "min": 97,
+   "dop": [],
+   "tag": "A love letter to the EYEKONS.",
+   "desc": "A celebration to the group's new era and the fans who made it possible. Features exclusive behind-the-scenes footage, Eyekons fan videos, and intimate interviews with the members.",
+   "min": 80,
    "genres": [
-    "comedy"
+    "documentary",
+    "music"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 3.25,
-   "tmdb": "1073087",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/vz/t4/k4/e5/scrambled-1200-1200-675-675-crop-000000.jpg?v=c639b91792",
+   "avg": 3.2,
+   "tmdb": "1728113",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/5/9/4/5/8/9/tmdb/cDLoyAoCgvnHztBaFC2seoLi0iC-1200-1200-675-675-crop-000000.jpg?v=175ec01ed0",
    "pal": [
     [
-     "#121921",
-     0.231
+     "#a49bc9",
+     0.249
     ],
     [
-     "#47444b",
-     0.207
+     "#583348",
+     0.216
     ],
     [
-     "#382f44",
-     0.192
+     "#866376",
+     0.174
     ],
     [
-     "#251e27",
-     0.172
+     "#715469",
+     0.149
     ],
     [
-     "#362233",
-     0.12
+     "#9b87a2",
+     0.131
     ],
     [
-     "#556f78",
-     0.079
+     "#aea4c9",
+     0.08
     ]
    ],
-   "img": "films/img/scrambled-2023.jpg",
+   "img": "films/img/katseye-wild-hearts.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "up-in-the-air",
-   "t": "Up in the Air",
-   "y": "2009",
+   "s": "ella-enchanted",
+   "t": "Ella Enchanted",
+   "y": "2004",
    "dir": [
-    "Jason Reitman"
+    "Tommy O'Haver"
    ],
    "dop": [
-    "Eric Steelberg"
+    "John de Borman"
    ],
-   "tag": "The story of a man ready to make a connection.",
-   "desc": "Corporate downsizing expert Ryan Bingham spends his life in planes, airports, and hotels, but just as he’s about to reach a milestone of ten million frequent flyer miles, he meets a woman who causes him to rethink his transient life.",
-   "min": 110,
+   "tag": "Get enchanted",
+   "desc": "Ella lives in a magical world in which each child, at the moment of their birth, is given a virtuous \"gift\" from a fairy godmother. Ella's so-called gift, however, is obedience. This birthright proves itself to be quite the curse once Ella finds herself in the hands of several unscrupulous characters whom she quite literally cannot disobey. Determined to gain control of her life and decisions, Ella sets off on a jour",
+   "min": 96,
    "genres": [
-    "drama",
+    "comedy",
+    "fantasy",
+    "family"
+   ],
+   "country": [
+    "ireland",
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 3.51,
+   "tmdb": "14442",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/dn/x7/da/fp/ella-enchanted-1200-1200-675-675-crop-000000.jpg?v=62f46d2b15",
+   "pal": [
+    [
+     "#b58d46",
+     0.237
+    ],
+    [
+     "#69421c",
+     0.208
+    ],
+    [
+     "#e3c155",
+     0.181
+    ],
+    [
+     "#dae0cb",
+     0.149
+    ],
+    [
+     "#aebebf",
+     0.139
+    ],
+    [
+     "#faf1ac",
+     0.086
+    ]
+   ],
+   "img": "films/img/ella-enchanted.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "no-hard-feelings-2023",
+   "t": "No Hard Feelings",
+   "y": "2023",
+   "dir": [
+    "Gene Stupnitsky"
+   ],
+   "dop": [
+    "Eigil Bryld"
+   ],
+   "tag": "Pretty. Awkward.",
+   "desc": "On the brink of losing her childhood home, Maddie discovers an intriguing job listing: wealthy helicopter parents looking for someone to “date” their introverted 19-year-old son, Percy, before he leaves for college. To her surprise, Maddie soon discovers the awkward Percy is no sure thing.",
+   "min": 103,
+   "genres": [
+    "comedy",
     "romance"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 3.58,
-   "tmdb": "22947",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/cw/8v/4u/j3/up-in-the-air-1200-1200-675-675-crop-000000.jpg?v=ce5d517710",
+   "avg": 2.95,
+   "tmdb": "884605",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/6p/np/ul/1d/no%20hard-1200-1200-675-675-crop-000000.jpg?v=d569a995a0",
    "pal": [
     [
-     "#1d1c1c",
-     0.237
+     "#09070e",
+     0.297
     ],
     [
-     "#b3c3c4",
-     0.209
+     "#13111a",
+     0.213
     ],
     [
-     "#a0aead",
-     0.174
+     "#04060d",
+     0.181
     ],
     [
-     "#7c8681",
-     0.147
+     "#31282c",
+     0.166
     ],
     [
-     "#575f5b",
-     0.132
+     "#5f7961",
+     0.088
     ],
     [
-     "#d5dcdc",
-     0.101
+     "#2b0616",
+     0.054
     ]
    ],
-   "img": "films/img/up-in-the-air.jpg",
+   "img": "films/img/no-hard-feelings-2023.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "onward-2020",
-   "t": "Onward",
-   "y": "2020",
+   "s": "the-40-year-old-virgin",
+   "t": "The 40 Year Old Virgin",
+   "y": "2005",
    "dir": [
-    "Dan Scanlon"
+    "Judd Apatow"
    ],
    "dop": [
-    "Adam Habib",
-    "Sharon Calahan"
+    "Jack N. Green"
    ],
-   "tag": "Their quest beginneth.",
-   "desc": "In a suburban fantasy world, two teenage elf brothers embark on an extraordinary quest to discover if there is still a little magic left out there.",
-   "min": 102,
+   "tag": "Better late than never.",
+   "desc": "Andy Stitzer has a pleasant life with a nice apartment and a job stamping invoices at an electronics store. But at age 40, there's one thing Andy hasn't done, and it's really bothering his sex-obsessed male co-workers: Andy is still a virgin. Determined to help Andy get laid, the guys make it their mission to de-virginize him. But it all seems hopeless until Andy meets small business owner Trish, a single mom.",
+   "min": 116,
    "genres": [
-    "comedy",
-    "fantasy",
-    "adventure"
+    "romance",
+    "comedy"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
    "avg": 3.32,
-   "tmdb": "508439",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/sz/jd/9k/gt/5A01566A-D3AA-4DAB-9C93-C37727F89319-1200-1200-675-675-crop-000000.jpg?v=24f4d28b90",
+   "tmdb": "6957",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/pt/up/sm/e8/40-year-old-virgin-90-1200-1200-675-675-crop-000000.jpg?v=fbaeea4ad1",
    "pal": [
     [
-     "#545257",
-     0.224
+     "#0a090c",
+     0.266
     ],
     [
-     "#373442",
-     0.208
+     "#3c1615",
+     0.166
     ],
     [
-     "#24293e",
-     0.192
+     "#8d211f",
+     0.158
     ],
     [
-     "#747671",
-     0.155
+     "#714a37",
+     0.142
     ],
     [
-     "#573236",
-     0.112
+     "#9f945c",
+     0.134
     ],
     [
-     "#98afa6",
-     0.109
+     "#e9c19d",
+     0.134
     ]
    ],
-   "img": "films/img/onward-2020.jpg",
+   "img": "films/img/the-40-year-old-virgin.jpg",
    "w": 640,
    "h": 360
   },
   {
-   "s": "theater-camp-2023",
-   "t": "Theater Camp",
-   "y": "2023",
+   "s": "cinderella-1997",
+   "t": "Cinderella",
+   "y": "1997",
    "dir": [
-    "Molly Gordon",
-    "Nick Lieberman"
+    "Robert Iscove"
    ],
    "dop": [
-    "Nate Hurtsellers"
+    "Ralf D. Bode"
    ],
-   "tag": "You only fit in by acting out.",
-   "desc": "After the indomitable and beloved founder of a scrappy theater camp in upstate New York falls into a coma, the eccentric staff must band together with her clueless \"crypto-bro\" son to keep the thespian paradise afloat.",
-   "min": 93,
+   "tag": "Updated version of the classic Rodgers and Hammerstein musical of the classic fairy-tale, with an all-star, multi-racial cast.",
+   "desc": "Cinderella chafes under the cruelty of her wicked stepmother and her evil stepsisters, until her Fairy Godmother steps in to change her life for one unforgettable night. At the ball, she falls for handsome Prince Christopher, whose parents, King Maximillian and Queen Constantina, are anxious for him to find a suitable paramour.",
+   "min": 88,
    "genres": [
-    "comedy"
+    "tv-movie",
+    "fantasy",
+    "family"
    ],
    "country": [
     "usa"
    ],
    "lang": "english",
-   "avg": 3.77,
-   "tmdb": "986054",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/mb/bo/i3/qe/theater-camp-1200-1200-675-675-crop-000000.jpg?v=7c8b04b42a",
+   "avg": 3.67,
+   "tmdb": "42884",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/g2/7l/fb/wd/cinderella-1200-1200-675-675-crop-000000.jpg?v=04c4147c2a",
    "pal": [
     [
-     "#100e0e",
-     0.205
+     "#080804",
+     0.276
     ],
     [
-     "#060606",
-     0.185
+     "#412614",
+     0.19
     ],
     [
-     "#090a0a",
-     0.168
+     "#654a34",
+     0.158
     ],
     [
-     "#2d1d16",
-     0.166
+     "#aa8267",
+     0.141
     ],
     [
-     "#603827",
-     0.166
+     "#8b5c40",
+     0.126
     ],
     [
-     "#9d7255",
-     0.11
+     "#d3b7a3",
+     0.109
     ]
    ],
-   "img": "films/img/theater-camp-2023.jpg",
+   "img": "films/img/cinderella-1997.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "lewis-capaldi-how-im-feeling-now",
+   "t": "Lewis Capaldi: How I'm Feeling Now",
+   "y": "2023",
+   "dir": [
+    "Joe Pearlman"
+   ],
+   "dop": [
+    "Sebastian Feehan"
+   ],
+   "tag": "",
+   "desc": "An intimate, all-access documentary that will chronicle Lewis Capaldi's journey from a scrappy teen with a viral performance to a Grammy-nominated pop star.",
+   "min": 96,
+   "genres": [
+    "documentary",
+    "music"
+   ],
+   "country": [
+    "germany",
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 3.56,
+   "tmdb": "1098164",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ku/is/jb/gu/lewis-1200-1200-675-675-crop-000000.jpg?v=10fef5fe3b",
+   "pal": [
+    [
+     "#7b5e6a",
+     0.216
+    ],
+    [
+     "#b69091",
+     0.215
+    ],
+    [
+     "#c6aaae",
+     0.155
+    ],
+    [
+     "#d1a89d",
+     0.146
+    ],
+    [
+     "#d3bbc2",
+     0.138
+    ],
+    [
+     "#dec7ca",
+     0.13
+    ]
+   ],
+   "img": "films/img/lewis-capaldi-how-im-feeling-now.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "j-hope-in-the-box",
+   "t": "j-hope IN THE BOX",
+   "y": "2023",
+   "dir": [
+    "Park Jun-soo"
+   ],
+   "dop": [],
+   "tag": "Let's jump. Let's burn. Let's hope.",
+   "desc": "For 200 days, the daily life of artist j-hope is captured. From his production of solo album \"Jack in the Box\" and listening party, this documentary follows him all the way to his debut on the stage of \"Lollapalooza.\"",
+   "min": 85,
+   "genres": [
+    "music",
+    "documentary"
+   ],
+   "country": [
+    "south-korea"
+   ],
+   "lang": "korean",
+   "avg": 4.36,
+   "tmdb": "1076443",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/mb/aj/v5/cx/j%20hope-1200-1200-675-675-crop-000000.jpg?v=a82afa5ef5",
+   "pal": [
+    [
+     "#261813",
+     0.209
+    ],
+    [
+     "#8c5e5b",
+     0.19
+    ],
+    [
+     "#732a1c",
+     0.187
+    ],
+    [
+     "#be8b7c",
+     0.179
+    ],
+    [
+     "#b92b2a",
+     0.134
+    ],
+    [
+     "#e7c0ad",
+     0.099
+    ]
+   ],
+   "img": "films/img/j-hope-in-the-box.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "toradora",
+   "t": "Toradora!",
+   "y": "2008",
+   "dir": [
+    "Tatsuyuki Nagai",
+    "Kenichi Kasai"
+   ],
+   "dop": [
+    "Yutaka Kurosawa"
+   ],
+   "tag": "Palmtop Tiger. Delinquent Dragon.",
+   "desc": "Menacing in appearance but gentle at heart, second year high school student Ryuuji forms an unlikely friendship with classmate Taiga, a tiny girl with a sharp tongue and a tough attitude.",
+   "min": 575,
+   "genres": [
+    "animation",
+    "drama",
+    "comedy"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 3.46,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/yt/z9/gu/yt/toradora-1200-1200-675-675-crop-000000.jpg?v=824a516b54",
+   "pal": [
+    [
+     "#4a343b",
+     0.258
+    ],
+    [
+     "#605660",
+     0.233
+    ],
+    [
+     "#bcb8c7",
+     0.136
+    ],
+    [
+     "#ebe5db",
+     0.135
+    ],
+    [
+     "#8a8398",
+     0.124
+    ],
+    [
+     "#b69685",
+     0.114
+    ]
+   ],
+   "img": "films/img/toradora.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-roses-2025",
+   "t": "The Roses",
+   "y": "2025",
+   "dir": [
+    "Jay Roach"
+   ],
+   "dop": [
+    "Florian Hoffmeister"
+   ],
+   "tag": "This marriage ain't big enough for the both of them.",
+   "desc": "Life seems easy for picture-perfect couple Ivy and Theo: successful careers, a loving marriage, great kids. But beneath the façade of their supposed ideal life, a storm is brewing – as Theo's career nosedives while Ivy's own ambitions take off, a tinderbox of fierce competition and hidden resentment ignites.",
+   "min": 105,
+   "genres": [
+    "romance",
+    "drama",
+    "comedy"
+   ],
+   "country": [
+    "uk",
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.41,
+   "tmdb": "1267905",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/5/1/4/2/5/tmdb/A5m0wi9rm4kxf9T5wFn3pBqaLtp-1200-1200-675-675-crop-000000.jpg?v=60016e2477",
+   "pal": [
+    [
+     "#081215",
+     0.24
+    ],
+    [
+     "#564e40",
+     0.184
+    ],
+    [
+     "#817465",
+     0.166
+    ],
+    [
+     "#211d11",
+     0.154
+    ],
+    [
+     "#3d2b13",
+     0.141
+    ],
+    [
+     "#a99883",
+     0.115
+    ]
+   ],
+   "img": "films/img/the-roses-2025.jpg",
    "w": 640,
    "h": 360
   }
