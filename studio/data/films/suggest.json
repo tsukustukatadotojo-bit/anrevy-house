@@ -1,550 +1,661 @@
 {
- "date": "2027-01-01",
- "made": "2027-01-01T10:18:15+07:00",
+ "date": "2027-01-02",
+ "made": "2027-01-02T09:57:15+07:00",
  "items": [
   {
-   "s": "three-wishes-for-cinderella",
-   "t": "Three Wishes for Cinderella",
-   "y": "1973",
-   "dir": [
-    "Václav Vorlíček"
-   ],
-   "dop": [
-    "Josef Illík"
-   ],
-   "tag": "",
-   "desc": "Popelka, a resourceful and independent young girl, is a servant in her stepmother's house and confides in her closest friend the owl. When she comes across three magical acorns, she's granted a single wish for each one of them.",
-   "min": 82,
-   "genres": [
-    "romance",
-    "family",
-    "fantasy"
-   ],
-   "country": [
-    "czechoslovakia",
-    "east-germany"
-   ],
-   "lang": "czech",
-   "avg": 3.99,
-   "tmdb": "8703",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/jn/wu/60/e1/xH8RYoXVl703Wb7ryDfGTJu4AT9-1200-1200-675-675-crop-000000.jpg?v=801b8f8f11",
-   "pal": [
-    [
-     "#1a120f",
-     0.225
-    ],
-    [
-     "#6d6a59",
-     0.192
-    ],
-    [
-     "#878575",
-     0.175
-    ],
-    [
-     "#462d22",
-     0.15
-    ],
-    [
-     "#514a3a",
-     0.148
-    ],
-    [
-     "#a7a190",
-     0.111
-    ]
-   ],
-   "img": "films/img/three-wishes-for-cinderella.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "katseye-wild-hearts",
-   "t": "KATSEYE: Wild Hearts",
+   "s": "crime-101",
+   "t": "Crime 101",
    "y": "2026",
    "dir": [
-    "Nadia Hallgren"
-   ],
-   "dop": [],
-   "tag": "A love letter to the EYEKONS.",
-   "desc": "A celebration to the group's new era and the fans who made it possible. Features exclusive behind-the-scenes footage, Eyekons fan videos, and intimate interviews with the members.",
-   "min": 80,
-   "genres": [
-    "documentary",
-    "music"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.2,
-   "tmdb": "1728113",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/5/9/4/5/8/9/tmdb/cDLoyAoCgvnHztBaFC2seoLi0iC-1200-1200-675-675-crop-000000.jpg?v=175ec01ed0",
-   "pal": [
-    [
-     "#a49bc9",
-     0.249
-    ],
-    [
-     "#583348",
-     0.216
-    ],
-    [
-     "#866376",
-     0.174
-    ],
-    [
-     "#715469",
-     0.149
-    ],
-    [
-     "#9b87a2",
-     0.131
-    ],
-    [
-     "#aea4c9",
-     0.08
-    ]
-   ],
-   "img": "films/img/katseye-wild-hearts.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "ella-enchanted",
-   "t": "Ella Enchanted",
-   "y": "2004",
-   "dir": [
-    "Tommy O'Haver"
+    "Bart Layton"
    ],
    "dop": [
-    "John de Borman"
+    "Erik Wilson"
    ],
-   "tag": "Get enchanted",
-   "desc": "Ella lives in a magical world in which each child, at the moment of their birth, is given a virtuous \"gift\" from a fairy godmother. Ella's so-called gift, however, is obedience. This birthright proves itself to be quite the curse once Ella finds herself in the hands of several unscrupulous characters whom she quite literally cannot disobey. Determined to gain control of her life and decisions, Ella sets off on a jour",
-   "min": 96,
+   "tag": "Always have an exit.",
+   "desc": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
+   "min": 141,
    "genres": [
-    "comedy",
-    "fantasy",
-    "family"
-   ],
-   "country": [
-    "ireland",
-    "uk"
-   ],
-   "lang": "english",
-   "avg": 3.51,
-   "tmdb": "14442",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/dn/x7/da/fp/ella-enchanted-1200-1200-675-675-crop-000000.jpg?v=62f46d2b15",
-   "pal": [
-    [
-     "#b58d46",
-     0.237
-    ],
-    [
-     "#69421c",
-     0.208
-    ],
-    [
-     "#e3c155",
-     0.181
-    ],
-    [
-     "#dae0cb",
-     0.149
-    ],
-    [
-     "#aebebf",
-     0.139
-    ],
-    [
-     "#faf1ac",
-     0.086
-    ]
-   ],
-   "img": "films/img/ella-enchanted.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "no-hard-feelings-2023",
-   "t": "No Hard Feelings",
-   "y": "2023",
-   "dir": [
-    "Gene Stupnitsky"
-   ],
-   "dop": [
-    "Eigil Bryld"
-   ],
-   "tag": "Pretty. Awkward.",
-   "desc": "On the brink of losing her childhood home, Maddie discovers an intriguing job listing: wealthy helicopter parents looking for someone to “date” their introverted 19-year-old son, Percy, before he leaves for college. To her surprise, Maddie soon discovers the awkward Percy is no sure thing.",
-   "min": 103,
-   "genres": [
-    "comedy",
-    "romance"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 2.95,
-   "tmdb": "884605",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/6p/np/ul/1d/no%20hard-1200-1200-675-675-crop-000000.jpg?v=d569a995a0",
-   "pal": [
-    [
-     "#09070e",
-     0.297
-    ],
-    [
-     "#13111a",
-     0.213
-    ],
-    [
-     "#04060d",
-     0.181
-    ],
-    [
-     "#31282c",
-     0.166
-    ],
-    [
-     "#5f7961",
-     0.088
-    ],
-    [
-     "#2b0616",
-     0.054
-    ]
-   ],
-   "img": "films/img/no-hard-feelings-2023.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-40-year-old-virgin",
-   "t": "The 40 Year Old Virgin",
-   "y": "2005",
-   "dir": [
-    "Judd Apatow"
-   ],
-   "dop": [
-    "Jack N. Green"
-   ],
-   "tag": "Better late than never.",
-   "desc": "Andy Stitzer has a pleasant life with a nice apartment and a job stamping invoices at an electronics store. But at age 40, there's one thing Andy hasn't done, and it's really bothering his sex-obsessed male co-workers: Andy is still a virgin. Determined to help Andy get laid, the guys make it their mission to de-virginize him. But it all seems hopeless until Andy meets small business owner Trish, a single mom.",
-   "min": 116,
-   "genres": [
-    "romance",
-    "comedy"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.32,
-   "tmdb": "6957",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/pt/up/sm/e8/40-year-old-virgin-90-1200-1200-675-675-crop-000000.jpg?v=fbaeea4ad1",
-   "pal": [
-    [
-     "#0a090c",
-     0.266
-    ],
-    [
-     "#3c1615",
-     0.166
-    ],
-    [
-     "#8d211f",
-     0.158
-    ],
-    [
-     "#714a37",
-     0.142
-    ],
-    [
-     "#9f945c",
-     0.134
-    ],
-    [
-     "#e9c19d",
-     0.134
-    ]
-   ],
-   "img": "films/img/the-40-year-old-virgin.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "cinderella-1997",
-   "t": "Cinderella",
-   "y": "1997",
-   "dir": [
-    "Robert Iscove"
-   ],
-   "dop": [
-    "Ralf D. Bode"
-   ],
-   "tag": "Updated version of the classic Rodgers and Hammerstein musical of the classic fairy-tale, with an all-star, multi-racial cast.",
-   "desc": "Cinderella chafes under the cruelty of her wicked stepmother and her evil stepsisters, until her Fairy Godmother steps in to change her life for one unforgettable night. At the ball, she falls for handsome Prince Christopher, whose parents, King Maximillian and Queen Constantina, are anxious for him to find a suitable paramour.",
-   "min": 88,
-   "genres": [
-    "tv-movie",
-    "fantasy",
-    "family"
-   ],
-   "country": [
-    "usa"
-   ],
-   "lang": "english",
-   "avg": 3.67,
-   "tmdb": "42884",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/g2/7l/fb/wd/cinderella-1200-1200-675-675-crop-000000.jpg?v=04c4147c2a",
-   "pal": [
-    [
-     "#080804",
-     0.276
-    ],
-    [
-     "#412614",
-     0.19
-    ],
-    [
-     "#654a34",
-     0.158
-    ],
-    [
-     "#aa8267",
-     0.141
-    ],
-    [
-     "#8b5c40",
-     0.126
-    ],
-    [
-     "#d3b7a3",
-     0.109
-    ]
-   ],
-   "img": "films/img/cinderella-1997.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "lewis-capaldi-how-im-feeling-now",
-   "t": "Lewis Capaldi: How I'm Feeling Now",
-   "y": "2023",
-   "dir": [
-    "Joe Pearlman"
-   ],
-   "dop": [
-    "Sebastian Feehan"
-   ],
-   "tag": "",
-   "desc": "An intimate, all-access documentary that will chronicle Lewis Capaldi's journey from a scrappy teen with a viral performance to a Grammy-nominated pop star.",
-   "min": 96,
-   "genres": [
-    "documentary",
-    "music"
-   ],
-   "country": [
-    "germany",
-    "uk"
-   ],
-   "lang": "english",
-   "avg": 3.56,
-   "tmdb": "1098164",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/ku/is/jb/gu/lewis-1200-1200-675-675-crop-000000.jpg?v=10fef5fe3b",
-   "pal": [
-    [
-     "#7b5e6a",
-     0.216
-    ],
-    [
-     "#b69091",
-     0.215
-    ],
-    [
-     "#c6aaae",
-     0.155
-    ],
-    [
-     "#d1a89d",
-     0.146
-    ],
-    [
-     "#d3bbc2",
-     0.138
-    ],
-    [
-     "#dec7ca",
-     0.13
-    ]
-   ],
-   "img": "films/img/lewis-capaldi-how-im-feeling-now.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "j-hope-in-the-box",
-   "t": "j-hope IN THE BOX",
-   "y": "2023",
-   "dir": [
-    "Park Jun-soo"
-   ],
-   "dop": [],
-   "tag": "Let's jump. Let's burn. Let's hope.",
-   "desc": "For 200 days, the daily life of artist j-hope is captured. From his production of solo album \"Jack in the Box\" and listening party, this documentary follows him all the way to his debut on the stage of \"Lollapalooza.\"",
-   "min": 85,
-   "genres": [
-    "music",
-    "documentary"
-   ],
-   "country": [
-    "south-korea"
-   ],
-   "lang": "korean",
-   "avg": 4.36,
-   "tmdb": "1076443",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/mb/aj/v5/cx/j%20hope-1200-1200-675-675-crop-000000.jpg?v=a82afa5ef5",
-   "pal": [
-    [
-     "#261813",
-     0.209
-    ],
-    [
-     "#8c5e5b",
-     0.19
-    ],
-    [
-     "#732a1c",
-     0.187
-    ],
-    [
-     "#be8b7c",
-     0.179
-    ],
-    [
-     "#b92b2a",
-     0.134
-    ],
-    [
-     "#e7c0ad",
-     0.099
-    ]
-   ],
-   "img": "films/img/j-hope-in-the-box.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "toradora",
-   "t": "Toradora!",
-   "y": "2008",
-   "dir": [
-    "Tatsuyuki Nagai",
-    "Kenichi Kasai"
-   ],
-   "dop": [
-    "Yutaka Kurosawa"
-   ],
-   "tag": "Palmtop Tiger. Delinquent Dragon.",
-   "desc": "Menacing in appearance but gentle at heart, second year high school student Ryuuji forms an unlikely friendship with classmate Taiga, a tiny girl with a sharp tongue and a tough attitude.",
-   "min": 575,
-   "genres": [
-    "animation",
-    "drama",
-    "comedy"
-   ],
-   "country": [
-    "japan"
-   ],
-   "lang": "japanese",
-   "avg": 3.46,
-   "tmdb": "",
-   "bd": "https://a.ltrbxd.com/resized/sm/upload/yt/z9/gu/yt/toradora-1200-1200-675-675-crop-000000.jpg?v=824a516b54",
-   "pal": [
-    [
-     "#4a343b",
-     0.258
-    ],
-    [
-     "#605660",
-     0.233
-    ],
-    [
-     "#bcb8c7",
-     0.136
-    ],
-    [
-     "#ebe5db",
-     0.135
-    ],
-    [
-     "#8a8398",
-     0.124
-    ],
-    [
-     "#b69685",
-     0.114
-    ]
-   ],
-   "img": "films/img/toradora.jpg",
-   "w": 640,
-   "h": 360
-  },
-  {
-   "s": "the-roses-2025",
-   "t": "The Roses",
-   "y": "2025",
-   "dir": [
-    "Jay Roach"
-   ],
-   "dop": [
-    "Florian Hoffmeister"
-   ],
-   "tag": "This marriage ain't big enough for the both of them.",
-   "desc": "Life seems easy for picture-perfect couple Ivy and Theo: successful careers, a loving marriage, great kids. But beneath the façade of their supposed ideal life, a storm is brewing – as Theo's career nosedives while Ivy's own ambitions take off, a tinderbox of fierce competition and hidden resentment ignites.",
-   "min": 105,
-   "genres": [
-    "romance",
-    "drama",
-    "comedy"
+    "crime",
+    "thriller"
    ],
    "country": [
     "uk",
     "usa"
    ],
    "lang": "english",
-   "avg": 3.41,
-   "tmdb": "1267905",
-   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/5/1/4/2/5/tmdb/A5m0wi9rm4kxf9T5wFn3pBqaLtp-1200-1200-675-675-crop-000000.jpg?v=60016e2477",
+   "avg": 3.09,
+   "tmdb": "1171145",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/5/8/1/3/2/tmdb/2t25zHKX3PAUZWppuLD36JGdgCA-1200-1200-675-675-crop-000000.jpg?v=8767128182",
    "pal": [
     [
-     "#081215",
-     0.24
+     "#01050b",
+     0.219
     ],
     [
-     "#564e40",
+     "#16272b",
+     0.179
+    ],
+    [
+     "#030d13",
+     0.168
+    ],
+    [
+     "#01080e",
+     0.164
+    ],
+    [
+     "#475758",
+     0.161
+    ],
+    [
+     "#6f8e8c",
+     0.11
+    ]
+   ],
+   "img": "films/img/crime-101.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "le-mans",
+   "t": "Le Mans",
+   "y": "1971",
+   "dir": [
+    "Lee H. Katzin"
+   ],
+   "dop": [
+    "René Guissart Jr.",
+    "Robert B. Hauser"
+   ],
+   "tag": "Steve McQueen takes you for a drive in the country. The country is France. The drive is at 200 MPH!",
+   "desc": "Filmed during the annual 24-hour endurance race at Le Mans, Michael Delaney is a Porsche driver haunted by the memory of an accident at the previous year's race in which a competing driver was killed. Delaney also finds himself increasingly infatuated with the man's widow.",
+   "min": 104,
+   "genres": [
+    "action",
+    "drama"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.5,
+   "tmdb": "5920",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/8d/xr/5o/5d/le-mans-1200-1200-675-675-crop-000000.jpg?v=6bffd133b5",
+   "pal": [
+    [
+     "#080509",
+     0.277
+    ],
+    [
+     "#d7dae1",
+     0.178
+    ],
+    [
+     "#b19e94",
+     0.16
+    ],
+    [
+     "#eef1f5",
+     0.131
+    ],
+    [
+     "#7b1a08",
+     0.128
+    ],
+    [
+     "#843f2d",
+     0.126
+    ]
+   ],
+   "img": "films/img/le-mans.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "the-penguin-2024",
+   "t": "The Penguin",
+   "y": "2024",
+   "dir": [
+    "Craig Zobel",
+    "Helen Shaver"
+   ],
+   "dop": [],
+   "tag": "The city will be his.",
+   "desc": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
+   "min": 466,
+   "genres": [
+    "drama",
+    "crime"
+   ],
+   "country": [
+    "usa",
+    "ireland"
+   ],
+   "lang": "english",
+   "avg": 4.48,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/3u/st/ac/x3/penguin-1200-1200-675-675-crop-000000.jpg?v=e4b3d94b77",
+   "pal": [
+    [
+     "#130a06",
+     0.213
+    ],
+    [
+     "#332714",
+     0.183
+    ],
+    [
+     "#25190b",
+     0.183
+    ],
+    [
+     "#4f3d22",
+     0.167
+    ],
+    [
+     "#1f1108",
+     0.153
+    ],
+    [
+     "#7e6b42",
+     0.1
+    ]
+   ],
+   "img": "films/img/the-penguin-2024.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "haikyu-the-dumpster-battle",
+   "t": "HAIKYU!! The Dumpster Battle",
+   "y": "2024",
+   "dir": [
+    "Susumu Mitsunaka"
+   ],
+   "dop": [
+    "Yumiko Nakata"
+   ],
+   "tag": "Let's play a game that can't be repeated.",
+   "desc": "Shoyo Hinata joins Karasuno High's volleyball club to be like his idol, a former Karasuno player known as the 'Little Giant'. But Hinata soon learns that he must team up with his middle school nemesis, Tobio Kageyama. Their clashing styles form a surprising weapon, but can their newfound teamwork defeat their rival Nekoma High in the highly anticipated 'Dumpster Battle', the long awaited ultimate showdown between two",
+   "min": 84,
+   "genres": [
+    "animation",
+    "comedy"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 4.22,
+   "tmdb": "1012201",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/zv/4e/a2/nk/haikyuu-1200-1200-675-675-crop-000000.jpg?v=45b7039270",
+   "pal": [
+    [
+     "#141725",
+     0.224
+    ],
+    [
+     "#907763",
+     0.198
+    ],
+    [
+     "#38373c",
      0.184
     ],
     [
-     "#817465",
-     0.166
+     "#ebe0d8",
+     0.14
     ],
     [
-     "#211d11",
-     0.154
+     "#cdb58d",
+     0.133
     ],
     [
-     "#3d2b13",
-     0.141
-    ],
-    [
-     "#a99883",
-     0.115
+     "#a04742",
+     0.12
     ]
    ],
-   "img": "films/img/the-roses-2025.jpg",
+   "img": "films/img/haikyu-the-dumpster-battle.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "senna-2024",
+   "t": "Senna",
+   "y": "2024",
+   "dir": [
+    "Vicente Amorim",
+    "Julia Rezende"
+   ],
+   "dop": [
+    "Azul Serra",
+    "Kauê Zilli"
+   ],
+   "tag": "King of the rain",
+   "desc": "Fascinated by cars since childhood, Brazilian racer Ayrton Senna became a sports legend — until tragedy struck, changing Formula 1 forever.",
+   "min": 378,
+   "genres": [
+    "drama"
+   ],
+   "country": [
+    "brazil"
+   ],
+   "lang": "portuguese",
+   "avg": 4.03,
+   "tmdb": "",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/30/9b/o0/ry/senna-1200-1200-675-675-crop-000000.jpg?v=5effba46df",
+   "pal": [
+    [
+     "#251b23",
+     0.232
+    ],
+    [
+     "#9c8689",
+     0.196
+    ],
+    [
+     "#bdb7bd",
+     0.175
+    ],
+    [
+     "#5a2e34",
+     0.17
+    ],
+    [
+     "#e3e6e9",
+     0.125
+    ],
+    [
+     "#a32326",
+     0.102
+    ]
+   ],
+   "img": "films/img/senna-2024.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "joker-folie-a-deux",
+   "t": "Joker: Folie à Deux",
+   "y": "2024",
+   "dir": [
+    "Todd Phillips"
+   ],
+   "dop": [
+    "Lawrence Sher"
+   ],
+   "tag": "The world is a stage.",
+   "desc": "While struggling with his dual identity, Arthur Fleck not only stumbles upon true love, but also finds the music that's always been inside him.",
+   "min": 138,
+   "genres": [
+    "thriller",
+    "crime",
+    "drama"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 2.33,
+   "tmdb": "889737",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/6v/m0/f0/gf/kMJ1gkXnqmvlIeJ10JOYBEEGEGN-1200-1200-675-675-crop-000000.jpg?v=ab89e3567d",
+   "pal": [
+    [
+     "#020d13",
+     0.236
+    ],
+    [
+     "#010b11",
+     0.187
+    ],
+    [
+     "#311b14",
+     0.174
+    ],
+    [
+     "#0b0e10",
+     0.151
+    ],
+    [
+     "#4e4038",
+     0.138
+    ],
+    [
+     "#898f7a",
+     0.114
+    ]
+   ],
+   "img": "films/img/joker-folie-a-deux.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "den-of-thieves",
+   "t": "Den of Thieves",
+   "y": "2018",
+   "dir": [
+    "Christian Gudegast"
+   ],
+   "dop": [
+    "Terry Stacey"
+   ],
+   "tag": "Cops without limits. Thieves without fear.",
+   "desc": "A gritty crime saga which follows the lives of an elite unit of the LA County Sheriff's Dept. and the state's most successful bank robbery crew as the outlaws plan a seemingly impossible heist on the Federal Reserve Bank.",
+   "min": 140,
+   "genres": [
+    "action",
+    "crime",
+    "thriller"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 3.28,
+   "tmdb": "449443",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ab/8w/al/cg/den-thieves-1200-1200-675-675-crop-000000.jpg?v=d23ee2db9d",
+   "pal": [
+    [
+     "#070602",
+     0.253
+    ],
+    [
+     "#79715a",
+     0.205
+    ],
+    [
+     "#635234",
+     0.173
+    ],
+    [
+     "#462f11",
+     0.157
+    ],
+    [
+     "#251807",
+     0.123
+    ],
+    [
+     "#958d7b",
+     0.089
+    ]
+   ],
+   "img": "films/img/den-of-thieves.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "kurokos-basketball-the-movie-last-game",
+   "t": "Kuroko's Basketball the Movie: Last Game",
+   "y": "2017",
+   "dir": [
+    "Shunsuke Tada"
+   ],
+   "dop": [
+    "Eiji Arai"
+   ],
+   "tag": "Last game, Last stand",
+   "desc": "Kuroko reunites with the \"Generation of Miracles\" when former rivals are humiliated in an exhibition game against a notorious street basketball team.",
+   "min": 90,
+   "genres": [
+    "comedy",
+    "animation"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lang": "japanese",
+   "avg": 3.76,
+   "tmdb": "428707",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ux/t5/1e/6i/bIp2OTUoHmFZLm1DnuDN3bdPZSP-1200-1200-675-675-crop-000000.jpg?v=9359635d1a",
+   "pal": [
+    [
+     "#0b102d",
+     0.364
+    ],
+    [
+     "#f7daa6",
+     0.158
+    ],
+    [
+     "#bf5734",
+     0.157
+    ],
+    [
+     "#55575b",
+     0.122
+    ],
+    [
+     "#44222e",
+     0.107
+    ],
+    [
+     "#bfb095",
+     0.092
+    ]
+   ],
+   "img": "films/img/kurokos-basketball-the-movie-last-game.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "in-the-mood-for-love",
+   "t": "In the Mood for Love",
+   "y": "2000",
+   "dir": [
+    "Wong Kar-Wai"
+   ],
+   "dop": [
+    "Christopher Doyle",
+    "Mark Lee Ping-Bing"
+   ],
+   "tag": "Feel the heat, keep the feeling burning, let the sensation explode.",
+   "desc": "Two neighbors form a strong bond after both suspect extramarital activities of their spouses. However, they agree to keep their bond platonic so as not to commit similar wrongs.",
+   "min": 99,
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "country": [
+    "hong-kong",
+    "france"
+   ],
+   "lang": "cantonese",
+   "avg": 4.37,
+   "tmdb": "843",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/1a/ox/ht/6y/in-the-mood-for-love-1200-1200-675-675-crop-000000.jpg?v=1489906ac3",
+   "pal": [
+    [
+     "#030302",
+     0.264
+    ],
+    [
+     "#ca6727",
+     0.203
+    ],
+    [
+     "#984427",
+     0.177
+    ],
+    [
+     "#441c18",
+     0.148
+    ],
+    [
+     "#140908",
+     0.124
+    ],
+    [
+     "#cd8832",
+     0.083
+    ]
+   ],
+   "img": "films/img/in-the-mood-for-love.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "wuthering-heights-2026",
+   "t": "Wuthering Heights",
+   "y": "2026",
+   "dir": [
+    "Emerald Fennell"
+   ],
+   "dop": [
+    "Linus Sandgren"
+   ],
+   "tag": "Come undone.",
+   "desc": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England.",
+   "min": 136,
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "country": [
+    "usa",
+    "uk"
+   ],
+   "lang": "english",
+   "avg": 2.74,
+   "tmdb": "1316092",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/9/6/9/1/1/tmdb/oGAYQOhfuXMh9Cpp4LNfzI5uDS3-1200-1200-675-675-crop-000000.jpg?v=e3febde0b8",
+   "pal": [
+    [
+     "#4d676d",
+     0.211
+    ],
+    [
+     "#101823",
+     0.196
+    ],
+    [
+     "#223b48",
+     0.18
+    ],
+    [
+     "#374852",
+     0.148
+    ],
+    [
+     "#6b8b8f",
+     0.148
+    ],
+    [
+     "#93b3b4",
+     0.118
+    ]
+   ],
+   "img": "films/img/wuthering-heights-2026.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "put-your-soul-on-your-hand-and-walk",
+   "t": "Put Your Soul on Your Hand and Walk",
+   "y": "2025",
+   "dir": [
+    "Sepideh Farsi"
+   ],
+   "dop": [
+    "Fatima Hassouna",
+    "Sepideh Farsi"
+   ],
+   "tag": "",
+   "desc": "An Iranian filmmaker participates in a series of video calls with a young Palestinian photojournalist who describes her life confined in Gaza during the current regional conflict.",
+   "min": 113,
+   "genres": [
+    "documentary"
+   ],
+   "country": [
+    "france"
+   ],
+   "lang": "english",
+   "avg": 3.99,
+   "tmdb": "1465560",
+   "bd": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/4/2/5/6/8/tmdb/3aWUfdF4cvKBLIkJU7lUVUJaQbl-1200-1200-675-675-crop-000000.jpg?v=fad93b71d7",
+   "pal": [
+    [
+     "#070706",
+     0.218
+    ],
+    [
+     "#20201e",
+     0.192
+    ],
+    [
+     "#353634",
+     0.169
+    ],
+    [
+     "#5f605f",
+     0.158
+    ],
+    [
+     "#141412",
+     0.15
+    ],
+    [
+     "#949693",
+     0.114
+    ]
+   ],
+   "img": "films/img/put-your-soul-on-your-hand-and-walk.jpg",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "s": "triple-9",
+   "t": "Triple 9",
+   "y": "2016",
+   "dir": [
+    "John Hillcoat"
+   ],
+   "dop": [
+    "Nicolas Karakatsanis"
+   ],
+   "tag": "The Code on the Street is Never Black & White",
+   "desc": "A gang of criminals and corrupt cops plan the murder of a police officer in order to pull off their biggest heist yet across town.",
+   "min": 115,
+   "genres": [
+    "thriller",
+    "crime",
+    "action"
+   ],
+   "country": [
+    "usa"
+   ],
+   "lang": "english",
+   "avg": 2.87,
+   "tmdb": "146198",
+   "bd": "https://a.ltrbxd.com/resized/sm/upload/ci/ih/dm/2c/triple-9-1200-1200-675-675-crop-000000.jpg?v=c94847193e",
+   "pal": [
+    [
+     "#161813",
+     0.205
+    ],
+    [
+     "#726863",
+     0.187
+    ],
+    [
+     "#444841",
+     0.185
+    ],
+    [
+     "#212a1c",
+     0.173
+    ],
+    [
+     "#2e302a",
+     0.162
+    ],
+    [
+     "#9e998e",
+     0.09
+    ]
+   ],
+   "img": "films/img/triple-9.jpg",
    "w": 640,
    "h": 360
   }
